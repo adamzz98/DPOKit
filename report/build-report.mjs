@@ -198,7 +198,7 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile = {
       p(`### ${t(c.name_ar, c.name_en)}`);
       for (const o of pack.obligations.filter((x) => x.category === c.id)) {
         if (o.status === 'found') {
-          const refs = o.articles.map((a) => `${t('المادة', 'Art.')} ${a.article} (${titles[a.instrument] ?? a.instrument})`).join(t('؛ ', '; '));
+          const refs = o.articles.map((a) => `${t('المادة', 'Art.')} ${a.article} (${titles[a.instrument] ?? a.instrument}${a.note ? ` — ${a.note}` : ''})`).join(t('؛ ', '; '));
           const extra = [
             o.deadline ? `${t('المهلة', 'Deadline')}: ${o.deadline}` : '',
             o.threshold ? `${t('الحد', 'Threshold')}: ${o.threshold}` : '',
