@@ -22,16 +22,17 @@ Run it again later and the report shows what changed since the last scan.
 A country is included only when its official legal text was retrieved and read. Countries whose text could not be retrieved are left out instead of being filled in from secondary sources.
 
 <!-- coverage:start -->
-**Covered (2)**
+**Covered (3)**
 
 | Country | Instruments | Status | Rules | Double-checked | Not addressed | Unknown | Read on |
 |---|---|---|---|---|---|---|---|
 | Algeria | Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data<br>Law No. 25-11 of 24 July 2025 amending and supplementing Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data | in force | 23 | 21 | 0 | 0 | 2026-12-27 |
 | Kuwait | Data Privacy Protection Regulation (version 2.5), attached to Decision No. 26/2024 of the Chairman of the Board of the Communication and Information Technology Regulatory Authority<br>Decision No. 26/2024 of 7 February 2024 issuing the Data Privacy Protection Regulation | in force | 15 | 15 | 1 | 1 | 2026-12-27 |
+| Lebanon | Law No. 81 of 10 October 2018 on Electronic Transactions and Personal Data | in force | 15 | 15 | 4 | 0 | 2026-12-27 |
 
 - Kuwait: only the CITRA Data Privacy Protection Regulation, which applies to telecom and internet service providers licensed by CITRA. No comprehensive law for other businesses was found (per secondary sources).
 
-**Not covered (official text not retrieved):** Bahrain, Comoros, Djibouti, Egypt, Jordan, Lebanon, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Somalia, Syria, Tunisia, United Arab Emirates
+**Not covered (official text not retrieved):** Bahrain, Comoros, Djibouti, Egypt, Jordan, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Somalia, Syria, Tunisia, United Arab Emirates
 
 **No comprehensive law found (per secondary sources):** Iraq, Libya, Sudan, Yemen
 <!-- coverage:end -->

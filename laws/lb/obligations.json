@@ -1,0 +1,476 @@
+{
+  "country": "LB",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "يسري الباب الخامس على جميع معالجات البيانات ذات الطابع الشخصي، الآلية وغير الآلية. ولا يسري على المعالجات المتعلقة بالنشاطات الشخصية التي يقوم بها الشخص لحاجاته الخاصة حصراً. البيانات ذات الطابع الشخصي هي كل معلومة تتعلق بشخص طبيعي وتمكّن من التعريف به بصورة مباشرة أو غير مباشرة، بما في ذلك عن طريق مقارنة معلومات من مصادر متعددة أو التقاطع بينها. المسؤول عن المعالجة هو الشخص الطبيعي أو المعنوي الذي يحدد أهداف المعالجة وأساليبها. لا يتضمن الباب الخامس قاعدة عن النطاق الإقليمي؛ ما يرد فيه هو فقط أن اللائحة العلنية تذكر هوية وعنوان ممثل المسؤول عن المعالجة إذا كان المسؤول مقيماً خارج لبنان (المادة 98، البند 4). ويذكر البند 7 من المادة 96، ضمن بيانات التصريح، الحالة نفسها، لكنه في النسخة المحفوظة يكرر عبارة البند 6 وصياغته غير واضحة. لا يجوز الاتفاق على مخالفة أحكام هذا الباب التي تنظم حقوق الأشخاص المعنيين وموجبات المسؤولين عن المعالجة. المعالجة المنفذة فقط لغايات التعبير الأدبي والفني أو لممارسة النشاط الصحافي المهني لا تخضع لأحكام الوصول والتصحيح في المواد 99 إلى 101. الوصول إلى السجلات والملفات العامة والملفات الطبية يخضع للنصوص الخاصة بها؛ أما معالجة البيانات في الوزارات والإدارات والمؤسسات العامة خارج نصوصها الخاصة فتخضع لهذا القانون ولترخيص مسبق من مجلس الوزراء. وتنص المادة 132 على مراعاة قانون السرية المصرفية وقانون صون الحق بسرية المخابرات وقوانين أخرى عند تطبيق القانون.",
+      "summary_en": "Part V applies to all processing of personal data, automated or not. It does not apply to processing tied to personal activities that a person carries out solely for their own needs. Personal data means any information about a natural person that allows them to be identified, directly or indirectly, including by comparing or cross-referencing information from several sources. The controller is the natural or legal person who sets the purposes and methods of the processing. Part V has no rule on territorial reach; all it has is that the public list shows the identity and address of the controller's representative where the controller is resident outside Lebanon (art. 98 item 4). Art. 96 item 7, among the contents of the declaration, mentions the same case, but in the saved copy it repeats the wording of item 6 and is unclear. The rules of this Part on data subjects' rights and controllers' duties cannot be set aside by agreement. Processing done only for literary or artistic expression or for professional journalism is outside the access and correction rules of arts. 99 to 101. Access to public registers, public files and medical files follows their own rules; processing by ministries, administrations and public institutions outside their own legal texts falls under this law and needs a prior licence from the Council of Ministers. Art. 132 says the banking secrecy law, the law on the secrecy of communications and some other laws are to be respected when the law is applied.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "85"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "1",
+          "note": "definitions of personal data, processing, data subject, controller, recipient"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "96",
+          "note": "item 7, controller resident outside Lebanon; in the saved copy it repeats item 6 and is unclear"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "98",
+          "note": "item 4, representative of a controller resident outside Lebanon"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "104"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "105"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "132"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "لا يتضمن الباب الخامس قائمة عامة بالأسس القانونية للمعالجة ولا شرطاً عاماً بالحصول على الموافقة، ولا يحدد الشكل الذي يجب أن تتخذه الموافقة. يضع النص شروطاً للجمع: تُجمع البيانات بأمانة ولأهداف مشروعة ومحددة وصريحة، وتكون ملائمة وغير متجاوزة للأهداف المعلنة، وصحيحة وكاملة ومحدَّثة بالقدر اللازم، ولا تُعالج لاحقاً لأهداف لا تتوافق مع الغايات المعلنة إلا لأهداف إحصائية أو تاريخية أو للبحث العلمي. عند جمع البيانات من الأشخاص أنفسهم يُعلمهم المسؤول عن المعالجة أو ممثله بـ: هويته، وأهداف المعالجة، وهل الإجابة إلزامية أم اختيارية، ونتائج عدم الإجابة، والأشخاص الذين ستُرسل إليهم البيانات، وحق الوصول والتصحيح ووسائله؛ ويجب أن تذكر استمارات الجمع هذه المعلومات بوضوح. وعندما لا تُجمع البيانات من الشخص المعني يُعلمه المسؤول شخصياً وبشكل صريح بمضمون البيانات وأهداف المعالجة وحقه في الاعتراض، إلا إذا كان على علم بذلك أو كان إعلامه مستحيلاً أو يتطلب مجهوداً لا يتناسب مع المنفعة. للموافقة آثار محددة في النص: الموافقة الصريحة ترفع منع معالجة بيانات الصحة والهوية الوراثية والحياة الجنسية ما لم يوجد مانع قانوني (المادة 91)؛ ومن وافق على المعالجة لا يحق له ممارسة حق الاعتراض (المادة 92)؛ والموافقة المسبقة تعفي من التصريح أو الترخيص ما لم يوجد مانع قانوني (المادة 94).",
+      "summary_en": "Part V has no general list of legal grounds for processing and no general consent requirement, and it does not say what form consent must take. It sets conditions on collection: data must be collected fairly and for legitimate, specific and explicit purposes; be relevant and not go beyond the stated purposes; be accurate, complete and kept up to date as far as needed; and not be processed later for purposes incompatible with the stated ones, except for statistical, historical or scientific research purposes. When data is collected from the persons themselves, the controller or its representative must tell them: who it is, the purposes, whether answering is mandatory or optional, what follows from not answering, who will receive the data, and the right of access and correction and how to use it; collection forms must state this clearly. When data is not collected from the data subject, the controller must inform them personally and expressly of the content of the data, the purposes and their right to object, unless they already know or informing them is impossible or would take effort out of proportion to the benefit. Consent has specific effects in the text: express consent lifts the ban on processing health, genetic-identity and sexual-life data unless a legal bar exists (art. 91); a person who consented to the processing cannot use the right to object (art. 92); and prior consent removes the need for a declaration or licence unless a legal bar exists (art. 94).",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "87"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "88"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "89"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "91",
+          "note": "item 1, express consent"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "92",
+          "note": "item 2, consent bars objection"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "94",
+          "note": "item 7, prior consent"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "حق الوصول: لصاحب البيانات أو لأي من ورثته أن يستعلم من المسؤول عن المعالجة عما إذا كانت بياناته موضوع معالجة. وعلى المسؤول أن يسلمه بناءً على طلبه نسخة عن بياناته، وأن تكون النسخة مفهومة إذا كانت البيانات مرمّزة أو مضغوطة أو مشفّرة. وله أن يطلب أيضاً معلومات إضافية: غايات المعالجة وفئاتها ومصدرها وموضوعها وطبيعتها، والأشخاص أو فئات الأشخاص الذين تُرسل إليهم البيانات أو يمكنهم الاطلاع عليها، ومواقيت هذا الاطلاع وغاياته. يجوز للمسؤول أن يستوفي بدلاً عن النسخة لا يتجاوز كلفة النسخ، وأن يعترض على الطلبات التعسفية بسبب عددها أو طابعها المتكرر أو المنهجي، وعليه هو إثبات الطابع التعسفي عند النزاع. لا تحدد المادة 99 مهلة للرد، لكن المادة 107 تعاقب المسؤول الذي يرفض الإجابة خلال عشرة أيام عمل أو يجيب بصورة غير صحيحة أو ناقصة. لصاحب البيانات أو ورثته مراجعة المحاكم المختصة، ولا سيما قاضي الأمور المستعجلة، لضمان ممارسة حق الوصول والتصحيح. إذا تعلقت المعالجة بأمن الدولة الداخلي أو الخارجي فلا يُطلع صاحب البيانات على بياناته متى كان ذلك يعرّض غايات المعالجة أو أمن الدولة للخطر. لا تسري المواد 99 إلى 101 على المعالجة المنفذة فقط لغايات التعبير الأدبي والفني أو النشاط الصحافي المهني.",
+      "summary_en": "Access. The data subject, or any of their heirs, may ask the controller whether their data is being processed. On request the controller must hand over a copy of their data, in an understandable form if the data is coded, compressed or encrypted. They may also ask for more information: the purposes, categories, source, subject and nature of the processing, the persons or categories of persons who receive the data or can consult it, and the times and purposes of that consultation. The controller may charge for the copy, up to the cost of copying, and may object to abusive requests (by their number or their repeated or systematic nature); in a dispute the controller must prove the abuse. Art. 99 sets no time limit for the answer, but art. 107 punishes a controller who refuses to answer within ten working days or answers incorrectly or incompletely. The data subject or heirs may go to the competent courts, in particular the judge for urgent matters, to secure the right of access and correction. Where processing concerns the internal or external security of the State, the data subject is not shown their data if that would endanger the purposes of the processing or State security. Arts. 99 to 101 do not apply to processing done only for literary or artistic expression or professional journalism.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "99"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "100"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "102"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "103"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "105"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "107",
+          "note": "penalty; ten working days"
+        }
+      ],
+      "deadline": "No time limit in art. 99; art. 107 punishes refusing to answer within ten working days",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "التصحيح والمحو: لصاحب البيانات أو لأي من ورثته أن يطلب من المسؤول عن المعالجة تصحيح بياناته أو إكمالها أو تحديثها أو محوها إذا كانت غير صحيحة أو ناقصة أو ملتبسة أو منتهية الصلاحية أو غير متوافقة مع غايات المعالجة، أو كانت معالجتها أو جمعها أو استخدامها أو حفظها أو نقلها ممنوعاً. على المسؤول أن ينفذ العمليات المطلوبة مجاناً خلال عشرة أيام على الأكثر من تاريخ تقديم طلب التصحيح وأن يثبت قيامه بذلك. إذا كانت البيانات موضوع طلب التصحيح قد أُرسلت إلى شخص ثالث فعليه إبلاغه بالتعديلات. وعليه أن يصحح البيانات من تلقاء نفسه متى علم بسبب يلزمه بتعديلها أو إلغائها. تعاقب المادة 107 المسؤول الذي يرفض الإجابة عن طلب التصحيح خلال عشرة أيام عمل أو يجيب بصورة غير صحيحة أو ناقصة.",
+      "summary_en": "Correction and erasure. The data subject, or any of their heirs, may ask the controller to correct, complete, update or erase data that is inaccurate, incomplete, ambiguous, out of date or incompatible with the purposes of the processing, or whose processing, collection, use, keeping or transfer is prohibited. The controller must carry out what is asked free of charge within ten days at most from the date of the correction request, and must prove it did so. If the data covered by the correction request was sent to a third party, the controller must tell that party about the changes. The controller must also correct data on its own initiative once it learns of a reason that requires changing or deleting it. Art. 107 punishes a controller who refuses to answer a correction request within ten working days or answers incorrectly or incompletely.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "101"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "102"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "107",
+          "note": "penalty; ten working days"
+        }
+      ],
+      "deadline": "Ten days at most from the date of the correction request (art. 101); art. 107 speaks of ten working days",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الاعتراض والقرارات الآلية: لكل شخص طبيعي أن يعترض لأسباب مشروعة أمام المسؤول عن المعالجة على جمع بياناته الشخصية ومعالجتها، بما في ذلك لهدف الترويج التجاري. لا يحق له ذلك إذا كان المسؤول ملزماً بجمع البيانات بمقتضى القانون أو إذا كان الشخص قد وافق على المعالجة. ولكل شخص الحق في الاطلاع على المعلومات والتحاليل المستعملة في المعالجات الآلية المتعلقة به والمحتج بها ضده وفي الاعتراض عليها أمام المسؤول عن المعالجة. ولا يجوز أن يستند أي قرار قضائي أو إداري يقتضي تقييم تصرف إنسان إلى معالجة آلية للبيانات وحدها تهدف إلى تحديد صفات الشخص أو تقييم بعض جوانب شخصيته. لا يحدد النص مهلة للرد على الاعتراض.",
+      "summary_en": "Objection and automated decisions. Any natural person may object before the controller, on legitimate grounds, to the collection and processing of their personal data, including for commercial promotion. The right is not available where the controller is required by law to collect the data or where the person has consented to the processing. Every person also has the right to see, and to object before the controller to, the information and analyses used in automated processing that concerns them and is relied on against them. No judicial or administrative decision that involves assessing a person's conduct may rest solely on automated processing meant to profile the person or assess aspects of their personality. The text sets no time limit for answering an objection.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "92"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "86"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "not_addressed",
+      "reason_ar": "قُرئ القانون كاملاً ولا يتضمن حكماً عن تعيين مسؤول حماية بيانات أو تسجيله. يطلب البند 9 من المادة 96 فقط أن يذكر التصريح الشخص أو الجهاز الذي يُمارس لديه حق الوصول.",
+      "reason_en": "The whole law was read and it has no provision on appointing or registering a data protection officer. Art. 96 item 9 only asks the declaration to name the person or department with whom the right of access is exercised.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "التصريح: على من يرغب في جمع بيانات ذات طابع شخصي ومعالجتها أن يُعلم وزارة الاقتصاد والتجارة بتصريح لقاء إيصال، ما لم تكن المعالجة معفاة. يتضمن التصريح: غايات المعالجة؛ البيانات موضوع المعالجة ومصدرها؛ فئات الأشخاص المعنيين؛ الأشخاص الثالثين أو فئاتهم الذين يمكن اطلاعهم على البيانات؛ مدة الاحتفاظ؛ هوية المسؤول عن المعالجة وعنوانه (البند 6؛ والبند 7 يتعلق بالمسؤول المقيم خارج الأراضي اللبنانية، لكنه في النسخة المحفوظة يكرر عبارة البند 6 وصياغته غير واضحة)؛ الجهاز المكلف بتنفيذ المعالجة؛ الشخص أو الجهاز الذي يُمارس لديه حق الوصول وكيفية ممارسته؛ الملتزم من الباطن إن وجد؛ الربط مع معالجات أخرى والتنازل عن البيانات للغير عند الاقتضاء؛ نقل البيانات إلى دولة أخرى عند الاقتضاء؛ إجراءات ضمان سلامة البيانات وحفظ الأسرار المحمية قانوناً؛ وتأكيداً بأن المعالجة ستتم وفق القانون. الإعفاءات من التصريح ومن الترخيص: معالجات أشخاص الحق العام ضمن صلاحياتهم؛ سجلات الجمعيات التي لا تبغي الربح عن أعضائها والمتعاملين معها ضمن ممارستها الطبيعية والقانونية لمهامها؛ السجلات المخصصة بموجب أحكام قانونية أو تنظيمية لإعلام الجمهور؛ معالجات المؤسسات التربوية لبيانات التلاميذ والطلاب لغايات تربوية أو إدارية؛ معالجات المؤسسات والشركات التجارية والنقابات والجمعيات وأصحاب المهن الحرة لبيانات أجرائها أو أعضائها ولبيانات زبائنها والمتعاملين معها في حدود ممارسة نشاطها بشكل قانوني؛ حالة موافقة الشخص المعني المسبقة ما لم يوجد مانع قانوني؛ المعالجات المنصوص عليها في القانون رقم 140/99 وضمن حدوده؛ وما يُعفى بمرسوم يُتخذ في مجلس الوزراء لكونه لا يهدد الحياة الخاصة أو الحريات الشخصية. تنشر وزارة الاقتصاد والتجارة، ولا سيما على موقعها الإلكتروني، لائحة بالمعالجات الممكننة التي استوفت إجراءات التصريح أو الترخيص.",
+      "summary_en": "Declaration. Anyone who wants to collect and process personal data must inform the Ministry of Economy and Trade by a declaration, against a receipt, unless the processing is exempt. The declaration states: the purposes; the data processed and its source; the categories of data subjects; the third parties or categories of third parties who may be shown the data; the retention period; the controller's identity and address (item 6; item 7 concerns a controller resident outside Lebanese territory, but in the saved copy it repeats the wording of item 6 and is unclear); the unit in charge of carrying out the processing; the person or unit with whom the right of access is exercised and how; any subcontractor; where relevant, links with other processing and transfers of the data to others; where relevant, transfer of the data to another State; the measures taken to keep the data safe and to protect secrets protected by law; and a confirmation that the processing will follow the law. Exempt from both declaration and licence: processing by public-law persons within their powers; records that non-profit associations keep on their members and the people they deal with, within the normal and lawful exercise of their tasks; registers that legal or regulatory provisions set up to inform the public; processing of pupils' and students' data by educational institutions for educational or administrative purposes; processing by businesses, commercial companies, unions, associations and members of liberal professions of data on their employees or members, and on their customers and the people they deal with, within the lawful conduct of their activities; cases where the data subject consented beforehand, unless a legal bar exists; processing provided for in Law 140/99, within its limits; and any processing that a decree of the Council of Ministers exempts because it poses no risk to private life or personal freedoms. The Ministry of Economy and Trade makes public, in particular on its website, a list of the automated processing that has completed the declaration or licence procedure.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "95"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "96"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "94"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "98"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "الترخيص: تخضع للترخيص معالجات البيانات ذات الطابع الشخصي المتعلقة بـ: (1) الأمن الخارجي والداخلي للدولة، بقرار مشترك عن وزيري الدفاع الوطني والداخلية والبلديات؛ (2) الجرائم الجزائية والدعاوى القضائية بمختلف أنواعها، بقرار عن وزير العدل؛ (3) الحالات الصحية أو الهوية الوراثية أو الحياة الجنسية للأشخاص، بقرار عن وزير الصحة العامة. يصدر قرار الترخيص خلال شهرين من تاريخ تقديم الطلب، وإلا عُدّ الطلب مرفوضاً ضمناً. يُبلَّغ القرار خطياً إلى وزارة الاقتصاد والتجارة وإلى مقدم الطلب. كذلك تخضع معالجة البيانات في الوزارات والإدارات والمؤسسات العامة خارج نصوصها القانونية والتنظيمية الخاصة لترخيص مسبق من مجلس الوزراء بناءً على اقتراح الوزير المختص.",
+      "summary_en": "Licence. A licence is required for processing of personal data relating to: (1) the external and internal security of the State, by joint decision of the Ministers of National Defence and of Interior and Municipalities; (2) criminal offences and court proceedings of any kind, by decision of the Minister of Justice; (3) people's health conditions, genetic identity or sexual life, by decision of the Minister of Public Health. The licence decision is issued within two months of the application; if not, the application counts as implicitly refused. The decision is notified in writing to the Ministry of Economy and Trade and to the applicant. In addition, processing of personal data in ministries, administrations and public institutions outside their own legal and regulatory texts needs a prior licence from the Council of Ministers, on the proposal of the minister concerned.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "97"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "91",
+          "note": "item 4, licence lifts the ban on health, genetic and sexual-life data"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "104",
+          "note": "second paragraph, public bodies"
+        }
+      ],
+      "deadline": "Licence decision within two months of the application; silence after that counts as refusal",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "not_addressed",
+      "reason_ar": "قُرئ القانون كاملاً ولا يتضمن واجباً بإخطار أي جهة أو إخطار الأشخاص المعنيين عند وقوع خرق للبيانات. تعاقب الحالة الثالثة من الحالات الثلاث في المادة 106 (وهي غير مرقمة في النسخة المحفوظة) على إفشاء البيانات لأشخاص غير مخولين، لكنها لا تنشئ واجب إخطار.",
+      "reason_en": "The whole law was read and it sets no duty to notify any body or the persons concerned when a data breach happens. The third of the three cases in art. 106 (the saved copy does not number them) punishes disclosing data to unauthorised persons, but it creates no notification duty.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "لا يضع النص شروطاً أو قيوداً خاصة بنقل البيانات ذات الطابع الشخصي إلى خارج لبنان. ما يذكره هو فقط: يجب أن يبيّن التصريح المقدم إلى وزارة الاقتصاد والتجارة، عند الاقتضاء، نقل البيانات إلى دولة أخرى بأي شكل كان؛ وتذكر اللائحة العلنية التي تنشرها الوزارة، عند الاقتضاء، البيانات المنوي نقلها إلى دولة أجنبية.",
+      "summary_en": "The text sets no specific conditions or limits on sending personal data outside Lebanon. All it says is: the declaration filed with the Ministry of Economy and Trade must state, where relevant, the transfer of the data to another State in any form; and the public list published by the Ministry shows, where relevant, the data that is to be transferred to a foreign State.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "96",
+          "note": "item 12"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "98",
+          "note": "item 8"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "لا يكون حفظ البيانات ذات الطابع الشخصي مشروعاً إلا خلال المدة المبينة في التصريح عن المعالجة أو في قرار الترخيص بها. ويجب أن يذكر التصريح مدة الاحتفاظ بالبيانات. ولصاحب البيانات أو ورثته أن يطلب محو البيانات المنتهية الصلاحية أو الممنوع حفظها. لا يحدد الباب الخامس مدة بعدد السنين، ولا يبيّن المدة التي تسري على المعالجات المعفاة من التصريح والترخيص. أما واجب مقدمي الخدمات التقنية في حفظ المعلومات المتعلقة بحركة البيانات (المادة 72، خارج الباب الخامس) فغير ملخَّص هنا (انظر not_covered في law.json).",
+      "summary_en": "Keeping personal data is lawful only for the period stated in the declaration of the processing or in the decision that licenses it. The declaration must state the retention period. The data subject or their heirs may ask for erasure of data that is out of date or whose keeping is prohibited. Part V fixes no period in years and does not say which period applies to processing that is exempt from declaration and licence. The separate duty of technical service providers to keep traffic data (art. 72, outside Part V) is not summarised here (see not_covered in law.json).",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "90"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "96",
+          "note": "item 5"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "101"
+        }
+      ],
+      "deadline": "The period stated in the declaration or in the licence decision",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "لا يستعمل النص عبارة «البيانات الحساسة». يمنع جمع أو معالجة البيانات ذات الطابع الشخصي التي تكشف بصورة مباشرة أو غير مباشرة عن الحالة الصحية أو الهوية الوراثية أو الحياة الجنسية للشخص المعني. لا يسري المنع: إذا وضع الشخص المعني هذه البيانات في متناول الجمهور أو وافق صراحة على معالجتها، ما لم يوجد مانع قانوني؛ أو إذا كان الجمع أو المعالجة ضرورياً لوضع تشخيص طبي أو تقديم علاج طبي من قبل عضو في مهنة صحية؛ أو عند إثبات حق أو الدفاع عنه أمام القضاء؛ أو عند الحصول على ترخيص وفق المادة 97. وتخضع للترخيص بموجب المادة 97 أيضاً المعالجات المتعلقة بأمن الدولة الخارجي والداخلي وبالجرائم الجزائية والدعاوى القضائية.",
+      "summary_en": "The text does not use the term 'sensitive data'. It bans collecting or processing personal data that reveals, directly or indirectly, the data subject's health condition, genetic identity or sexual life. The ban does not apply: where the data subject has made the data public or expressly consented to its processing, unless a legal bar exists; where the collection or processing is needed for a medical diagnosis or medical treatment by a member of a health profession; where a right is being established or defended in court; or where a licence has been obtained under art. 97. Art. 97 also requires a licence for processing relating to the external and internal security of the State and to criminal offences and court proceedings.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "91"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "97"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "not_addressed",
+      "reason_ar": "قُرئ القانون كاملاً ولا يتضمن حكماً خاصاً ببيانات الأطفال (سنّ أو موافقة ولي الأمر). يعفي البند 4 من المادة 94 معالجات المؤسسات التربوية لبيانات التلاميذ والطلاب من التصريح والترخيص، وهو ليس قاعدة خاصة بحماية بيانات الأطفال.",
+      "reason_en": "The whole law was read and it has no provision specific to children's data (age or guardian consent). Art. 94 item 4 exempts educational institutions' processing of pupils' and students' data from declaration and licence, which is not a rule on protecting children's data.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "في الباب الخامس: لكل شخص طبيعي أن يعترض لأسباب مشروعة أمام المسؤول عن المعالجة على جمع بياناته الشخصية ومعالجتها لهدف الترويج التجاري. لا يحق له ذلك إذا كان المسؤول ملزماً بجمع البيانات بمقتضى القانون أو إذا كان الشخص قد وافق على المعالجة. لا يتضمن الباب الخامس قاعدة أخرى عن التسويق. أما قاعدة القانون نفسه عن رسائل الترويج والتسويق غير المستدرجة (المادة 32، وغرامتها في المادة 117) فتقع خارج الباب الخامس وهي ملخَّصة في بند مستقل تحت هذا العنوان.",
+      "summary_en": "In Part V: any natural person may object before the controller, on legitimate grounds, to the collection and processing of their personal data for commercial promotion. The right is not available where the controller is required by law to collect the data or where the person has consented to the processing. Part V has no other marketing rule. The same law's rule on unsolicited promotional and marketing messages (art. 32, with its fine in art. 117) sits outside Part V and is summarised in a separate entry under this heading.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "92"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "خارج الباب الخامس، في باب التجارة الإلكترونية من القانون نفسه (المادة 32). كل إعلان دعائي يمكن الولوج إليه على الخط بأي وسيلة اتصال إلكترونية يجب أن يبيّن أنه إعلان دعائي وأن يعرّف بالشخص الذي يتم الإعلان لصالحه. يُحظر الترويج والتسويق غير المستدرجين (ويضيف النص كلمة SPAM) إذا استعملا اسم شخص وعنوانه، ما لم يكن هذا الشخص قد وافق مسبقاً على هذا النوع من الإعلان؛ ويقول النص هنا «شخص حقيقي» لا «شخص طبيعي» كما في مواضع أخرى من القانون، ولا تحسم هذه الحزمة معنى هذا الفرق. يُستثنى من الحظر مرسل الإعلان غير المستدرج الموجَّه إلى عميل إذا كان قد حصل على عنوان هذا العميل بطريقة قانونية خلال عملية سابقة أجراها معه. وعلى كل رسالة ترويج أو تسويق أن تحدد العنوان الذي يستطيع المرسل إليه أن يرسل إليه طلباً بوقف هذا النوع من الرسائل نهائياً، دون أن يتحمل أي مصاريف. تتحدث المادة 32 عن مرسل الرسالة وعن الشخص الذي يتم الإعلان لصالحه، ولا تستعمل عبارة «المسؤول عن المعالجة». الغرامة (المادة 117): من مليوني ليرة لبنانية إلى عشرين مليون ليرة لبنانية لكل من خالف الموجبات التي تفرضها المادة 32 على مُصدر رسالة ترويج أو تسويق غير مستدرجة.",
+      "summary_en": "Outside Part V, in the e-commerce part of the same law (art. 32). Every promotional advertisement that can be reached online by any electronic means of communication must say that it is an advertisement and identify the person on whose behalf it is made. Unsolicited promotion and marketing (the text adds the word SPAM) that use a person's name and address are banned unless that person agreed beforehand to this kind of advertising; here the text says «شخص حقيقي» ('real person'), not «شخص طبيعي» ('natural person') as elsewhere in the law, and this pack does not settle what that difference means. The ban does not cover the sender of an unsolicited advertisement addressed to a customer whose address the sender had already obtained lawfully during an earlier transaction with that customer. Every promotional or marketing message must give the address to which the recipient can send a request to stop this kind of message for good, at no cost to the recipient. Art. 32 speaks of the sender of the message and of the person advertised for; it does not use the term controller. Fine (art. 117): two million to twenty million Lebanese pounds for anyone who breaches the duties that art. 32 places on the sender of an unsolicited promotional or marketing message.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "32",
+          "note": "Part II, Chapter 1 (e-commerce, general provisions); outside Part V"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "117",
+          "note": "fine; Part VI, Chapter 3"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "not_addressed",
+      "reason_ar": "قُرئ القانون كاملاً ولا يفرض على المسؤول عن المعالجة مسك سجل داخلي بأنشطة المعالجة. اللائحة المنصوص عليها في المادة 98 تضعها وزارة الاقتصاد والتجارة في متناول الجمهور، وهي عن المعالجات الممكننة المصرح عنها أو المرخص بها.",
+      "reason_en": "The whole law was read and it does not require the controller to keep an internal record of processing activities. The list in art. 98 is made public by the Ministry of Economy and Trade and covers automated processing that has been declared or licensed.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "على المسؤول عن المعالجة أن يتخذ جميع التدابير، بحسب طبيعة البيانات والمخاطر الناتجة عن المعالجة، لضمان سلامة البيانات وأمنها ومنع تشويهها أو تضررها أو وصولها إلى أشخاص غير مخولين الاطلاع عليها. لا تعدد المادة 93 تدابير تقنية محددة. يجب أن يبيّن التصريح الإجراءات المتخذة لضمان سلامة البيانات وحفظ الأسرار المحمية قانوناً، ويقع تنفيذها السليم على عاتق المسؤول عن المعالجة.",
+      "summary_en": "The controller must take all measures, in light of the nature of the data and the risks arising from the processing, to keep the data intact and secure and to prevent it from being distorted, damaged or reached by persons not authorised to see it. Art. 93 lists no specific technical measures. The declaration must describe the measures taken to keep the data safe and to protect secrets protected by law, and the controller is responsible for carrying them out properly.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "93"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "96",
+          "note": "item 13"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "غرامة من مليون إلى ثلاثين مليون ليرة لبنانية وحبس من ثلاثة أشهر إلى ثلاث سنوات، أو إحدى هاتين العقوبتين، لكل من: (1) عالج بيانات ذات طابع شخصي دون تقديم تصريح أو دون الحصول على ترخيص مسبق وفق الفصل الثالث؛ (2) جمع أو عالج بيانات ذات طابع شخصي دون التقيد بقواعد الفصل الثاني (قواعد الجمع والمعالجة)؛ (3) أفشى، ولو بالإهمال، معلومات ذات طابع شخصي موضوع معالجة لأشخاص غير مخولين الاطلاع عليها. عند التكرار تُشدَّد العقوبات من الثلث إلى النصف. تحصر المادة 109 الملاحقة بشكوى المتضرر في الأفعال المنصوص عليها في «الفقرة 3 من المادة 106»؛ والنسخة المحفوظة تورد الحالات الثلاث دون ترقيم (الأرقام من 1 إلى 3 أعلاه من وضع هذه الحزمة)، فيجب التأكد من الجريدة الرسمية المطبوعة من الحالة المقصودة. وفي هذه الأفعال يسقط الحق العام بإسقاط الحق الشخصي إذا حصل قبل أن يصبح الحكم مبرماً.",
+      "summary_en": "A fine of one million to thirty million Lebanese pounds and imprisonment from three months to three years, or one of the two, for anyone who: (1) processes personal data without filing a declaration or without obtaining a prior licence under Chapter 3; (2) collects or processes personal data without following the rules of Chapter 2 (rules on collection and processing); (3) discloses, even through negligence, personal information under processing to persons not authorised to see it. For a repeat offence the penalties are increased by one third to one half. Art. 109 allows prosecution only on a complaint by the injured person for the acts in 'paragraph 3 of art. 106'; the saved copy prints the three cases without numbers (the numbers 1 to 3 above are this pack's own), so which case is meant must be confirmed in the printed gazette. For those acts the public prosecution lapses if the injured person drops their personal claim before the judgment becomes final.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "106"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "108"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "109"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "غرامة من مليون إلى خمسة عشر مليون ليرة لبنانية لكل مسؤول عن معالجة رفض الإجابة خلال عشرة أيام عمل، أو أجاب بصورة غير صحيحة أو ناقصة، على طلب الشخص المعني أو وكيله بشأن حق الاطلاع أو التصحيح المنصوص عليه في الفصل الرابع. عند التكرار تُشدَّد العقوبة من الثلث إلى النصف. لا تجري الملاحقة إلا بناءً على شكوى المتضرر، ويسقط الحق العام بإسقاط الحق الشخصي إذا حصل قبل أن يصبح الحكم مبرماً.",
+      "summary_en": "A fine of one million to fifteen million Lebanese pounds for a controller who refuses to answer within ten working days, or answers incorrectly or incompletely, a request from the data subject or their agent about the right of access or correction in Chapter 4. For a repeat offence the penalty is increased by one third to one half. Prosecution takes place only on a complaint by the injured person, and the public prosecution lapses if that person drops their personal claim before the judgment becomes final.",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "107"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "108"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "109"
+        }
+      ],
+      "deadline": "Ten working days to answer an access or correction request",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    }
+  ]
+}
