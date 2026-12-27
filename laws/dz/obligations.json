@@ -1,0 +1,701 @@
+{
+  "country": "DZ",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "يسري القانون على المعالجة الآلية كلياً أو جزئياً للمعطيات ذات الطابع الشخصي، وعلى المعالجة غير الآلية للمعطيات الواردة أو المراد إدراجها في ملفات يدوية، سواء قامت بها هيئات عمومية أو أشخاص خواص. يسري عندما يكون المسؤول عن المعالجة مقيماً في الجزائر (أي يمارس نشاطاً فيها في إطار منشأة أياً كان شكلها القانوني) أو في دولة يُعترف بأن تشريعها معادل للتشريع الوطني، وكذلك عندما يكون المسؤول غير مقيم في الجزائر لكنه يستعمل وسائل موجودة فيها، ما عدا المعالجات المستعملة لأغراض العبور فقط؛ وفي هذه الحالة يبلّغ السلطة الوطنية بهوية ممثل له مقيم في الجزائر يحل محله في حقوقه والتزاماته. تخرج من القانون المعطيات التي يعالجها شخص طبيعي في إطار نشاطاته الشخصية أو المنزلية حصراً بشرط ألا تكون موجهة للإرسال إلى الغير أو للنشر، والمعطيات المتعلقة بالدفاع والأمن الوطنيين. منذ تعديل 2025 تخضع المعالجة لأغراض الوقاية من الجرائم والتحري والمتابعة الجزائية وتنفيذ العقوبات لباب خاص (الباب الخامس مكرر). تستثني المادة 5 بعض المعالجات الصحية مثل المتابعة العلاجية الفردية للمرضى ومعالجات هيئات التأمين على المرض لأغراض التعويض أو المراقبة.",
+      "summary_en": "The law covers wholly or partly automated processing of personal data, and non-automated processing of data held or meant to be held in manual files, whether done by public bodies or private persons. It applies where the controller is established in Algeria (carries on an activity there through an installation of any legal form) or in a state whose law is recognised as equivalent to the national law, and also where a controller not established in Algeria uses means located in Algeria, except processing used only for transit; in that case the controller notifies the national authority of the identity of a representative based in Algeria who stands in for it in its rights and duties. Outside the law: data processed by a natural person purely for personal or household activities, provided it is not meant to be passed to third parties or published, and data relating to national defence and security. Since the 2025 amendment, processing for crime prevention, investigation, prosecution and enforcement of sentences is governed by a dedicated title (Title V bis). Art. 5 carves out some health processing, such as individual medical follow-up of patients and processing by health-insurance bodies for reimbursement or control.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "4"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "5"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "6",
+          "note": "as rewritten by art. 2 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis",
+          "note": "inserted by art. 6 of Law 25-11"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "لا تجوز معالجة المعطيات ذات الطابع الشخصي إلا بالموافقة الصريحة للشخص المعني، ويمكنه التراجع عنها في أي وقت. الموافقة معرّفة بأنها تعبير عن الإرادة عن علم يقبل به الشخص أو ممثله الشرعي المعالجة. لا تُشترط الموافقة إذا كانت المعالجة ضرورية: لاحترام التزام قانوني يخضع له الشخص المعني أو المسؤول عن المعالجة، أو لحماية حياة الشخص المعني، أو لتنفيذ عقد يكون طرفاً فيه أو إجراءات سابقة للعقد اتُّخذت بطلبه، أو لحماية مصالحه الحيوية إذا كان عاجزاً بدنياً أو قانونياً عن الموافقة، أو لتنفيذ مهمة تدخل في الصالح العام أو في ممارسة السلطة العمومية، أو لتحقيق مصلحة مشروعة للمسؤول عن المعالجة أو المرسل إليه مع مراعاة مصلحة الشخص المعني وحقوقه وحرياته الأساسية. لا تُرسل المعطيات إلى الغير إلا لغايات مرتبطة مباشرة بمهام المسؤول عن المعالجة والمرسل إليه وبموافقة مسبقة من الشخص المعني. يجب أن تُعالج المعطيات بطريقة مشروعة ونزيهة، وأن تُجمع لغايات محددة وواضحة ومشروعة، وأن تكون ملائمة وغير مبالغ فيها وصحيحة ومحيّنة عند الاقتضاء.",
+      "summary_en": "Personal data may be processed only with the data subject's express consent, which can be withdrawn at any time. Consent is defined as an informed expression of will by which the person or their legal representative accepts the processing. Consent is not required where processing is necessary: to comply with a legal obligation of the data subject or the controller; to protect the data subject's life; to perform a contract to which the data subject is party or pre-contract steps taken at their request; to protect their vital interests when they are physically or legally unable to consent; to carry out a task in the public interest or in the exercise of public authority; or for a legitimate interest of the controller or the recipient, subject to the data subject's interest and fundamental rights and freedoms. Data may be passed to a third party only for purposes directly linked to the functions of the controller and the recipient and with the data subject's prior consent. Data must be processed lawfully and fairly, collected for specified, explicit and legitimate purposes, and be adequate, not excessive, accurate and kept up to date where necessary.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "3"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "7"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "9"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الحق في الإعلام والولوج والاعتراض. قبل جمع المعطيات يجب إعلام الشخص صراحة ودون لبس بهوية المسؤول عن المعالجة وممثله عند الاقتضاء، وبغايات المعالجة، وبكل معلومة إضافية مفيدة مثل المرسل إليه وإلزامية الرد وآثاره وحقوقه ونقل المعطيات إلى الخارج؛ وإذا لم تُجمع المعطيات منه مباشرة تُقدَّم المعلومات قبل تسجيلها أو إرسالها إلى الغير. لا يسري واجب الإعلام إذا تعذر الإعلام (مع إشعار السلطة الوطنية بذلك وبسببه)، أو إذا كانت المعالجة مقررة بقانون، أو كانت لأغراض صحفية أو فنية أو أدبية حصراً. للشخص المعني أن يحصل من المسؤول عن المعالجة على تأكيد بمعالجة معطياته أو عدمها، وغايات المعالجة وفئات المعطيات والمرسل إليهم، وعلى معطياته في شكل مفهوم وكل معلومة متاحة عن مصدرها. لا يحدد النص أجلاً للرد على طلب الولوج؛ يمكن للمسؤول أن يطلب من السلطة الوطنية آجالاً للرد وأن يعترض على الطلبات التعسفية بوضوح، وعليه عبء إثبات تعسفها. للشخص المعني أن يعترض لأسباب مشروعة على معالجة معطياته، وأن يعترض على استعمالها لأغراض الاستكشاف ولا سيما التجاري؛ ولا يسري الاعتراض لأسباب مشروعة إذا كانت المعالجة تستجيب لالتزام قانوني أو استُبعد تطبيقه بحكم صريح في قرار الترخيص.",
+      "summary_en": "Rights to information, access and objection. Before data is collected, the person must be told expressly and unambiguously the identity of the controller (and its representative, if any), the purposes, and any other useful information such as the recipient, whether answering is compulsory and the consequences, their rights, and transfer abroad; where the data was not collected from the person, the information is given before the data is recorded or passed to a third party. The duty to inform does not apply where informing proves impossible (the national authority must be told, with the reason), where the processing is laid down by law, or where it is solely for journalistic, artistic or literary purposes. The data subject can obtain from the controller confirmation of whether their data is processed, the purposes, the categories of data and the recipients, and communication of the data in intelligible form with any available information on its source. The text sets no time limit for answering an access request; the controller may ask the national authority for response periods and may oppose manifestly abusive requests, with the burden of proof on the controller. The data subject may object on legitimate grounds to processing, and may object to use of their data for marketing; the objection on legitimate grounds does not apply where processing meets a legal obligation or where the authorising act expressly excludes it.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "32"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "33"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "34"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "36"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الحق في التصحيح. للشخص المعني أن يحصل مجاناً من المسؤول عن المعالجة على تحيين أو تصحيح أو مسح أو إغلاق المعطيات التي تكون معالجتها غير مطابقة للقانون، خصوصاً لأنها ناقصة أو غير صحيحة أو لأن معالجتها ممنوعة قانوناً. يجري المسؤول التصحيحات اللازمة دون مصاريف في أجل عشرة أيام من إخطاره. عند الرفض أو عدم الرد في هذا الأجل يمكن للشخص تقديم طلبه إلى السلطة الوطنية التي تكلف أحد أعضائها بالتحقيق وإجراء التصحيحات في أقرب الآجال وتُعلِم الشخص بمآل طلبه. يجب كذلك تبليغ الغير الذي أُرسلت إليه المعطيات بكل تحيين أو تصحيح أو مسح أو إغلاق، ما لم يكن ذلك مستحيلاً. يمكن لورثة الشخص المعني ممارسة هذا الحق.",
+      "summary_en": "Right to rectification. The data subject can obtain from the controller, free of charge, the updating, correction, erasure or blocking of data whose processing does not comply with the law, in particular because the data is incomplete or inaccurate or because its processing is prohibited by law. The controller makes the necessary corrections at no cost within ten days of receiving the request. If it refuses or does not answer within that period, the person may apply to the national authority, which assigns a member to investigate and have the corrections made as soon as possible, and keeps the person informed. Third parties who received the data must also be told of any update, correction, erasure or blocking, unless that proves impossible. The data subject's heirs may use this right.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "35"
+        }
+      ],
+      "deadline": "10 days from the controller receiving the request",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الحقوق في معالجات الباب الخامس مكرر (الوقاية من الجرائم والتحري والمتابعة الجزائية وتنفيذ العقوبات). يستفيد الشخص المعني من حق الإعلام (المطات الثلاث من الفقرة الأولى من المادة 32) وحق الولوج (المادة 34) وحق التصحيح (المادة 35). يمكن تقييد هذه الحقوق أو رفضها أو تأخيرها كلياً أو جزئياً إذا كان ذلك ضرورياً ومتناسباً، لتجنب عرقلة التحريات أو التحقيقات أو الإجراءات الرسمية أو القضائية، أو عرقلة تدابير الوقاية من الجرائم أو الكشف عنها أو المتابعات الجزائية أو تنفيذ العقوبات، أو لحماية الأمن العام أو الأمن الوطني، أو لحماية حقوق وحريات الآخرين. في هذه الحالات يبلّغ المسؤول عن المعالجة الشخص المعني، في أحسن الآجال، كتابياً أو إلكترونياً، بالرفض أو التقييد أو التأخير وبأسبابه وبحقه في التظلم أمام السلطة الوطنية أو اللجوء إلى القضاء. يمكن للشخص المعني ممارسة حقوقه عن طريق السلطة الوطنية، وعلى المسؤول عن المعالجة إعلامه بهذه الإمكانية.",
+      "summary_en": "Rights in Title V bis processing (crime prevention, investigation, prosecution and enforcement of sentences). The data subject has the right to information (the three items of the first paragraph of art. 32), access (art. 34) and rectification (art. 35). These rights may be restricted, refused or delayed, in whole or in part, where necessary and proportionate, to avoid obstructing official or judicial investigations, inquiries or proceedings, or the prevention, detection, investigation or prosecution of offences or the enforcement of sentences, to protect public or national security, or to protect the rights and freedoms of others. In those cases the controller informs the data subject as soon as possible, in writing or electronically, of the refusal, restriction or delay, the reasons, and the right to complain to the national authority or go to court. The data subject may exercise these rights through the national authority, and the controller must tell them of that possibility.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 4",
+          "note": "inserted by art. 6 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 5",
+          "note": "inserted by art. 6 of Law 25-11"
+        }
+      ],
+      "deadline": "As soon as possible (notice of a refusal, restriction or delay)",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "يعيّن المسؤول عن المعالجة، وكذلك السلطة المختصة (السلطات العمومية المكلفة بالوقاية من الجرائم والتحري والمتابعة وتنفيذ العقوبات)، كل فيما يخصه، مندوباً لحماية المعطيات ذات الطابع الشخصي يُختار على أساس صفاته المهنية ولا سيما معرفته المتخصصة بقانون حماية المعطيات وممارساتها. تُعفى الجهات القضائية من هذا الالتزام عند أدائها مهامها القضائية. يمكن تعيين مندوب واحد لدى عدة مسؤولين عن المعالجة وسلطات مختصة بالنظر إلى هيكلها التنظيمي وحجمها. تُبلَّغ السلطة الوطنية بالمعلومات التي تسمح بالاتصال بالمندوب. لا يذكر النص حداً أدنى للحجم أو لنوع النشاط، ولا إجراء تسجيل للمندوب غير تبليغ بيانات الاتصال به. يتولى المندوب خصوصاً: إعلام المسؤول عن المعالجة والمستخدمين القائمين بالمعالجة بالتزاماتهم وتقديم المشورة لهم؛ مراقبة الامتثال للقانون وللإجراءات الداخلية بما فيها توزيع المسؤوليات وتحسيس وتكوين المستخدمين وعمليات التدقيق؛ تقديم المشورة عند الطلب بشأن تحليل أثر المعالجة ومراقبة تنفيذه. وهو نقطة الاتصال مع السلطة الوطنية.",
+      "summary_en": "The controller, and likewise the competent authority (public authorities in charge of crime prevention, investigation, prosecution and enforcement of sentences), each designates a personal data protection officer chosen for professional qualities, in particular specialised knowledge of data protection law and practice. Courts are exempt from this duty when acting in their judicial capacity. One officer may be designated for several controllers and competent authorities, having regard to their organisational structure and size. The information needed to contact the officer is communicated to the national authority. The text states no size or activity threshold, and no registration procedure for the officer other than communicating the contact details. The officer's tasks include: informing and advising the controller and the staff who process data of their obligations; monitoring compliance with the law and with internal procedures, including allocation of responsibilities, staff awareness and training, and audits; advising on request on the impact analysis and monitoring its implementation. The officer is the focal point with the national authority.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "3",
+          "note": "definition of competent authority, added by art. 2 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "41 bis",
+          "note": "inserted by art. 4 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "41 bis 1",
+          "note": "inserted by art. 4 of Law 25-11"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "dpo"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "التصريح المسبق. تخضع كل عملية معالجة لمعطيات ذات طابع شخصي لتصريح مسبق لدى السلطة الوطنية أو لترخيص منها. يتضمن التصريح التزاماً بإجراء المعالجة وفق القانون ويمكن تقديمه إلكترونياً. يُسلَّم وصل الإيداع فوراً أو في أجل أقصاه 48 ساعة، ويمكن للمسؤول عن المعالجة أن يباشر المعالجة تحت مسؤوليته فور استلام الوصل. يمكن أن يشمل تصريح واحد المعالجات التابعة للمسؤول نفسه وذات الغايات المتطابقة أو المترابطة. يتضمن التصريح: اسم وعنوان المسؤول عن المعالجة وممثله عند الاقتضاء؛ طبيعة المعالجة وخصائصها وغاياتها؛ وصف فئات الأشخاص المعنيين والمعطيات؛ المرسل إليهم أو فئاتهم؛ طبيعة المعطيات المزمع نقلها إلى الخارج؛ مدة حفظ المعطيات؛ المصلحة التي يمارس لديها الشخص المعني حقوقه؛ وصفاً عاماً لتدابير السرية والأمن؛ الربط البيني وكل تنازل للغير أو معالجة من الباطن. يجب إبلاغ السلطة الوطنية دون تأخير بكل تغيير في هذه المعلومات وبكل حذف للمعالجة، وعلى من يُتنازل له عن ملف معطيات أن يقوم بإجراءات التصريح. تحدد السلطة الوطنية قائمة المعالجات التي يكفي فيها تصريح مبسط. لا يسري واجب التصريح على المعالجات التي غرضها الوحيد مسك سجل مفتوح لاطلاع الجمهور أو لكل من يثبت مصلحة مشروعة، لكن يجب تعيين مسؤول عن المعالجة تُنشر هويته وتُبلَّغ إلى السلطة الوطنية.",
+      "summary_en": "Prior declaration. Every operation of processing personal data requires a prior declaration to the national authority or its authorisation. The declaration contains an undertaking to process in line with the law and may be filed electronically. A receipt is issued immediately or within 48 hours at the latest, and the controller may start processing, under its own responsibility, once it has the receipt. One declaration may cover processing by the same controller with identical or linked purposes. The declaration states: name and address of the controller and any representative; nature, features and purposes of the processing; categories of data subjects and data; recipients or categories of recipients; nature of data to be transferred abroad; retention period; the service where data subjects can exercise their rights; a general description of confidentiality and security measures; interconnections and any transfer to third parties or sub-processing. Any change to this information and any removal of a processing operation must be reported to the national authority without delay, and whoever takes over a data file must complete the declaration formalities. The national authority lists the processing for which a simplified declaration is enough. The declaration duty does not apply to processing whose sole purpose is keeping a register open to the public or to anyone showing a legitimate interest, but a controller must still be designated, its identity made public and notified to the national authority.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "12"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "13"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "14"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "15"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "16"
+        }
+      ],
+      "deadline": "Before processing starts; the authority issues the receipt immediately or within 48 hours at the latest; changes are reported without delay",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "الترخيص المسبق. إذا تبيّن للسلطة الوطنية عند دراسة التصريح أن المعالجة المزمعة تتضمن أخطاراً ظاهرة على احترام وحماية الحياة الخاصة والحريات والحقوق الأساسية للأشخاص، تقرر إخضاعها لنظام الترخيص المسبق بقرار مسبب يُبلَّغ إلى المسؤول عن المعالجة خلال عشرة أيام من إيداع التصريح. يخضع كذلك لترخيص السلطة الوطنية: الربط البيني لملفات تابعة لأشخاص معنويين يسيّرون مرفقاً عمومياً لغايات مرتبطة بمصالح عامة مختلفة، والربط البيني لملفات تابعة لأشخاص طبيعيين لغايات رئيسية مختلفة، ومعالجات المعطيات التي لها غاية ذات مصلحة عامة للبحث أو الدراسة أو التقييم في مجال الصحة. يتضمن طلب الترخيص المعلومات نفسها المطلوبة في التصريح. تتخذ السلطة الوطنية قرارها في أجل شهرين من إخطارها، ويمكن تمديده مدة مماثلة بقرار مسبب من رئيسها؛ وإذا لم تفصل في الأجل يُعتبر الطلب مرفوضاً.",
+      "summary_en": "Prior authorisation. Where the national authority finds, on examining a declaration, that the planned processing presents manifest dangers for the respect and protection of privacy and of people's fundamental rights and freedoms, it decides to place it under the prior-authorisation regime, by a reasoned decision notified to the controller within ten days of the declaration being filed. The authority's authorisation is also required for: interconnection of files held by legal persons running a public service whose purposes relate to different public interests; interconnection of files held by natural persons whose main purposes differ; and processing with a public-interest purpose of research, study or evaluation in the health field. The application contains the same information as a declaration. The authority decides within two months of being seized, which may be extended for the same period by a reasoned decision of its president; if it has not decided within the period, the application is deemed rejected.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "17"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "19"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "20"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "21"
+        }
+      ],
+      "deadline": "Authority: 10 days from filing to notify that authorisation is required; 2 months to decide on an application, which may be extended for the same period; no decision in time means rejection",
+      "threshold": "Processing presenting manifest dangers for privacy and fundamental rights and freedoms; interconnection of files; public-interest health research, study or evaluation",
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "مقدمو الخدمات في شبكات الاتصالات الإلكترونية المفتوحة للجمهور. إذا أدت معالجة المعطيات ذات الطابع الشخصي في هذه الشبكات إلى إتلافها أو ضياعها أو تغييرها أو إفشائها أو الولوج غير المرخص إليها، يُعلِم مقدم الخدمات فوراً السلطة الوطنية والشخص المعني عندما يمكن أن يمس هذا الانتهاك بحياته الخاصة. لا يلزم إعلام الشخص المعني إذا عاينت السلطة الوطنية أن مقدم الخدمات اتخذ تدابير حماية ملائمة. هذه صياغة الطبعة الفرنسية؛ أما النص العربي الأصلي فلا يذكر التغيير، ويربط الإعلام بأن يكون الانتهاك قد أدى إلى المساس بالحياة الخاصة للشخص، ويورد الاستثناء دون حصره في إعلام الشخص المعني. يمسك كل مقدم خدمات جرداً محيّناً بانتهاكات المعطيات والتدابير المتخذة لمعالجتها.",
+      "summary_en": "Service providers on electronic communications networks open to the public. Where processing of personal data on such networks leads to destruction, loss, alteration, disclosure of or unauthorised access to the data, the service provider warns the national authority and the data subject without delay when the breach may harm the person's privacy. Notice to the person is not needed if the national authority finds that the provider had put appropriate protection measures in place. This follows the French edition; the Arabic original does not list alteration, makes the notice depend on the breach having harmed the person's privacy, and states the exception without limiting it to the notice to the person. Each service provider keeps an up-to-date inventory of personal data breaches and of the measures taken to remedy them.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "43"
+        }
+      ],
+      "deadline": "Without delay",
+      "threshold": "Breach that may harm the data subject's privacy (French edition); breach that has led to harm to the person's privacy (Arabic original)",
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "الإخطار خلال خمسة أيام (ورد في الباب الخامس مكرر الخاص بالمعالجة لأغراض الوقاية من الجرائم والتحري والمتابعة الجزائية وتنفيذ العقوبات، ولا يذكر النص صراحة هل يشمل غير ذلك من المسؤولين عن المعالجة). يُعرَّف انتهاك المعطيات ذات الطابع الشخصي بأنه كل خرق للأمن يؤدي، بصفة عرضية أو غير قانونية، إلى إتلاف المعطيات المنقولة أو المخزنة أو المعالجة أو ضياعها أو تغييرها أو الكشف عنها أو الوصول إليها دون ترخيص. عند حدوث مثل هذا الخرق يخطر المسؤول عن المعالجة السلطة الوطنية في أجل لا يتجاوز خمسة أيام من علمه به، وإذا تم الإخطار بعد هذا الأجل يذكر أسباب التأخير. يخطر المعالج من الباطن المسؤول عن المعالجة فور علمه بالخرق. يتضمن الإخطار على الأقل: وصف طبيعة الخرق، ووصف عواقبه المحتملة، ووصف التدابير المتخذة أو المقترحة لتخفيف آثاره؛ ويمكن تبليغ هذه المعلومات تدريجياً إذا تعذر تقديمها دفعة واحدة. يوثق المسؤول عن المعالجة كل الخروقات وآثارها والإجراءات التصحيحية بما يمكّن السلطة الوطنية من التحقق. إذا كان من المحتمل أن يسبب الخرق مخاطر عالية على حقوق وحريات الأشخاص الطبيعيين، يخطر المسؤول عن المعالجة الشخص المعني بعبارات بسيطة وواضحة مع وصف العواقب وبيانات الاتصال به؛ ويمكن تأخير هذا الإخطار أو تقييده أو عدم إجرائه إذا كان ذلك ضرورياً ومتناسباً، مثلاً لتجنب عرقلة التحريات أو لحماية الأمن الوطني.",
+      "summary_en": "Five-day notification (placed in Title V bis on processing for crime prevention, investigation, prosecution and enforcement of sentences; the text does not say expressly whether it reaches other controllers). A personal data breach is defined as a security breach that leads, accidentally or unlawfully, to destruction, loss, alteration, or unauthorised disclosure of or access to data that is transmitted, stored or otherwise processed. In the event of such a breach, the controller informs the national authority no later than five days after becoming aware of it; a notification made after that period states the reasons for the delay. The processor informs the controller as soon as it becomes aware of the breach. The notification contains at least: the nature of the breach, its possible consequences, and the measures taken or proposed to reduce any negative effects; the information may be supplied in stages if it cannot all be given at once. The controller documents every breach, its effects and the corrective measures, in a way that lets the national authority check compliance. Where the breach is likely to cause a high risk to the rights and freedoms of natural persons, the controller notifies the data subject in simple and clear terms, with a description of the consequences and the controller's contact details; that notice may be delayed, limited or omitted where necessary and proportionate, for example to avoid obstructing investigations or to protect national security.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "3",
+          "note": "definition of personal data breach, added by art. 2 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 8",
+          "note": "inserted by art. 6 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 9",
+          "note": "inserted by art. 6 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 10",
+          "note": "inserted by art. 6 of Law 25-11"
+        }
+      ],
+      "deadline": "Controller to the national authority: no later than 5 days after becoming aware; processor to controller: as soon as it becomes aware",
+      "threshold": "Notice to the data subject where the breach is likely to cause a high risk to the rights and freedoms of natural persons",
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "لا يجوز للمسؤول عن المعالجة نقل المعطيات ذات الطابع الشخصي إلى دولة أجنبية إلا بترخيص من السلطة الوطنية وإذا كانت هذه الدولة تضمن مستوى حماية كافياً للحياة الخاصة والحريات والحقوق الأساسية. تقدّر السلطة الوطنية كفاية الحماية بالنظر خصوصاً إلى الأحكام القانونية المعمول بها في تلك الدولة وتدابير الأمن المطبقة فيها وخصائص المعالجة مثل غاياتها ومدتها وطبيعة المعطيات ومصدرها ووجهتها. يُمنع في كل الأحوال إرسال أو نقل المعطيات إلى بلد أجنبي إذا كان ذلك قد يمس بالأمن العمومي أو بالمصالح الحيوية للدولة. استثناءً، يمكن النقل إلى دولة لا تستوفي هذه الشروط: بالموافقة الصريحة للشخص المعني؛ أو إذا كان النقل ضرورياً لحماية حياته، أو للمحافظة على المصلحة العامة، أو لإثبات حق أو ممارسته أو الدفاع عنه أمام القضاء، أو لتنفيذ عقد بينه وبين المسؤول عن المعالجة أو إجراءات سابقة للعقد، أو لإبرام أو تنفيذ عقد لمصلحته بين المسؤول عن المعالجة والغير، أو لتنفيذ إجراء تعاون قضائي دولي، أو للوقاية من إصابات مرضية أو تشخيصها أو معالجتها؛ أو تطبيقاً لاتفاق ثنائي أو متعدد الأطراف تكون الجزائر طرفاً فيه؛ أو بترخيص من السلطة الوطنية إذا كانت المعالجة مطابقة للمادة 2.",
+      "summary_en": "A controller may transfer personal data to a foreign state only with the national authority's authorisation and only if that state ensures a sufficient level of protection of privacy and of fundamental rights and freedoms. The authority assesses sufficiency in light of, in particular, the law in force in that state, the security measures applied there, and features of the processing such as its purposes and duration and the nature, origin and destination of the data. Communicating or transferring data to a foreign country is prohibited in all cases where it could harm public security or the vital interests of the State. By way of exception, data may go to a state that does not meet these conditions: with the data subject's express consent; where the transfer is necessary to protect the person's life, to preserve the public interest, to establish, exercise or defend a legal claim, to perform a contract between the person and the controller or pre-contract steps, to conclude or perform a contract in the person's interest between the controller and a third party, to carry out international judicial assistance, or to prevent, diagnose or treat medical conditions; under a bilateral or multilateral agreement to which Algeria is party; or with the authority's authorisation where the processing complies with art. 2.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "44"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "45"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "نقل المعطيات من طرف السلطات المختصة (الباب الخامس مكرر). عند نقل المعطيات إلى دولة أجنبية أو منظمة دولية تقيّم السلطة المختصة مستوى الحماية الذي تضمنه الدولة أو المنظمة، مع مراعاة احترام حقوق الإنسان والحريات الأساسية والأحكام القانونية المعمول بها وتدابير الأمن ووجود سلطة مكلفة بمراقبة المعطيات ذات الطابع الشخصي. إذا كانت الضمانات غير كافية يمكن النقل بشرط أن يكون ضرورياً لحماية المصالح الحيوية للشخص المعني أو لشخص آخر، أو لحماية المصالح المشروعة للشخص المعني، أو للوقاية من تهديد فوري وخطير للأمن العام، أو في حالات فردية لأغراض جزائية أو لممارسة حق الدفاع. تُحفظ المعطيات المنقولة للمدة المتفق عليها، وعند الاقتضاء، للمدة الضرورية للأغراض التي طُلبت من أجلها. لا يُعاد نقل معطيات واردة من دولة أجنبية أو منظمة دولية إلى دولة أو منظمة أخرى إلا بموافقة مسبقة من الجهة التي أرسلتها، ما عدا حالات الاستعجال المحددة في النص مع إبلاغ الجهة المرسلة فوراً. يمكن للسلطة المختصة أخذ رأي السلطة الوطنية قبل النقل.",
+      "summary_en": "Transfers by competent authorities (Title V bis). When data is transferred to a foreign state or an international organisation, the competent authority assesses the level of protection that the state or organisation guarantees, taking into account respect for human rights and fundamental freedoms, the legal rules in force, security measures and the existence of an authority supervising personal data. If the safeguards are insufficient, the transfer may still take place where it is necessary to protect the vital interests of the data subject or another person, to protect the data subject's legitimate interests, to prevent an immediate and serious threat to public security, or in individual cases for criminal-justice purposes or the exercise of defence rights. Transferred data is kept for the agreed period and, where applicable, for the period needed for the purposes for which it was requested. Data received from a foreign state or international organisation may be passed on to another state or organisation only with the sender's prior agreement, except in the urgent cases the text lists, with the sender informed immediately. The competent authority may ask for the national authority's opinion before a transfer.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 13",
+          "note": "inserted by art. 6 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 14",
+          "note": "inserted by art. 6 of Law 25-11"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "لا يحدد القانون مدة حفظ بالأرقام. تُحفظ المعطيات في شكل يسمح بالتعرف على الأشخاص المعنيين خلال مدة لا تتجاوز المدة اللازمة لإنجاز الغايات التي جُمعت أو عولجت من أجلها. يمكن للسلطة الوطنية، بطلب من المسؤول عن المعالجة وعند وجود مصلحة مشروعة، أن ترخص بحفظ المعطيات بعد هذه المدة لغايات تاريخية أو إحصائية أو علمية. يجب ذكر مدة الحفظ في التصريح، ويذكر سجل نشاطات المعالجة، قدر المستطاع، الآجال المحددة لمسح المعطيات. يعاقب القانون بغرامة من 200.000 دج إلى 500.000 دج كل من يحتفظ بالمعطيات بعد المدة المنصوص عليها في التشريع المعمول به أو الواردة في التصريح أو الترخيص.",
+      "summary_en": "The law sets no retention period in figures. Data is kept in a form that allows data subjects to be identified for no longer than is needed for the purposes for which it was collected or processed. On the controller's request and where there is a legitimate interest, the national authority may authorise keeping data beyond that period for historical, statistical or scientific purposes. The retention period must be stated in the declaration, and the register of processing activities states, as far as possible, the time limits set for erasing the data. Keeping data beyond the period laid down in the legislation in force or stated in the declaration or authorisation is punishable by a fine of 200,000 DA to 500,000 DA.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "9"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "14"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "65"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "41 bis 2",
+          "note": "inserted by art. 5 of Law 25-11"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "المعطيات الحساسة هي المعطيات ذات الطابع الشخصي التي تبيّن الأصل العرقي أو الإثني أو الآراء السياسية أو القناعات الدينية أو الفلسفية أو الانتماء النقابي للشخص المعني، أو التي تتعلق بصحته بما فيها معطياته الجينية. معالجتها ممنوعة. غير أنه يمكن الترخيص بها لأسباب تتعلق بالمصلحة العامة وتكون ضرورية لممارسة المهام القانونية أو النظامية للمسؤول عن المعالجة، أو عندما تتم المعالجة بناء على الموافقة الصريحة للشخص المعني، وفي حالة وجود نص قانوني يقضي بذلك أو بترخيص من السلطة الوطنية (الصياغة لا توضح كيف تجتمع هذه الشروط). يُرخَّص بها أيضاً: إذا كانت ضرورية لحماية المصالح الحيوية للشخص المعني أو لشخص آخر وكان الشخص المعني عاجزاً بدنياً أو قانونياً عن الموافقة؛ إذا قامت بها، بموافقة الشخص المعني، مؤسسة أو جمعية أو منظمة غير نفعية ذات طابع سياسي أو فلسفي أو ديني أو نقابي بخصوص أعضائها أو من لهم اتصالات منتظمة بها ودون إرسال المعطيات إلى الغير بلا موافقة؛ إذا تعلقت بمعطيات صرّح بها الشخص المعني علناً بحيث يمكن استنتاج موافقته على المعالجة من تصريحاته؛ إذا كانت ضرورية للاعتراف بحق أو ممارسته أو الدفاع عنه أمام القضاء وتمت حصرياً لهذه الغاية. ويذكر النص حالة خامسة تخص المعطيات الجينية (البند هـ) صياغتها غير واضحة ويجب قراءتها في النص الأصلي. معالجة المعطيات الحساسة دون الموافقة الصريحة وفي غير الحالات المنصوص عليها يُعاقَب عليها بالحبس من سنتين إلى خمس سنوات وبغرامة من 200.000 دج إلى 500.000 دج. عرّف تعديل 2025 المعطيات البيومترية لكنه لم يضفها إلى تعريف المعطيات الحساسة.",
+      "summary_en": "Sensitive data is personal data revealing the data subject's racial or ethnic origin, political opinions, religious or philosophical beliefs or trade-union membership, or relating to their health, including genetic data. Processing it is prohibited. It may however be authorised for reasons of public interest that are indispensable for the controller's legal or statutory functions, or where the data subject has given express consent, in the case of a legal provision that provides for it or with the national authority's authorisation (the wording does not make clear how these conditions combine). It is also authorised: where necessary to protect the vital interests of the data subject or another person and the data subject is physically or legally unable to consent; where carried out, with the data subject's consent, by a foundation, association or non-profit body of a political, philosophical, religious or trade-union nature, about its members or people in regular contact with it, without passing the data to third parties without consent; where the data was manifestly made public by the data subject, so that consent to the processing can be inferred from their statements; where necessary to establish, exercise or defend a legal claim and done solely for that purpose. The text lists a fifth case about genetic data (item e) whose wording is unclear and should be read in the original. Processing sensitive data without express consent and outside the cases provided is punishable by two to five years' imprisonment and a fine of 200,000 DA to 500,000 DA. The 2025 amendment defined biometric data but did not add it to the definition of sensitive data.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "3",
+          "note": "definition of sensitive data; the definition of biometric data was added by art. 2 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "18"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "57"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "found",
+      "summary_ar": "لا تجوز معالجة المعطيات ذات الطابع الشخصي المتعلقة بطفل إلا بعد الحصول على موافقة ممثله الشرعي أو، عند الاقتضاء، بترخيص من القاضي المختص. يمكن للقاضي أن يأمر بالمعالجة حتى دون موافقة الممثل الشرعي إذا اقتضت ذلك المصلحة الفضلى للطفل، وله أن يتراجع عن ترخيصه في أي وقت. لا يحدد النص سن الطفل.",
+      "summary_en": "Personal data concerning a child may be processed only after obtaining the consent of the child's legal representative or, where applicable, the authorisation of the competent judge. The judge may order the processing even without the legal representative's consent where the child's best interests require it, and may withdraw the authorisation at any time. The text does not state the age of a child.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "8"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "الاستكشاف المباشر هو إرسال أي رسالة، مهما كانت دعامتها أو طبيعتها، موجهة للترويج المباشر أو غير المباشر لسلع أو خدمات أو لسمعة شخص يبيع سلعاً أو يقدم خدمات. يُمنع الاستكشاف المباشر بواسطة آلية اتصال أو فاكس أو بريد إلكتروني أو وسيلة تستخدم تكنولوجيا مماثلة باستعمال بيانات شخص طبيعي لم يعبّر عن موافقته المسبقة. استثناءً، يُسمح بالاستكشاف بالبريد الإلكتروني إذا جُمعت بيانات المرسل إليه منه مباشرة وفق القانون بمناسبة بيع أو تقديم خدمات، وكان الاستكشاف يخص منتجات أو خدمات مشابهة يقدمها الشخص الطبيعي أو المعنوي نفسه (هذه صياغة النص العربي؛ أما النص الفرنسي فيربط وصف «مشابهة» بالبيع أو الخدمة التي جُمعت البيانات بمناسبتها)، ومُنح المرسل إليه بوضوح إمكانية الاعتراض دون مصاريف (ما عدا مصاريف إرسال الرفض) عند جمع بياناته ومع كل رسالة. في كل الأحوال يُمنع إرسال رسائل استكشاف دون ذكر بيانات صحيحة تمكّن المرسل إليه من طلب إيقافها، ويُمنع إخفاء هوية من أُرسلت الرسالة لحسابه أو ذكر موضوع لا علاقة له بالخدمة المقترحة. للشخص المعني أن يعترض على استعمال معطياته لأغراض الاستكشاف. المعالجة رغم اعتراضه عندما تكون لأغراض الاستكشاف التجاري يُعاقَب عليها بالحبس من سنة إلى ثلاث سنوات وبغرامة من 100.000 دج إلى 300.000 دج.",
+      "summary_en": "Direct marketing means sending any message, whatever its medium or nature, meant to promote, directly or indirectly, goods, services or the image of a person selling goods or providing services. Direct marketing by automated calling machine, fax, e-mail or a means using similar technology is prohibited where it uses the contact details of a natural person who has not given prior consent. By exception, e-mail marketing is allowed where the recipient's details were collected directly from them, in line with the law, in connection with a sale or a provision of services, the marketing concerns similar products or services offered by the same natural or legal person (this is the wording of the Arabic text; the French text attaches the word for similar to the sale or service at which the details were collected), and the recipient is clearly offered the chance to object free of charge (apart from the cost of sending the refusal) when the details are collected and with every message. In all cases it is forbidden to send marketing messages without valid contact details that let the recipient ask for them to stop, to hide the identity of the person on whose behalf the message is sent, or to state a subject unrelated to the service offered. The data subject may object to use of their data for marketing. Processing despite the person's objection, where the processing is for commercial marketing, is punishable by one to three years' imprisonment and a fine of 100,000 DA to 300,000 DA.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "3"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "36"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "37"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "55"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "دراسة الأثر والاستشارة المسبقة (وردتا في الباب الخامس مكرر الخاص بالمعالجة لأغراض الوقاية من الجرائم والتحري والمتابعة الجزائية وتنفيذ العقوبات، ولا يذكر النص صراحة هل تشملان غير ذلك من المسؤولين عن المعالجة). عندما يُحتمل أن يؤدي نوع من المعالجة، ولا سيما باستخدام تكنولوجيات جديدة، إلى مخاطر عالية على حقوق وحريات الأشخاص الطبيعيين، يدرس المسؤول عن المعالجة قبل المعالجة أثر العمليات المزمعة. تتضمن الدراسة على الأقل وصفاً عاماً للعمليات، وتقييماً للمخاطر على حقوق وحريات الأشخاص المعنيين، والتدابير المقررة لمواجهتها، والضمانات وتدابير الأمن والآليات التي تضمن حماية المعطيات وتثبت الامتثال للقانون. يتعاون المسؤول عن المعالجة والمعالج من الباطن مع السلطة الوطنية ويستشيرانها قبل أي معالجة لمعطيات ستكون جزءاً من ملف جديد، عندما تبيّن دراسة الأثر أن المعالجة تشكل خطراً عالياً إذا لم تُتخذ تدابير لتخفيفه، أو عندما تنطوي المعالجة على مخاطر عالية بالنظر إلى الآليات أو التكنولوجيات المستعملة. يمكن للسلطة الوطنية أن تضع قائمة بالمعالجات الخاضعة لاستشارتها.",
+      "summary_en": "Impact study and prior consultation (both placed in Title V bis on processing for crime prevention, investigation, prosecution and enforcement of sentences; the text does not say expressly whether they reach other controllers). Where a type of processing, in particular one using new technologies, is likely to create high risks for the rights and freedoms of natural persons, the controller studies the impact of the planned operations before processing. The study contains at least a general description of the operations, an assessment of the risks to data subjects' rights and freedoms, the measures planned to address them, and the safeguards, security measures and mechanisms that protect the data and show compliance with the law. The controller and the processor cooperate with the national authority and consult it before any processing of data that will form part of a planned new file, where the impact study shows a high risk if the controller takes no mitigating measures, or where the processing presents a high risk given the mechanisms or technologies used. The national authority may draw up a list of processing subject to its consultation.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 6",
+          "note": "inserted by art. 6 of Law 25-11"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 11",
+          "note": "inserted by art. 6 of Law 25-11"
+        }
+      ],
+      "deadline": "Before the processing starts",
+      "threshold": "Processing likely to create high risks for the rights and freedoms of natural persons",
+      "applies_to": [
+        "controller",
+        "processor",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "سجل نشاطات المعالجة. يمسك المسؤول عن المعالجة سجلاً لنشاطات المعالجة التي تتم تحت مسؤوليته يحتوي خصوصاً على: أسماء وبيانات الاتصال بالمسؤول عن المعالجة ومندوبه؛ غايات المعالجة وأساسها القانوني؛ فئات المرسل إليهم بمن فيهم المرسل إليهم في دول أخرى أو منظمات دولية؛ وصف فئات الأشخاص والمعطيات المعنية؛ ذكر الآجال المحددة لمسح المعطيات قدر المستطاع؛ وصفاً عاماً لتدابير الأمن التقنية والتنظيمية. يمسك المعالج من الباطن كذلك سجلاً لنشاطات المعالجة التي ينفذها لحساب المسؤول عن المعالجة يحتوي خصوصاً على اسمه وبيانات الاتصال به وفئات المعالجة المنفذة، وقدر المستطاع وصفاً عاماً لتدابير الأمن. يُمسك السجلان في شكل ورقي أو إلكتروني ويوضعان تحت تصرف السلطة الوطنية بطلب منها.",
+      "summary_en": "Register of processing activities. The controller keeps a register of the processing activities carried out under its responsibility, containing in particular: names and contact details of the controller and its officer; the purposes and legal basis of the processing; categories of recipients, including recipients in other states or international organisations; a description of the categories of persons and data concerned; as far as possible, the time limits set for erasing the data; and a general description of the technical and organisational security measures. The processor also keeps a register of the processing it carries out on the controller's behalf, containing in particular its name and contact details, the categories of processing carried out and, as far as possible, a general description of the security measures. The registers are kept on paper or electronically and are made available to the national authority on request.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "41 bis 2",
+          "note": "inserted by art. 5 of Law 25-11"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "دفتر آلي لعمليات المعالجة. يمسك كل من المسؤول عن المعالجة والمعالج من الباطن دفتراً آلياً لعمليات معالجة المعطيات ذات الطابع الشخصي يتضمن على الأقل العمليات التي تعددها المادة، من الجمع والتسجيل والحفظ إلى الاطلاع والاستعمال والإرسال والربط البيني ثم الإغلاق والتشفير والمسح والإتلاف. يسمح الدفتر بتحديد مبررات هذه العمليات وتاريخها ووقتها، وقدر الإمكان هوية من استعمل المعطيات أو اطلع عليها أو كشف عنها وهوية المرسل إليهم. يوضع الدفتر تحت تصرف السلطة الوطنية بطلب منها، ويُستخدم حصراً للتحقق من شرعية المعالجة وللمراقبة الداخلية ولضمان سلامة المعطيات وأمنها ولمتطلبات الإجراءات الجزائية.",
+      "summary_en": "Automated log of processing operations. The controller and the processor each keep an automated log of personal data processing operations covering at least the operations the article lists, from collection, recording and storage through consultation, use, disclosure and interconnection to blocking, encryption, erasure and destruction. The log makes it possible to identify the reasons, date and time of those operations and, as far as possible, the identity of the person who used, consulted or disclosed the data and of the recipients. It is made available to the national authority on request, and is used only to check the lawfulness of processing, for internal control, to ensure the integrity and security of the data, and for the needs of criminal proceedings.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "41 bis 3",
+          "note": "inserted by art. 5 of Law 25-11"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "يضع المسؤول عن المعالجة التدابير التقنية والتنظيمية الملائمة لحماية المعطيات ذات الطابع الشخصي من الإتلاف العرضي أو غير المشروع والضياع العرضي والتلف والنشر أو الولوج غير المرخصين، خصوصاً عند إرسال المعطيات عبر شبكة، ومن أي شكل آخر من المعالجة غير المشروعة. يجب أن تضمن هذه التدابير مستوى أمن ملائماً بالنظر إلى مخاطر المعالجة وطبيعة المعطيات. عند المعالجة لحساب المسؤول عن المعالجة يختار معالجاً من الباطن يقدم ضمانات كافية بشأن تدابير الأمن التقنية والتنظيمية ويسهر على احترامها؛ وتُنظَّم المعالجة من الباطن بعقد أو سند قانوني ينص خصوصاً على ألا يتصرف المعالج من الباطن إلا بتعليمات المسؤول عن المعالجة وعلى تقيده بالتزامات الأمن، وتُدوَّن عناصر العقد المتعلقة بحماية المعطيات كتابةً أو في شكل معادل. يلتزم المسؤول عن المعالجة والأشخاص الذين اطلعوا على المعطيات بحكم مهامهم بالسر المهني حتى بعد انتهاء مهامهم. من يعمل تحت سلطة المسؤول عن المعالجة أو المعالج من الباطن لا يعالج المعطيات إلا بتعليمات المسؤول عن المعالجة، ما عدا تنفيذ التزام قانوني. يمكن للسلطة الوطنية أن تقرر تأمين الإرسال ولا سيما بالتشفير عندما يشكل تداول المعطيات عبر الشبكة خطراً. مخالفة التزامات الأمن والمعالجة من الباطن يُعاقَب عليها بغرامة من 200.000 دج إلى 500.000 دج.",
+      "summary_en": "The controller puts in place appropriate technical and organisational measures to protect personal data against accidental or unlawful destruction, accidental loss, alteration, unauthorised disclosure or access, in particular where data is transmitted over a network, and against any other unlawful processing. The measures must give a level of security appropriate to the risks of the processing and the nature of the data. Where processing is done on the controller's behalf, the controller chooses a processor offering sufficient guarantees on technical and organisational security measures and makes sure they are respected; sub-processing is governed by a contract or legal act providing in particular that the processor acts only on the controller's instructions and is bound by the security obligations, and the data-protection parts of the contract are recorded in writing or an equivalent form. The controller and anyone who learned of personal data in the course of their duties are bound by professional secrecy, even after leaving. Anyone acting under the authority of the controller or the processor processes data only on the controller's instructions, except to meet a legal obligation. The national authority may decide that transmission must be secured, notably by encryption, where circulating data over a network may involve a risk. Breach of the security and sub-processing obligations is punishable by a fine of 200,000 DA to 500,000 DA.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "30"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "38"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "39"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "40"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "41"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "65"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "تدابير الأمن في الباب الخامس مكرر (المعالجة لأغراض الوقاية من الجرائم والتحري والمتابعة الجزائية وتنفيذ العقوبات؛ ولا يذكر النص صراحة هل تشمل غير ذلك من المسؤولين عن المعالجة). يضع المسؤول عن المعالجة أو المعالج من الباطن التدابير التقنية والتنظيمية الداخلية الملائمة لحماية المعطيات من الإتلاف العرضي أو غير المشروع والضياع العرضي والتلف والنشر أو الولوج غير المرخصين، خصوصاً عند إرسال المعطيات عبر شبكة، ومن أي معالجة غير مشروعة. ويضع كذلك تدابير تضمن مستوى حماية مناسباً من المخاطر، ولا سيما للمعالجات التي تنصب على المعطيات الحساسة والبيومترية، بالنظر إلى حالة المعارف وتكلفة وضع المعالجة حيز الخدمة وطبيعتها ونطاقها وسياقها وأغراضها.",
+      "summary_en": "Security measures in Title V bis (processing for crime prevention, investigation, prosecution and enforcement of sentences; the text does not say expressly whether they reach other controllers). The controller or the processor puts in place appropriate internal technical and organisational measures to protect data against accidental or unlawful destruction, accidental loss, damage, unauthorised disclosure or access, in particular where data is transmitted over a network, and against any unlawful processing. It also puts in place measures giving an appropriate level of protection against risks, in particular for processing of sensitive and biometric data, having regard to the state of knowledge, the cost of putting the processing into service, and its nature, scope, context and purposes.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis 7",
+          "note": "inserted by art. 6 of Law 25-11"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "التدابير الإدارية. عدم احترام المسؤول عن المعالجة لأحكام القانون يعرّضه لتدابير تتخذها السلطة الوطنية: الإنذار، الإعذار، السحب المؤقت لمدة لا تتجاوز سنة أو السحب النهائي لوصل التصريح أو للترخيص، والغرامة. تصدر السلطة الوطنية غرامة قدرها 500.000 دج ضد كل مسؤول عن المعالجة يرفض دون سبب مشروع حقوق الإعلام أو الولوج أو التصحيح أو الاعتراض (المواد 32 و34 و35 و36)، أو لا يقوم بالتبليغ المنصوص عليه في المواد 4 و14 و16؛ وفي حالة العود تطبق العقوبات الجزائية المنصوص عليها في المادة 64. قرارات السلطة الوطنية قابلة للطعن أمام مجلس الدولة. يمكن للسلطة الوطنية أن تسحب دون تأخير وصل التصريح أو الترخيص إذا تبيّن أن المعالجة تمس بالأمن الوطني أو تنافي الأخلاق والآداب العامة. لم يضف تعديل 2025 جزاءً خاصاً بواجبات مندوب حماية المعطيات أو السجل أو الإخطار بالخرق خلال خمسة أيام.",
+      "summary_en": "Administrative measures. A controller that does not observe the law is exposed to measures taken by the national authority: warning, formal notice, provisional withdrawal for up to one year or permanent withdrawal of the declaration receipt or the authorisation, and a fine. The authority imposes a fine of 500,000 DA on any controller that refuses, without legitimate reason, the rights of information, access, rectification or objection (arts. 32, 34, 35 and 36), or that does not make the notification required by arts. 4, 14 and 16; on a repeat, the criminal penalties of art. 64 apply. The authority's decisions can be challenged before the Conseil d'Etat. The authority may withdraw the declaration receipt or the authorisation without delay where the processing turns out to harm national security or to be contrary to morality. The 2025 amendment added no specific sanction for the data protection officer, register or five-day breach notification duties.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "46"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "47"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "48"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "العقوبات الجزائية (أهمها). المساس بالكرامة والحياة الخاصة والحريات والحقوق مخالفةً للمادة 2: الحبس من سنتين إلى خمس سنوات وغرامة من 200.000 إلى 500.000 دج. المعالجة مخالفةً للمادة 7 (الموافقة)، أو رغم اعتراض الشخص المعني عندما تستهدف المعالجة خصوصاً الاستكشاف التجاري أو يكون الاعتراض مبنياً على أسباب مشروعة: الحبس من سنة إلى ثلاث سنوات وغرامة من 100.000 إلى 300.000 دج. المعالجة دون احترام شروط التصريح أو الترخيص (المادة 12)، أو التصريح الكاذب، أو مواصلة المعالجة بعد سحب الوصل أو الترخيص: الحبس من سنتين إلى خمس سنوات وغرامة من 200.000 إلى 500.000 دج. استعمال المعطيات لغايات غير المصرح بها أو المرخص بها: الحبس من ستة أشهر إلى سنة وغرامة من 60.000 إلى 100.000 دج أو إحدى العقوبتين. جمع المعطيات بطريقة تدليسية أو غير نزيهة أو غير مشروعة: الحبس من سنة إلى ثلاث سنوات وغرامة من 100.000 إلى 300.000 دج. السماح لأشخاص غير مؤهلين بالولوج إلى المعطيات: الحبس من سنتين إلى خمس سنوات وغرامة من 200.000 إلى 500.000 دج. عرقلة عمل السلطة الوطنية: الحبس من ستة أشهر إلى سنتين وغرامة من 60.000 إلى 200.000 دج أو إحدى العقوبتين. رفض حقوق الإعلام أو الولوج أو التصحيح أو الاعتراض دون سبب مشروع: الحبس من شهرين إلى سنتين وغرامة من 20.000 إلى 200.000 دج أو إحدى العقوبتين. عدم قيام مقدم الخدمات بالإخطار بانتهاك المعطيات (المادة 43): الحبس من سنة إلى ثلاث سنوات وغرامة من 100.000 إلى 300.000 دج أو إحدى العقوبتين. نقل المعطيات إلى دولة أجنبية مخالفةً للمادة 44: الحبس من سنة إلى خمس سنوات وغرامة من 500.000 إلى 1.000.000 دج. التسبب، ولو بالإهمال، في الاستعمال التعسفي أو التدليسي للمعطيات أو إيصالها إلى غير المؤهلين: الحبس من سنة إلى خمس سنوات وغرامة من 100.000 إلى 500.000 دج. يُعاقَب الشخص المعنوي وفق قانون العقوبات، ويُعاقَب على الشروع بعقوبة الجريمة التامة، وتُضاعف العقوبات في حالة العود، ويمكن الأمر بمسح المعطيات، ويُصادَر محل الجريمة.",
+      "summary_en": "Criminal penalties (main ones). Breach of art. 2 (dignity, privacy, freedoms and rights): two to five years' imprisonment and a fine of 200,000 to 500,000 DA. Processing in breach of art. 7 (consent), or despite the data subject's objection where the processing is notably for commercial marketing or the objection rests on legitimate grounds: one to three years and 100,000 to 300,000 DA. Processing without meeting the declaration or authorisation conditions of art. 12, making false declarations, or continuing after withdrawal of the receipt or authorisation: two to five years and 200,000 to 500,000 DA. Using data for purposes other than those declared or authorised: six months to one year and 60,000 to 100,000 DA, or one of the two. Collecting data by fraudulent, unfair or unlawful means: one to three years and 100,000 to 300,000 DA. Letting unauthorised persons access data: two to five years and 200,000 to 500,000 DA. Obstructing the national authority: six months to two years and 60,000 to 200,000 DA, or one of the two. Refusing the rights of information, access, rectification or objection without legitimate reason: two months to two years and 20,000 to 200,000 DA, or one of the two. A service provider failing to notify a breach under art. 43: one to three years and 100,000 to 300,000 DA, or one of the two. Transferring data to a foreign state in breach of art. 44: one to five years and 500,000 to 1,000,000 DA. Causing or facilitating, even by negligence, abusive or fraudulent use of data or passing it to unauthorised third parties: one to five years and 100,000 to 500,000 DA. Legal persons are punished under the Penal Code, attempt carries the same penalty as the completed offence, penalties are doubled on a repeat offence, erasure of the data may be ordered, and the object of the offence is confiscated.",
+      "articles": [
+        {
+          "instrument": "law-18-07",
+          "article": "54"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "55"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "56"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "58"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "59"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "60"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "61"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "64"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "66"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "67"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "69"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "70"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "71"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "72"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "73"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "74"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    }
+  ]
+}

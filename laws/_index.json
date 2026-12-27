@@ -2,27 +2,159 @@
   "description": "All 22 Arab League states. A country is 'covered' only when its official legal text was retrieved and its pack passes validation. 'not_covered' means a law exists but its official text was not retrieved, so the tool says nothing about it. 'no_comprehensive_law' is based on secondary sources on the date shown.",
   "checked": "2026-12-27",
   "countries": [
-    { "code": "DZ", "name_ar": "الجزائر", "name_en": "Algeria", "status": "not_covered", "note_en": "Law 18-07 (amended by Law 25-11). Official text not yet retrieved." },
-    { "code": "BH", "name_ar": "البحرين", "name_en": "Bahrain", "status": "not_covered", "note_en": "Law 30/2018. Official text not yet retrieved." },
-    { "code": "KM", "name_ar": "جزر القمر", "name_en": "Comoros", "status": "not_covered", "note_en": "Law of 26 June 2014. Official text not yet retrieved." },
-    { "code": "DJ", "name_ar": "جيبوتي", "name_en": "Djibouti", "status": "not_covered", "note_en": "Digital Code 2025, Book One. Official text not yet retrieved." },
-    { "code": "EG", "name_ar": "مصر", "name_en": "Egypt", "status": "not_covered", "note_en": "Law 151/2020 and Executive Regulations 816/2025. Official text not yet retrieved." },
-    { "code": "IQ", "name_ar": "العراق", "name_en": "Iraq", "status": "no_comprehensive_law", "note_en": "A draft has circulated since 2021; no enacted law found." },
-    { "code": "JO", "name_ar": "الأردن", "name_en": "Jordan", "status": "not_covered", "note_en": "Law 24/2023. Official text not yet retrieved." },
-    { "code": "KW", "name_ar": "الكويت", "name_en": "Kuwait", "status": "not_covered", "note_en": "No comprehensive law. CITRA Regulation 26/2024 applies to licensed telecom and internet providers only. Official text not yet retrieved." },
-    { "code": "LB", "name_ar": "لبنان", "name_en": "Lebanon", "status": "not_covered", "note_en": "Law 81/2018, Part V. Official text not yet retrieved." },
-    { "code": "LY", "name_ar": "ليبيا", "name_en": "Libya", "status": "no_comprehensive_law", "note_en": "Only sector rules found (Electronic Transactions Law 6/2022, a central-bank circular for banks)." },
-    { "code": "MR", "name_ar": "موريتانيا", "name_en": "Mauritania", "status": "not_covered", "note_en": "Law 2017-020. Official text not yet retrieved." },
-    { "code": "MA", "name_ar": "المغرب", "name_en": "Morocco", "status": "not_covered", "note_en": "Law 09-08. Official text not yet retrieved." },
-    { "code": "OM", "name_ar": "عُمان", "name_en": "Oman", "status": "not_covered", "note_en": "Royal Decree 6/2022 and its executive regulations. Official text not yet retrieved." },
-    { "code": "PS", "name_ar": "فلسطين", "name_en": "Palestine", "status": "not_covered", "note_en": "Decree-Law 24/2026. Official text not yet retrieved." },
-    { "code": "QA", "name_ar": "قطر", "name_en": "Qatar", "status": "not_covered", "note_en": "Law 13/2016. Official text not yet retrieved." },
-    { "code": "SA", "name_ar": "السعودية", "name_en": "Saudi Arabia", "status": "not_covered", "note_en": "PDPL (Royal Decree M/19, amended by M/148) and its Implementing Regulation. Official text not yet retrieved." },
-    { "code": "SO", "name_ar": "الصومال", "name_en": "Somalia", "status": "not_covered", "note_en": "Data Protection Act 2023. Official text not yet retrieved." },
-    { "code": "SD", "name_ar": "السودان", "name_en": "Sudan", "status": "no_comprehensive_law", "note_en": "No data-protection law found." },
-    { "code": "SY", "name_ar": "سوريا", "name_en": "Syria", "status": "not_covered", "note_en": "Law 12/2024. Its status after December 2024 is unclear. Official text not yet retrieved." },
-    { "code": "TN", "name_ar": "تونس", "name_en": "Tunisia", "status": "not_covered", "note_en": "Organic Law 2004-63. A replacement bill was before parliament in 2026. Official text not yet retrieved." },
-    { "code": "AE", "name_ar": "الإمارات", "name_en": "United Arab Emirates", "status": "not_covered", "note_en": "Federal Decree-Law 45/2021. DIFC and ADGM have their own regimes and are not covered. Official text not yet retrieved." },
-    { "code": "YE", "name_ar": "اليمن", "name_en": "Yemen", "status": "no_comprehensive_law", "note_en": "No data-protection law found." }
+    {
+      "code": "DZ",
+      "name_ar": "الجزائر",
+      "name_en": "Algeria",
+      "status": "covered",
+      "note_en": "Law 18-07 as amended by Law 25-11, read in the official gazette (French edition, checked against the Arabic original)."
+    },
+    {
+      "code": "BH",
+      "name_ar": "البحرين",
+      "name_en": "Bahrain",
+      "status": "not_covered",
+      "note_en": "Law 30/2018. Official text not yet retrieved."
+    },
+    {
+      "code": "KM",
+      "name_ar": "جزر القمر",
+      "name_en": "Comoros",
+      "status": "not_covered",
+      "note_en": "Law of 26 June 2014. Official text not yet retrieved."
+    },
+    {
+      "code": "DJ",
+      "name_ar": "جيبوتي",
+      "name_en": "Djibouti",
+      "status": "not_covered",
+      "note_en": "Digital Code 2025, Book One. Official text not yet retrieved."
+    },
+    {
+      "code": "EG",
+      "name_ar": "مصر",
+      "name_en": "Egypt",
+      "status": "not_covered",
+      "note_en": "Law 151/2020 and Executive Regulations 816/2025. Official text not yet retrieved."
+    },
+    {
+      "code": "IQ",
+      "name_ar": "العراق",
+      "name_en": "Iraq",
+      "status": "no_comprehensive_law",
+      "note_en": "A draft has circulated since 2021; no enacted law found."
+    },
+    {
+      "code": "JO",
+      "name_ar": "الأردن",
+      "name_en": "Jordan",
+      "status": "not_covered",
+      "note_en": "Law 24/2023. Official text not yet retrieved."
+    },
+    {
+      "code": "KW",
+      "name_ar": "الكويت",
+      "name_en": "Kuwait",
+      "status": "not_covered",
+      "note_en": "No comprehensive law. CITRA Regulation 26/2024 applies to licensed telecom and internet providers only. Official text not yet retrieved."
+    },
+    {
+      "code": "LB",
+      "name_ar": "لبنان",
+      "name_en": "Lebanon",
+      "status": "not_covered",
+      "note_en": "Law 81/2018, Part V. Official text not yet retrieved."
+    },
+    {
+      "code": "LY",
+      "name_ar": "ليبيا",
+      "name_en": "Libya",
+      "status": "no_comprehensive_law",
+      "note_en": "Only sector rules found (Electronic Transactions Law 6/2022, a central-bank circular for banks)."
+    },
+    {
+      "code": "MR",
+      "name_ar": "موريتانيا",
+      "name_en": "Mauritania",
+      "status": "not_covered",
+      "note_en": "Law 2017-020. Official text not yet retrieved."
+    },
+    {
+      "code": "MA",
+      "name_ar": "المغرب",
+      "name_en": "Morocco",
+      "status": "not_covered",
+      "note_en": "Law 09-08. Official text not yet retrieved."
+    },
+    {
+      "code": "OM",
+      "name_ar": "عُمان",
+      "name_en": "Oman",
+      "status": "not_covered",
+      "note_en": "Royal Decree 6/2022 and its executive regulations. Official text not yet retrieved."
+    },
+    {
+      "code": "PS",
+      "name_ar": "فلسطين",
+      "name_en": "Palestine",
+      "status": "not_covered",
+      "note_en": "Decree-Law 24/2026. Official text not yet retrieved."
+    },
+    {
+      "code": "QA",
+      "name_ar": "قطر",
+      "name_en": "Qatar",
+      "status": "not_covered",
+      "note_en": "Law 13/2016. Official text not yet retrieved."
+    },
+    {
+      "code": "SA",
+      "name_ar": "السعودية",
+      "name_en": "Saudi Arabia",
+      "status": "not_covered",
+      "note_en": "PDPL (Royal Decree M/19, amended by M/148) and its Implementing Regulation. Official text not yet retrieved."
+    },
+    {
+      "code": "SO",
+      "name_ar": "الصومال",
+      "name_en": "Somalia",
+      "status": "not_covered",
+      "note_en": "Data Protection Act 2023. Official text not yet retrieved."
+    },
+    {
+      "code": "SD",
+      "name_ar": "السودان",
+      "name_en": "Sudan",
+      "status": "no_comprehensive_law",
+      "note_en": "No data-protection law found."
+    },
+    {
+      "code": "SY",
+      "name_ar": "سوريا",
+      "name_en": "Syria",
+      "status": "not_covered",
+      "note_en": "Law 12/2024. Its status after December 2024 is unclear. Official text not yet retrieved."
+    },
+    {
+      "code": "TN",
+      "name_ar": "تونس",
+      "name_en": "Tunisia",
+      "status": "not_covered",
+      "note_en": "Organic Law 2004-63. A replacement bill was before parliament in 2026. Official text not yet retrieved."
+    },
+    {
+      "code": "AE",
+      "name_ar": "الإمارات",
+      "name_en": "United Arab Emirates",
+      "status": "not_covered",
+      "note_en": "Federal Decree-Law 45/2021. DIFC and ADGM have their own regimes and are not covered. Official text not yet retrieved."
+    },
+    {
+      "code": "YE",
+      "name_ar": "اليمن",
+      "name_en": "Yemen",
+      "status": "no_comprehensive_law",
+      "note_en": "No data-protection law found."
+    }
   ]
 }

@@ -22,9 +22,13 @@ Run it again later and the report shows what changed since the last scan.
 A country is included only when its official legal text was retrieved and read. Countries whose text could not be retrieved are left out instead of being filled in from secondary sources.
 
 <!-- coverage:start -->
-**Covered (0)**
+**Covered (1)**
 
-**Not covered (official text not retrieved):** Algeria, Bahrain, Comoros, Djibouti, Egypt, Jordan, Kuwait, Lebanon, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Somalia, Syria, Tunisia, United Arab Emirates
+| Country | Instruments | Status | Rules | Double-checked | Not addressed | Unknown | Read on |
+|---|---|---|---|---|---|---|---|
+| Algeria | Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data<br>Law No. 25-11 of 24 July 2025 amending and supplementing Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data | in force | 23 | 21 | 0 | 0 | 2026-12-27 |
+
+**Not covered (official text not retrieved):** Bahrain, Comoros, Djibouti, Egypt, Jordan, Kuwait, Lebanon, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Somalia, Syria, Tunisia, United Arab Emirates
 
 **No comprehensive law found (per secondary sources):** Iraq, Libya, Sudan, Yemen
 <!-- coverage:end -->
