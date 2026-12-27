@@ -1,0 +1,11 @@
+{
+  "name": "fixture-shop",
+  "private": true,
+  "dependencies": {
+    "react": "^18.0.0",
+    "@supabase/supabase-js": "^2.0.0",
+    "stripe": "^14.0.0",
+    "react-ga4": "^2.0.0",
+    "react-hook-form": "^7.0.0"
+  }
+}

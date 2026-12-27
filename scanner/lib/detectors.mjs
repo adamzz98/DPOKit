@@ -1,0 +1,340 @@
+// Detectors. Each one reads a file's text and adds what it finds to `acc`.
+// They look at names and structure only, never at stored data or secret values.
+import { SIGNATURES, PREFILTER, matchPackage } from './signatures.mjs';
+import { classify } from './pii.mjs';
+import { lineIndex } from './walk.mjs';
+
+const EVIDENCE_CAP = 5;
+
+export function newAccumulator() {
+  return {
+    third: new Map(),
+    fields: new Map(),
+    schemaFiles: new Set(),
+    forms: [],
+    hosting: [],
+    buckets: new Map(),
+    consent: [],
+    policyPages: new Set(),
+    dynamicScripts: [],
+    browserStorage: { localStorage: new Set(), sessionStorage: new Set(), cookie: new Set() },
+    frameworks: new Set(),
+    languages: new Map(),
+  };
+}
+
+function addThird(acc, sig, evidence) {
+  let entry = acc.third.get(sig.id);
+  if (!entry) {
+    entry = { id: sig.id, name: sig.name, category: sig.category, evidence_count: 0, evidence: [] };
+    acc.third.set(sig.id, entry);
+  }
+  entry.evidence_count += 1;
+  if (entry.evidence.length < EVIDENCE_CAP) entry.evidence.push(evidence);
+}
+
+// ---------- third-party services ----------
+
+export function detectThirdParties(file, lines, acc) {
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
+    if (line.length > 4000 || !PREFILTER.test(line)) continue;
+    for (const sig of SIGNATURES) {
+      if (sig.patterns.some((p) => p.test(line))) addThird(acc, sig, { file: file.rel, line: i + 1, via: 'code' });
+    }
+  }
+}
+
+const FRAMEWORKS = {
+  react: 'React', next: 'Next.js', vue: 'Vue', nuxt: 'Nuxt', svelte: 'Svelte', '@angular/core': 'Angular',
+  vite: 'Vite', express: 'Express', '@nestjs/core': 'NestJS', fastify: 'Fastify', 'react-native': 'React Native',
+  expo: 'Expo', prisma: 'Prisma', '@prisma/client': 'Prisma', mongoose: 'Mongoose', sequelize: 'Sequelize',
+  typeorm: 'TypeORM', 'drizzle-orm': 'Drizzle', astro: 'Astro', '@remix-run/react': 'Remix', hono: 'Hono',
+};
+const CONSENT_PACKAGES = /^(react-cookie-consent|vanilla-cookieconsent|cookieconsent|klaro|react-cookie-banner|@cookiehub\/.+|@c15t\/.+|@osano\/.+|react-hook-consent)$/;
+
+export function detectPackageJson(file, text, acc) {
+  let pkg;
+  try {
+    pkg = JSON.parse(text);
+  } catch {
+    return;
+  }
+  const deps = { ...pkg.dependencies, ...pkg.devDependencies, ...pkg.optionalDependencies };
+  for (const dep of Object.keys(deps)) {
+    if (FRAMEWORKS[dep]) acc.frameworks.add(FRAMEWORKS[dep]);
+    if (CONSENT_PACKAGES.test(dep)) acc.consent.push({ file: file.rel, via: 'package', what: dep });
+    for (const sig of SIGNATURES) {
+      if (matchPackage(sig, dep)) addThird(acc, sig, { file: file.rel, via: 'package', package: dep });
+    }
+  }
+}
+
+/** .env.example and similar templates: variable NAMES only. */
+export function detectEnvTemplate(file, lines, acc) {
+  lines.forEach((line, i) => {
+    const m = /^\s*(?:export\s+)?([A-Z][A-Z0-9_]*)\s*=/.exec(line);
+    if (!m) return;
+    for (const sig of SIGNATURES) {
+      if (sig.env.some((re) => re.test(m[1]))) addThird(acc, sig, { file: file.rel, line: i + 1, via: 'env_key', key: m[1] });
+    }
+  });
+}
+
+// ---------- database schema ----------
+
+const cleanIdent = (raw) => {
+  const parts = raw.replaceAll('"', '').replaceAll('`', '').split('.');
+  return parts.length === 2 && parts[0].toLowerCase() === 'public' ? parts[1] : parts.join('.');
+};
+const NOT_A_COLUMN = new Set(['constraint', 'primary', 'foreign', 'unique', 'check', 'exclude', 'like', 'period', 'index', 'key']);
+
+function addField(acc, source, table, column, file, line) {
+  const key = `${table}.${column}`.toLowerCase();
+  if (acc.fields.has(key)) return;
+  const hit = classify(column, table);
+  if (!hit) return;
+  acc.fields.set(key, {
+    source, table, column, kind: hit.kind, possibly_sensitive: hit.sensitive, confidence: hit.confidence, file: file.rel, line,
+  });
+}
+
+function stripSqlComments(text) {
+  return text
+    .replace(/--[^\n]*/g, (m) => ' '.repeat(m.length))
+    .replace(/\/\*[\s\S]*?\*\//g, (m) => m.replace(/[^\n]/g, ' '));
+}
+
+export function detectSql(file, rawText, acc) {
+  const text = stripSqlComments(rawText);
+  const lineOf = lineIndex(text);
+  let sawSchema = false;
+
+  const createRe = /create\s+(?:unlogged\s+|temp(?:orary)?\s+)?table\s+(?:if\s+not\s+exists\s+)?((?:["`]?\w+["`]?\.)?["`]?\w+["`]?)\s*\(/gi;
+  for (let m = createRe.exec(text); m; m = createRe.exec(text)) {
+    sawSchema = true;
+    const table = cleanIdent(m[1]);
+    let depth = 1;
+    let i = createRe.lastIndex;
+    let partStart = i;
+    let quote = null;
+    const parts = [];
+    for (; i < text.length && depth > 0; i += 1) {
+      const ch = text[i];
+      if (quote) {
+        if (ch === quote) quote = null;
+        continue;
+      }
+      if (ch === "'") quote = ch;
+      else if (ch === '(') depth += 1;
+      else if (ch === ')') {
+        depth -= 1;
+        if (depth === 0) parts.push([partStart, i]);
+      } else if (ch === ',' && depth === 1) {
+        parts.push([partStart, i]);
+        partStart = i + 1;
+      }
+    }
+    for (const [start, end] of parts) {
+      const chunk = text.slice(start, end);
+      const col = /^\s*["`]?([A-Za-z_]\w*)["`]?\s+\S/.exec(chunk);
+      if (!col || NOT_A_COLUMN.has(col[1].toLowerCase())) continue;
+      addField(acc, 'sql', table, col[1], file, lineOf(start + chunk.indexOf(col[1])));
+    }
+  }
+
+  const alterRe = /alter\s+table\s+(?:if\s+exists\s+)?(?:only\s+)?((?:["`]?\w+["`]?\.)?["`]?\w+["`]?)([^;]*)/gi;
+  for (let m = alterRe.exec(text); m; m = alterRe.exec(text)) {
+    const table = cleanIdent(m[1]);
+    const body = m[2];
+    const bodyStart = m.index + m[0].length - body.length;
+    const addRe = /\badd\s+(?:column\s+)?(?:if\s+not\s+exists\s+)?["`]?([A-Za-z_]\w*)["`]?\s+[A-Za-z]/gi;
+    for (let a = addRe.exec(body); a; a = addRe.exec(body)) {
+      if (NOT_A_COLUMN.has(a[1].toLowerCase())) continue;
+      sawSchema = true;
+      addField(acc, 'sql', table, a[1], file, lineOf(bodyStart + a.index));
+    }
+  }
+  if (sawSchema) acc.schemaFiles.add(file.rel);
+}
+
+export function detectPrisma(file, text, acc) {
+  const lineOf = lineIndex(text);
+  const modelRe = /^\s*model\s+(\w+)\s*\{([^}]*)\}/gm;
+  for (let m = modelRe.exec(text); m; m = modelRe.exec(text)) {
+    acc.schemaFiles.add(file.rel);
+    const bodyStart = m.index + m[0].indexOf('{') + 1;
+    const fieldRe = /^\s*(\w+)\s+\w/gm;
+    for (let f = fieldRe.exec(m[2]); f; f = fieldRe.exec(m[2])) {
+      addField(acc, 'prisma', m[1], f[1], file, lineOf(bodyStart + f.index));
+    }
+  }
+}
+
+export function detectLaravel(file, text, acc) {
+  if (!text.includes('Schema::')) return;
+  const lineOf = lineIndex(text);
+  const re = /Schema::(?:create|table)\(\s*['"](\w+)['"]|\$table->(\w+)\(\s*['"](\w+)['"]/g;
+  let table = null;
+  for (let m = re.exec(text); m; m = re.exec(text)) {
+    if (m[1]) {
+      table = m[1];
+      acc.schemaFiles.add(file.rel);
+    } else if (table && !/^(foreign|index|unique|primary|drop\w*|rename\w*)$/.test(m[2])) {
+      addField(acc, 'laravel', table, m[3], file, lineOf(m.index));
+    }
+  }
+}
+
+export function detectDjango(file, text, acc) {
+  if (!/models\.\w+Field/.test(text)) return;
+  const lines = text.split('\n');
+  let table = null;
+  lines.forEach((line, i) => {
+    const cls = /^class\s+(\w+)\(.*\):/.exec(line);
+    if (cls) {
+      table = cls[1];
+      return;
+    }
+    const field = /^\s+(\w+)\s*=\s*models\.\w+\(/.exec(line);
+    if (field && table) {
+      acc.schemaFiles.add(file.rel);
+      addField(acc, 'django', table, field[1], file, i + 1);
+    }
+  });
+}
+
+/** Supabase-style generated types: `table: { Row: { column: type; ... } }`. */
+export function detectGeneratedTypes(file, text, acc) {
+  if (!text.includes('Row: {')) return;
+  const lineOf = lineIndex(text);
+  const re = /(\w+):\s*\{\s*Row:\s*\{([^}]*)\}/g;
+  for (let m = re.exec(text); m; m = re.exec(text)) {
+    acc.schemaFiles.add(file.rel);
+    const bodyStart = m.index + m[0].length - m[2].length - 1;
+    const colRe = /(\w+)\??:/g;
+    for (let c = colRe.exec(m[2]); c; c = colRe.exec(m[2])) {
+      addField(acc, 'generated_types', m[1], c[1], file, lineOf(bodyStart + c.index));
+    }
+  }
+}
+
+// ---------- forms and validation schemas ----------
+
+const MARKUP_EXT = new Set(['.html', '.htm', '.jsx', '.tsx', '.vue', '.svelte', '.astro', '.php', '.erb']);
+const SCRIPT_EXT = new Set(['.js', '.jsx', '.ts', '.tsx', '.mjs', '.cjs', '.vue', '.svelte']);
+const TYPE_TO_NAME = { email: 'email', tel: 'phone', password: 'password' };
+
+export function detectForms(file, text, acc) {
+  const isMarkup = MARKUP_EXT.has(file.ext);
+  const isScript = SCRIPT_EXT.has(file.ext);
+  if (!isMarkup && !isScript) return;
+  const hasInputs = isMarkup && /<(input|textarea|select|form)\b/i.test(text);
+  const hasRegister = /\bregister\(\s*["'`]/.test(text);
+  const hasZod = /\bz\s*\.\s*object\s*\(/.test(text);
+  if (!hasInputs && !hasRegister && !hasZod) return;
+
+  const lineOf = lineIndex(text);
+  const fields = new Map();
+  const add = (rawName, offset, via, minConfidence = 'low') => {
+    const name = rawName.replace(/\[\]$/, '').split('.').pop();
+    if (!name || fields.has(name)) return;
+    const hit = classify(name, 'form');
+    if (!hit) return;
+    if (minConfidence === 'high' && hit.confidence !== 'high') return;
+    fields.set(name, { name, kind: hit.kind, possibly_sensitive: hit.sensitive, confidence: hit.confidence, line: lineOf(offset), via });
+  };
+  const each = (re, fn) => {
+    for (let m = re.exec(text); m; m = re.exec(text)) fn(m);
+  };
+
+  if (hasInputs) {
+    each(/\bname=\{?["'`]([\w.\-[\]]+)["'`]/g, (m) => {
+      const before = text.slice(Math.max(0, m.index - 120), m.index);
+      const tagStart = before.lastIndexOf('<');
+      if (tagStart >= 0 && /^<meta\b/i.test(before.slice(tagStart))) return;
+      add(m[1], m.index, 'input_name');
+    });
+    each(/\bid=["']([\w-]+)["']/g, (m) => add(m[1], m.index, 'input_id', 'high'));
+    each(/\btype=["'](email|tel|password)["']/g, (m) => add(TYPE_TO_NAME[m[1]], m.index, 'input_type'));
+    each(/\bautocomplete=["']([\w-]+)["']/gi, (m) => add(m[1], m.index, 'autocomplete', 'high'));
+  }
+  if (hasRegister) each(/\bregister\(\s*["'`]([\w.]+)["'`]/g, (m) => add(m[1], m.index, 'form_register'));
+  if (hasZod) {
+    each(/\b(\w+)\s*:\s*z\s*\.\s*(?:string|number|coerce|enum|date|boolean|array|object|union|literal|preprocess|any)\b/g, (m) =>
+      add(m[1], m.index, 'validation_schema'));
+  }
+
+  const list = [...fields.values()];
+  if (!list.some((f) => f.confidence !== 'low')) return;
+  acc.forms.push({ file: file.rel, fields: list.slice(0, 40) });
+}
+
+// ---------- hosting and infrastructure ----------
+
+const HOSTING_FILES = [
+  [/^vercel\.json$/, 'Vercel'],
+  [/^netlify\.toml$/, 'Netlify'],
+  [/^fly\.toml$/, 'Fly.io'],
+  [/^render\.ya?ml$/, 'Render'],
+  [/^railway\.(json|toml)$/, 'Railway'],
+  [/^Procfile$/, 'Heroku-style platform'],
+  [/^app\.ya?ml$/, 'Google App Engine'],
+  [/^firebase\.json$/, 'Firebase Hosting'],
+  [/^wrangler\.(toml|jsonc?)$/, 'Cloudflare Workers / Pages'],
+  [/^amplify\.ya?ml$/, 'AWS Amplify'],
+  [/^serverless\.ya?ml$/, 'Serverless Framework (cloud functions)'],
+  [/^Dockerfile$/, 'Docker container (host not visible in code)'],
+  [/^docker-compose(\.[\w-]+)?\.ya?ml$/, 'Docker Compose (host not visible in code)'],
+  [/^\.htaccess$/, 'Apache / shared hosting'],
+];
+const REGION_RE = /\b(?:primary_region|region|regions|location)\b["']?\s*[:=]\s*\[?\s*["']?([a-z]{2,}[a-z0-9-]*)["']?/i;
+const DEPLOY_WORDS = /\b(vercel|netlify|cpanel|hostinger|ftp-deploy|lftp|rsync|aws-actions|gcloud|azure|firebase|cloudflare|wrangler|flyctl|heroku|digitalocean|supabase)\b/gi;
+
+export function detectHosting(file, text, acc) {
+  const region = () => REGION_RE.exec(text)?.[1] ?? null;
+  for (const [re, platform] of HOSTING_FILES) {
+    if (re.test(file.name)) acc.hosting.push({ platform, file: file.rel, region: region() });
+  }
+  if (file.rel.endsWith('supabase/config.toml')) {
+    acc.hosting.push({ platform: 'Supabase project', file: file.rel, region: null });
+  }
+  if (file.ext === '.tf' && /\bprovider\s+"/.test(text)) {
+    acc.hosting.push({ platform: 'Terraform-managed cloud', file: file.rel, region: region() });
+  }
+  if (/^\.github\/workflows\/.+\.ya?ml$/.test(file.rel)) {
+    const words = [...new Set((text.match(DEPLOY_WORDS) ?? []).map((w) => w.toLowerCase()))];
+    if (words.length) acc.hosting.push({ platform: `CI workflow mentions: ${words.join(', ')}`, file: file.rel, region: region() });
+  }
+}
+
+// ---------- consent, policy pages, run-time loading, browser storage, buckets ----------
+
+const CONSENT_CODE = /cookiebot\.com|cdn\.cookielaw\.org|osano\.com|cookieyes\.com|cookie-script\.com|app\.termly\.io|iubenda\.com|usercentrics\.eu|klaro/i;
+const CONSENT_FILE = /cookie[-_ ]?(consent|banner|notice)|consent[-_ ]?(banner|manager|modal|provider)/i;
+const POLICY_FILE = /(^|\/)[\w-]*(privacy|terms|cookie[-_]?policy|data[-_]?protection)[\w-]*\.(tsx|jsx|vue|svelte|astro|html|htm|php|erb)$/i;
+const POLICY_ROUTE = /path\s*[:=]\s*\{?["'`]\/?((?:privacy|terms|cookies?|data-protection)[\w-]*)["'`]/gi;
+
+export function detectMisc(file, text, lines, acc) {
+  if (CONSENT_FILE.test(file.name)) acc.consent.push({ file: file.rel, via: 'file_name', what: file.name });
+  if (POLICY_FILE.test(file.rel)) acc.policyPages.add(file.rel);
+  for (let m = POLICY_ROUTE.exec(text); m; m = POLICY_ROUTE.exec(text)) acc.policyPages.add(`route /${m[1]} (${file.rel})`);
+
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
+    if (line.length > 4000) continue;
+    if (CONSENT_CODE.test(line) && acc.consent.length < 20) acc.consent.push({ file: file.rel, line: i + 1, via: 'code', what: CONSENT_CODE.exec(line)[0] });
+    if (/createElement\(\s*["'`]script["'`]\s*\)/.test(line) && acc.dynamicScripts.length < 20) {
+      acc.dynamicScripts.push({ file: file.rel, line: i + 1 });
+    }
+    if (/\blocalStorage\.(setItem|getItem)/.test(line)) acc.browserStorage.localStorage.add(file.rel);
+    if (/\bsessionStorage\.(setItem|getItem)/.test(line)) acc.browserStorage.sessionStorage.add(file.rel);
+    if (/document\.cookie/.test(line)) acc.browserStorage.cookie.add(file.rel);
+    const bucket = /\.storage\s*\.from\(\s*["'`]([\w-]+)["'`]/.exec(line) ?? /\bBucket\s*:\s*["'`]([\w.-]+)["'`]/.exec(line);
+    if (bucket) {
+      const entry = acc.buckets.get(bucket[1]) ?? { bucket: bucket[1], files: new Set() };
+      entry.files.add(file.rel);
+      acc.buckets.set(bucket[1], entry);
+    }
+  }
+}

@@ -6,12 +6,12 @@
   "type": "module",
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "scripts": {
     "validate": "node scripts/validate-laws.mjs",
     "coverage": "node scripts/validate-laws.mjs --coverage",
     "scan": "node scanner/scan.mjs",
-    "test": "node --test tests/"
+    "test": "node --test \"tests/**/*.test.mjs\""
   }
 }

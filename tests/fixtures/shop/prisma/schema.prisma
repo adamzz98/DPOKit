@@ -1,0 +1,8 @@
+model Patient {
+  id           Int    @id @default(autoincrement())
+  bloodType    String
+  guardianName String?
+  roomNumber   Int
+
+  @@map("patients")
+}
