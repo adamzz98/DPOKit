@@ -1,0 +1,379 @@
+{
+  "country": "PS",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "يتناول القرار بقانون بيانات الأشخاص الطبيعيين، سواء عولجت بوسائل إلكترونية أو غير إلكترونية. يسري على المتحكم ومتلقي البيانات والمعالج الموجودين داخل الدولة، أياً كان مكان المعالجة، وعلى الموجودين منهم خارج الدولة إذا كان صاحب البيانات مقيماً داخلها أو كانت المعالجة مرتبطة بتقديم خدمات أو سلع لصاحب بيانات مقيم داخلها. المتحكم قد يكون شخصاً طبيعياً أو معنوياً، عاماً أو خاصاً. ويلتزم متلقي البيانات بالالتزامات نفسها المقررة على المتحكم. الاستثناء الوحيد المذكور هو المعالجة التي تجريها الجهات المختصة للتحقيق في الجرائم أو مقاضاة مرتكبيها؛ ولا يتضمن النص استثناءً للاستخدام الشخصي أو المنزلي. على جميع الجهات الخاضعة تصويب أوضاعها خلال 12 شهراً من تاريخ النشر في الجريدة الرسمية، ولمجلس الوزراء تمديد المدة لمدة مماثلة.",
+      "summary_en": "The decree-law covers data about natural persons, whether processed by electronic or non-electronic means. It applies to a controller, data recipient or processor located inside the State, wherever the processing takes place, and to one located outside the State where the data subject is resident in the State or the processing relates to offering services or goods to a data subject resident there. A controller may be a natural or legal person, public or private. A data recipient carries the same obligations as the controller. The only exclusion stated is processing by the competent bodies to investigate crimes or prosecute offenders; the text has no personal or household exemption. Everyone covered must bring themselves into line within 12 months of publication in the Official Gazette, and the Council of Ministers may extend that for a similar period.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "1", "note": "definitions of person, data, controller, processor, processing, data recipient" },
+        { "instrument": "decree-law-24-2026", "article": "2" },
+        { "instrument": "decree-law-24-2026", "article": "26", "note": "data recipient has the controller's obligations" },
+        { "instrument": "decree-law-24-2026", "article": "32", "note": "12-month period to comply" }
+      ],
+      "deadline": "12 months from publication in the Official Gazette to comply (art. 32); the Council of Ministers may extend for a similar period",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "تكون المعالجة مشروعة في أي من الحالات الآتية: موافقة صاحب البيانات على المعالجة أو على تغيير غرضها؛ بيانات منشورة أو متاحة للجمهور بصورة قانونية؛ معالجة تستند إلى نص تشريعي أو لازمة لتنفيذ التزام قانوني أو عقدي أو حكم قضائي؛ معالجة تجريها جهة عامة مختصة بقدر ما تتطلبه مهامها القانونية؛ تقدير الضرائب أو الرسوم أو تحصيلها؛ تقديم الخدمات الحكومية أو الخدمات الأساسية التي تحددها الهيئة وبالقدر اللازم لذلك؛ خدمات الطوارئ والاستغاثة؛ الأغراض الإحصائية أو البحث العلمي بشرط عدم كشف هوية صاحب البيانات؛ الطب الوقائي أو حماية الصحة العامة أو الرعاية الصحية التي يقدمها المرخص لهم بمزاولة المهن الطبية؛ مصلحة مشروعة يجري إثباتها قبل المعالجة؛ بيانات أُخفيت هوية أصحابها؛ تحقيقات النيابة العامة. ويجب كذلك احترام مبادئ المادة 5 (العدالة والشفافية والمشروعية، تحديد الغرض، الحد الأدنى من البيانات، الدقة، الحد الأدنى للتخزين، الموثوقية والسرية، التناسب) وشروط المادة 11: غرض مشروع وواضح ومحدد؛ عدم تجاوز حدود الموافقة والغرض الذي جُمعت البيانات من أجله والاقتصار على الضروري وذي الصلة؛ بيانات صحيحة ودقيقة؛ وسائل مشروعة؛ عدم الإضرار بصاحب البيانات؛ تدابير تقنية وتنظيمية تحفظ أمن البيانات وسريتها وسلامتها؛ وأي ضوابط أخرى تحددها الهيئة.",
+      "summary_en": "Processing is lawful in any of these cases: the data subject consents to the processing or to a change of its purpose; the data is lawfully published or publicly accessible; the processing rests on a legislative text or is needed to perform a legal obligation, a contractual obligation or a court judgment; a competent public body processes to the extent its legal tasks require; assessing or collecting taxes or fees; providing government services, or basic services designated by the Authority, to the extent needed; emergency and distress services; statistical or scientific-research purposes, provided the data subject is not identified; preventive medicine, public health, or healthcare given by licensed medical professionals; a legitimate interest that is established before the processing; data whose subjects have been anonymised; investigations by the Public Prosecution. Processing must also respect the principles in art. 5 (fairness, transparency and lawfulness; purpose specification; data minimisation; accuracy; storage minimisation; reliability and confidentiality; proportionality) and the conditions in art. 11: a legitimate, clear and specific purpose; staying within the consent and the purpose of collection and limited to what is necessary and relevant; correct and accurate data; lawful means; no harm to the data subject; technical and organisational measures that keep the data secure, confidential and intact; and any other controls the Authority sets.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "5" },
+        { "instrument": "decree-law-24-2026", "article": "6" },
+        { "instrument": "decree-law-24-2026", "article": "11" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "الموافقة إذن مسبق يبديه صاحب البيانات ببيان أو بعمل إيجابي. يُشترط أن تكون واضحة وصريحة وغير مبهمة وصادرة عن إرادة حرة وأن تبيّن الغرض من المعالجة، وأن تُوثَّق خطياً أو إلكترونياً ويسهل الوصول إليها، وأن تسبق المعالجة. لا قيمة لموافقة أُخذت بممارسات خادعة أو مضللة. لصاحب البيانات سحب موافقته أو تعديلها في أي وقت بإشعار مكتوب ورقي أو إلكتروني، وعلى المتحكم تنفيذ ذلك خلال 3 أيام عمل من تبلّغه الإشعار، ثم خلال يوم عمل واحد من التنفيذ إبلاغ كل جهة نُقلت إليها البيانات أو جرى تبادلها معها، متى أمكن، والطلب منها التوقف عن معالجتها. تبقى المعالجة السابقة على الإشعار صحيحة. إذا كانت البيانات لقاصر أو فاقد أهلية صدرت الموافقة عمن ينوب عنه قانوناً.",
+      "summary_en": "Consent is prior permission given by the data subject through a statement or a positive act. It must be clear, explicit, unambiguous and freely given, must state the purpose of the processing, must be documented in writing or electronically and be easy to retrieve, and must come before the processing. Consent obtained through deceptive or misleading practices does not count. The data subject may withdraw or change consent at any time by written notice, on paper or electronically. The controller must act on the notice within 3 working days of receiving it and, within one working day after acting, must where possible tell every party the data was exchanged with or transferred to and ask it to stop processing the data. Processing done before the notice stays valid. For a minor or a person lacking legal capacity, consent is given by the legal representative.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "1", "note": "definition of consent" },
+        { "instrument": "decree-law-24-2026", "article": "9" },
+        { "instrument": "decree-law-24-2026", "article": "10" }
+      ],
+      "deadline": "3 working days from receiving the notice of withdrawal or change; then 1 working day to tell the parties that received the data",
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "لصاحب البيانات: أن يعلم بأنواع البيانات المعالجة وسندها القانوني وغرضها ومدة حفظها والقرارات المتخذة بالمعالجة المؤتمتة ومنها التنميط؛ أن يصل إلى بياناته ويحصل عليها بشكل منظم يمكن قراءته آلياً؛ أن يطلب تحديثها أو تعديلها أو تصحيحها مع إثبات صحة طلبه؛ أن يطلب تقييد المعالجة؛ أن يطلب الحذف وفق المادة 15؛ أن تُنقل بياناته أو تُنسخ إلى متحكم آخر أو متلقي بيانات بطريقة آمنة ومقروءة آلياً؛ ألا يخضع لقرارات ذات آثار قانونية مبنية على المعالجة المؤتمتة ومنها التنميط؛ وأن يعلم بأي اختراق لبياناته. على المتحكم توفير وسائل ممارسة هذه الحقوق دون تبعات تعاقدية أو مالية، عدا تكلفة الحصول على البيانات التي تُحدَّد بموافقة الهيئة، وله طلب معلومات إضافية للتحقق من الهوية. قبل بدء المعالجة يُعلِم المتحكم صاحب البيانات، بصورة واضحة ومختصرة ورقياً أو إلكترونياً، بـ: معلومات المتحكم؛ اسم مسؤول حماية البيانات ووسيلة الاتصال به إن وُجد؛ الغرض والسند القانوني؛ حقوقه؛ المعالجة المؤتمتة إن استُخدمت؛ الجهات المشاركة في المعالجة؛ معلومات متلقي البيانات عند النقل أو التبادل؛ ومصدر البيانات إن لم تؤخذ منه. تجوز القرارات المؤتمتة تنفيذاً لعقد بين صاحب البيانات والمتحكم، أو إذا أجازها تشريع خاص، أو بموافقته، مع اتخاذ الضمانات اللازمة. المعالجة المستندة إلى تحقيقات النيابة العامة مستثناة من حق العلم ومن الإعلام المسبق. لا يحدد النص مهلة للرد على طلبات الوصول أو التصحيح أو التقييد أو النقل.",
+      "summary_en": "The data subject has the right: to be told the types of data processed, the legal basis, the purpose, the retention period and any decisions taken by automated processing, including profiling; to access their data and receive it in a structured, machine-readable form; to have it updated, amended or corrected, on showing the request is right; to have processing restricted; to deletion under art. 15; to have their data moved or copied to another controller or data recipient in a secure, machine-readable way; not to be subject to decisions with legal effects that are based on automated processing, including profiling; and to be told of any breach of their data. The controller must provide the means to exercise these rights with no contractual or financial consequences, apart from the cost of obtaining the data, which is set with the Authority's approval, and may ask for more information to verify identity. Before processing starts, the controller must tell the data subject, clearly and briefly, on paper or electronically: the controller's details; the data protection officer's name and contact details, if there is one; the purpose and legal basis; the data subject's rights; any automated processing; any parties taking part in the processing; the recipient's details where data is transferred or exchanged; and the source of data not obtained from the data subject. Automated decisions are allowed to perform a contract between the data subject and the controller, where special legislation permits, or with the data subject's consent, with the necessary safeguards. Processing based on Public Prosecution investigations is exempt from the right to be told and from the prior notice. The text sets no time limit for answering access, correction, restriction or portability requests.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "7" },
+        { "instrument": "decree-law-24-2026", "article": "8" },
+        { "instrument": "decree-law-24-2026", "article": "12" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الحق في الحذف. مع مراعاة مدد الحفظ المقررة في تشريعات أخرى نافذة، لصاحب البيانات أن يطلب من المتحكم حذف بياناته كاملة من الأنظمة أو قاعدة البيانات إذا زال الغرض أو الصفة المشروعة للمعالجة، أو سُحبت الموافقة أو عُدّلت، أو جرت المعالجة خلافاً للقرار بقانون. ينفذ المتحكم الطلب خلال 7 أيام من تاريخه ويبلغ متلقي البيانات به فوراً، وينفذه متلقي البيانات خلال 7 أيام من تبلّغه من المتحكم. لا يجوز طلب الحذف في: بيانات سجلات الدوائر الحكومية الخاضعة لتشريعاتها؛ بيانات مرتبطة بتنفيذ التزام قانوني أو لازمة لمطالبة المتحكم بحقوقه لدى صاحب البيانات؛ بيانات الأغراض الإحصائية أو البحث العلمي؛ البيانات المتعلقة بالصحة؛ وبيانات إجراءات التحقيق في الجرائم.",
+      "summary_en": "Right to deletion. Subject to retention periods in other legislation in force, the data subject may ask the controller to delete their data completely from its systems or database where the purpose or lawful basis of the processing has ended, where consent was withdrawn or changed, or where the processing breached the decree-law. The controller must carry out the request within 7 days of the request and tell data recipients at once; a recipient must carry it out within 7 days of being told by the controller. Deletion cannot be requested for: data in government-department records governed by their own legislation; data tied to performing a legal obligation or needed for the controller to claim what the data subject owes it; data for statistical or scientific-research purposes; health data; and data on criminal-investigation procedures.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "15" }
+      ],
+      "deadline": "7 days from the request (controller); recipients are told immediately and delete within 7 days of being told",
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الاعتراض على المعالجة. لصاحب البيانات أن يعترض على معالجة جرت خلافاً للقرار بقانون أو التشريعات الصادرة بمقتضاه. يُقدَّم الاعتراض إلى الهيئة خلال 30 يوماً من علمه بالمعالجة، وتبت فيه الهيئة خلال 15 يوماً من تقديمه، ولها وقف المعالجة مؤقتاً إذا كان استمرارها يسبب ضرراً لا يمكن تداركه أو وُجدت ضرورة. إذا لم يصدر قرار في المدة عُدّ الاعتراض مرفوضاً. يكون القرار مكتوباً ومسبباً ويمكن الطعن فيه أمام المحكمة المختصة.",
+      "summary_en": "Objection to processing. The data subject may object to processing carried out in breach of the decree-law or the legislation issued under it. The objection is filed with the Authority within 30 days of the data subject learning of the processing. The Authority must decide within 15 days of filing and may suspend the processing meanwhile if continuing it would cause harm that cannot be undone or if that is otherwise necessary. If no decision comes within that period, the objection counts as rejected. The decision must be written and reasoned and can be challenged before the competent court.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "13" },
+        { "instrument": "decree-law-24-2026", "article": "31", "note": "appeal against the Authority's decisions" }
+      ],
+      "deadline": "Objection within 30 days of learning of the processing; the Authority decides within 15 days of filing",
+      "threshold": null,
+      "applies_to": ["controller", "data_subject", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "يلتزم المتحكم بتعيين مسؤول حماية بيانات في أي من الحالات الآتية: إذا كان جهة عامة؛ إذا كان عمله الرئيسي معالجة البيانات؛ إذا عالج بيانات مالية أو صحية؛ إذا كانت المعالجة قد تُحدث خطراً عالي المستوى على أمن البيانات وخصوصيتها (معايير مستوى الخطر تصدرها الهيئة)؛ إذا عالج حجماً كبيراً من البيانات (معايير الحجم تصدرها الهيئة)؛ إذا جرت المعالجة بالمعالجة المؤتمتة؛ والحالات الأخرى التي تحددها الهيئة. قد يكون المسؤول موظفاً لدى المتحكم أو متعاقداً خارجياً، وهو بحسب تعريف المادة 1 شخص طبيعي أو معنوي، ويجب أن يكون مؤهلاً وذا خبرة ومعرفة كافية بحماية البيانات. يحدد المتحكم عنوان الاتصال بالمسؤول ويبلغه للهيئة؛ ولا يذكر النص إجراء تسجيل آخر له. من مهامه (المادة 21): الإشراف على امتثال المتحكم والمعالج والتأكد منه دون أن يكون مسؤولاً عن تنفيذه، وإعلامهما وموظفيهما بالتزاماتهم وتقديم النصح، والتحقق من التدابير الأمنية، والتأكد من إجراء التقييم والفحص وتوثيق نتائجهما، والتأكد من تمكين أصحاب البيانات من حقوقهم، وتلقي الشكاوى، والتوصية ببرامج التوعية والتدريب، والعمل حلقة وصل مع الهيئة وأصحاب البيانات، وحفظ السرية. على المتحكم والمعالج تمكينه من مهامه وإشراكه في الوقت المناسب وتزويده بالموارد وعدم تأديبه لسبب يتعلق بأداء مهامه ما لم يقصّر أو يهمل فيها، وعدم تكليفه بمهام متعارضة. إذا اتخذ المتحكم بحقه إجراءً تأديبياً بسبب مهامه فله الاعتراض لدى الهيئة خلال 15 يوماً من علمه، وتبت الهيئة خلال 15 يوماً وقرارها ملزم.",
+      "summary_en": "The controller must appoint a data protection officer in any of these cases: it is a public body; its main business is processing data; it processes financial or health data; the processing may create a high-level risk to data security and privacy (risk criteria to be issued by the Authority); it processes a large volume of data (volume criteria to be issued by the Authority); the processing is done by automated processing; and any other cases the Authority sets. The officer may be an employee of the controller or an outside contractor, is a natural or legal person under the art. 1 definition, and must be qualified, with enough experience and knowledge of data protection. The controller must fix the officer's contact address and give it to the Authority; the text sets no other registration step for the officer. The tasks (art. 21) include supervising and checking compliance by the controller and processor without being responsible for carrying it out, informing and advising them and their staff, checking security measures, making sure assessments and tests are carried out and documented, making sure data subjects can exercise their rights, receiving complaints, recommending awareness and training, acting as the link with the Authority and data subjects, and keeping information confidential. The controller and processor must enable the officer to work, involve them properly and in time, give them resources, not discipline them for a reason tied to doing their tasks (unless they fall short or are negligent in them) and not give them conflicting tasks. An officer disciplined by the controller because of their tasks may object to the Authority within 15 days of learning of the measure; the Authority decides within 15 days and its decision is binding.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "1", "note": "definition of data protection officer" },
+        { "instrument": "decree-law-24-2026", "article": "20" },
+        { "instrument": "decree-law-24-2026", "article": "21" },
+        { "instrument": "decree-law-24-2026", "article": "22" }
+      ],
+      "deadline": "Officer's objection to a disciplinary measure: within 15 days of learning of it; the Authority decides within 15 days of filing",
+      "threshold": "Public body; main business is data processing; financial or health data; high-level risk; large volume of data; automated processing; other cases set by the Authority. The criteria for risk level and data volume are left to the Authority and are not in the text",
+      "applies_to": ["controller", "processor", "dpo", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "unknown",
+      "reason_ar": "معايير تحديد مستوى الخطر العالي وحجم البيانات الكبير اللذين يوجبان تعيين مسؤول حماية بيانات، والحالات الإضافية التي تحددها الهيئة، وآليات التعيين وشروطه وإجراءاته، كلها متروكة للهيئة (المادة 20 والبند 6 من المادة 3). لم يُسترجع ذلك، ولا يُعرف من النص المقروء هل صدر.",
+      "reason_en": "The criteria for the high risk level and the large data volume that trigger the duty to appoint a data protection officer, the further cases the Authority may add, and the mechanisms, conditions and procedures for appointing one are all left to the Authority (art. 20 and art. 3, item 6). That was not retrieved, and the text read does not show whether it has been issued.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "لا يُلزم القرار بقانون بنصه أحداً بالتسجيل أو بالحصول على ترخيص؛ وفي شأن التسجيل يكتفي بتخويل الهيئة: تعدّ الهيئة سجلاً وطنياً للمتحكمين وتنشره وتحدّثه دورياً، وتصدر تعليمات بالبيانات الواجب توفرها فيه، وتحدد المتحكم الملزم بالتسجيل وإجراءات التسجيل. وينص كذلك على تقييم المطابقة: تدقيق تجريه الهيئة أو جهة تعتمدها لمدى امتثال المتحكم، وتمنح الهيئة الشهادة وعلامة المطابقة. لا يلزم المتحكم الحصول على الشهادة إلا «إن لزم الأمر» وفق تعليمات تصدرها الهيئة، وتُحدَّد رسوم الشهادات بنظام من مجلس الوزراء. ومن جهة أخرى، يعدّ الإذن المكتوب من الهيئة بديلاً عن الموافقة الموثقة لصاحب البيانات عند تبادل البيانات أو نقلها.",
+      "summary_en": "The decree-law itself obliges no one to register or to hold a licence; on registration it only empowers the Authority. The Authority is to prepare, publish and regularly update a national register of controllers, issue instructions on the data the register must hold, and decide which controllers must register and how. The text also provides for conformity assessment: an audit of a controller's compliance by the Authority or a body it approves; the Authority grants the certificate and the conformity mark. The controller must obtain the certificate only 'if required', under instructions issued by the Authority, and certificate fees are set by a Council of Ministers regulation. Separately, written permission from the Authority is an alternative to the data subject's documented consent when data is exchanged or transferred.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "1", "note": "definitions of conformity assessment, certificate, conformity mark" },
+        { "instrument": "decree-law-24-2026", "article": "3", "note": "items 10, 11, 14, 15 and 16 (national register, certificates)" },
+        { "instrument": "decree-law-24-2026", "article": "4" },
+        { "instrument": "decree-law-24-2026", "article": "16", "note": "item 11 (certificate if required)" },
+        { "instrument": "decree-law-24-2026", "article": "24(1)", "note": "item (a): consent or the Authority's written permission" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "unknown",
+      "reason_ar": "من يلزمه التسجيل في السجل الوطني للمتحكمين وإجراءات التسجيل (البندان 10 و11 من المادة 3)، ومتى تلزم شهادة المطابقة (البند 11 من المادة 16)، أمور يتركها النص للهيئة ولتعليمات تصدرها. لم يُسترجع ما حددته الهيئة، ولا يُعرف من النص المقروء هل صدر.",
+      "reason_en": "Which controllers must enter the national register of controllers and how (art. 3, items 10 and 11), and when a conformity certificate is required (art. 16, item 11), are left by the text to the Authority and to instructions it issues. What the Authority has set was not retrieved, and the text read does not show whether it has been issued.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "حالما يعلم المتحكم باختراق قد يمس خصوصية البيانات وسريتها وأمنها، عليه اتخاذ الإجراءات الأمنية والتقنية اللازمة وإبلاغ الهيئة بالاختراق وبنتائج التحقيق، وفق الإجراءات والشروط والمدد التي تحددها الهيئة. يتضمن البلاغ: طبيعة الاختراق وأسبابه؛ بيانات مسؤول حماية البيانات؛ الآثار المحتملة؛ ما اتخذه المتحكم وما يقترح تنفيذه لمواجهة الاختراق وتخفيف آثاره؛ وأي متطلبات أخرى للهيئة. يوثق المتحكم الاختراق وما اتخذه، ويبلغ صاحب البيانات وفق ما تحدده الهيئة كذلك. لا يلزم إبلاغ صاحب البيانات إذا طال الاختراق بيانات عدد كبير من الأفراد، أو تعذر الاتصال به، أو كانت البيانات المخترقة محمية بما يمنع الاطلاع عليها، على أن تصدر الهيئة تعليمات بذلك. على المعالج إبلاغ المتحكم فور علمه بالاختراق. بعد تلقي البلاغ تتحقق الهيئة من الأسباب، وتوقّع الإجراءات التصحيحية بحق المتحكم إذا ثبتت مخالفة المتحكم أو المعالج، وتبلغ الجهات المختصة لملاحقة مرتكبي الاختراق. يشمل التقرير السنوي الذي يقدمه المتحكم للهيئة موضوع الاختراق أيضاً. لا يذكر القرار بقانون عدداً من الساعات أو الأيام للإبلاغ.",
+      "summary_en": "As soon as the controller learns of a breach that may affect the privacy, confidentiality and security of data, it must take the necessary security and technical steps and report the breach and the results of the investigation to the Authority, following the procedures, conditions and periods the Authority sets. The report states: the nature and causes of the breach; the data protection officer's details; the likely effects; what the controller has done and proposes to do to deal with the breach and limit its effects; and anything else the Authority requires. The controller must document the breach and its own steps, and tell the data subject, again as the Authority sets. Telling the data subject is not required where the breach hit the data of a large number of individuals, where the data subject cannot be reached, or where the breached data is protected so that it cannot be read; the Authority is to issue instructions on this. A processor must tell the controller as soon as it learns of a breach. After the report, the Authority checks the causes, applies corrective measures against the controller where a violation by the controller or the processor is proven, and informs the competent bodies so that those behind the breach can be pursued. The controller's yearly report to the Authority also covers breaches. The decree-law states no number of hours or days for reporting.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "18" },
+        { "instrument": "decree-law-24-2026", "article": "7(1)", "note": "item (ح): right to be told of a breach" },
+        { "instrument": "decree-law-24-2026", "article": "16", "note": "item 10 (yearly report to the Authority)" }
+      ],
+      "deadline": "Not fixed in the text: periods are set by the Authority (art. 18(1)-(2)); the processor tells the controller immediately on learning of a breach (art. 18(4))",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "unknown",
+      "reason_ar": "مدد إبلاغ الهيئة وصاحب البيانات بالاختراق يتركها النص للهيئة (الفقرتان 1 و2 من المادة 18). لم تُسترجع أي تعليمات للهيئة بهذا الشأن، ولا يُعرف من النص المقروء هل صدرت.",
+      "reason_en": "The time limits for reporting a breach to the Authority and to the data subject are left by the text to the Authority (art. 18(1) and (2)). No Authority instructions on this were retrieved, and the text read does not show whether any have been issued.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "ليس في القرار بقانون مادة خاصة بالنقل إلى الخارج. الموضع الوحيد الذي يذكر صراحةً نقل البيانات إلى خارج الدولة هو البند 8 من المادة 3، وهو يترك شروطه وإجراءاته للهيئة. المادتان 24 و25 تتناولان تبادل البيانات ونقلها بين المتحكم و«أي جهة أخرى» ولا تذكران النقل إلى الخارج؛ وهما لا تطالان متلقياً خارج الدولة إلا لأن المادة 1 تعرّف متلقي البيانات بأنه شخص داخل الدولة أو خارجها. بموجب المادة 24 لا يجوز التبادل أو النقل إلا باجتماع الشروط الآتية: موافقة موثقة من صاحب البيانات أو إذن مكتوب من الهيئة؛ مصلحة مشروعة للمتحكم ولمتلقي البيانات؛ إعلام صاحب البيانات بالمتلقي وبالغرض؛ إتمام العملية بطريقة تحفظ أمن البيانات وسريتها؛ ومستوى حماية كافٍ لدى المتلقي لا يقل عما يقرره القرار بقانون، والتأكد منه مسؤولية المتحكم. يحدد المتحكم والمتلقي التزامات كل منهما قبل النقل، ويُلزم المتسبب بالضرر بتعويض صاحب البيانات، ويحتفظ المتحكم بسجلات توثق البيانات المنقولة واسم المتلقي والغرض وموافقة صاحب البيانات بوسائل لا تقبل الشطب أو التعديل. تجيز المادة 25، استثناءً من البندين (أ) و(ج) من الفقرة 1 من المادة 24 دون غيرهما، النقل والتبادل دون موافقة صاحب البيانات أو إذن الهيئة ودون إعلامه: بين الجهات العامة، وبين الجهات التنظيمية والقطاع الذي تنظمه، بقدر ما تتطلبه مهامها القانونية؛ تنفيذاً لالتزامات قانونية بموجب تشريعات خاصة أو لالتزامات عقدية؛ في التعاون القضائي الإقليمي أو الدولي بموجب اتفاقيات نافذة؛ في التعاون مع الهيئات الدولية أو الإقليمية العاملة في مكافحة الجريمة؛ في بيانات الأوبئة أو الكوارث الطبيعية؛ وفي العمليات المصرفية والائتمانية والحركات المالية المرتبطة بالحوالات والبطاقات وفق التشريعات النافذة.",
+      "summary_en": "The decree-law has no article dedicated to transfers abroad. The only express mention of sending data outside the State is art. 3, item 8, which leaves the conditions and procedures to the Authority. Arts. 24 and 25 deal with exchanging or transferring data between the controller and 'any other party' and do not mention transfers abroad; they reach a recipient abroad only because art. 1 defines a data recipient as a person inside or outside the State. Under art. 24, data may be exchanged or transferred only when all of these are met: the data subject's documented consent or the Authority's written permission; a legitimate interest for both the controller and the recipient; the data subject is told who the recipient is and why; the operation is done in a way that keeps the data secure and confidential; and the recipient has an adequate level of protection, not lower than under the decree-law, which the controller is responsible for checking. The controller and recipient must set out each side's obligations before the transfer, whoever causes harm to the data subject through it must compensate, and the controller must keep records of the data transferred, the recipient's name, the purpose and the data subject's consent, by means that cannot be erased or altered. Art. 25, as an exception to items (أ) and (ج) of art. 24(1) only, allows transfer and exchange without the data subject's consent or the Authority's permission and without telling the data subject: between public bodies, and between regulators and the sector they regulate, to the extent their legal tasks require; to perform legal obligations under special legislation or contractual obligations; in regional or international judicial cooperation under treaties in force; in cooperation with international or regional bodies working against crime; for data on epidemics or natural disasters; and for banking and credit operations and financial movements linked to money transfers and cards, under the legislation in force.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "1", "note": "definition of data recipient (inside or outside the State)" },
+        { "instrument": "decree-law-24-2026", "article": "3", "note": "item 8 (conditions and procedures for transfers outside the State, set by the Authority)" },
+        { "instrument": "decree-law-24-2026", "article": "24" },
+        { "instrument": "decree-law-24-2026", "article": "25" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "unknown",
+      "reason_ar": "شروط وإجراءات نقل البيانات إلى خارج الدولة تحديداً يتركها النص للهيئة (البند 8 من المادة 3). لم تُسترجع، ولا يُعرف من النص المقروء هل صدرت أو هل تضيف شروطاً إلى المادتين 24 و25.",
+      "reason_en": "The conditions and procedures specifically for sending data outside the State are left by the text to the Authority (art. 3, item 8). They were not retrieved, and the text read does not show whether they have been issued or whether they add conditions to arts. 24 and 25.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "لا يحدد النص مدة حفظ بعينها. الحد الأدنى للتخزين أحد مبادئ المعالجة، ولصاحب البيانات أن يعلم بمدة حفظ بياناته، وتعدّ الهيئة معايير لتحديد مدد الحفظ مع مراعاة التشريعات النافذة. يمكن طلب الحذف عند زوال الغرض أو الصفة المشروعة للمعالجة، مع مراعاة مدد الحفظ الواردة في تشريعات أخرى. وعلى المعالج حذف البيانات بعد انقضاء مدة المعالجة أو تسليمها للمتحكم بحسب الاتفاق بينهما.",
+      "summary_en": "The text sets no specific retention period. Storage minimisation is one of the processing principles, the data subject is entitled to know how long their data is kept, and the Authority is to prepare criteria for setting retention periods, having regard to legislation in force. Deletion can be requested once the purpose or lawful basis of the processing has ended, subject to retention periods in other legislation. A processor must delete the data when the processing period ends, or hand it to the controller, as their agreement provides.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "5", "note": "item 5 (storage minimisation)" },
+        { "instrument": "decree-law-24-2026", "article": "3", "note": "item 9 (retention criteria by the Authority)" },
+        { "instrument": "decree-law-24-2026", "article": "7(1)", "note": "item (أ): retention period is part of the right to know" },
+        { "instrument": "decree-law-24-2026", "article": "15(1)" },
+        { "instrument": "decree-law-24-2026", "article": "17", "note": "item 4 (processor deletes or returns)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "unknown",
+      "reason_ar": "مدد الحفظ نفسها غير محددة في النص؛ معايير تحديدها تعدّها الهيئة (البند 9 من المادة 3)، ومدد أخرى ترد في تشريعات نافذة لم تُقرأ. لم تُسترجع هذه المعايير، ولا يُعرف من النص المقروء هل صدرت.",
+      "reason_en": "The retention periods themselves are not in the text: the criteria for setting them are to be prepared by the Authority (art. 3, item 9), and other periods sit in legislation in force that was not read. Those criteria were not retrieved, and the text read does not show whether they have been issued.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "البيانات الشخصية الحساسة هي ما يدل مباشرة أو غير مباشرة على أصل الشخص أو عرقه أو آرائه أو انتماءاته السياسية أو معتقداته الدينية، وكل بيانات تتعلق بحالته الصحية ومنها معلومات الرعاية الصحية المقدمة له التي تكشف وضعه الصحي، وبصماته الحيوية (البيومترية) أو الجينية. كلمة «البيانات» في القرار بقانون تشمل البيانات الشخصية العادية والحساسة معاً، فتسري عليها القواعد العامة، ولا يضع النص أساساً قانونياً خاصاً بالحساسة. أحكام إضافية: ينشئ المتحكم سجلاً خاصاً لمعالجة البيانات الحساسة؛ معالجة البيانات المالية أو الصحية توجب تعيين مسؤول حماية بيانات (والبيانات المالية ليست ضمن تعريف البيانات الحساسة في المادة 1)؛ لا يجوز طلب حذف البيانات المتعلقة بالصحة. أما الضوابط والمعايير والشروط والضمانات اللازمة لمعالجة البيانات الحساسة فتقترحها الهيئة ويقرها مجلس الوزراء، ولم تُسترجع.",
+      "summary_en": "Sensitive personal data is data that directly or indirectly shows a person's origin, race, opinions or political affiliations, or religious beliefs; any data about their health, including information on healthcare given to them that reveals their health condition; and their biometric or genetic prints. In the decree-law the word 'data' covers both ordinary and sensitive personal data, so the general rules apply, and the text sets no separate lawful basis for sensitive data. Extra points: the controller must keep a special record for processing sensitive data; processing financial or health data triggers the duty to appoint a data protection officer (financial data is not in the art. 1 definition of sensitive data); and deletion of health data cannot be requested. The controls, standards, conditions and safeguards for processing sensitive data are to be proposed by the Authority and approved by the Council of Ministers; they were not retrieved.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "1", "note": "definitions of data and sensitive personal data" },
+        { "instrument": "decree-law-24-2026", "article": "3", "note": "item 4 (controls proposed by the Authority)" },
+        { "instrument": "decree-law-24-2026", "article": "16", "note": "item 5 (special record)" },
+        { "instrument": "decree-law-24-2026", "article": "20(1)", "note": "item (ج): financial or health data" },
+        { "instrument": "decree-law-24-2026", "article": "15(4)", "note": "item (د): health data excluded from deletion requests" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "unknown",
+      "reason_ar": "الضوابط والمعايير والشروط والضمانات اللازمة لمعالجة البيانات الشخصية الحساسة تقترحها الهيئة ويقرها مجلس الوزراء (البند 4 من المادة 3). لم تُسترجع، ولا يُعرف من النص المقروء هل أُقرت.",
+      "reason_en": "The controls, standards, conditions and safeguards for processing sensitive personal data are to be proposed by the Authority and approved by the Council of Ministers (art. 3, item 4). They were not retrieved, and the text read does not show whether they have been approved.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "children_data",
+      "status": "found",
+      "summary_ar": "إذا كانت البيانات لقاصر أو لفاقد الأهلية صدرت الموافقة عمن ينوب عنه قانوناً، وعلى المتحكم التحقق من صفة هذا النائب. لا يذكر النص سناً ولا يعرّف «القاصر». أما الضوابط والضمانات الخاصة بمعالجة بيانات الأطفال فتقترحها الهيئة ويقرها مجلس الوزراء، ولم تُسترجع.",
+      "summary_en": "Where the data belongs to a minor or a person lacking legal capacity, consent is given by their legal representative, and the controller must check that person's standing as representative. The text states no age and does not define 'minor'. The controls and safeguards for processing children's data are to be proposed by the Authority and approved by the Council of Ministers; they were not retrieved.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "9(1)" },
+        { "instrument": "decree-law-24-2026", "article": "3", "note": "item 4 (controls for children's data)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "unknown",
+      "reason_ar": "الضوابط والمعايير والشروط والضمانات اللازمة لمعالجة البيانات الخاصة بالأطفال، ومنها أي سن معتبرة، تقترحها الهيئة ويقرها مجلس الوزراء (البند 4 من المادة 3). لم تُسترجع، ولا يُعرف من النص المقروء هل أُقرت.",
+      "reason_en": "The controls, standards, conditions and safeguards for processing children's data, including any relevant age, are to be proposed by the Authority and approved by the Council of Ministers (art. 3, item 4). They were not retrieved, and the text read does not show whether they have been approved.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "not_addressed",
+      "reason_ar": "قُرئ القرار بقانون كاملاً ولا يتضمن حكماً خاصاً بالرسائل التسويقية أو الترويجية أو الإعلانية ولا بحق إيقافها. تسري القواعد العامة فقط، ومنها أحكام مشروعية المعالجة والموافقة (المواد 6 و9 و10) والغرامة على بيع البيانات دون موافقة صاحبها (الفقرة 2 من المادة 28).",
+      "reason_en": "The decree-law was read in full and has no provision specific to marketing, promotional or advertising messages, or to opting out of them. Only the general rules apply, including those on lawful processing and consent (arts. 6, 9 and 10) and the fine for selling data without the owner's consent (art. 28(2)).",
+      "review": "unreviewed"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "لا يفرض النص سجلاً عاماً لكل أنشطة المعالجة، وإنما ثلاثة سجلات محددة: سجل خاص لدى المتحكم لمعالجة البيانات الشخصية الحساسة يبيّن فئة هذه البيانات والأشخاص المصرح لهم بالوصول إليها والتدابير التقنية والتنظيمية لأمنها وطرق معالجتها؛ سجل لدى المعالج بالبيانات التي يعالجها نيابة عن المتحكم، وتحدد الهيئة محتواه؛ وسجلات لدى المتحكم توثق البيانات التي نُقلت أو جرى تبادلها واسم متلقيها والغرض وموافقة صاحب البيانات، بوسائل لا تقبل الشطب أو التعديل. وعلى المتحكم كذلك توثيق أي اختراق وما اتخذه من إجراءات.",
+      "summary_en": "The text does not require a general record of all processing activities. It requires three specific records: a special record kept by the controller for processing sensitive personal data, showing the category of that data, the persons authorised to access it, the technical and organisational security measures and how the data is processed; a record kept by the processor of the data it processes for the controller, with contents set by the Authority; and records kept by the controller of data transferred or exchanged, the recipient's name, the purpose and the data subject's consent, by means that cannot be erased or altered. The controller must also document any breach and the steps it took.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "16", "note": "item 5 (sensitive-data record)" },
+        { "instrument": "decree-law-24-2026", "article": "17", "note": "item 6 (processor's record)" },
+        { "instrument": "decree-law-24-2026", "article": "24(4)" },
+        { "instrument": "decree-law-24-2026", "article": "18(2)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "تقييم الأثر. على المتحكم قبل المعالجة أن يجري تقييم أثر حماية البيانات في الحالات التي تحددها الهيئة (لم تُسترجع). يتضمن التقييم: شرحاً واضحاً ومنهجياً لعمليات المعالجة المقترحة وغرضها؛ تقييم ضرورتها وتناسبها مع الغرض؛ تقييم المخاطر المحتملة على أمن البيانات وخصوصيتها؛ التدابير المتبعة للحد من هذه المخاطر؛ ومدى ملاءمة هذه التدابير. يجوز تقييم واحد لعمليات متماثلة في طبيعتها ومخاطرها. ينسق المتحكم مع مسؤول حماية البيانات الذي يجوز له تقديم توصيات، ويراجع مخرجات التقييم دورياً عند تغيّر مستوى المخاطر أو حدوث تغييرات جوهرية في المعالجة. تحدد الهيئة الإجراءات الواجبة بناءً على مخرجات التقييم.",
+      "summary_en": "Impact assessment. Before processing, the controller must carry out a data protection impact assessment in the cases the Authority sets (not retrieved). The assessment contains: a clear, systematic description of the proposed processing operations and their purpose; an assessment of whether they are necessary and proportionate to the purpose; an assessment of the likely risks to data security and privacy; the measures used to limit those risks; and how suitable those measures are. One assessment may cover operations that are alike in nature and risk. The controller coordinates with the data protection officer, who may make recommendations, and must review the outcome periodically when the risk level changes or the processing changes materially. The Authority sets the steps to be taken on the outcome.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "23" },
+        { "instrument": "decree-law-24-2026", "article": "3", "note": "item 7 (cases set by the Authority)" }
+      ],
+      "deadline": "Before the processing starts",
+      "threshold": "Only in the cases the Authority sets; they are not in the text",
+      "applies_to": ["controller", "dpo", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "unknown",
+      "reason_ar": "محتوى السجل الذي يعدّه المعالج تحدده الهيئة (البند 6 من المادة 17). وتحدد الهيئة كذلك عمليات المعالجة التي تستلزم تقييم أثر وشروط التقييم وإجراءاته والإجراءات الواجبة بناءً على مخرجاته (البند 7 من المادة 3 والفقرتان 1 و6 من المادة 23). لم يُسترجع شيء من ذلك، ولا يُعرف من النص المقروء هل صدر.",
+      "reason_en": "The contents of the processor's record are set by the Authority (art. 17, item 6). The Authority also sets which processing operations need an impact assessment, the conditions and procedures of the assessment and the steps to take on its outcome (art. 3, item 7; art. 23(1) and (6)). None of that was retrieved, and the text read does not show whether it has been issued.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "على المتحكم: وضع الآليات والوسائل التي تضمن أن تجري المعالجة وفق القرار بقانون ومعايير الهيئة؛ اتخاذ تدابير أمنية وتقنية وتنظيمية تحمي أمن البيانات وخصوصيتها منذ مرحلة التصميم وأثناء المعالجة؛ إدارة المخاطر؛ تقييم وفحص تدابيره وقاعدة بياناته وأنظمة المعالجة في المدد التي تحددها الهيئة؛ تصنيف البيانات بحسب الأثر المحتمل للإفصاح عنها أو الوصول غير المصرح به إليها وفق معايير الهيئة؛ وجمع الحد الأدنى اللازم من البيانات. ويجب أن تجري المعالجة بتدابير تحفظ أمن البيانات وسريتها وسلامتها وتمنع تغييرها. على المعالج تطبيق التدابير الأمنية والتقنية والتنظيمية اللازمة والتقيد بتعليمات المتحكم وبالاتفاق بينهما. عند إخفاء الهوية يتأكد المتحكم من تعذر إعادة التعرف على صاحب البيانات ويحدّث الأساليب ويقيّم فاعليتها دورياً. تحدد الهيئة الحد الأدنى من التدابير الأمنية والتقنية والتنظيمية مع مراعاة المتحكم الصغير ومتناهي الصغر، ولم يُسترجع ما حددته.",
+      "summary_en": "The controller must: set up the mechanisms and means that make sure processing follows the decree-law and the Authority's standards; take security, technical and organisational measures that protect data security and privacy from the design stage and during processing; manage risks; assess and test its measures, database and processing systems at intervals set by the Authority; classify data by the likely impact of its disclosure or of unauthorised access, under the Authority's criteria; and collect only the minimum data needed. Processing must run under measures that keep the data secure, confidential and intact and prevent it being altered. The processor must apply the necessary security, technical and organisational measures and keep to the controller's instructions and their agreement. When anonymising, the controller must make sure the data subject cannot be re-identified, keep its methods up to date and assess them periodically. The Authority sets the minimum security, technical and organisational measures, taking small and micro controllers into account; what it has set was not retrieved.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "16", "note": "items 1-4, 8 and 9" },
+        { "instrument": "decree-law-24-2026", "article": "11", "note": "item 6" },
+        { "instrument": "decree-law-24-2026", "article": "17", "note": "items 2 and 3" },
+        { "instrument": "decree-law-24-2026", "article": "14" },
+        { "instrument": "decree-law-24-2026", "article": "3", "note": "item 3 (minimum measures set by the Authority)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "unknown",
+      "reason_ar": "الحد الأدنى من التدابير الأمنية والتقنية والتنظيمية (البند 3 من المادة 3)، ومدد التقييم والفحص (البند 4 من المادة 16)، ومعايير تصنيف البيانات (البند 13 من المادة 3 والبند 8 من المادة 16)، كلها تحددها الهيئة. لم يُسترجع ذلك، ولا يُعرف من النص المقروء هل صدر.",
+      "reason_en": "The minimum security, technical and organisational measures (art. 3, item 3), the intervals for assessing and testing (art. 16, item 4) and the data-classification criteria (art. 3, item 13; art. 16, item 8) are all set by the Authority. That was not retrieved, and the text read does not show whether it has been issued.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "الغرامات المنصوص عليها في المادة 28 (وعنوانها «العقوبات»)، وكلها دون إخلال بأي عقوبة أشد في قانون آخر وتُضاعف عند التكرار: مخالفة المادة 6 (مشروعية المعالجة): من 20,000 إلى 40,000 دينار أردني؛ بيع البيانات دون موافقة صاحبها: من 10,000 إلى 20,000 دينار؛ مخالفة المتحكم للفقرة 2 من المادة 7 (وسائل ممارسة الحقوق) وللمادة 16 (التزامات المتحكم): من 10,000 إلى 20,000 دينار؛ مخالفة المعالج للمادة 17: من 10,000 إلى 20,000 دينار؛ المتحكم والمعالج عند إجراء المعالجة خلافاً للمادة 11 (شروط المعالجة): من 10,000 إلى 20,000 دينار. المبالغ بالدينار الأردني أو ما يعادلها بالعملة المتداولة قانوناً. لا يتضمن النص عقوبة حبس. وللمحكمة المختصة، في دعوى صدر فيها حكم قطعي بالإدانة، أن تقضي بإتلاف البيانات أو إلغاء قاعدة البيانات.",
+      "summary_en": "Fines under art. 28 (headed 'Penalties'), each without prejudice to any harsher penalty in another law and doubled for a repeat offence: breaching art. 6 (lawful processing): 20,000 to 40,000 Jordanian dinars; selling data without the owner's consent: 10,000 to 20,000 dinars; a controller breaching art. 7(2) (means to exercise rights) and art. 16 (controller obligations): 10,000 to 20,000 dinars; a processor breaching art. 17: 10,000 to 20,000 dinars; the controller and the processor, when processing contrary to art. 11 (processing conditions): 10,000 to 20,000 dinars. Amounts are in Jordanian dinars or the equivalent in legal tender. The text provides no prison sentence. In a case that ended in a final conviction, the competent court may order the data destroyed or the database cancelled.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "28" },
+        { "instrument": "decree-law-24-2026", "article": "29" }
+      ],
+      "deadline": null,
+      "threshold": "JOD 20,000-40,000 (art. 28(1)); JOD 10,000-20,000 (art. 28(2) to (5)); doubled on repetition",
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "الإجراءات التصحيحية والمسؤولية المدنية. عند مخالفة القرار بقانون أو التشريعات الصادرة بمقتضاه يجوز للهيئة اتخاذ إجراء أو أكثر: إنذار المخالف بتصويب وضعه خلال مدة تحددها؛ إلغاء الشهادة وعلامة المطابقة؛ فرض غرامة مالية (لا تذكر المادة 27 مقدارها)؛ ونشر بيان بالمخالفات الثابتة على نفقة المخالف. تُتخذ هذه الإجراءات وفق نظام يصدره مجلس الوزراء (لم يُسترجع)، ولا تمنع المساءلة الجزائية ولا حق المتضرر في التعويض. لموظفي الهيئة القائمين بالرقابة والتفتيش صفة الضابطة القضائية، وقرارات الهيئة قابلة للطعن أمام المحكمة المختصة. المسؤولية المدنية (المادة 19): يعوّض المتحكم صاحب البيانات عن الضرر إذا أخفق في حماية البيانات، أو أخل بالتزاماته، أو ثبت أن الاختراق نتج عن مخالفته أو مخالفة المعالج؛ وهو مسؤول مسؤولية كاملة تجاه صاحب البيانات عن أعمال المعالج؛ وإذا اشترك أكثر من معالج دون توثيق أدوار كل منهم ومسؤولياته كانوا مسؤولين بالتضامن.",
+      "summary_en": "Corrective measures and civil liability. For a breach of the decree-law or the legislation issued under it, the Authority may apply one or more of these: a warning to put things right within a period it sets; cancelling the certificate and conformity mark; a financial fine (art. 27 states no amount); and publishing a statement of the proven violations at the violator's expense. These measures are applied under a regulation issued by the Council of Ministers (not retrieved) and do not prevent criminal liability or the injured party's right to compensation. Authority staff who carry out supervision and inspection have judicial-officer status, and the Authority's decisions can be challenged before the competent court. Civil liability (art. 19): the controller must compensate the data subject for harm where it fails to protect the data, breaches its obligations, or a breach is shown to result from its own or the processor's violation; it is fully liable to the data subject for the processor's acts; and where more than one processor takes part without each one's role and responsibilities being documented, they are jointly liable.",
+      "articles": [
+        { "instrument": "decree-law-24-2026", "article": "27" },
+        { "instrument": "decree-law-24-2026", "article": "1", "note": "definition of corrective measures (measures and fines imposed by the Authority)" },
+        { "instrument": "decree-law-24-2026", "article": "3", "note": "item 20 (corrective measures under a Council of Ministers regulation)" },
+        { "instrument": "decree-law-24-2026", "article": "19" },
+        { "instrument": "decree-law-24-2026", "article": "30" },
+        { "instrument": "decree-law-24-2026", "article": "31" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "unknown",
+      "reason_ar": "مقدار الغرامة المالية التي يجوز للهيئة فرضها كإجراء تصحيحي غير مذكور في المادة 27؛ الإجراءات التصحيحية تُتخذ وفق نظام يصدره مجلس الوزراء (البند 20 من المادة 3). لم يُسترجع هذا النظام، ولا يُعرف من النص المقروء هل صدر.",
+      "reason_en": "The amount of the financial fine the Authority may impose as a corrective measure is not stated in art. 27; corrective measures are applied under a regulation issued by the Council of Ministers (art. 3, item 20). That regulation was not retrieved, and the text read does not show whether it has been issued.",
+      "review": "unreviewed"
+    }
+  ]
+}
