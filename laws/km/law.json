@@ -1,0 +1,54 @@
+{
+  "country": "KM",
+  "name_ar": "جزر القمر",
+  "name_en": "Comoros",
+  "instruments": [
+    {
+      "id": "law-14-029-au",
+      "type": "law",
+      "title_ar": "القانون رقم 14-029/AU المتعلق بحماية البيانات ذات الطابع الشخصي، الذي أقرّته جمعية الاتحاد في 26 يونيو 2014 (ترجمة غير رسمية للعنوان الفرنسي)",
+      "title_en": "Law No. 14-029/AU on the protection of personal data (Loi portant protection des données à caractère personnel), adopted by the Assembly of the Union on 26 June 2014",
+      "status": "status_unclear",
+      "in_force_since": null,
+      "source": {
+        "url": "https://justice.gouv.km/wp-content/uploads/2025/03/loi-du-26-juin-2014-portant-protection-des-donnees-a-caractere-personnel.pdf",
+        "publisher": "Ministère de la Justice de l'Union des Comores, legislation database (justice.gouv.km, 'Législation et textes officiels')",
+        "kind": "ministry",
+        "language": "fr",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "law-21-012-au",
+      "type": "law",
+      "title_ar": "القانون رقم 21-012/AU المؤرخ في 25 يونيو 2021 المتعلق بالأمن السيبراني ومكافحة الجريمة السيبرانية في اتحاد جزر القمر، الصادر بالمرسوم رقم 22-003/PR المؤرخ في 18 يناير 2022 (ترجمة غير رسمية للعنوان الفرنسي)",
+      "title_en": "Law No. 21-012/AU of 25 June 2021 on cybersecurity and the fight against cybercrime in the Union of the Comoros, promulgated by Decree No. 22-003/PR of 18 January 2022",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://justice.gouv.km/wp-content/uploads/2025/03/decret-n-22-003pr-du-18-janvier-2022-promulgation-de-la-loi-n-21-012au-relative-a-la-cyber-securite-et-a-la-lutte-contre-la-cybercriminalite-en-union-des-comores.pdf",
+        "publisher": "Ministère de la Justice de l'Union des Comores, legislation database (justice.gouv.km); signed and stamped scan of the President's promulgation decree, which reproduces the law",
+        "kind": "ministry",
+        "language": "fr",
+        "retrieved": "2026-12-27"
+      }
+    }
+  ],
+  "regulator": {
+    "name_ar": "اللجنة الوطنية للمعلوماتية والحريات (CNIL)، أنشأتها المادة 19 من قانون 2014؛ لم يتأكد لنا أنها شُكّلت أو باشرت عملها",
+    "name_en": "Commission nationale de l'informatique et des libertés (CNIL, National Commission for Information Technology and Liberties), created by art. 19 of the 2014 law; whether it has been set up or operates could not be confirmed",
+    "url": null
+  },
+  "not_covered": [
+    "The promulgation decree and Journal officiel publication of the 2014 personal data law: not found.",
+    "The Journal officiel issue that published Law No. 21-012/AU and its promulgation decree: not seen.",
+    "The implementing decree announced by art. 67 of the 2014 law, and the Commission's own texts (rules of procedure under art. 26, declaration form and content under art. 46, simplified rules and exemptions under art. 36, access fee under art. 14): none found.",
+    "The rest of Law No. 21-012/AU. This pack cites only its provisions that touch personal data (definitions in art. 5, arts. 90-93, 109, 116, 133, 136, 148-149) and its incident-reporting duties (arts. 46 and 60). Trust services and electronic signatures, mandatory security audits, security plans for vital and critical digital infrastructure, cryptology, the other cybercrime offences, provider liability and criminal procedure are not covered.",
+    "Implementing decrees and ministerial orders announced by Law No. 21-012/AU (including the decree setting up ANADEN under art. 6): not retrieved.",
+    "The Penal Code (Law No. 20-038/AU), whose arts. 449-505 on cybercrime are referred to by art. 150 of Law No. 21-012/AU, and the Code of Criminal Procedure: not retrieved.",
+    "Other texts seen listed on official sites but not read: the law of 24 June 2014 on the biometric national identity card, and Law No. 14-031/AU of 17 March 2014 on electronic communications as amended by Law No. 23-024/AU.",
+    "Any text adopted or published after the documents were retrieved on 27 December 2026."
+  ],
+  "notes_en": "Status of the 2014 personal data law: unclear. The copy on the Ministry of Justice site is the text adopted by the Assembly of the Union on 26 June 2014, with the law number left blank ('LOI N°14-_____ /AU'). No promulgation decree and no Journal officiel reference were found, so it is not established whether or when the law entered into force. The number 14-029/AU comes from a second copy, on the site of the state digital agency ANADEN; apart from the number and small typing details, the two copies carry the same text. The 2021 cybersecurity law refers to 'the law on the protection of personal data' and to the CNIL (arts. 5, 93, 148-149) without giving that law's number or date. Regulator: the 2014 law creates a commission, the CNIL (arts. 19-40). No appointment decree, website or decision of the CNIL was found, so whether it operates is unconfirmed; declarations, authorisations and sanctions all depend on it. Law No. 21-012/AU is a cybersecurity and cybercrime law, not a data protection law; this pack uses only its provisions on personal data and its two security-incident reporting duties. It is marked in force by inference from the signed promulgation decree No. 22-003/PR of 18 January 2022: the decree orders publication in the Journal officiel, the gazette issue was not seen, and no start date is printed. Both texts were read in French (the 2021 law from a scan, as page images). No official Arabic text was found; the Arabic here is our translation.",
+  "notes_ar": "وضع قانون حماية البيانات الشخصية لسنة 2014: غير محسوم. النسخة المنشورة على موقع وزارة العدل هي النص الذي أقرّته جمعية الاتحاد في 26 يونيو 2014، ورقم القانون فيها متروك فارغاً («LOI N°14-_____ /AU»). لم نعثر على مرسوم إصدار ولا على إشارة إلى الجريدة الرسمية، ولذلك لم يثبت هل دخل القانون حيز النفاذ ولا متى. الرقم 14-029/AU مأخوذ من نسخة ثانية منشورة على موقع الوكالة الوطنية للتنمية الرقمية ANADEN، وهي وكالة حكومية؛ والنسختان تحملان النص نفسه ما عدا الرقم وتفاصيل طباعية بسيطة. قانون الأمن السيبراني لسنة 2021 يشير إلى «القانون المتعلق بحماية البيانات ذات الطابع الشخصي» وإلى اللجنة الوطنية للمعلوماتية والحريات (المواد 5 و93 و148 و149) دون ذكر رقم ذلك القانون أو تاريخه. الجهة الرقابية: ينشئ قانون 2014 لجنة هي اللجنة الوطنية للمعلوماتية والحريات CNIL (المواد 19 إلى 40). لم نعثر على مرسوم تعيين ولا موقع إلكتروني ولا قرار صادر عنها، ولذلك لم يتأكد هل تعمل؛ والتصريح والترخيص والجزاءات كلها مرتبطة بها. القانون رقم 21-012/AU قانون للأمن السيبراني والجريمة السيبرانية وليس قانوناً لحماية البيانات؛ وتستعمل هذه الحزمة منه فقط أحكامه المتعلقة بالبيانات الشخصية وواجبَي الإبلاغ عن الحوادث الأمنية. اعتُبر سارياً استنتاجاً من مرسوم إصداره الموقّع رقم 22-003/PR المؤرخ في 18 يناير 2022: المرسوم يأمر بنشره في الجريدة الرسمية، ولم نطّلع على عدد الجريدة، ولا يوجد تاريخ مطبوع لبدء العمل به. قُرئ النصان بالفرنسية (قانون 2021 من نسخة ممسوحة ضوئياً قُرئت كصور). لم نعثر على نص عربي رسمي؛ والعربية هنا ترجمتنا."
+}
