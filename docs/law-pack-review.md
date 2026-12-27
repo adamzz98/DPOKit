@@ -21,7 +21,7 @@ For each entry in `laws/<cc>/obligations.json` with status `found`:
 
 For entries with status `not_addressed`: search the saved text for the topic. If the text does address it, write the entry properly as `found` with its article and leave it `unverified`, since nobody else has read your reading.
 
-Check `law.json` too: titles, numbers, dates, gazette references, regulator and status. Fix what the text contradicts. Set `in_force_since` only if the text or the gazette states the date. If the text does not settle whether an instrument is in force, the status is `status_unclear`.
+Check `law.json` too: titles, numbers, dates, gazette references, regulator and status. Fix what the text contradicts. Set `in_force_since` only if the text or the gazette states the date. A law that was promulgated and published in the official gazette, with no later start date in its text, can stay `in_force` with `in_force_since: null`; the notes must then say that the date is not printed. Use `status_unclear` when publication cannot be shown, or when a later event makes it doubtful that the instrument is still applied.
 
 ## Which language governs
 
