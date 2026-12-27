@@ -22,17 +22,18 @@ Run it again later and the report shows what changed since the last scan.
 A country is included only when its official legal text was retrieved and read. Countries whose text could not be retrieved are left out instead of being filled in from secondary sources.
 
 <!-- coverage:start -->
-**Covered (3)**
+**Covered (4)**
 
 | Country | Instruments | Status | Rules | Double-checked | Not addressed | Unknown | Read on |
 |---|---|---|---|---|---|---|---|
 | Algeria | Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data<br>Law No. 25-11 of 24 July 2025 amending and supplementing Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data | in force | 23 | 21 | 0 | 0 | 2026-12-27 |
+| Bahrain | Law No. (30) of 2018 issuing the Personal Data Protection Law<br>Decree No. (78) of 2019 naming the administrative body that exercises the duties and powers of the Personal Data Protection Authority<br>Order No. (42) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the transfer of personal data outside the Kingdom of Bahrain<br>Order No. (43) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the requirements for the technical and organisational measures that protect personal data<br>Order No. (44) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the rules and procedures for notifying the Personal Data Protection Authority and for requesting and deciding prior authorisation of processing<br>Order No. (45) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the rules and procedures for processing sensitive personal data<br>Order No. (46) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on data protection guardians<br>Order No. (47) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the fees for entry in the Data Protection Guardians Register and for its renewal, and the cases of exemption and refund<br>Order No. (48) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the rights of the personal data subject<br>Order No. (49) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the procedures and rules for filing and deciding complaints about breaches of the Personal Data Protection Law<br>Order No. (50) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the controls and safeguards for keeping confidential the data on bringing and conducting criminal proceedings and on the judgments given in them<br>Order No. (51) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the conditions for creating registers of personal data that are open to the public<br>Order No. (80) of 2025 of the Minister of Justice, Islamic Affairs and Waqf adding a new Article (3) bis to Order No. (48) of 2022 on the rights of the personal data subject | in force | 40 | 36 | 0 | 1 | 2026-12-27 |
 | Kuwait | Data Privacy Protection Regulation (version 2.5), attached to Decision No. 26/2024 of the Chairman of the Board of the Communication and Information Technology Regulatory Authority<br>Decision No. 26/2024 of 7 February 2024 issuing the Data Privacy Protection Regulation | in force | 15 | 15 | 1 | 1 | 2026-12-27 |
 | Lebanon | Law No. 81 of 10 October 2018 on Electronic Transactions and Personal Data | in force | 15 | 15 | 4 | 0 | 2026-12-27 |
 
 - Kuwait: only the CITRA Data Privacy Protection Regulation, which applies to telecom and internet service providers licensed by CITRA. No comprehensive law for other businesses was found (per secondary sources).
 
-**Not covered (official text not retrieved):** Bahrain, Comoros, Djibouti, Egypt, Jordan, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Somalia, Syria, Tunisia, United Arab Emirates
+**Not covered (official text not retrieved):** Comoros, Djibouti, Egypt, Jordan, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Somalia, Syria, Tunisia, United Arab Emirates
 
 **No comprehensive law found (per secondary sources):** Iraq, Libya, Sudan, Yemen
 <!-- coverage:end -->
