@@ -120,8 +120,10 @@
       "code": "SO",
       "name_ar": "الصومال",
       "name_en": "Somalia",
-      "status": "not_covered",
-      "note_en": "Data Protection Act 2023. Official text not yet retrieved."
+      "status": "covered",
+      "note_en": "Data Protection Act (Law 005 of 2023), read in the regulator's Somali and English versions, which differ on several points. The Somali text is followed.",
+      "scope_note_en": "the Act was read in Somali and in English, and the two official versions differ. A second reader checked every rule and every figure, but no rule is counted as double-checked, because the Somali wording could not be confirmed by a reader of Somali.",
+      "scope_note_ar": "قُرئ القانون بالصومالية وبالإنجليزية، والنسختان الرسميتان تختلفان. راجع قارئ ثانٍ كل قاعدة وكل رقم، لكن لا تُحتسب أي قاعدة «مراجَعة مرتين» لأن الصياغة الصومالية لم يؤكدها قارئ يجيد الصومالية."
     },
     {
       "code": "SD",

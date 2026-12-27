@@ -22,7 +22,7 @@ Run it again later and the report shows what changed since the last scan.
 A country is included only when its official legal text was retrieved and read. Countries whose text could not be retrieved are left out instead of being filled in from secondary sources.
 
 <!-- coverage:start -->
-**Covered (14)**
+**Covered (15)**
 
 | Country | Instruments | Status | Rules | Double-checked | Not addressed | Unknown | Read on |
 |---|---|---|---|---|---|---|---|
@@ -38,13 +38,15 @@ A country is included only when its official legal text was retrieved and read. 
 | Palestine | Decree-Law No. (24) of 2026 on the Protection of Personal Data | in force | 18 | 18 | 1 | 10 | 2026-12-27 |
 | Qatar | Law No. (13) of 2016 on Personal Data Privacy Protection<br>Cabinet Decision No. (1) of 2018 extending the period for those subject to Law No. (13) of 2016 on Personal Data Privacy Protection to regularise their position<br>Amiri Decision No. (1) of 2021 establishing the National Cyber Security Agency<br>Personal Data Breach Notifications - Guidelines for Regulated Entities (PDPPL-02050217E, version 2.0, September 2022)<br>Individuals' Rights - Guidelines for Regulated Entities (PDPPL-02050205E, version 2.0, September 2022)<br>Record of Processing Activities - Guidelines for Regulated Entities (PDPPL-02050212E, version 2.0, September 2022)<br>Special Nature Processing - Guidelines for Regulated Entities (PDPPL-02050215E, version 2.0, September 2022) | in force | 21 | 20 | 1 | 2 | 2026-12-27 |
 | Saudi Arabia | Personal Data Protection Law (Royal Decree M/19 of 9/2/1443 AH) - text as first published<br>Amendments to the Personal Data Protection Law (Royal Decree M/148 of 5/9/1444 AH)<br>Implementing Regulation of the Personal Data Protection Law (SDAIA President's Decision 1516 of 19/2/1445 AH)<br>Regulation on Personal Data Transfer outside the Kingdom (SDAIA President's Decision 1840 of 27/2/1446 AH)<br>Regulation on Personal Data Transfer outside the Kingdom (SDAIA President's Decision 1517 of 19/2/1445 AH) - 2023 text<br>The Rules Governing the National Register of Controllers Within the Kingdom (SDAIA)<br>Rules for Appointing Personal Data Protection Officer (SDAIA, Version 1.0, August 2024)<br>Council of Ministers Decision 98 of 7/2/1443 AH approving the Personal Data Protection Law | in force<br>status unclear | 20 | 19 | 0 | 1 | 2026-12-27 |
+| Somalia | Data Protection Act, Law No. 005 of 2023 | in force | 15 | 0 | 1 | 1 | 2026-12-27 |
 | Syria | Personal Data Protection Law No. 12 of 2024<br>Executive Instructions of Personal Data Protection Law No. 12 of 2024 (Council of Ministers Decision No. 29/M.W) | status unclear | 23 | 23 | 0 | 0 | 2026-12-27 |
 | United Arab Emirates | Federal Decree-Law No. (45) of 2021 on the Protection of Personal Data<br>Federal Decree-Law No. (44) of 2021 Establishing the UAE Data Office | in force | 14 | 14 | 2 | 1 | 2026-12-27 |
 
 - Kuwait: only the CITRA Data Privacy Protection Regulation, which applies to telecom and internet service providers licensed by CITRA. No comprehensive law for other businesses was found (per secondary sources).
+- Somalia: the Act was read in Somali and in English, and the two official versions differ. A second reader checked every rule and every figure, but no rule is counted as double-checked, because the Somali wording could not be confirmed by a reader of Somali.
 - United Arab Emirates: the federal Decree-Law only. Its Executive Regulations were not retrieved, so the breach-notification period and the penalties are not in this pack. The DIFC and ADGM free zones are not covered.
 
-**Not covered (official text not retrieved):** Egypt, Morocco, Somalia, Tunisia
+**Not covered (official text not retrieved):** Egypt, Morocco, Tunisia
 
 **No comprehensive law found (per secondary sources):** Iraq, Libya, Sudan, Yemen
 <!-- coverage:end -->
