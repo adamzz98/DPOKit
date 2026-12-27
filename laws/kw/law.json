@@ -1,0 +1,53 @@
+{
+  "country": "KW",
+  "name_ar": "الكويت",
+  "name_en": "Kuwait",
+  "instruments": [
+    {
+      "id": "dppr-2024",
+      "type": "regulation",
+      "title_ar": "لائحة حماية خصوصية البيانات (الإصدار 2.5)، المرفقة بقرار رئيس مجلس إدارة الهيئة العامة للاتصالات وتقنية المعلومات رقم (26/2024)",
+      "title_en": "Data Privacy Protection Regulation (version 2.5), attached to Decision No. 26/2024 of the Chairman of the Board of the Communication and Information Technology Regulatory Authority",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://www.citra.gov.kw/sites/ar/LegalReferences/%D9%84%D8%A7%D9%8A%D9%94%D8%AD%D8%A9%20%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%AE%D8%B5%D9%88%D8%B5%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA.pdf",
+        "publisher": "Communication and Information Technology Regulatory Authority (CITRA), regulations and decisions page of citra.gov.kw",
+        "kind": "regulator",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "citra-decision-26-2024",
+      "type": "regulation",
+      "title_ar": "قرار رقم (26/2024) صادر بتاريخ 7 فبراير 2024 بشأن إصدار لائحة حماية خصوصية البيانات",
+      "title_en": "Decision No. 26/2024 of 7 February 2024 issuing the Data Privacy Protection Regulation",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://www.citra.gov.kw/sites/ar/LegalReferences/%D9%82%D8%B1%D8%A7%D8%B1%2026%20%D8%A8%D8%B4%D8%A3%D9%86%20%D8%A7%D9%95%D8%B5%D8%AF%D8%A7%D8%B1%20%D9%84%D8%A7%D9%8A%D9%94%D8%AD%D8%A9%20%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%AE%D8%B5%D9%88%D8%B5%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA.pdf",
+        "publisher": "Communication and Information Technology Regulatory Authority (CITRA), regulations and decisions page of citra.gov.kw",
+        "kind": "regulator",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    }
+  ],
+  "regulator": {
+    "name_ar": "الهيئة العامة للاتصالات وتقنية المعلومات",
+    "name_en": "Communication and Information Technology Regulatory Authority (CITRA)",
+    "url": "https://www.citra.gov.kw"
+  },
+  "not_covered": [
+    "Businesses and bodies that hold no CITRA licence: the regulation in this pack does not apply to them (art. 1), and no other Kuwaiti text was read for them.",
+    "Law No. 37 of 2014 establishing CITRA, as amended by Law No. 98 of 2015, and its executive regulation: not retrieved. Art. 7(3) of the regulation refers to that law for sanctions and fines, so no amounts are given in this pack.",
+    "Other CITRA regulations, instructions and guidance (arts. 7(1) and 7(2) of the regulation mention them): not retrieved.",
+    "The repealed 2021 regulation (Decision No. 42/2021 and its amendments).",
+    "The official gazette issue in which Decision No. 26/2024 was published: not retrieved.",
+    "Any other Kuwaiti law or sector rule that may touch personal data or privacy: none was retrieved or read for this pack.",
+    "Practices that art. 1 of the regulation excludes: those relating to security investigations and the monitoring of violations, or practices contrary to laws, decisions and court judgments, and financial claims arising from the subscription contract (the Arabic sentence can be read in more than one way)."
+  ],
+  "notes_en": "Sector-only pack. The only text described here is the Data Privacy Protection Regulation (version 2.5) issued by CITRA, Kuwait's telecom and IT regulator, under Decision No. 26/2024 of 7 February 2024. By its own art. 1 it applies only to service providers licensed by CITRA: all such licensees that collect, process and store personal data and user data content, whether the processing takes place inside or outside Kuwait. The definitions describe a service provider (licensee) as a person licensed to provide public telecommunications services, or licensed to manage, set up or operate a telecommunications network or an internet service for the public, including providers of information or content delivered over the telecommunications network. The regulation places no duty on a business that holds no such licence. According to secondary sources (law-firm and commercial guides, not verified against any official text), Kuwait has no comprehensive data-protection law covering other businesses. Do not read this pack as a general Kuwaiti data-protection law. In force: art. 3 of Decision No. 26/2024 orders publication in the official gazette and on CITRA's website and says the decision takes effect from the date of its publication; art. 2 repeals the 2021 regulation (Decision No. 42/2021 and its amendments). The gazette issue was not retrieved, so in_force_since is null. CITRA's regulations page lists the regulation and the decision with the date 18/02/2024, without saying what that date means. Art. 7(1) gave service providers up to one year from publication to bring themselves into line. How the text was read: both files come from CITRA's website and are in Arabic only; no official English version was found there, so the English titles and terms are our own translation. The regulation PDF has no usable Arabic text layer (text extraction returns digits only), so it was read as page images; the decision PDF has a text layer. Terms: the regulation speaks of the 'service provider / licensee' (recorded here as controller), the 'third party' that collects or processes data on the provider's behalf (processor), and the 'user' or 'data owner' (data subject). Its definition of personal data covers data about legal persons as well as natural persons. Points to watch: the text has two breach deadlines, 24 hours to CITRA in art. 6(1) and 72 hours in art. 4(15) for an improper disclosure that harms a large number of users, and does not say how they relate. It sets no penalties of its own; art. 7(3) refers to Law No. 37 of 2014 as amended by Law No. 98 of 2015, which was not read. Decision No. 26/2024 is a decision of the chairman of CITRA's board; the schema has no 'decision' type, so it is recorded as type regulation. A separate CITRA decision, No. 34/2024 of 18 February 2024, repealed CITRA's data classification policy; art. 5(1.1) of the regulation refers to the service provider's own data classification policy.",
+  "notes_ar": "حزمة قطاعية فقط. النص الوحيد الموصوف هنا هو لائحة حماية خصوصية البيانات (الإصدار 2.5) الصادرة عن الهيئة العامة للاتصالات وتقنية المعلومات، وهي الجهة المنظمة للاتصالات وتقنية المعلومات في الكويت، بموجب القرار رقم (26/2024) المؤرخ 7 فبراير 2024. بحسب المادة الأولى من اللائحة نفسها، تطبق اللائحة فقط على مقدمي الخدمة المرخص لهم من الهيئة، وتشمل جميع هؤلاء المرخص لهم الذين يجمعون ويعالجون ويخزنون البيانات الشخصية ومحتوى بيانات المستخدم، سواء تمت المعالجة داخل الكويت أو خارجها. وتعرّف اللائحة مقدم الخدمة (المرخص له) بأنه الشخص المرخص له بتقديم خدمات الاتصالات للجمهور، أو المرخص له بإدارة أو إنشاء أو تشغيل شبكة اتصالات أو خدمة إنترنت للجمهور، ويشمل مقدمي المعلومات أو المحتوى عبر شبكة الاتصالات. لا تفرض اللائحة أي التزام على منشأة لا تحمل هذا الترخيص. وبحسب مصادر ثانوية (أدلة مكاتب محاماة وأدلة تجارية، لم يُتحقق منها في أي نص رسمي)، لا يوجد في الكويت قانون شامل لحماية البيانات يغطي بقية المنشآت. لا تُقرأ هذه الحزمة على أنها قانون كويتي عام لحماية البيانات. السريان: تنص المادة الثالثة من القرار رقم (26/2024) على نشره في الجريدة الرسمية وفي الموقع الإلكتروني للهيئة والعمل به من تاريخ نشره، وتلغي المادة الثانية لائحة سنة 2021 (القرار رقم 42/2021 وتعديلاته). لم يُسترجع عدد الجريدة الرسمية، ولذلك تُرك حقل تاريخ السريان فارغاً. تعرض صفحة اللوائح والقرارات في موقع الهيئة اللائحة والقرار بتاريخ 18/02/2024 دون بيان معنى هذا التاريخ. منحت المادة السابعة (البند 1) مقدمي الخدمة مهلة لا تتجاوز سنة من تاريخ النشر لتوفيق أوضاعهم. طريقة القراءة: الملفان مأخوذان من موقع الهيئة وهما بالعربية فقط؛ لم نجد في الموقع نسخة إنجليزية رسمية، ولذلك فالعناوين والمصطلحات الإنجليزية ترجمتنا. ملف اللائحة لا يحوي طبقة نصية عربية صالحة (استخراج النص يعطي الأرقام فقط)، فقُرئ كصور صفحات؛ أما ملف القرار ففيه طبقة نصية. المصطلحات: تتحدث اللائحة عن «مقدم الخدمة / المرخص له» (وسُجل هنا بصفة المتحكم)، و«الطرف الثالث» الذي يجمع أو يعالج البيانات نيابة عن مقدم الخدمة (المعالج)، و«المستخدم» أو «صاحب البيانات» (صاحب البيانات). ويشمل تعريف البيانات الشخصية فيها بيانات الشخص الاعتباري إلى جانب الشخص الطبيعي. نقاط تستحق الانتباه: في النص مهلتان للإخطار بالاختراق، 24 ساعة لإخطار الهيئة في المادة السادسة (البند 1)، و72 ساعة في المادة الرابعة (البند 15) عند كشف غير صحيح للبيانات يضر بعدد كبير من المستخدمين، ولا يبين النص العلاقة بينهما. لا تحدد اللائحة عقوبات خاصة بها؛ وتحيل المادة السابعة (البند 3) إلى القانون رقم 37 لسنة 2014 المعدل بالقانون رقم 98 لسنة 2015، وهو قانون لم يُقرأ. القرار رقم (26/2024) قرار صادر عن رئيس مجلس إدارة الهيئة؛ ولا يتضمن المخطط نوعاً باسم «قرار»، فسُجل بنوع regulation. وألغى قرار آخر للهيئة، رقم (34/2024) بتاريخ 18 فبراير 2024، سياسة تصنيف البيانات الصادرة عن الهيئة؛ وتشير المادة الخامسة (البند 1.1) من اللائحة إلى سياسة تصنيف البيانات الخاصة بمقدم الخدمة."
+}

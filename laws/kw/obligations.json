@@ -1,0 +1,264 @@
+{
+  "country": "KW",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "لائحة قطاعية: تطبق فقط على مقدمي الخدمة المرخص لهم من الهيئة العامة للاتصالات وتقنية المعلومات. تشمل المادة الأولى جميع هؤلاء المرخص لهم الذين يجمعون ويعالجون ويخزنون البيانات الشخصية ومحتوى بيانات المستخدم، كلياً أو جزئياً، بشكل دائم أو مؤقت، بالوسائل الآلية أو بأي وسائل أخرى، متى كانت البيانات جزءاً من نظام لحفظ البيانات، وسواء تمت المعالجة داخل الكويت أو خارجها. مقدم الخدمة (المرخص له) معرّف بأنه الشخص المرخص له بتقديم خدمة أو أكثر من خدمات الاتصالات للجمهور، أو المرخص له بإدارة أو إنشاء أو تشغيل شبكة اتصالات أو خدمة إنترنت لتوفير خدمات الاتصالات للجمهور، ويشمل مقدمي المعلومات أو المحتوى المقدم عبر شبكة الاتصالات. ولا تنطبق اللائحة على المنشآت التي لا تحمل هذا الترخيص. لا تطبق اللائحة على الممارسات المتعلقة بالتحريات الأمنية ورصد المخالفات أو الممارسات المخالفة للقوانين والقرارات والأحكام القضائية والمطالبات المالية الناشئة عن عقد الاشتراك (صياغة هذه الجملة في الأصل تحتمل أكثر من قراءة). البيانات الشخصية معرّفة بأنها بيانات تتصل بشخص طبيعي أو اعتباري محدد الهوية أو يمكن تحديده. الطرف الثالث هو أي شخص طبيعي أو اعتباري يجمع أو يعالج البيانات الشخصية نيابة عن مقدم الخدمة وبتوجيه منه. مُنح مقدمو الخدمة والمصرح لهم بامتلاك شبكات اتصالات عامة مهلة لا تتجاوز سنة من تاريخ نشر اللائحة لتوفيق أوضاعهم. صدرت اللائحة بالقرار رقم (26/2024) الذي ألغى لائحة سنة 2021. وبحسب مصادر ثانوية لم يُتحقق منها في نص رسمي، لا يوجد في الكويت قانون شامل لحماية البيانات يغطي المنشآت الأخرى.",
+      "summary_en": "Sector regulation: it applies only to service providers licensed by CITRA. Art. 1 covers all such licensees that collect, process and store personal data and user data content, wholly or partly, permanently or temporarily, by automated or any other means, where the data forms part of a data filing system, whether the processing takes place inside or outside Kuwait. A service provider (licensee) is defined as a person licensed to provide one or more public telecommunications services, or licensed to manage, set up or operate a telecommunications network or an internet service to provide telecommunications services to the public; the definition includes providers of information or content delivered over the telecommunications network. It does not apply to businesses that hold no such licence. The regulation does not apply to practices relating to security investigations and the monitoring of violations, or practices contrary to laws, decisions and court judgments, and financial claims arising from the subscription contract (the Arabic sentence can be read in more than one way). Personal data is defined as data relating to an identified or identifiable natural or legal person. A third party is any natural or legal person that collects or processes personal data on behalf of the service provider and at its direction. Service providers and those authorised to own public telecommunications networks were given up to one year from the regulation's publication to bring themselves into line. The regulation was issued by Decision No. 26/2024, which repealed the 2021 regulation. According to secondary sources, not verified against an official text, Kuwait has no comprehensive data-protection law covering other businesses.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "1", "note": "the definitions of service provider, personal data and third party are in the unnumbered Definitions section before art. 1" },
+        { "instrument": "dppr-2024", "article": "7(1)" },
+        { "instrument": "citra-decision-26-2024", "article": "2", "note": "printed as 'second article'; repeals the 2021 regulation" },
+        { "instrument": "citra-decision-26-2024", "article": "3", "note": "printed as 'third article'; publication and entry into force" }
+      ],
+      "deadline": "No more than one year from the regulation's publication to comply (art. 7(1))",
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "قبل توفير الخدمة للمستخدم يجب على مقدم الخدمة: أن يوفر كافة معلومات وشروط الخدمة وطلب تغيير أو إلغاء البيانات بعبارات واضحة وسهلة وباللغتين العربية والإنجليزية؛ وأن يحصل على موافقة طالب الخدمة على جمع أو معالجة بياناته الشخصية وعلى علمه وقبوله بجميع شروط والتزامات وأحكام الجمع والمعالجة؛ وأن يوضح الغرض من جمع البيانات الشخصية اللازمة لتقديم الخدمة وكيفية استخدامها. لا يكون جمع البيانات ومعالجتها مشروعاً إلا في إحدى الحالات التالية: موافقة المستخدم صاحب البيانات؛ أو أن تكون المعالجة ضرورية للامتثال لالتزام قانوني يخضع له مقدم الخدمة؛ أو ضرورية لحماية بيانات المستخدم؛ أو أن تتطلب الأغراض التي يقوم بها مقدم الخدمة تحديد هوية صاحب البيانات؛ أو موافقة خطية من ولي أمر القاصر إذا كان عمره أقل من 18 سنة. وفي جميع الأحوال يجب أن يكون مقدم الخدمة قادراً على إثبات موافقة صاحب البيانات على المعالجة. يجب تحديد الغرض من الجمع والأساس القانوني للمعالجة، وتوفير وسيلة سهلة تمكّن المستخدم من سحب موافقته.",
+      "summary_en": "Before providing the service to a user, the service provider must: give all the information and terms of the service and of a request to change or cancel data, in clear and simple wording in both Arabic and English; obtain the applicant's consent to the collection or processing of their personal data, and their knowledge and acceptance of all terms, obligations and rules of the collection and processing; and explain the purpose of collecting the personal data needed to provide the service and how it will be used. Collection and processing are lawful only in one of these cases: consent of the user who owns the data; processing is necessary to comply with a legal obligation of the service provider; processing is necessary to protect the user's data; the purposes carried out by the service provider require identifying the data owner; or written consent of the guardian of a minor under 18. In all cases the service provider must be able to prove the data owner's consent to the processing. The purpose of collection and the legal basis of processing must be specified, and the user must have an easy means of withdrawing consent.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "2" },
+        { "instrument": "dppr-2024", "article": "3" },
+        { "instrument": "dppr-2024", "article": "4(2)" },
+        { "instrument": "dppr-2024", "article": "4(12)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الإعلام والشفافية. قبل توفير الخدمة، على مقدم الخدمة أن يوفر كافة معلومات وشروط الخدمة بعبارات واضحة وسهلة وباللغتين العربية والإنجليزية. وعليه، أثناء تقديم الخدمة أو بعد انتهائها: أن يقدم معلومات واضحة يسهل الوصول إليها عن ممارساته وسياساته المتعلقة بالبيانات الشخصية؛ وأن يحدد الغرض من جمع البيانات والأساس القانوني لمعالجتها وفترة الاحتفاظ بها إن وجدت؛ وأن يحدد هويته ومكانه وطريقة الاتصال به بشأن ممارساته ومعالجة البيانات الشخصية؛ وأن يقدم معلومات عن مكان تخزين البيانات الشخصية داخل الكويت أو خارجها. عليه كذلك أن ينشئ سياسة خصوصية مكتوبة ويحافظ عليها، تبين بالتفصيل عملياته وإجراءاته في جمع البيانات الشخصية واستخدامها والإفصاح عنها والطريقة التي سيتبعها للامتثال، وأن ينشرها في موقعه الإلكتروني ويقدمها للمستخدمين عند التعاقد.",
+      "summary_en": "Information and transparency. Before providing the service, the service provider must give all the information and terms of the service in clear and simple wording, in both Arabic and English. During the service or after it ends, it must: give clear, easily accessible information about its practices and policies on personal data; specify the purpose of collection, the legal basis of processing and the retention period, if any; state its identity and location and how to contact it about its practices and its processing of personal data; and give information on where personal data is stored, inside or outside Kuwait. It must also create and maintain a written privacy policy that sets out in detail its operations and procedures for collecting, using and disclosing personal data and how it will comply, publish it on its website and give it to users when they contract for services.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "2(1)" },
+        { "instrument": "dppr-2024", "article": "4(1)" },
+        { "instrument": "dppr-2024", "article": "4(2)" },
+        { "instrument": "dppr-2024", "article": "4(3)" },
+        { "instrument": "dppr-2024", "article": "4(7)" },
+        { "instrument": "dppr-2024", "article": "4(14)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الوصول والتصحيح والإزالة والاعتراض. على مقدم الخدمة أن يستخدم وسائل تقنية مناسبة تمكّن المستخدمين من ممارسة حقهم في الوصول إلى بياناتهم الشخصية ومراجعتها وتصحيحها مباشرة. وعليه أن يحدد آلية الحصول على البيانات الشخصية أو تصحيحها أو إزالتها، أو تقييد الوصول إليها أو معالجتها، أو الاعتراض على معالجتها، أو طلب نقلها. وعليه أن يوفر وسيلة عملية وسهلة الاستخدام والنفاذ تمكّن المستخدم من تعديل بياناته أو سحب موافقته أو تعطيل خدمة أو طريقة لجمع بياناته الشخصية أو استخدامها أو معالجتها أو الإفصاح عنها. يجب إزالة البيانات الشخصية للمستخدم إذا سحب موافقته على معالجتها أو استخدامها، أو لم تعد لازمة لتقديم الخدمات التي يطلبها، أو لم يعد مشتركاً في الخدمة التي جُمعت البيانات بشأنها. وعلى مقدم الخدمة أن يضع نظماً داخلية لتلقي الشكاوى ودراستها على مدار الساعة ولتلقي طلبات الوصول إلى البيانات وطلبات تصحيحها أو حذفها. لا يحدد النص مهلة للرد على هذه الطلبات.",
+      "summary_en": "Access, correction, removal and objection. The service provider must use suitable technical means that let users exercise their right to access, review and correct their personal data directly. It must set out the mechanism for obtaining, correcting or removing personal data, restricting access to it or its processing, objecting to its processing, or asking for it to be transferred. It must offer a practical, easy-to-use and easy-to-reach means for the user to amend their data, withdraw consent, or switch off a service or a way in which their personal data is collected, used, processed or disclosed. A user's personal data must be removed if the user withdraws consent to its processing or use, if it is no longer needed to provide the services the user asks for, or if the user is no longer subscribed to the service for which it was collected. The service provider must set up internal systems to receive and examine complaints around the clock and to receive requests for access to data and for its correction or deletion. The text sets no time limit for answering these requests.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "4(6)" },
+        { "instrument": "dppr-2024", "article": "4(8)" },
+        { "instrument": "dppr-2024", "article": "4(12)" },
+        { "instrument": "dppr-2024", "article": "4(13)" },
+        { "instrument": "dppr-2024", "article": "5(9)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "لا تتضمن اللائحة بنداً ينص صراحة على وجوب تعيين مسؤول لحماية البيانات، ولا تتضمن أي واجب بتسجيله لدى الهيئة. لكنها تلزم مقدم الخدمة بتحديد المسؤولين عن حماية البيانات الشخصية وتدريبهم وتوعيتهم، وتشير إلى «مسؤول حماية البيانات» في موضعين: يجب أن تتضمن سجلات أنشطة المعالجة اسمه وبيانات الاتصال به، ويجب أن يتضمن الإخطار بالاختراق الموجه إلى الهيئة اسمه وآلية التواصل معه. لا يحدد النص من يكون هذا المسؤول ولا مهامه، ولا يضع عليه هو أي واجب.",
+      "summary_en": "The regulation has no provision that expressly says a data protection officer must be appointed, and no duty to register one with CITRA. It does require the service provider to identify, train and raise the awareness of the persons responsible for protecting personal data, and it refers to a 'data protection officer' in two places: the records of processing activities must include the officer's name and contact details, and the breach notice sent to CITRA must include the officer's name and how to contact them. The text does not say who the officer must be or what the officer's tasks are, and places no duty on the officer personally.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "5(8)" },
+        { "instrument": "dppr-2024", "article": "5(4.1)" },
+        { "instrument": "dppr-2024", "article": "6(2.2)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "لا تفرض اللائحة تسجيلاً أو تصريحاً أو ترخيصاً خاصاً بمعالجة البيانات الشخصية. هي تطبق على مقدمي الخدمة المرخص لهم أصلاً من الهيئة، ولا تنظم هذا الترخيص. الإخطار الوحيد من هذا النوع: على مقدم الخدمة أن يخطر الهيئة إذا كُشفت البيانات الشخصية للمستخدمين لأي شركة زميلة أو مالكة لمقدم الخدمة أو لطرف ثالث، بشكل مباشر أو غير مباشر، ويبقى مقدم الخدمة هو المسؤول عن حماية خصوصية البيانات المشارَكة.",
+      "summary_en": "The regulation sets no registration, declaration or permit specific to the processing of personal data. It applies to service providers that already hold a CITRA licence, and does not itself regulate that licence. The one notification of this kind: the service provider must notify CITRA if users' personal data is disclosed to any affiliate or parent company of the service provider or to a third party, directly or indirectly, and the service provider remains responsible for protecting the privacy of the shared data.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "4(5)" },
+        { "instrument": "dppr-2024", "article": "1" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "إخطار الهيئة وصاحب البيانات. عند حدوث اختراق للبيانات الشخصية، على مقدم الخدمة أن يوجه إخطاراً إلى الهيئة عبر قنوات الاتصال الرسمية خلال مدة لا تتجاوز 24 ساعة بعد علمه بالاختراق. يجب أن يتضمن الإخطار: طبيعة الاختراق ومدى تسرب البيانات الشخصية والأشخاص الذين تسربت معلوماتهم والمستويات الأمنية المتضررة؛ واسم مسؤول حماية البيانات وآلية التواصل معه؛ والنتائج المحتملة للاختراق والتدابير المتخذة أو المقترحة لمعالجته. يجب كذلك إخطار صاحب البيانات عند اختراق بياناته الشخصية، ولا تذكر المادة السادسة مهلة لذلك (أما المادة الرابعة، البند 15، فتحدد 72 ساعة لإخطار المستخدمين في الحالة التي تتناولها)؛ ولا يلزم إبلاغه إذا كان مقدم الخدمة قد اتخذ تدابير الحماية الفنية والتنظيمية المناسبة وطُبقت هذه التدابير على البيانات المتأثرة بالاختراق. وعلى مقدم الخدمة أن يتخذ تدابير لاحقة تكفل عدم ارتفاع المخاطر على حقوق وحريات أصحاب البيانات. وتكرر المادة الخامسة واجب إخطار الهيئة بالاختراقات، وتضيف واجب إبلاغها عن أي تجاوز للإجراءات التي تهدف إلى حماية البيانات الشخصية.",
+      "summary_en": "Notice to CITRA and to the data owner. When a personal data breach occurs, the service provider must send CITRA a notice through the official communication channels within no more than 24 hours after it learns of the breach. The notice must cover: the nature of the breach, the extent of the leak, the persons whose information leaked and the security levels affected; the name of the data protection officer and how to contact them; and the likely consequences and the measures taken or proposed to deal with the breach. The data owner must also be notified when their personal data is breached; art. 6 gives no time limit for this (art. 4(15) sets 72 hours for notifying users in the case it covers), and the notice is not required if the service provider had taken suitable technical and organisational protection measures and they were applied to the data affected by the breach. The service provider must take follow-up measures to keep the risk to data owners' rights and freedoms from rising. Art. 5 repeats the duty to notify CITRA of breaches and adds a duty to tell CITRA of any bypassing of the procedures meant to protect personal data.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "6" },
+        { "instrument": "dppr-2024", "article": "5(10)" },
+        { "instrument": "dppr-2024", "article": "5(12)" }
+      ],
+      "deadline": "No more than 24 hours after the service provider learns of the breach (notice to CITRA); art. 6 states no time limit for the notice to the data owner (see art. 4(15) for the 72-hour case)",
+      "threshold": null,
+      "applies_to": ["controller", "regulator", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "الكشف غير الصحيح الذي يضر بعدد كبير من المستخدمين. إذا كُشفت البيانات الشخصية المخزنة لدى مقدم الخدمة بشكل غير صحيح وأدى هذا الكشف أو النفاذ إلى إلحاق الضرر بعدد كبير من المستخدمين، وجب على مقدم الخدمة إخطار الهيئة والمستخدمين وجهات إنفاذ القانون في أقرب وقت ممكن وبما لا يزيد في أي حال عن 72 ساعة. لا يحدد النص عدداً لـ«العدد الكبير» ولا لحظة بدء حساب المهلة، ولا يبين علاقة هذا البند بمهلة الـ24 ساعة الواردة في المادة السادسة.",
+      "summary_en": "Improper disclosure that harms a large number of users. If personal data stored by the service provider is disclosed improperly and that disclosure or access harms a large number of users, the service provider must notify CITRA, the users and the law-enforcement authorities as soon as possible and in any case within no more than 72 hours. The text gives no figure for 'a large number', does not say from when the period runs, and does not say how this item relates to the 24-hour period in art. 6.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "4(15)" }
+      ],
+      "deadline": "As soon as possible and in any case no more than 72 hours (starting point not stated)",
+      "threshold": "Improper disclosure or access that harms a large number of users (no figure given)",
+      "applies_to": ["controller", "regulator", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "لا تضع اللائحة حظراً ولا موافقة مسبقة ولا شروطاً لنقل البيانات الشخصية إلى خارج الكويت؛ فيها واجبات إعلام وتوثيق فقط. تطبق اللائحة سواء تمت المعالجة داخل الكويت أو خارجها. على مقدم الخدمة أن يقدم معلومات عن مكان تخزين البيانات الشخصية داخل الكويت أو خارجها، وأن يخطر صاحب البيانات إذا كان يعتزم نقل بياناته الشخصية إلى خارج الكويت، وأن يدوّن في سجلات أنشطة المعالجة نقل البيانات الشخصية إلى خارج الكويت مع تحديد الدولة.",
+      "summary_en": "The regulation sets no ban, prior approval or conditions for moving personal data out of Kuwait; it contains information and record-keeping duties only. It applies whether processing takes place inside or outside Kuwait. The service provider must give information on where personal data is stored, inside or outside Kuwait, must notify the data owner if it intends to transfer their personal data outside Kuwait, and must enter in its records of processing activities any transfer of personal data outside Kuwait, naming the country.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "1" },
+        { "instrument": "dppr-2024", "article": "4(7)" },
+        { "instrument": "dppr-2024", "article": "4(9)" },
+        { "instrument": "dppr-2024", "article": "5(4.4)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "لا تحدد اللائحة مدة احتفاظ بعدد من السنين أو الأشهر. على مقدم الخدمة أن يحدد فترة الاحتفاظ بالبيانات إن وجدت. وعليه أن يزيل البيانات الشخصية التي بحوزته عند انتهاء العلاقة التعاقدية مع صاحب البيانات، وأن يزيل بيانات المستخدم إذا سحب موافقته على معالجتها أو استخدامها، أو لم تعد لازمة لتقديم الخدمات التي يطلبها، أو لم يعد مشتركاً في الخدمة التي جُمعت البيانات بشأنها. وتعرّف اللائحة «إزالة وحذف البيانات» بأنها التوقف عن استخدام بيانات العميل للأغراض التجارية وعدم إتاحتها للعامة، مع جواز استمرار مقدم الخدمة في الاحتفاظ بها واستخدامها للأغراض الأمنية ولتنفيذ القرارات والأحكام القضائية والمطالبات المالية الناتجة عن عقد الاشتراك فقط.",
+      "summary_en": "The regulation fixes no retention period in years or months. The service provider must state the retention period, if any. It must remove the personal data it holds when the contractual relationship with the data owner ends, and must remove a user's data if the user withdraws consent to its processing or use, if it is no longer needed to provide the services the user asks for, or if the user is no longer subscribed to the service for which it was collected. The regulation defines 'removal and deletion of data' as ceasing to use the customer's data for commercial purposes and not making it available to the public, while the service provider may go on keeping and using it only for security purposes, for enforcing decisions and court judgments, and for financial claims arising from the subscription contract.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "4(2)" },
+        { "instrument": "dppr-2024", "article": "4(10)", "note": "'removal and deletion of data' is defined in the unnumbered Definitions section before art. 1" },
+        { "instrument": "dppr-2024", "article": "4(13)" }
+      ],
+      "deadline": "On the end of the contractual relationship, or on one of the events in art. 4(13); no fixed period stated",
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "not_addressed",
+      "reason_ar": "قُرئت اللائحة كاملة، ولا تتضمن تعريفاً لفئة «بيانات حساسة» ولا شروطاً إضافية خاصة بها. يذكر تعريف البيانات الشخصية المعلومات المالية والصحية والعرقية والدينية والبصمة الوراثية كأمثلة على البيانات الشخصية فقط، وتكتفي المادة الخامسة (البند 1) بالقول إن التدابير الأمنية يجب أن تلائم حساسية البيانات الشخصية التي تُجمع وتُخزن.",
+      "reason_en": "The whole regulation was read. It defines no category of 'sensitive data' and sets no extra conditions for one. The definition of personal data mentions financial, health, ethnic and religious information and the genetic fingerprint only as examples of personal data, and art. 5(1) says no more than that security measures must suit the sensitivity of the personal data collected and stored.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "children_data",
+      "status": "found",
+      "summary_ar": "تذكر المادة الثالثة، ضمن الحالات التي يكون فيها جمع البيانات ومعالجتها مشروعاً، الحصول على موافقة خطية من ولي أمر القاصر إذا كان عمره أقل من 18 سنة. لا تتضمن اللائحة أحكاماً أخرى خاصة ببيانات الأطفال.",
+      "summary_en": "Art. 3 lists, among the cases in which collection and processing are lawful, obtaining the written consent of the guardian of a minor who is under 18. The regulation has no other provision specific to children's data.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "3(5)" }
+      ],
+      "deadline": null,
+      "threshold": "Under 18 years of age",
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "القاعدة الوحيدة المتعلقة بالتسويق: على مقدم الخدمة أن يحصل على موافقة صاحب البيانات قبل الكشف عن بياناته الشخصية لأي طرف ثالث لأغراض تسويقية لا تتعلق مباشرة بتوفير خدمات الاتصالات وتقنية المعلومات التي يطلبها المستخدم. لا تتضمن اللائحة قاعدة عن إرسال الرسائل التسويقية نفسها ولا عن الانسحاب منها.",
+      "summary_en": "The only rule on marketing: the service provider must obtain the data owner's consent before disclosing their personal data to any third party for marketing purposes that are not directly related to providing the telecommunications and IT services the user asks for. The regulation has no rule on sending marketing messages themselves or on opting out of them.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "4(11)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "على مقدم الخدمة أن يحتفظ بسجلات لأنشطة المعالجة تتضمن: اسم وبيانات الاتصال بمقدم الخدمة، وبممثله إذا كان خارج الكويت، وبمسؤول حماية البيانات؛ وأغراض معالجة البيانات؛ ووصف فئات أصحاب البيانات وفئات البيانات الشخصية؛ ونقل البيانات الشخصية إلى خارج الكويت، إذا لزم، مع تحديد الدولة؛ ووصفاً عاماً للتدابير الأمنية الفنية والتنظيمية المستخدمة. ويجب إتاحة السجلات للهيئة للاطلاع عليها عند الطلب.",
+      "summary_en": "The service provider must keep records of processing activities containing: the name and contact details of the service provider, of its representative if it is outside Kuwait, and of the data protection officer; the purposes of processing; a description of the categories of data owners and of personal data; transfers of personal data outside Kuwait, where they occur, naming the country; and a general description of the technical and organisational security measures used. The records must be made available to CITRA on request.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "5(4)" },
+        { "instrument": "dppr-2024", "article": "5(5)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "على مقدم الخدمة أن يعالج البيانات بطريقة تحميها من المعالجة غير المصرح بها أو غير القانونية ومن الخسارة العارضة والتلف، باستخدام تدابير فنية وتنظيمية مناسبة. وعليه أن يوفر تدابير أمنية مناسبة تحمي البيانات الشخصية من الخسارة أو الضرر أو الإفصاح أو الاختراق من طرف غير مصرح له أو من استبدالها بمعلومات غير صحيحة، على أن تلائم هذه التدابير طبيعة ونطاق أنشطته وحساسية البيانات، وتشمل: معالجة البيانات الشخصية وتشفيرها بحسب مستوى البيانات المحدد في سياسة تصنيف البيانات لدى مقدم الخدمة؛ وضمان استمرار سرية ونزاهة وتوافر ومرونة نظم وخدمات المعالجة؛ واستعادة توافر البيانات والوصول إليها في الوقت المناسب عند وقوع قوة قاهرة؛ واختبار وتقييم فعالية التدابير. وعليه أيضاً: تأمين البيانات المرسلة أو المخزنة أو المعالجة من التدمير أو الفقد أو التغيير أو الكشف أو الوصول غير المصرح به؛ والالتزام بالسياسات والممارسات العالمية لاستمرارية الأعمال والتعافي من الكوارث وإدارة المخاطر وأمن المعلومات؛ ومراعاة الضوابط عند تصميم أو تغيير أو تطوير المنتجات والنظم والخدمات التي قد تؤثر على معالجة البيانات الشخصية؛ ووضع سياسات داخلية لحماية البيانات وخصوصيتها والالتزام بها؛ وتحديد المسؤولين عن حماية البيانات وتدريبهم وتوعيتهم؛ ووضع نظم داخلية للإدارة الفعالة للبيانات الشخصية؛ وإجراء تدقيق ومراجعة شاملة لمدى الالتزام بحماية البيانات الشخصية؛ واعتماد الخصوصية من خلال التصميم عند إعداد أي عملية أو نظام أو إجراءات لتوفير خدمات الاتصالات.",
+      "summary_en": "The service provider must process data in a way that protects it from unauthorised or unlawful processing and from accidental loss and damage, using suitable technical and organisational measures. It must put in place suitable security measures to protect personal data against loss, damage, disclosure, breach by an unauthorised party, or replacement with incorrect information; the measures must fit the nature and scope of its activities and the sensitivity of the data, and include: processing and encrypting personal data according to the data level set in the service provider's data classification policy; ensuring the ongoing confidentiality, integrity, availability and resilience of processing systems and services; restoring availability of and access to personal data in good time after a force majeure event; and testing and evaluating how effective the measures are. It must also: secure transmitted, stored or otherwise processed data against destruction, loss, alteration and unauthorised disclosure or access; follow international policies and practices on business continuity, disaster recovery, risk management and information security; observe controls when designing, changing or developing products, systems and services that may affect the processing of personal data; develop and follow internal data protection and privacy policies; identify, train and raise the awareness of those responsible for data protection; set up internal systems for the effective management of personal data; carry out a comprehensive audit and review of compliance with personal data protection; and adopt privacy by design when preparing any process, system or procedure for providing telecommunications services.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "4(4)" },
+        { "instrument": "dppr-2024", "article": "4(16)" },
+        { "instrument": "dppr-2024", "article": "5(1)" },
+        { "instrument": "dppr-2024", "article": "5(2)" },
+        { "instrument": "dppr-2024", "article": "5(3)" },
+        { "instrument": "dppr-2024", "article": "5(6)" },
+        { "instrument": "dppr-2024", "article": "5(7)" },
+        { "instrument": "dppr-2024", "article": "5(8)" },
+        { "instrument": "dppr-2024", "article": "5(10)" },
+        { "instrument": "dppr-2024", "article": "5(11)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "لا تحدد اللائحة غرامات أو عقوبات خاصة بها. تنص على أن للهيئة، عند ثبوت مخالفة أحكام اللائحة أو قوانين دولة الكويت، أن تطبق الجزاءات والغرامات المنصوص عليها في القانون رقم 37 لسنة 2014 بإنشاء الهيئة العامة للاتصالات وتقنية المعلومات، المعدل بالقانون رقم 98 لسنة 2015. ولا تذكر اللائحة أي مادة بعينها من ذلك القانون.",
+      "summary_en": "The regulation sets no fines or other penalties of its own. It says that where a breach of the regulation or of the laws of Kuwait is established, CITRA may apply the sanctions and fines laid down in Law No. 37 of 2014 establishing CITRA, as amended by Law No. 98 of 2015. The regulation does not point to any particular article of that law.",
+      "articles": [
+        { "instrument": "dppr-2024", "article": "7(3)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "unknown",
+      "reason_ar": "مقادير الغرامات وأنواع الجزاءات غير واردة في اللائحة؛ فهي تحيل إلى القانون رقم 37 لسنة 2014 المعدل بالقانون رقم 98 لسنة 2015، ولم يُسترجع نصه الرسمي ولم يُقرأ لهذه الحزمة.",
+      "reason_en": "The amounts of the fines and the kinds of sanction are not in the regulation; it refers to Law No. 37 of 2014 as amended by Law No. 98 of 2015, whose official text was not retrieved or read for this pack.",
+      "review": "unreviewed"
+    }
+  ]
+}

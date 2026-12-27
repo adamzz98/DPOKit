@@ -55,8 +55,10 @@
       "code": "KW",
       "name_ar": "الكويت",
       "name_en": "Kuwait",
-      "status": "not_covered",
-      "note_en": "No comprehensive law. CITRA Regulation 26/2024 applies to licensed telecom and internet providers only. Official text not yet retrieved."
+      "status": "covered",
+      "note_en": "No comprehensive law (per secondary sources). Covered: the CITRA Data Privacy Protection Regulation (Decision 26/2024), which applies only to service providers licensed by CITRA.",
+      "scope_note_en": "only the CITRA Data Privacy Protection Regulation, which applies to telecom and internet service providers licensed by CITRA. No comprehensive law for other businesses was found (per secondary sources).",
+      "scope_note_ar": "لائحة حماية خصوصية البيانات الصادرة عن هيئة الاتصالات (CITRA) فقط، وتنطبق على مقدمي خدمات الاتصالات والإنترنت المرخّص لهم من الهيئة. لم يُعثر على قانون شامل لباقي الأنشطة (وفق مصادر ثانوية)."
     },
     {
       "code": "LB",
