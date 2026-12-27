@@ -1,0 +1,734 @@
+{
+  "country": "QA",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "يسري القانون على البيانات الشخصية عندما تُعالج إلكترونياً، أو عندما يُحصل عليها أو تُجمع أو تُستخرج بأي طريقة أخرى تمهيداً لمعالجتها إلكترونياً، أو عندما تُعالج بالجمع بين المعالجة الإلكترونية والمعالجة التقليدية. البيانات الشخصية هي بيانات عن فرد هويته محددة أو يمكن تحديدها بصورة معقولة، من هذه البيانات نفسها أو بجمعها مع بيانات أخرى. المراقب هو الشخص الطبيعي أو المعنوي الذي يحدد، منفرداً أو مع غيره، كيفية معالجة البيانات والغرض منها؛ والمعالج هو من يعالجها لصالح المراقب. لا يسري القانون على البيانات التي يعالجها الأفراد في نطاق شخصي أو عائلي، ولا على البيانات التي تُعالج للحصول على البيانات الإحصائية الرسمية وفق القانون رقم (2) لسنة 2011. لا يتضمن النص حكماً يحدد النطاق الإقليمي، ولا يفرّق بين الجهات الحكومية والخاصة. تجيز المادة 18 للجهة المختصة (أي جهة حكومية تختص قانوناً بتنظيم أعمال أو إجراءات ذات صلة بمعالجة البيانات الشخصية والإشراف عليها) أن تقرر معالجة بعض البيانات الشخصية دون التقيد بالمواد 4 و9 و15 و17، وذلك لحماية الأمن الوطني والأمن العام، أو حماية العلاقات الدولية للدولة، أو حماية مصالحها الاقتصادية أو المالية، أو منع أي جريمة جنائية أو جمع معلومات عنها أو التحقيق فيها.",
+      "summary_en": "The law applies to personal data when it is processed electronically, when it is obtained, collected or extracted in any other way in preparation for electronic processing, or when it is processed by a mix of electronic and traditional processing. Personal data is data about an individual whose identity is defined or can reasonably be defined, from that data alone or combined with other data. The controller is the natural or legal person who, alone or with others, decides how and why personal data is processed; the processor processes it for the controller. The law does not apply to data that individuals process in a personal or family context, or to data processed to obtain official statistics under Law No. (2) of 2011. The text has no clause on territorial reach and draws no line between public and private bodies. Art. 18 lets a competent authority (any government body legally competent to regulate and supervise work or procedures related to personal data processing) decide to process some personal data without following arts. 4, 9, 15 and 17, in order to protect national and public security, the State's international relations or its economic or financial interests, or to prevent, gather information on or investigate a criminal offence.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "1",
+          "note": "definitions"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "2"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "18"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "مهلة انتقالية: أوجب القانون على المخاطبين بأحكامه توفيق أوضاعهم خلال ستة أشهر من تاريخ العمل به، وأجاز لمجلس الوزراء، بناءً على اقتراح الوزير، مد المهلة مدة أو مدداً مماثلة. مدّ قرار مجلس الوزراء رقم (1) لسنة 2018 هذه المهلة ستة أشهر تبدأ من 29/7/2017. لم يُعثر على قرار مدٍّ آخر.",
+      "summary_en": "Transition period: the law gave those subject to it six months from its entry into force to regularise their position, and let the Cabinet, on the Minister's proposal, extend that period for one or more similar periods. Cabinet Decision No. (1) of 2018 extended it for six months starting 29/7/2017. No further extension was found.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "30"
+        },
+        {
+          "instrument": "cabinet-decision-1-2018",
+          "article": "1"
+        }
+      ],
+      "deadline": "Six months from the law's entry into force (art. 30); extended for six months starting 29/7/2017 (Cabinet Decision 1 of 2018, art. 1)",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "لا يجوز للمراقب معالجة البيانات الشخصية إلا بعد الحصول على موافقة الفرد، ما لم تكن المعالجة ضرورية لتحقيق غرض مشروع للمراقب أو للغير الذي تُرسل إليه البيانات. يعرّف القانون الغرض المشروع بأنه الغرض الذي تُعالج لأجله بيانات الفرد طبقاً للقانون. لا يحدد النص شكلاً معيناً للموافقة العامة (يشترط موافقة صريحة من ولي الأمر في مواقع الأطفال، وموافقة مسبقة في التسويق المباشر). للفرد سحب موافقته في أي وقت. يجب أن تتم المعالجة في إطار الشفافية والأمانة واحترام كرامة الإنسان والممارسات المقبولة، وبأمانة ومشروعية. قبل البدء في المعالجة يُعلم المراقبُ الفردَ ببيانات المراقب أو أي طرف آخر يعالج البيانات لصالحه، وبالأغراض المشروعة للمعالجة، وبوصف شامل ودقيق لأنشطة المعالجة ودرجات الإفصاح (أو وصف عام إن تعذر ذلك)، وبأي معلومات أخرى لازمة. يتحقق المراقب من أن البيانات ذات صلة بالأغراض المشروعة وكافية لها ودقيقة ومكتملة ومحدثة. يُعفى المراقب من شرط الموافقة في حالات المادة 19: تنفيذ مهمة تتعلق بالمصلحة العامة وفق القانون، تنفيذ التزام قانوني أو أمر محكمة مختصة، حماية المصالح الحيوية للفرد، البحث العلمي للمصلحة العامة، وجمع معلومات لازمة للتحقيق في جريمة جنائية بطلب رسمي من جهات التحقيق.",
+      "summary_en": "A controller may process personal data only after obtaining the individual's consent, unless the processing is necessary to achieve a lawful purpose of the controller or of the third party to whom the data is sent. The law defines a lawful purpose as the purpose for which the individual's data is processed in accordance with the law. The text does not prescribe a form for consent in general (it asks for the guardian's explicit consent on children's websites and for prior consent to direct marketing). The individual may withdraw consent at any time. Processing must stay within transparency, honesty, respect for human dignity and acceptable practices, and be honest and lawful. Before starting, the controller tells the individual: the details of the controller or of any other party processing for it; the lawful purposes of the processing; a full and accurate description of the processing activities and levels of disclosure (or a general description if that is not possible); and any other necessary information. The controller checks that the data is relevant to and sufficient for the lawful purposes, accurate, complete and up to date. Art. 19 exempts the controller from the consent rule when it carries out a public-interest task under the law, complies with a legal obligation or an order of a competent court, protects the individual's vital interests, pursues scientific research in the public interest, or gathers information needed to investigate a criminal offence at the official request of the investigating bodies.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "1",
+          "note": "definitions of lawful purpose and acceptable practices"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "3"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "4"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "5",
+          "note": "item 1, withdrawal of consent"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "8",
+          "note": "item 1"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "9"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "10"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "19"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "للفرد في أي وقت: سحب موافقته السابقة؛ الاعتراض على المعالجة إذا كانت غير ضرورية للأغراض التي جُمعت البيانات من أجلها أو زائدة على متطلباتها أو تمييزية أو مجحفة أو مخالفة للقانون؛ طلب حذف بياناته أو محوها في هاتين الحالتين أو عند انتهاء الغرض من المعالجة أو إذا لم يبقَ مبرر للاحتفاظ بها؛ وطلب تصحيح بياناته مع إرفاق ما يثبت صحة طلبه. وله في أي وقت الوصول إلى بياناته وطلب مراجعتها لدى أي مراقب، وبوجه خاص: إخطاره بمعالجة بياناته وأغراضها، وإخطاره بأي إفشاء لبيانات غير دقيقة عنه، والحصول على نسخة من بياناته بعد سداد مبلغ لا يجاوز مقابل الخدمة. على المراقب وضع نظم داخلية لتلقي ودراسة الشكاوى وطلبات الوصول والتصحيح والحذف وإتاحتها للأفراد، واستخدام وسائل تكنولوجية مناسبة تمكّن الأفراد من الوصول إلى بياناتهم ومراجعتها وتصحيحها مباشرة. لا يحدد القانون مهلة للرد على الطلبات، ويترك ضوابط وإجراءات ممارسة هذه الحقوق لقرار من الوزير. استثناءات: يُعفى المراقب من حقوق سحب الموافقة والاعتراض والحذف والوصول في حالات المادة 19؛ ومن حق الوصول إذا كان الإفصاح يضر بالمصالح التجارية لشخص آخر أو يكشف بيانات فرد آخر لم يوافق وقد يسبب له أو لغيره ضرراً مادياً أو معنوياً (المادة 21)؛ ومن ذكر أسباب رفض حق الوصول إذا كان ذلك يحول دون تحقيق أغراض المادة 18 (المادة 20).",
+      "summary_en": "At any time the individual may: withdraw earlier consent; object to processing that is not necessary for the purposes the data was collected for, goes beyond what those purposes need, or is discriminatory, unfair or unlawful; ask for deletion or erasure in those two cases, when the purpose of the processing ends, or when there is no longer a reason for the controller to keep the data; and ask for correction, attaching proof. The individual may also at any time access the data and ask for it to be reviewed with any controller, in particular: be told that the data is processed and why, be told of any disclosure of inaccurate data about them, and get a copy after paying an amount no higher than the service charge. The controller must set up internal systems to receive and study complaints and access, correction and deletion requests and make them available to individuals, and use suitable technology so individuals can access, review and correct their data directly. The law sets no time limit for answering requests and leaves the controls and procedures for these rights to a decision of the Minister. Exceptions: the controller is exempt from withdrawal, objection, deletion and access in the art. 19 cases; from access where disclosure would harm another person's commercial interests or reveal data of another individual who has not agreed and may cause material or moral harm (art. 21); and from giving reasons for refusing access where that would defeat the art. 18 purposes (art. 20).",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "5"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "6"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "7"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "11",
+          "note": "items 4 and 6"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "19"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "20"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "21"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الشكوى والتظلم: للفرد أن يتقدم بشكوى إلى الإدارة المختصة عند مخالفة القانون أو القرارات الصادرة تنفيذاً له. للإدارة المختصة، بعد التحقيق وثبوت جدية الشكوى، أن تصدر قراراً مسبباً يلزم المراقب أو المعالج بتدارك المخالفة خلال مدة تحددها. يجوز للمراقب أو المعالج التظلم من القرار إلى الوزير خلال ستين يوماً من إخطاره به، ويبت الوزير في التظلم خلال ستين يوماً من تقديمه؛ ويُعد انقضاء المدة دون رد رفضاً ضمنياً، وقرار الوزير نهائي.",
+      "summary_en": "Complaints and grievances: an individual may complain to the competent department when the law or the decisions implementing it are breached. After investigating and finding the complaint serious, the competent department may issue a reasoned decision ordering the controller or processor to remedy the breach within a period it sets. The controller or processor may file a grievance with the Minister within sixty days of being notified; the Minister decides within sixty days of the filing, silence counts as an implied rejection, and the Minister's decision is final.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "26"
+        }
+      ],
+      "deadline": "Remedy within the period the competent department sets; grievance to the Minister within 60 days of notification; Minister decides within 60 days of the filing",
+      "threshold": null,
+      "applies_to": [
+        "data_subject",
+        "controller",
+        "processor",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "من إرشادات الجهة الرقابية وليس من القانون؛ والقانون نفسه لا يحدد أي مهلة للرد على طلبات الأفراد. تذكر المبادئ التوجيهية لحقوق الأفراد أن على المراقب الرد على طلبات الأفراد خلال 30 يوماً تقويمياً من استلامها، إما بتأكيد تنفيذ الطلب أو بإبلاغ الفرد بأنه لا يرى لزوماً لاتخاذ إجراء مع بيان السبب. يمكن تقديم الطلب كتابةً أو شفاهةً، وينبغي توثيقه. يجوز للمراقب طلب معلومات إضافية للتحقق من هوية مقدم الطلب دون تجاوز ما هو لازم، وله أن يطلب توضيح الطلب دون أن تتوقف مهلة الثلاثين يوماً. يمكن رفض الطلب إذا كان مفرطاً أو كيدياً أو إذا انطبق إعفاء، مع إبلاغ الفرد بالسبب وبحقه في الشكوى. ينبغي الاحتفاظ بسجل للطلبات يتضمن على الأقل تاريخ الاستلام والإغلاق والقرارات وأسبابها وما يثبت التنفيذ.",
+      "summary_en": "From the regulator's guideline, not from the Law; the Law itself states no time limit for answering individuals' requests. The Individuals' Rights guideline says controllers must respond to individuals' requests within 30 calendar days of receipt, either confirming that the request has been met or telling the individual that no action is considered necessary and why. Requests may be made in writing or verbally and should be documented. The controller may ask for more information to confirm the requester's identity, but no more than is needed, and may ask the individual to clarify a request without the 30 days stopping. A request may be refused if it is excessive or malicious or if an exemption applies, and the individual should be told why and that they can complain. Controllers should keep a record of requests showing at least the dates of receipt and closure, the decisions and their reasons, and evidence of compliance.",
+      "articles": [
+        {
+          "instrument": "ncsa-gl-individuals-rights-v2",
+          "article": "section 1",
+          "note": "key points"
+        },
+        {
+          "instrument": "ncsa-gl-individuals-rights-v2",
+          "article": "section 4.4"
+        },
+        {
+          "instrument": "ncsa-gl-individuals-rights-v2",
+          "article": "section 4.5"
+        },
+        {
+          "instrument": "ncsa-gl-individuals-rights-v2",
+          "article": "section 4.8"
+        },
+        {
+          "instrument": "ncsa-gl-individuals-rights-v2",
+          "article": "section 6",
+          "note": "general guidelines on requests, including 6.3 on the record of requests"
+        }
+      ],
+      "deadline": "30 calendar days from receipt of the request (regulator guideline; the law itself states no time limit)",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "unknown",
+      "reason_ar": "تنص المادة 7 من القانون على أن ضوابط وإجراءات ممارسة الحقوق الواردة في المادتين 5 و6 تُحدد بقرار من الوزير. لم يُعثر على هذا القرار في بوابة الميزان بالبحث في العناوين وفي النص الكامل، ولا يُعرف هل صدر. لذلك لا يمكن تحديد أي مهلة أو إجراء ملزم للرد على الطلبات من نص تشريعي.",
+      "reason_en": "Art. 7 of the law leaves the controls and procedures for exercising the rights in arts. 5 and 6 to a decision of the Minister. No such decision was found on Al Meezan by title or full-text search, and it is not known whether one was issued. So no binding response time or procedure could be read from a legislative text.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "dpo",
+      "status": "not_addressed",
+      "reason_ar": "لا يتضمن القانون رقم (13) لسنة 2016 حكماً يوجب تعيين مسؤول لحماية البيانات أو تسجيله. البحث في النص العربي للقانون عن «مسؤول» و«مراقب» و«موظف» لا يُظهر إلا: «المراقب»، وهو لفظ القانون نفسه لمن يحدد كيفية المعالجة وغرضها (المادة 1)؛ والبند 2 من المادة 11 الذي يلزم المراقب بتحديد المعالجين المسؤولين عن حماية البيانات الشخصية؛ والمادة 29 الخاصة بموظفي الوزارة المخوّلين صفة مأموري الضبط القضائي. وليس في أي من ذلك تعيين لمسؤول حماية بيانات. إرشادات الجهة الرقابية (وليست قانوناً): الوثائق الإرشادية الأربع المقروءة لا تتضمن واجب تعيين ولا توصية صريحة بالتعيين؛ وهي تكتفي بذكر بيانات الاتصال بالشخص المسؤول عن شؤون الخصوصية لدى الجهة ضمن محتوى إخطار الاختراق وسجل المعالجة. والبحث بالكلمات المفتاحية في بقية الوثائق الإرشادية المحفوظة (التي لم تُقرأ كاملةً) لم يُظهر ذكراً لمسؤول حماية البيانات إلا عرَضاً وعلى سبيل المثال في وثيقتي تقييم الأثر وإشعار الخصوصية.",
+      "reason_en": "Law No. (13) of 2016 has no provision requiring a data protection officer to be appointed or registered. A search of the Law's Arabic text for «مسؤول», «مراقب» and «موظف» finds only: «المراقب», which is the Law's own term for the controller (art. 1); art. 11 item 2, which makes the controller identify the processors responsible for protecting personal data; and art. 29, on ministry employees given judicial-officer capacity. None of these is the appointment of a DPO. Regulator guidance (not law): the four guidelines read set no appointment duty and make no express recommendation to appoint one; they only mention the contact details of the organisation's responsible person for privacy as content of a breach notification and of the record of processing. A keyword search of the other saved guidelines (not read in full) found a data protection officer mentioned only in passing, as an example, in the impact-assessment and privacy-notice guidelines.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "لا يفرض القانون تسجيلاً عاماً أو ترخيصاً عاماً على المراقب أو المعالج. الاستثناء هو البيانات الشخصية ذات الطبيعة الخاصة: لا يجوز معالجتها إلا بعد الحصول على تصريح من الإدارة المختصة، وفق الإجراءات والضوابط التي يحددها قرار من الوزير. مخالفة هذا الحكم يعاقب عليها بغرامة لا تزيد على خمسة ملايين ريال.",
+      "summary_en": "The law imposes no general registration or licence on controllers or processors. The exception is personal data of a special nature: it may be processed only after a permit from the competent department, under the procedures and controls set by a decision of the Minister. Breaching this rule carries a fine of up to five million riyals.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "16",
+          "note": "third paragraph"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "24"
+        }
+      ],
+      "deadline": "Before processing special-nature data",
+      "threshold": "Processing personal data of a special nature (art. 16 categories)",
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "من إرشادات الجهة الرقابية وليس من القانون؛ والقانون نفسه لا يحدد إجراءات للتصريح ويتركها لقرار من الوزير (المادة 16). تذكر المبادئ التوجيهية لمعالجة البيانات ذات الطبيعة الخاصة أنه ينبغي للمراقب، قبل معالجة بيانات ذات طبيعة خاصة، أن يحدد سبباً مسموحاً للمعالجة وشرطاً إضافياً لها ويوثقهما في سجل المعالجة، ثم يقدم «نموذج طلب معالجة البيانات ذات الطبيعة الخاصة» إلى شؤون الحوكمة والضمان السيبراني مرفقاً به تقييم الأثر الموقّع الخاص بالنشاط (وللتقييم نفسه بند مستقل ضمن سجلات المعالجة) وما يفيد تنفيذ إجراءات تخفيف المخاطر وأي معلومات أخرى تُطلب. المراقب الذي يعالج هذه البيانات من قبل يطلب التصريح للمعالجة الجارية بالطريقة نفسها، وقد يؤمر بوقف المعالجة إلى حين الحصول عليه. بعد منح التصريح تقتصر المعالجة على ما ورد في الطلب، وأي تغيير يتطلب تصريحاً محدَّثاً. عند الرفض تُبلّغ الجهة الرقابية المراقب بالسبب وبالإجراءات الموصى بها، وله أن يتقدم من جديد بعد تنفيذها.",
+      "summary_en": "From the regulator's guideline, not from the Law; the Law itself states no procedure for the permit and leaves it to a decision of the Minister (art. 16). The Special Nature Processing guideline says that, before processing special-nature data, a controller should identify a permitted reason and an additional condition for the processing, record both in its record of processing, and then submit the Special Nature Processing Request Form to the National Cyber Governance and Assurance Affairs, attaching the signed-off impact assessment for the activity (the assessment itself has its own entry under records of processing), confirmation that the risk-mitigation actions are in place, and anything else requested. A controller already processing such data should request permission for the ongoing processing the same way and may be told to stop until it is obtained. Once permission is granted, processing is limited to what the application described, and any change needs an updated permission. If a request is rejected, the regulator gives the reason and recommended actions, and the controller may apply again after implementing them.",
+      "articles": [
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 1",
+          "note": "key points"
+        },
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 3.3"
+        },
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 6"
+        },
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 7"
+        }
+      ],
+      "deadline": "Before processing special-nature data",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "unknown",
+      "reason_ar": "إجراءات وضوابط الحصول على تصريح معالجة البيانات ذات الطبيعة الخاصة يحددها، بحسب الفقرة الثالثة من المادة 16، قرار من الوزير. لم يُعثر على هذا القرار في بوابة الميزان، ولا يُعرف هل صدر؛ والمتاح هو إرشادات الجهة الرقابية فقط.",
+      "reason_en": "Under the third paragraph of art. 16, the procedures and controls for the special-nature permit are set by a decision of the Minister. No such decision was found on Al Meezan and it is not known whether one was issued; only the regulator's guidance is available.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "على المعالج أن يخطر المراقب بوجود أي إخلال بالاحتياطات اللازمة لحماية البيانات الشخصية، أو بحدوث أي خطر يهدد بيانات الأفراد بأي وجه، فور علمه بذلك. وعلى المراقب أن يُعلم الفرد والإدارة المختصة بحدوث أي إخلال بتلك الاحتياطات إذا كان من شأنه إحداث ضرر جسيم بالبيانات الشخصية أو بخصوصية الفرد. لا يحدد القانون مهلة زمنية لإعلام المراقب للفرد وللإدارة المختصة، ولا محتوى الإخطار. على المراقب أيضاً وضع نظم داخلية للإبلاغ عن أي تجاوز للإجراءات التي تهدف إلى حماية البيانات. مخالفة المراقب لواجب الإعلام يعاقب عليها بغرامة لا تزيد على مليون ريال، ومخالفة المادة 13 بغرامة لا تزيد على خمسة ملايين ريال.",
+      "summary_en": "The processor must notify the controller of any breach of the precautions that protect personal data, or of any risk threatening individuals' data in any way, as soon as it becomes aware of it. The controller must inform the individual and the competent department of any breach of those precautions if it is likely to cause serious harm to the personal data or to the individual's privacy. The law sets no time limit for the controller's notice to the individual and the competent department and does not say what the notice must contain. The controller must also have internal systems for reporting any overstepping of the measures meant to protect the data. A controller that breaches the duty to inform faces a fine of up to one million riyals; breach of art. 13 carries a fine of up to five million riyals.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "13",
+          "note": "third paragraph, processor to controller"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "14"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "11",
+          "note": "item 5"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "23"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "24"
+        }
+      ],
+      "deadline": "Processor to controller: as soon as it becomes aware (art. 13). Controller to the individual and the competent department: no time limit stated in the law (art. 14)",
+      "threshold": "Controller's duty applies where the breach is likely to cause serious harm to the personal data or to the individual's privacy (art. 14); the processor's duty has no threshold (art. 13)",
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "من إرشادات الجهة الرقابية وليس من القانون؛ والقانون نفسه لا يحدد أي مهلة لإعلام المراقب للفرد وللإدارة المختصة (المادة 14). تذكر المبادئ التوجيهية لإخطارات اختراق البيانات الشخصية أن على المراقب إخطار شؤون الحوكمة والضمان السيبراني والأفراد خلال 72 ساعة من علمه بالاختراق إذا كان من شأنه إحداث ضرر جسيم للأفراد. إذا لم تتوافر كل المعلومات خلال 72 ساعة يُرسل المراقب ما لديه مع بيان سبب النقص ومتى وكيف سيستكمله. يُقدَّم الإخطار عبر نموذج الإخطار بالاختراق، ويتضمن: طبيعة الاختراق وفئات الأفراد وأنواع البيانات والأعداد التقديرية للأفراد والسجلات، واسم وبيانات الاتصال بالشخص المسؤول عن شؤون الخصوصية أو من يمكن الرجوع إليه، والعواقب المحتملة، والإجراءات المتخذة أو المقترحة. يُبلَّغ الأفراد مباشرة وبلغة واضحة بجهة الاتصال والعواقب المحتملة والإجراءات المتخذة. على المراقب تقييم احتمال الضرر الجسيم وتوثيق أسباب قراره بالإخطار أو عدمه، وتوثيق الاختراق والدروس المستفادة.",
+      "summary_en": "From the regulator's guideline, not from the Law; the Law itself states no time limit for the controller's notice (art. 14). The Personal Data Breach Notifications guideline says controllers must notify the National Cyber Governance and Assurance Affairs and the individuals within 72 hours of becoming aware of a breach where it may cause serious damage to individuals. If not all information is available within 72 hours, the controller sends what it has, explains why the rest is missing and says how and when it will follow. The notification goes through the Breach Notification Form and covers: the nature of the breach, the categories of individuals, the types of data and the estimated numbers of individuals and records; the name and contact details of the primary responsible person for privacy or another contact; the likely consequences; and the actions taken or proposed. Individuals are told directly, in clear and plain language, who to contact, the likely consequences and the actions taken. The controller assesses whether serious damage is likely, documents the reasons for its decision to notify or not, and documents the breach and the lessons learnt.",
+      "articles": [
+        {
+          "instrument": "ncsa-gl-breach-notifications-v2",
+          "article": "section 1",
+          "note": "key points"
+        },
+        {
+          "instrument": "ncsa-gl-breach-notifications-v2",
+          "article": "section 4"
+        },
+        {
+          "instrument": "ncsa-gl-breach-notifications-v2",
+          "article": "section 6"
+        },
+        {
+          "instrument": "ncsa-gl-breach-notifications-v2",
+          "article": "section 7"
+        },
+        {
+          "instrument": "ncsa-gl-breach-notifications-v2",
+          "article": "section 8"
+        },
+        {
+          "instrument": "ncsa-gl-breach-notifications-v2",
+          "article": "section 10"
+        }
+      ],
+      "deadline": "Within 72 hours of becoming aware of the breach (regulator guideline; the law itself states no time limit)",
+      "threshold": "Breach that may cause serious damage to individuals' privacy or personal data",
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "يعرّف القانون تدفق البيانات عبر الحدود بأنه الوصول إلى البيانات الشخصية أو مشاهدتها أو استرجاعها أو استخدامها أو تخزينها دون التقيد بحدود الدولة. القاعدة مصاغة كحظر على التقييد لا كشروط للنقل: مع مراعاة الالتزامات الواردة في القانون، يُحظر على المراقب اتخاذ أي قرار أو إجراء من شأنه الحد من تدفق البيانات الشخصية عبر الحدود، إلا إذا كانت معالجة تلك البيانات مخالفة لأحكام القانون أو كان من شأنها إلحاق ضرر جسيم بالبيانات الشخصية أو بخصوصية الفرد. لا يتضمن النص شرط موافقة مسبقة من الجهة الرقابية ولا قائمة دول ولا بنوداً تعاقدية للنقل. مخالفة المادة 15 يعاقب عليها بغرامة لا تزيد على مليون ريال. يجوز للجهة المختصة ألا تتقيد بالمادة 15 للأغراض الواردة في المادة 18.",
+      "summary_en": "The law defines cross-border data flow as accessing, viewing, retrieving, using or storing personal data without being bound by the State's borders. The rule is written as a ban on restriction, not as conditions for transfer: subject to the obligations in the law, the controller may not take any decision or measure that would limit the cross-border flow of personal data, unless processing that data breaches the law or would cause serious harm to the personal data or to the individual's privacy. The text contains no prior approval by the regulator, no country list and no contractual clauses for transfers. Breach of art. 15 carries a fine of up to one million riyals. A competent authority may set art. 15 aside for the purposes listed in art. 18.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "1",
+          "note": "definition of cross-border data flow"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "15"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "18"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "23"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "على المراقب ألا يحتفظ بالبيانات الشخصية لمدة تزيد على المدة الضرورية لتحقيق الأغراض المشروعة التي جُمعت من أجلها. لا يحدد القانون مدداً بعينها. للفرد أن يطلب حذف بياناته أو محوها عند انتهاء الغرض الذي عولجت من أجله أو إذا لم يبقَ مبرر لاحتفاظ المراقب بها (ولا يسري هذا الحق في حالات الإعفاء الواردة في المادة 19). مخالفة المادة 10 يعاقب عليها بغرامة لا تزيد على مليون ريال.",
+      "summary_en": "The controller must not keep personal data longer than is necessary to achieve the lawful purposes it was collected for. The law sets no specific periods. The individual may ask for deletion or erasure when the purpose of the processing ends or when there is no longer a reason for the controller to keep the data (this right does not apply in the art. 19 exemption cases). Breach of art. 10 carries a fine of up to one million riyals.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "10"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "5",
+          "note": "item 3"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "19"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "23"
+        }
+      ],
+      "deadline": "No longer than necessary for the lawful purposes; no fixed period in the law",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "البيانات الشخصية ذات الطبيعة الخاصة هي البيانات المتعلقة بالأصل العرقي، والأطفال، والصحة أو الحالة الجسدية أو النفسية، والمعتقدات الدينية، والعلاقة الزوجية، والجرائم الجنائية. للوزير أن يضيف أصنافاً أخرى إذا كان من شأن سوء استخدامها أو إفشائها إلحاق ضرر جسيم بالفرد. لا يجوز معالجة هذه البيانات إلا بعد الحصول على تصريح من الإدارة المختصة وفق الإجراءات والضوابط التي يحددها قرار من الوزير، وللوزير أن يفرض بقرار منه احتياطات إضافية لحمايتها. المعالجة دون تصريح يعاقب عليها بغرامة لا تزيد على خمسة ملايين ريال. لم يُعثر على قرار وزاري يضيف أصنافاً أو احتياطات.",
+      "summary_en": "Personal data of a special nature is data relating to ethnic origin, children, health or physical or psychological condition, religious beliefs, marital relationship and criminal offences. The Minister may add other categories where misuse or disclosure would cause serious harm to the individual. Such data may be processed only after a permit from the competent department, under procedures and controls set by a decision of the Minister, and the Minister may by decision impose additional precautions to protect it. Processing without the permit carries a fine of up to five million riyals. No ministerial decision adding categories or precautions was found.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "16"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "24"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "من إرشادات الجهة الرقابية وليس من القانون؛ والقانون نفسه لا يذكر هذه الشروط. تذكر المبادئ التوجيهية لمعالجة البيانات ذات الطبيعة الخاصة أن على المراقب، إضافةً إلى السبب المسموح للمعالجة، أن يحدد شرطاً إضافياً ويوثقه قبل البدء، وأن تحديده شرط للحصول على التصريح. الشروط الإضافية المذكورة: الموافقة الصريحة من الفرد؛ موافقة ولي الأمر الصريحة؛ بيانات جعلها صاحبها علنية؛ التوظيف؛ الضمان الاجتماعي؛ المصالح الحيوية؛ الدعاوى القانونية؛ الطب الوقائي أو المهني؛ إدارة الجمعيات الخيرية أو غير الربحية؛ الصحة العامة؛ المصلحة العامة الجوهرية المستندة إلى قانون؛ حماية الأمن الوطني والعام المستندة إلى قانون. وينبغي ذكر معلومات محددة عن هذه المعالجة في إشعار الخصوصية. أما تقييم الأثر الذي تطلبه الوثيقة قبل هذه المعالجة فله بند مستقل ضمن سجلات المعالجة.",
+      "summary_en": "From the regulator's guideline, not from the Law; the Law itself lists no such conditions. The Special Nature Processing guideline says that, besides a permitted reason for processing, the controller must identify and document an additional condition before starting, and that doing so is a condition for getting the permit. The additional conditions listed are: the individual's explicit consent; explicit parental consent; data made public by the individual; employment; social security; vital interests; legal claims; preventive or occupational medicine; charity or not-for-profit administration; public health; substantial public interest with a basis in law; and protection of national and public security with a basis in law. The privacy notice should include specific information about such processing. The impact assessment the guideline asks for before such processing has its own entry under records of processing.",
+      "articles": [
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 5"
+        },
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 6"
+        },
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 8",
+          "note": "Appendix A checklist"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "found",
+      "summary_ar": "بيانات الأطفال من البيانات الشخصية ذات الطبيعة الخاصة، فتخضع لشرط التصريح المسبق من الإدارة المختصة (المادة 16). تخاطب المادة 17 مالك أو مشغل أي موقع إلكتروني موجه للأطفال، ولا تخاطب «المراقب» باسمه؛ وتعرّف المادة 1 مشغل الموقع الإلكتروني بأنه الشخص الذي يشغّل موقعاً على شبكة الإنترنت، أو يعرض منتجات أو خدمات من خلاله، ويجمع أو يعالج البيانات الشخصية لمستخدمي ذلك الموقع أو زواره. مع مراعاة الالتزامات الأخرى الواردة في القانون، على هذا المالك أو المشغل: وضع إخطار على الموقع حول ماهية بيانات الأطفال وكيفية استخدامها والسياسات التي يتبعها في الإفصاح عنها؛ الحصول على موافقة صريحة من ولي أمر الطفل الذي تُعالج بيانات شخصية عنه، باتصال إلكتروني أو أي وسيلة مناسبة أخرى؛ تزويد ولي الأمر، بناءً على طلبه وبعد التحقق من هويته، بوصف لنوع البيانات الشخصية المعالجة وغرض المعالجة ونسخة من البيانات التي عولجت أو جُمعت عن الطفل؛ حذف أو محو أو وقف معالجة أي بيانات شخصية جُمعت من الطفل أو عنه إذا طلب ولي الأمر ذلك؛ وألا تكون مشاركة الطفل في لعبة أو عرض جائزة أو أي نشاط آخر مشروطة بتقديم الطفل بيانات شخصية تزيد على ما هو ضروري للمشاركة في ذلك النشاط. لا يذكر القانون سناً ولا يعرّف «الطفل». مخالفة المادة 17 يعاقب عليها بغرامة لا تزيد على خمسة ملايين ريال (المادة 24). يجوز للجهة المختصة ألا تتقيد بالمادة 17 للأغراض الواردة في المادة 18.",
+      "summary_en": "Children's data is personal data of a special nature, so it falls under the prior-permit rule (art. 16). Art. 17 is addressed to the owner or operator of any website directed at children, not to 'the controller' by name; art. 1 defines a website operator as the person who runs a website, or offers products or services through it, and collects or processes the personal data of its users or visitors. Subject to the other obligations in the Law, that owner or operator must: post a notice on the site about what the children's data is, how it is used and the policies it follows in disclosing it; obtain the explicit consent of the guardian of the child whose personal data is processed, by electronic communication or any other suitable means; give the guardian, on request and after verifying the guardian's identity, a description of the type of personal data processed, the purpose of the processing, and a copy of the data processed or collected about the child; delete, erase or stop processing any personal data collected from or about the child if the guardian asks; and not make a child's participation in a game, prize offer or any other activity conditional on the child giving more personal data than is necessary to take part. The Law prints no age and does not define 'child'. Breach of art. 17 carries a fine of up to five million riyals (art. 24). A competent authority may set art. 17 aside for the purposes listed in art. 18.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "1",
+          "note": "definition of website operator"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "16"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "17"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "18"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "24"
+        }
+      ],
+      "deadline": null,
+      "threshold": "Owner or operator of a website directed at children (art. 17); no age is stated in the Law",
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "يعرّف القانون التسويق المباشر بأنه إرسال أي مادة إعلانية أو تسويقية بأي وسيلة إلى أشخاص بعينهم؛ أما حكم المادة 22 فيخص الاتصالات الإلكترونية فقط. لا تخاطب المادة 22 «المراقب» باسمه: فهي تحظر إرسال أي اتصال إلكتروني بغرض التسويق المباشر إلى الفرد إلا بعد الحصول على موافقته المسبقة. يجب أن يتضمن الاتصال الإلكتروني: هوية مُنشئه، وما يفيد أنه مرسل لأغراض التسويق المباشر، وعنواناً صحيحاً يسهل الوصول إليه يستطيع الفرد من خلاله أن يرسل إلى المنشئ طلباً بإيقاف تلك الاتصالات أو بالرجوع في موافقته على إرسالها. وتعرّف المادة 1 إنشاء الاتصال الإلكتروني بأنه إنشاؤه أو إرساله أو نقله، أو المساعدة في ذلك، أو توجيه المعالج بذلك. لا يذكر القانون مهلة لتنفيذ طلب الإيقاف ولا شكلاً معيناً للموافقة. مخالفة المادة 22 يعاقب عليها بغرامة لا تزيد على مليون ريال (المادة 23).",
+      "summary_en": "The Law defines direct marketing as sending any advertising or marketing material by any means to specific persons; the rule in art. 22 covers electronic communications only. Art. 22 is not addressed to 'the controller' by name: it bans sending any electronic communication for direct marketing to an individual unless the individual's prior consent has been obtained. The electronic communication must include the identity of its originator, an indication that it is sent for direct marketing purposes, and a valid, easily reachable address through which the individual can send the originator a request to stop these communications or to withdraw consent to their being sent. Art. 1 defines creating an electronic communication as creating, sending or transmitting it, assisting in that, or directing the processor to do so. The Law prints no time limit for acting on a stop request and no form for the consent. Breach of art. 22 carries a fine of up to one million riyals (art. 23).",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "1",
+          "note": "definitions of direct marketing, electronic communication and creating an electronic communication"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "22"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "23"
+        }
+      ],
+      "deadline": "Prior consent before any electronic direct-marketing communication is sent (art. 22)",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "لا يسمّي القانون سجلاً لأنشطة المعالجة يحتفظ به المراقب، ولا يحدد محتوى لسجل كهذا. ما ينص عليه هو أن يضع المراقب نظماً داخلية للإدارة الفعالة للبيانات الشخصية، وأن تحتفظ الجهة المختصة (لا المراقب) بسجل خاص تقيّد فيه البيانات التي تُعالج لأغراض المادة 18، وفق شروط وضوابط يصدر بها قرار من الوزير.",
+      "summary_en": "The law does not name a record of processing activities to be kept by the controller and sets no content for one. What it does say is that the controller must set up internal systems for the effective management of personal data, and that the competent authority (not the controller) keeps a special register of the data processed for the art. 18 purposes, under conditions and controls set by a decision of the Minister.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "11",
+          "note": "item 5, internal systems for managing personal data; no record of processing is named"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "18",
+          "note": "last paragraph, register kept by the competent authority"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "من إرشادات الجهة الرقابية وليس من القانون؛ والقانون نفسه لا يسمّي سجلاً لأنشطة المعالجة. تذكر المبادئ التوجيهية لسجل معالجة البيانات الشخصية نفسها أن القانون لا يشترط السجل صراحةً، لكنها توصي بأن يحتفظ به جميع المراقبين، وكذلك المعالجون الذين لديهم أنشطة معالجة متعددة، وتعدّه احتياطاً إدارياً مناسباً، والقرار في النهاية للمراقب. المحتوى المذكور: اسم وبيانات الاتصال بكبير المسؤولين عن الخصوصية في الجهة، وبمالك كل عملية؛ غرض المعالجة؛ السبب المسموح للمعالجة؛ فئات الأفراد؛ فئات البيانات الشخصية والبيانات ذات الطبيعة الخاصة؛ معلومات تقييم الأثر الخاص بالنشاط؛ الأطراف الداخلية التي تُشارك معها البيانات؛ اسم أو فئة الأطراف الخارجية التي تُنقل إليها البيانات وموقعها الجغرافي؛ مدة الاحتفاظ؛ ووصف عام للاحتياطات المتعلقة بالأمن. يجوز أن يكون السجل ورقياً أو إلكترونياً، وينبغي مراجعته باستمرار.",
+      "summary_en": "From the regulator's guideline, not from the Law; the Law itself names no record of processing activities. The Record of Processing Activities guideline itself states that the Law does not explicitly require such a record, but recommends that all controllers keep one, as should processors with a number of processing activities; it treats the record as an appropriate administrative precaution and leaves the final decision to the controller. The content it lists: name and contact details of the senior responsible staff member for privacy and of the owner of each process; purpose of the processing; permitted reason for processing; categories of individuals; categories of personal and special-nature data; information on the impact assessment for the activity; internal parties the data is shared with; name or category and geographic location of external parties the data is transferred to; how long the data is retained; and a general description of the security precautions. The record may be on paper or electronic and should be reviewed on an ongoing basis.",
+      "articles": [
+        {
+          "instrument": "ncsa-gl-ropa-v2",
+          "article": "section 3"
+        },
+        {
+          "instrument": "ncsa-gl-ropa-v2",
+          "article": "section 4.1"
+        },
+        {
+          "instrument": "ncsa-gl-ropa-v2",
+          "article": "section 4.2"
+        },
+        {
+          "instrument": "ncsa-gl-ropa-v2",
+          "article": "section 4.4"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "من إرشادات الجهة الرقابية وليس من القانون (تقييم الأثر والتشاور المسبق)؛ والقانون نفسه لا يسمّي تقييماً للأثر ولا يذكر تشاوراً مسبقاً مع الجهة الرقابية، وإنما يلزم البند 1 من المادة 11 المراقبَ بمراجعة إجراءات حماية الخصوصية قبل إدراج عمليات معالجة جديدة. الوثائق الإرشادية المقروءة تربط تقييم أثر حماية خصوصية البيانات (DPIA) بهذا الواجب. تذكر المبادئ التوجيهية لإخطارات الاختراق أنه ينبغي للمراقب إجراء التقييم قبل البدء في أنشطة معالجة جديدة، وخصوصاً إذا كانت المعالجة قد تسبب ضرراً جسيماً للأفراد، وأن يُحدَّد فيه خطر الاختراق وتدابير منعه أو الاستجابة له. وتذكر المبادئ التوجيهية لمعالجة البيانات ذات الطبيعة الخاصة أنه ينبغي للمراقب إتمام التقييم قبل معالجة هذه البيانات، وأن يتناول الغرض والسبب المسموح للمعالجة واحتمال إحداث ضرر جسيم للأفراد والمخاطر وإجراءات تخفيفها؛ وأن المراقب الذي يحدد خطراً لا يستطيع تخفيفه بما يكفي ينبغي له التشاور مع شؤون الحوكمة والضمان السيبراني قبل المضي؛ وأن التقييم الموقّع يُرفق بطلب التصريح. وتذكر المبادئ التوجيهية لسجل المعالجة أن من محتوى السجل معلومات عن تقييم الأثر الخاص بكل نشاط (رابط إليه أو مكان حفظه). الوثيقة الإرشادية المستقلة الخاصة بتقييم الأثر (PDPPL-02050206E) ليست من صكوك هذه الحزمة ولم تُقرأ كاملةً، ولذلك لا يرد هنا تفصيل متى يلزم التقييم ولا محتواه ولا طريقته.",
+      "summary_en": "From the regulator's guidelines, not from the Law (impact assessment and prior consultation); the Law itself names no impact assessment and no prior consultation of the regulator, and its art. 11 item 1 only requires the controller to review privacy protection measures before introducing new processing operations. The guidelines read for this pack tie the data privacy impact assessment (DPIA) to that duty. The Breach Notifications guideline says controllers should carry out a DPIA before starting new processing activities, particularly where the processing may cause serious damage to individuals, and that it should identify the risk of a breach and the measures to prevent or respond to it. The Special Nature Processing guideline says a controller should complete a DPIA before processing special-nature data, covering the purpose and permitted reason, the potential to cause serious damage to individuals, the risks and the mitigating actions; that a controller which identifies a risk it cannot sufficiently mitigate should consult the National Cyber Governance and Assurance Affairs before going ahead; and that the signed-off DPIA is attached to the permit request. The Record of Processing Activities guideline lists information on the DPIA for each activity (a link to it or where it is stored) as content of the record. The regulator's separate DPIA guideline (PDPPL-02050206E) is not an instrument of this pack and was not read in full, so when exactly an assessment is needed, its content and its method are not stated here.",
+      "articles": [
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 1",
+          "note": "key points"
+        },
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 3.3"
+        },
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 6.2",
+          "note": "includes consulting the regulator on a risk that cannot be sufficiently mitigated"
+        },
+        {
+          "instrument": "ncsa-gl-special-nature-v2",
+          "article": "section 7"
+        },
+        {
+          "instrument": "ncsa-gl-breach-notifications-v2",
+          "article": "section 5"
+        },
+        {
+          "instrument": "ncsa-gl-ropa-v2",
+          "article": "section 3"
+        },
+        {
+          "instrument": "ncsa-gl-ropa-v2",
+          "article": "section 4.2"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "11",
+          "note": "item 1, review of privacy protection measures before new processing operations; no impact assessment is named"
+        }
+      ],
+      "deadline": "Before the processing starts (regulator guidelines; the Law itself states no impact-assessment duty)",
+      "threshold": "New processing activities, in particular processing that may cause serious damage to individuals or that involves special-nature data (regulator guidelines)",
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "على المراقب اتخاذ الاحتياطات الإدارية والفنية والمادية المناسبة لحماية البيانات الشخصية وفق ما تحدده الإدارة المختصة، ومراعاة الضوابط الخاصة بتصميم أو تغيير أو تطوير المنتجات والنظم والخدمات المتعلقة بالمعالجة، والالتزام بسياسات حماية الخصوصية التي تضعها الإدارة المختصة ويصدر بها قرار من الوزير. وعلى كل من المراقب والمعالج اتخاذ الاحتياطات اللازمة لحماية البيانات من الضياع أو التلف أو التعديل أو الإفشاء أو الوصول إليها أو استخدامها بشكل عارض أو غير مشروع، على أن تتناسب مع طبيعة البيانات وأهميتها. وعلى المراقب كذلك: مراجعة إجراءات حماية الخصوصية قبل إدراج عمليات معالجة جديدة؛ تحديد المعالجين المسؤولين عن حماية البيانات؛ تدريبهم وتوعيتهم؛ وضع نظم داخلية للإدارة الفعالة للبيانات؛ إجراء عمليات تدقيق ومراجعة شاملة لمدى الالتزام؛ والتحقق من التزام المعالج بتعليماته وباتخاذ الاحتياطات المناسبة ومتابعة ذلك باستمرار. وعند الإفصاح عن البيانات الشخصية للمعالج أو نقلها إليه يراعي المراقب أن تكون مطابقة للأغراض المشروعة وأن تكون معالجتها وفقاً لأحكام القانون. مخالفة المادة 13 يعاقب عليها بغرامة لا تزيد على خمسة ملايين ريال، ومخالفة المواد 8 و11 و12 بغرامة لا تزيد على مليون ريال.",
+      "summary_en": "The controller must take appropriate administrative, technical and material precautions to protect personal data, as determined by the competent department; observe the controls on designing, changing or developing products, systems and services that process personal data; and follow the privacy protection policies drawn up by the competent department and issued by ministerial decision. Both controller and processor must take the precautions needed to protect personal data against loss, damage, alteration, disclosure, access, or accidental or unlawful use, in proportion to the nature and importance of the data. The controller must also: review privacy protection measures before introducing new processing operations; identify the processors responsible for protecting personal data; train them and raise their awareness; set up internal systems for the effective management of personal data; carry out comprehensive audits and reviews of compliance; and verify that the processor follows its instructions and takes appropriate precautions, monitoring this continuously. When disclosing or transferring personal data to a processor, the controller makes sure that this matches the lawful purposes and that the data is processed in accordance with the Law. Breach of art. 13 carries a fine of up to five million riyals; breach of arts. 8, 11 and 12 a fine of up to one million riyals.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "8"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "11"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "12"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "13"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "23"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "24"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "العقوبات في هذا القانون غرامات فقط، ولا يتضمن عقوبة حبس، مع عدم الإخلال بأي عقوبة أشد ينص عليها قانون آخر. غرامة لا تزيد على (1,000,000) مليون ريال لكل من خالف أياً من المواد 4 (الموافقة)، 8، 9، 10، 11، 12، 14 (الإعلام بالإخلال)، 15 (تدفق البيانات عبر الحدود)، 22 (التسويق المباشر). غرامة لا تزيد على (5,000,000) خمسة ملايين ريال لكل من خالف أياً من المواد 13 (احتياطات الحماية وإخطار المعالج للمراقب)، 16 الفقرة الثالثة (تصريح البيانات ذات الطبيعة الخاصة)، 17 (مواقع الأطفال). يعاقب الشخص المعنوي بغرامة لا تزيد على (1,000,000) مليون ريال إذا ارتُكبت باسمه ولحسابه إحدى الجرائم المنصوص عليها في القانون، دون إخلال بالمسؤولية الجنائية للشخص الطبيعي التابع له. المواد 5 و6 و7 (حقوق الأفراد) غير واردة في قائمتي الغرامات. إضافةً إلى ذلك: للإدارة المختصة أن تلزم المراقب أو المعالج بتدارك المخالفة خلال مدة تحددها؛ ويقع باطلاً كل عقد أو اتفاق يتم بالمخالفة لأحكام القانون؛ ويضبط الجرائم موظفو الوزارة الذين يُخوَّلون صفة مأموري الضبط القضائي بقرار من النائب العام بالاتفاق مع الوزير.",
+      "summary_en": "Penalties under this law are fines only; it provides no imprisonment, and arts. 23-24 apply without prejudice to any more severe penalty in another law. A fine of up to (1,000,000) one million riyals for anyone who breaches arts. 4 (consent), 8, 9, 10, 11, 12, 14 (informing of a breach), 15 (cross-border data flow) or 22 (direct marketing). A fine of up to (5,000,000) five million riyals for anyone who breaches arts. 13 (protective precautions and the processor's notice to the controller), 16 third paragraph (special-nature permit) or 17 (children's websites). A legal person is fined up to (1,000,000) one million riyals if one of the offences under the law is committed in its name and for its account, without prejudice to the criminal liability of the natural person belonging to it. Arts. 5, 6 and 7 (individual rights) are not in either list of fined articles. In addition: the competent department may order a controller or processor to remedy a breach within a period it sets; any contract or agreement made in breach of the law is void; and offences are recorded by ministry employees given judicial-officer capacity by a decision of the Attorney General in agreement with the Minister.",
+      "articles": [
+        {
+          "instrument": "law-13-2016",
+          "article": "23"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "24"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "25"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "26"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "28"
+        },
+        {
+          "instrument": "law-13-2016",
+          "article": "29"
+        }
+      ],
+      "deadline": null,
+      "threshold": "Fine up to 1,000,000 riyals (art. 23 list); up to 5,000,000 riyals (art. 24 list); legal person up to 1,000,000 riyals (art. 25)",
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    }
+  ]
+}
