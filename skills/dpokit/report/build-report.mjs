@@ -251,6 +251,17 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile = {
       if (answer) p(`**${t('إفادة الفريق', 'Team answer')}:** ${answer}`);
       else if (ask) p(`**${t('سؤال للمسؤول', 'Question for the DPO')}:** ${ask}`);
     }
+    const questions = pack.law.lawyer_questions ?? [];
+    if (questions.length) {
+      p(`### ${t('أسئلة يحسمها محامٍ في هذه الدولة', 'Questions for a lawyer in this country')}`);
+      p(t('_طُرحت من قراءة النص نفسه: مواضع يسكت فيها النص أو يتعارض أو يحتمل أكثر من معنى. لا تتضمن إجابات._', '_Raised from reading the text itself: places where it is silent, contradicts itself or can be read more than one way. No answers are given._'));
+      p(...questions.map((q) => {
+        const groups = new Map();
+        for (const a of q.articles) groups.set(a.instrument, [...(groups.get(a.instrument) ?? []), a.article]);
+        const refs = [...groups].map(([id, arts]) => `${arts.length > 1 ? t('المواد', 'Arts.') : t('المادة', 'Art.')} ${arts.join(t('، ', ', '))} — ${titles[id] ?? id}`).join(t('؛ ', '; '));
+        return `- ${t(q.question_ar, q.question_en)} (${refs})`;
+      }));
+    }
     p(
       `**${t('المصادر', 'Sources')}:**`,
       ...pack.law.instruments.map((i) => `- ${t(i.title_ar, i.title_en)} — ${i.source.publisher}, ${t('قُرئ في', 'retrieved')} ${i.source.retrieved}: ${i.source.url}`),

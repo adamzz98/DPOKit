@@ -94,6 +94,24 @@ export function validatePack(code, errors) {
     }
   }
 
+  // Questions a local lawyer has to settle. They are questions, never answers.
+  if (law.lawyer_questions != null) {
+    if (!Array.isArray(law.lawyer_questions) || law.lawyer_questions.length > 8) {
+      errors.push(`${where}: lawyer_questions must be a list of at most 8 questions`);
+    } else {
+      law.lawyer_questions.forEach((q, n) => {
+        const at = `${where} lawyer_questions[${n}]`;
+        if (!isText(q.question_en) || !q.question_en.trim().endsWith('?')) errors.push(`${at}: question_en must be a question ending with "?"`);
+        if (!isText(q.question_ar) || !q.question_ar.trim().endsWith('؟')) errors.push(`${at}: question_ar must be a question ending with "؟"`);
+        if (!Array.isArray(q.articles) || q.articles.length === 0) errors.push(`${at}: articles must name at least one article`);
+        else for (const a of q.articles) {
+          if (!instruments.has(a.instrument)) errors.push(`${at}: unknown instrument "${a.instrument}"`);
+          if (!isText(a.article)) errors.push(`${at}: article is required`);
+        }
+      });
+    }
+  }
+
   const owhere = rel(oblPath);
   if (obl.country !== code) errors.push(`${owhere}: country must be "${code}"`);
   const categories = loadCategories();
