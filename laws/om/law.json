@@ -25,6 +25,7 @@
       "title_en": "Royal Decree No. 68/2026 amending some provisions of the Personal Data Protection Law",
       "status": "in_force",
       "in_force_since": "2026-09-07",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.mjla.gov.om/images/legislation/file/Book180709.pdf",
         "publisher": "Official Gazette (الجريدة الرسمية) issue 1664 of 6 September 2026, pp. 91-96, published by the Ministry of Justice and Legal Affairs (mjla.gov.om). The same six pages are republished by MTCIT at https://mtcit.gov.om/web/content/mtcit.content/1481/attachment?download=True",
@@ -40,6 +41,7 @@
       "title_en": "Ministerial Decision No. 34/2024 issuing the Executive Regulations of the Personal Data Protection Law",
       "status": "in_force",
       "in_force_since": "2024-02-05",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.mjla.gov.om/images/legislation/file/Book943808.pdf",
         "publisher": "Official Gazette (الجريدة الرسمية) issue 1531 of 4 February 2024, pp. 102-115, published by the Ministry of Justice and Legal Affairs (mjla.gov.om); a large file (48 MB). The same fourteen pages are republished by MTCIT at https://mtcit.gov.om/web/content/mtcit.content/1035/attachment?download=True",
@@ -55,6 +57,7 @@
       "title_en": "Ministerial Decision No. 6/2025 amending Ministerial Decision No. 34/2024 issuing the Executive Regulations of the Personal Data Protection Law",
       "status": "in_force",
       "in_force_since": "2025-01-20",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.mjla.gov.om/images/legislation/file/Book582440.pdf",
         "publisher": "Official Gazette (الجريدة الرسمية) issue 1580 of 19 January 2025, p. 17, published by the Ministry of Justice and Legal Affairs (mjla.gov.om). The same page is in the ministry's decisions library at https://www.mjla.gov.om/images/decisions/file/Book115701.pdf",

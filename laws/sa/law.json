@@ -10,6 +10,7 @@
       "title_en": "Personal Data Protection Law (Royal Decree M/19 of 9/2/1443 AH) - text as first published",
       "status": "in_force",
       "in_force_since": "2023-09-14",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.uqn.gov.sa/details?p=18347",
         "publisher": "Umm Al-Qura (official gazette)",
@@ -25,6 +26,7 @@
       "title_en": "Amendments to the Personal Data Protection Law (Royal Decree M/148 of 5/9/1444 AH)",
       "status": "in_force",
       "in_force_since": "2023-09-14",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.uqn.gov.sa/details?p=21670",
         "publisher": "Umm Al-Qura (official gazette)",
@@ -40,6 +42,7 @@
       "title_en": "Implementing Regulation of the Personal Data Protection Law (SDAIA President's Decision 1516 of 19/2/1445 AH)",
       "status": "in_force",
       "in_force_since": "2023-09-14",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.uqn.gov.sa/details?p=23595",
         "publisher": "Umm Al-Qura (official gazette)",

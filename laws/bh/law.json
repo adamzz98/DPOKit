@@ -10,6 +10,7 @@
       "title_en": "Law No. (30) of 2018 issuing the Personal Data Protection Law",
       "status": "in_force",
       "in_force_since": "2019-08-01",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/K3018",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text of the law as published in Official Gazette No. 3375 of 19 July 2018; gazette page images at https://www.lloc.gov.bh/PDF/K3018.pdf",
@@ -25,6 +26,7 @@
       "title_en": "Decree No. (78) of 2019 naming the administrative body that exercises the duties and powers of the Personal Data Protection Authority",
       "status": "in_force",
       "in_force_since": "2019-09-29",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/D7819",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3439 of 3 October 2019; gazette page images at https://www.lloc.gov.bh/PDF/D7819.pdf",
@@ -40,6 +42,7 @@
       "title_en": "Order No. (42) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the transfer of personal data outside the Kingdom of Bahrain",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW4222",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW4222.pdf",
@@ -55,6 +58,7 @@
       "title_en": "Order No. (43) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the requirements for the technical and organisational measures that protect personal data",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW4322",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW4322.pdf",
@@ -70,6 +74,7 @@
       "title_en": "Order No. (44) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the rules and procedures for notifying the Personal Data Protection Authority and for requesting and deciding prior authorisation of processing",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW4422",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW4422.pdf",
@@ -85,6 +90,7 @@
       "title_en": "Order No. (45) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the rules and procedures for processing sensitive personal data",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW4522",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW4522.pdf",
@@ -100,6 +106,7 @@
       "title_en": "Order No. (46) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on data protection guardians",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW4622",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW4622.pdf",
@@ -115,6 +122,7 @@
       "title_en": "Order No. (47) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the fees for entry in the Data Protection Guardians Register and for its renewal, and the cases of exemption and refund",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW4722",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW4722.pdf",
@@ -130,6 +138,7 @@
       "title_en": "Order No. (48) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the rights of the personal data subject",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW4822",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW4822.pdf",
@@ -145,6 +154,7 @@
       "title_en": "Order No. (49) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the procedures and rules for filing and deciding complaints about breaches of the Personal Data Protection Law",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW4922",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW4922.pdf",
@@ -160,6 +170,7 @@
       "title_en": "Order No. (50) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the controls and safeguards for keeping confidential the data on bringing and conducting criminal proceedings and on the judgments given in them",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW5022",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW5022.pdf",
@@ -175,6 +186,7 @@
       "title_en": "Order No. (51) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the conditions for creating registers of personal data that are open to the public",
       "status": "in_force",
       "in_force_since": "2022-03-18",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW5122",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3593 of 17 March 2022; gazette page images at https://www.lloc.gov.bh/PDF/RJIW5122.pdf",
@@ -190,6 +202,7 @@
       "title_en": "Order No. (80) of 2025 of the Minister of Justice, Islamic Affairs and Waqf adding a new Article (3) bis to Order No. (48) of 2022 on the rights of the personal data subject",
       "status": "in_force",
       "in_force_since": "2025-10-03",
+      "in_force_since_computed": true,
       "source": {
         "url": "https://www.lloc.gov.bh/Legislation/HTM/RJIW8025",
         "publisher": "Legislation and Legal Opinion Commission (lloc.gov.bh), Arabic text as published in Official Gazette No. 3836 of 2 October 2025; gazette page images at https://www.lloc.gov.bh/PDF/RJIW8025.pdf",

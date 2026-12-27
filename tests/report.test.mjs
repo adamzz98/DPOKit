@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { scan } from '../scanner/scan.mjs';
@@ -30,8 +31,8 @@ test('Arabic report ties a found obligation to its article and source', () => {
   const md = buildReport({ findings, packs: [fakePack], lang: 'ar' });
   assert.match(md, /^<div dir="rtl">/);
   assert.match(md, /إخطار الجهة بالخرق\./);
-  assert.match(md, /المادة 7 \(قانون اختبار\)/);
-  assert.match(md, /المهلة: 72 hours/);
+  assert.match(md, /المرجع: المادة 7 — قانون اختبار/);
+  assert.match(md, /المهلة: <span dir="ltr">72 hours<\/span>/);
   assert.match(md, /https:\/\/example\.test\/law/);
   assert.match(md, /لم يراجعها محامٍ/);
 });
@@ -59,11 +60,46 @@ test('report states when a law is not clearly in force or was read in translatio
   const md = buildReport({ findings, packs: [pack], lang: 'en' });
   assert.match(md, /Test Law \(current status unclear\)/);
   assert.match(md, /\*\*Test Law\*\* — current status unclear · read in an official translation/);
-  assert.match(md, /> Applies to telecom licensees only\./);
+  assert.match(md, /<details>\n<summary>Notes on the sources[^\n]*<\/summary>\n\nApplies to telecom licensees only\.\n\n<\/details>/);
   const inForce = structuredClone(fakePack);
   inForce.law.instruments[0].status = 'in_force';
   inForce.law.instruments[0].in_force_since = '2020-01-01';
   assert.match(buildReport({ findings, packs: [inForce], lang: 'en' }), /in force since 2020-01-01/);
+  inForce.law.instruments[0].in_force_since = null;
+  assert.match(buildReport({ findings, packs: [inForce], lang: 'en' }), /in force, start date not printed in the text/);
+});
+
+test('a pack limit is shown above the rules, and each instrument title is printed once per rule', () => {
+  const pack = structuredClone(fakePack);
+  pack.scope_note_en = 'the telecom regulation only.';
+  const breach = pack.obligations.find((o) => o.category === 'breach_notification');
+  breach.articles = [{ instrument: 'law-1', article: '7' }, { instrument: 'law-1', article: '9', note: 'as amended' }];
+  breach.threshold = 'serious harm';
+  breach.verification = 'unverified';
+  const md = buildReport({ findings, packs: [pack], lang: 'en' });
+  assert.match(md, /\*\*Limits of this pack:\*\* the telecom regulation only\./);
+  assert.match(md, /Reference: Arts\. 7, 9 \(as amended\) — Test Law/);
+  assert.match(md, /Threshold: serious harm/);
+  assert.match(md, /article reference not yet double-checked/);
+});
+
+test('every covered country renders in both languages with no broken value', () => {
+  const index = JSON.parse(readFileSync(join(HERE, '..', 'laws', '_index.json'), 'utf8'));
+  const covered = index.countries.filter((c) => c.status === 'covered').map((c) => c.code);
+  assert.ok(covered.length > 0);
+  for (const code of covered) {
+    for (const lang of ['ar', 'en']) {
+      // The pack notes are free prose and may use these words; everything else is built from fields.
+      const md = buildReport({ findings, countries: [code], lang }).replace(/<details>[\s\S]*?<\/details>/g, '');
+      for (const bad of ['[object Object]', 'NaN']) assert.ok(!md.includes(bad), `${code} ${lang}: report contains ${bad}`);
+      // A missing field shows up where a value is expected (after a label or bracket), not in the middle of a sentence.
+      for (const bad of ['undefined', 'null']) {
+        const slot = new RegExp(`(^|[:(—*\`|] ?)${bad}([)*\`|.:؛;,]|$| —)`, 'm');
+        assert.ok(!slot.test(md), `${code} ${lang}: report contains ${bad}`);
+      }
+      assert.ok(md.includes(lang === 'ar' ? '### العقوبات' : '### Penalties'), `${code} ${lang}: last category missing`);
+    }
+  }
 });
 
 test('report never gives a compliance verdict', () => {

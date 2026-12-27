@@ -106,9 +106,12 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile = {
   if (rows.length) p(...rows.map(([k, v]) => `- **${k}:** ${v}`));
   if (!profile.business && !profile.sector) p(t('_لم تُسجَّل بيانات عن النشاط. تُستكمل من الفريق._', '_No business details recorded. To be completed with the team._'));
 
+  // Pack fields that exist in English only (deadline, threshold, article notes) keep their direction in an Arabic report.
+  const en = (v) => (ar ? `<span dir="ltr">${v}</span>` : v);
   const instrumentStatus = (i) => {
-    const since = i.in_force_since ? t(` منذ ${i.in_force_since}`, ` since ${i.in_force_since}`) : '';
-    if (i.status === 'in_force') return t('سارٍ', 'in force') + since;
+    const computed = i.in_force_since_computed ? t(' (تاريخ محسوب من قاعدة بدء السريان وتاريخ النشر، وليس مطبوعاً في النص)', ' (date computed from the commencement rule and the publication date, not printed in the text)') : '';
+    const since = i.in_force_since ? t(` منذ ${i.in_force_since}`, ` since ${i.in_force_since}`) + computed : '';
+    if (i.status === 'in_force') return t('سارٍ', 'in force') + (since || t('، وتاريخ بدء السريان غير مطبوع في النص', ', start date not printed in the text'));
     if (i.status === 'enacted_not_in_force') return t('صدر ولم يدخل حيز النفاذ بعد', 'enacted, not yet in force');
     return t('وضعه الحالي غير محسوم', 'current status unclear');
   };
@@ -203,8 +206,13 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile = {
     p(`## ${num}. ${t('ما يطلبه القانون', 'What the law asks for')}: ${t(pack.name_ar, pack.name_en)}`);
     const titles = Object.fromEntries(pack.law.instruments.map((i) => [i.id, t(i.title_ar, i.title_en)]));
     p(...pack.law.instruments.map((i) => `- **${t(i.title_ar, i.title_en)}** — ${instrumentStatus(i)}${sourceCaveat(i) ? ` · ${sourceCaveat(i)}` : ''}`));
+    const scopeNote = t(pack.scope_note_ar, pack.scope_note_en);
+    if (scopeNote) p(`**${t('حدود هذه الحزمة', 'Limits of this pack')}:** ${scopeNote}`);
     const note = t(pack.law.notes_ar, pack.law.notes_en);
-    if (note) p(`> ${note}`);
+    if (note) p('<details>', `<summary>${t('ملاحظات على المصادر وطريقة القراءة', 'Notes on the sources and how they were read')}</summary>`, '', note, '', '</details>');
+    if (ar && pack.obligations.some((o) => o.deadline || o.threshold || o.articles?.some((x) => x.note))) {
+      p('_في هذا الإصدار تظهر خانات «المهلة» و«الحد» وتوضيحات أرقام المواد بالإنجليزية؛ نص القاعدة نفسه بالعربية._');
+    }
     const unreviewed = pack.obligations.some((o) => o.review !== 'lawyer_reviewed');
     if (unreviewed) p(t('_القواعد التالية مكتوبة من النص الرسمي ولم يراجعها محامٍ مرخّص في هذه الدولة._', '_The rules below are written from the official text and have not been reviewed by a lawyer admitted in this country._'));
 
@@ -212,13 +220,21 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile = {
       p(`### ${t(c.name_ar, c.name_en)}`);
       for (const o of pack.obligations.filter((x) => x.category === c.id)) {
         if (o.status === 'found') {
-          const refs = o.articles.map((a) => `${t('المادة', 'Art.')} ${a.article} (${titles[a.instrument] ?? a.instrument}${a.note ? ` — ${a.note}` : ''})`).join(t('؛ ', '; '));
-          const extra = [
-            o.deadline ? `${t('المهلة', 'Deadline')}: ${o.deadline}` : '',
-            o.threshold ? `${t('الحد', 'Threshold')}: ${o.threshold}` : '',
-            o.verification === 'verified' ? '' : t('رقم المادة لم يُراجَع مراجعة ثانية', 'article reference not yet double-checked'),
-          ].filter(Boolean).join(' · ');
-          p(`- ${t(o.summary_ar, o.summary_en)}`, `  - ${t('المرجع', 'Reference')}: ${refs}${extra ? ` · ${extra}` : ''}`);
+          // One line per instrument, so a long title is printed once however many articles it has.
+          const byInstrument = new Map();
+          for (const a of o.articles) {
+            if (!byInstrument.has(a.instrument)) byInstrument.set(a.instrument, []);
+            byInstrument.get(a.instrument).push(`${a.article}${a.note ? ` (${en(a.note)})` : ''}`);
+          }
+          const refs = [...byInstrument].map(([id, arts]) =>
+            `${arts.length > 1 ? t('المواد', 'Arts.') : t('المادة', 'Art.')} ${arts.join(t('، ', ', '))} — ${titles[id] ?? id}`);
+          p(
+            `- ${t(o.summary_ar, o.summary_en)}`,
+            ...refs.map((r) => `  - ${t('المرجع', 'Reference')}: ${r}`),
+            ...(o.deadline ? [`  - ${t('المهلة', 'Deadline')}: ${en(o.deadline)}`] : []),
+            ...(o.threshold ? [`  - ${t('الحد', 'Threshold')}: ${en(o.threshold)}`] : []),
+            ...(o.verification === 'verified' ? [] : [`  - ${t('رقم المادة لم يُراجَع مراجعة ثانية', 'article reference not yet double-checked')}`]),
+          );
         } else {
           const label = o.status === 'not_addressed' ? t('النص لا يتناول هذا', 'The text does not address this') : t('غير معروف', 'Unknown');
           p(`- _${label}:_ ${t(o.reason_ar, o.reason_en)}`);

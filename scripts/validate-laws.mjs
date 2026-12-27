@@ -76,6 +76,9 @@ export function validatePack(code, errors) {
       instruments.set(ins.id, ins);
       for (const f of ['title_ar', 'title_en']) if (!isText(ins[f])) errors.push(`${at}: ${f} is required`);
       if (!INSTRUMENT_STATUSES.includes(ins.status)) errors.push(`${at}: status must be one of ${INSTRUMENT_STATUSES.join(', ')}`);
+      if (ins.in_force_since != null && !/^\d{4}-\d{2}-\d{2}$/.test(ins.in_force_since)) errors.push(`${at}: in_force_since must be YYYY-MM-DD or null`);
+      if (ins.in_force_since != null && ins.status !== 'in_force') errors.push(`${at}: in_force_since is only for an instrument whose status is in_force`);
+      if ('in_force_since_computed' in ins && (ins.in_force_since_computed !== true || ins.in_force_since == null)) errors.push(`${at}: in_force_since_computed may only be true, and only beside a date`);
       const s = ins.source;
       if (!s) {
         errors.push(`${at}: source is required`);
