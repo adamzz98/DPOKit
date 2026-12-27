@@ -1,0 +1,99 @@
+{
+  "country": "MR",
+  "name_ar": "موريتانيا",
+  "name_en": "Mauritania",
+  "instruments": [
+    {
+      "id": "law-2017-020",
+      "type": "law",
+      "title_ar": "قانون رقم 2017-020 صادر بتاريخ 22 يوليو 2017 يتعلق بحماية البيانات ذات الطابع الشخصي",
+      "title_en": "Law No. 2017-020 of 22 July 2017 on the protection of personal data",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://msgg.gov.mr/JO/2017/mauritanie-jo-2017-1400.pdf",
+        "publisher": "Journal officiel de la République islamique de Mauritanie, n° 1400 of 15 November 2017, pp. 914-933 (Ministère Secrétariat général du Gouvernement, msgg.gov.mr)",
+        "kind": "official_gazette",
+        "language": "fr",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "decree-2022-13",
+      "type": "decree",
+      "title_ar": "مرسوم رقم 2022-13 بتاريخ 18 فبراير 2022 يتعلق بتشكيلة وتنظيم وسير عمل سلطة حماية البيانات ذات الطابع الشخصي",
+      "title_en": "Decree No. 2022-13 of 18 February 2022 on the composition, organisation and operation of the Personal Data Protection Authority",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://msgg.gov.mr/JO/2022/mauritanie-jo-2022-1505.pdf",
+        "publisher": "Journal officiel de la République islamique de Mauritanie, n° 1505 of 15 March 2022, pp. 178-189 (Ministère Secrétariat général du Gouvernement, msgg.gov.mr)",
+        "kind": "official_gazette",
+        "language": "fr",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "apd-internal-rules-2023",
+      "type": "regulation",
+      "title_ar": "النظام الداخلي لسلطة حماية البيانات ذات الطابع الشخصي (23 أكتوبر 2023)",
+      "title_en": "Internal Rules of the Personal Data Protection Authority (23 October 2023)",
+      "status": "in_force",
+      "in_force_since": "2023-10-23",
+      "source": {
+        "url": "https://www.apd.mr/fr/wp-content/uploads/2024/01/Reglement-Interieur-Autorite-de-Protection-des-Donnees-a-Caractere-Personnel-Copie.pdf",
+        "publisher": "Autorité de protection des données à caractère personnel (apd.mr)",
+        "kind": "regulator",
+        "language": "fr",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "apd-deliberation-004-2025",
+      "type": "regulation",
+      "title_ar": "مداولة رقم 004/2025، معدَّلة، تحدد شروط وقواعد إجراءات تحويل البيانات ذات الطابع الشخصي إلى الخارج",
+      "title_en": "Deliberation No. 004/2025, as amended, setting the conditions and procedural rules for transferring personal data abroad",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://www.apd.mr/%d8%a7%d9%84%d9%85%d8%af%d8%a7%d9%88%d9%84%d8%a9-%d8%b1%d9%82%d9%85-004-2025-%d8%aa%d8%ad%d8%af%d8%af-%d8%b4%d8%b1%d9%88%d8%b7-%d9%88%d9%82%d9%88%d8%a7%d8%b9%d8%af-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7/",
+        "publisher": "سلطة حماية البيانات ذات الطابع الشخصي (apd.mr)",
+        "kind": "regulator",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "apd-deliberation-005-2025",
+      "type": "regulation",
+      "title_ar": "مداولة رقم 005/2025، معدَّلة، تتعلّق بالشروط الدنيا الواجبة عند الاستعانة بالخدمات السحابية (Cloud) في الخارج",
+      "title_en": "Deliberation No. 005/2025, as amended, on the minimum conditions for using cloud services abroad",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://www.apd.mr/%d8%a7%d9%84%d9%85%d8%af%d8%a7%d9%88%d9%84%d8%a9-%d8%b1%d9%82%d9%85-005-2025-%d8%aa%d8%aa%d8%b9%d9%84%d9%91%d9%82-%d8%a8%d8%a7%d9%84%d8%b4%d8%b1%d9%88%d8%b7-%d8%a7%d9%84%d8%af%d9%86%d9%8a%d8%a7-%d8%a7/",
+        "publisher": "سلطة حماية البيانات ذات الطابع الشخصي (apd.mr)",
+        "kind": "regulator",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    }
+  ],
+  "regulator": {
+    "name_ar": "سلطة حماية البيانات ذات الطابع الشخصي",
+    "name_en": "Personal Data Protection Authority (Autorité de protection des données à caractère personnel, APD)",
+    "url": "https://www.apd.mr"
+  },
+  "not_covered": [
+    "Other deliberations of the authority published on apd.mr: No. 2025/002 (customer management) and No. 001/2024 (communicating data to a third party authorised by law) were read but are not cited; No. 002/2024 (human resources management), No. 2024/006 and No. 2024/007 (video surveillance) were not read. The authority's opinions on individual public-sector projects are also left out.",
+    "The authority's declaration, authorisation and opinion forms, its standards for simplified declarations and its list of processing exempt from declaration (law arts. 33, 35 and 36; decree arts. 36 and 37): not retrieved.",
+    "The authority's compliance guide and data processing guide (guidance documents on apd.mr): not read.",
+    "Related laws and decrees listed on the authority's site but not read: Law 2016-006 (information society), Law 2016-007 (cybercrime), Law 2018-022 (electronic transactions), Law 2024-011 (subscriber identification), Decree 2022-021 (retention of electronic data and filtering).",
+    "Texts the law refers to: the civil status code (Law 2011-003), the electronic communications law (Law 2013-025), the press and audiovisual laws, the Penal Code and the Code of Criminal Procedure.",
+    "The African Union Convention on Cyber Security and Personal Data Protection, whose ratification was authorised by Law 2023-002 (title seen on the official gazette portal; text not read).",
+    "The decrees appointing the authority's president, members and secretary general (titles seen on the official gazette portal; texts not read).",
+    "Any text published after 27 December 2026, and any amendment whose title does not contain the words 'données à caractère personnel' (the only search run on the official gazette portal)."
+  ],
+  "notes_en": "Sources. Law 2017-020 and Decree 2022-13 were read in full in the French edition of the official gazette on the government secretariat's site (PDFs with a text layer). A signed scan of the law, hosted by the same secretariat and by the authority, was used to cross-check the penalty articles and deadlines; it matches the gazette on the articles checked. The Arabic copies of the law and the decree on the authority's site are scans without a text layer. A second reader rendered their pages as images and read the articles that carry deadlines, amounts and penalties: law arts. 18 to 24, 33 to 41, 43 (items 6 to 11) to 45, 50, 51, 61 to 63 and 78 to 100; decree arts. 32, 36 to 44 and 47 to 58. On those articles the Arabic copy gives the same deadlines, prison terms and fine figures as the French gazette; the differences found are in the words of some fine amounts (point 3 below) and in wording: the Arabic copy of the law uses 'الترويج' for 'prospection' (the term used in this pack), while the Arabic copy of the decree uses 'البحث' in art. 52 and does not repeat 'separately from any other information' (art. 52) or 'separately from any other question' (art. 53). The rest of the Arabic copies was not read, and the pack does not say which language version prevails. The internal rules were read in the French PDF published by the authority (text layer); their Arabic text, also published by the authority, was compared on arts. 21, 29, 32 to 34, 43 and 44 and gives the same periods, with one difference in art. 34 (point 4 below). The two deliberations were read in Arabic on the authority's website (HTML pages, no PDF). In this pack 'verified' means checked against the French gazette text, and against the Arabic copy for the articles listed above. In force. Neither the law (art. 101) nor the decree (art. 59) has a commencement clause; both only order publication. The law was published in gazette n° 1400 of 15 November 2017 and the decree in gazette n° 1505 of 15 March 2022. in_force_since is null for both because no entry-into-force date is printed. The law is treated as in force because the decree implements it and the authority applies it in deliberations dated 2024 to 2026. On the official gazette portal, a title search for 'données à caractère personnel' on 27 December 2026 returned no amending law. Art. 99 gives processing 3 years (State, public establishments, local authorities, private bodies running a public service) or 2 years (others) to comply, counted from the entry into force of the law and the effective setting-up of the authority; the texts read do not print the date on which the authority was effectively set up, so the end of these periods is not stated here. Internal rules: art. 49 says they take effect when the Prime Minister approves them, and the recitals of deliberations 004/2025 and 005/2025 say that approval was given on 23 October 2023; that date is used for in_force_since. The saved copy is signed at Nouakchott on 23 October 2023. The same recitals call the internal rules 'amended' (المعدل); the saved texts do not show whether this describes the saved copy of 23 October 2023 or a later change; no other version is among the saved texts. Art. 47 of the internal rules says the deliberation adopting them is published in the official gazette; that publication was not retrieved. Deliberations 004/2025 and 005/2025 carry no commencement clause. The pages read carry 'amended' (معدَّلة) in the title; the texts end 'done at Nouakchott' on 14 July 2025 (004/2025) and 30 July 2025 (005/2025); under the title each page also prints two dates, '30 أبريل 2026' and 'بتاريخ 17 أبريل 2026' (004/2025) or 'بتاريخ 20 أبريل 2026' (005/2025), without saying what they refer to. The pack therefore does not state what the amendment changed or when the amended versions took effect; in_force_since is null for both. Points to read with care. (1) Decree art. 39 lists a period of fifteen (15) days, counted from the date of the receipt or acknowledgment of filing, to notify a decision to move a declared processing to the authorisation regime, while art. 40 of the same decree says seven (7) days following the day the declaration is filed; the internal rules (art. 29) say fifteen (15) days and attribute them to art. 40 of the decree. Law art. 33 says the receipt for a declaration is issued 'immediately', while decree art. 39 gives 24 hours. The summaries state each period with its own article. (2) Law art. 97, item 2 (dissolution of a legal person) is garbled in the gazette, in the signed scan and in the Arabic copy; the pack says so and does not rely on it. (3) Four penalty articles print a fine whose words and figures disagree; the pack reports both as printed and chooses neither. Art. 85: 'cinquante (50.000) à cinq cent mille (500.000)', Arabic 'خمسين (50.000) إلى خمسمائة ألف (500.000)'; arts. 86 to 89 borrow these penalties. Art. 90: 'cinquante (50.000 ) à cinq cent mille (500.000)', Arabic the same as in art. 85; art. 91 borrows these penalties. Art. 92: 'cent (100.000) à cinq cent mille (500.000)', Arabic 'مائة (100.000) إلى خمسمائة (500.000)'. Art. 94, second paragraph: 'cinquante mille (50.000) à deux cents (200.000)', Arabic 'خمسين (50.000) إلى مائتي ألف (200.000)', with a prison term printed 'quinze jours (15) à (2) mois', Arabic 'خمسة عشر يوما (15) إلى شهرين (2)'. The figures are the same in both languages; only the words differ. (4) Sanction procedure: law art. 79 says urgent measures are taken 'après procédure contradictoire', while decree art. 32 begins 'Sauf cas d'urgence prévu à l'article 79' before setting the hearing guarantees; internal rules art. 34 counts the 15 days before the hearing from the sending of the registered letter in the French text and 'from the date of the notice' in the Arabic text. (5) All amounts are given in ouguiya exactly as printed in the July 2017 text; whether any later currency measure changes how they are read was not checked. (6) Deliberation 004/2025 art. 1 requires prior authorisation for any transfer abroad, of whatever kind, to a State that is not on the authority's list, and its art. 3 allows the exceptional cases 'after notifying' the authority, while law art. 22 speaks of informing the authority beforehand and law art. 24 allows the same exceptional cases without printing any notice or authorisation step; the summaries state each rule with its own article and do not reconcile them. (7) Verification. Eight entries are left unverified: the six that rest on a fine whose words and figures disagree (retention, both sensitive-data entries, direct marketing, the security-measures entry that cites art. 88, criminal penalties for natural persons), the legal-persons entry (art. 97 item 2 is garbled and its fine is a multiple of those maxima), and the administrative-sanctions entry (the French and Arabic texts of internal rules art. 34 differ).",
+  "notes_ar": "المصادر. قُرئ القانون رقم 2017-020 والمرسوم رقم 2022-13 كاملين في الطبعة الفرنسية من الجريدة الرسمية على موقع الأمانة العامة للحكومة (ملفات PDF تحتوي على نص قابل للقراءة). استُعملت نسخة موقّعة ممسوحة ضوئياً من القانون، منشورة على موقع الأمانة العامة نفسها وعلى موقع السلطة، لمراجعة مواد العقوبات والآجال، وهي مطابقة لنص الجريدة في المواد التي روجعت. النسختان العربيتان من القانون والمرسوم على موقع السلطة صور ممسوحة بلا نص قابل للاستخراج. حوّل قارئ ثانٍ صفحاتهما إلى صور وقرأ المواد التي تتضمن آجالاً ومبالغ وعقوبات: من القانون المواد 18 إلى 24، و33 إلى 41، و43 (البنود 6 إلى 11) إلى 45، و50 و51، و61 إلى 63، و78 إلى 100؛ ومن المرسوم المواد 32، و36 إلى 44، و47 إلى 58. في هذه المواد تورد النسخة العربية الآجال ومدد الحبس وأرقام الغرامات نفسها الواردة في الطبعة الفرنسية من الجريدة الرسمية؛ والفروق الموجودة تخص حروف بعض مبالغ الغرامات (النقطة 3 أدناه) والصياغة: تستعمل النسخة العربية من القانون كلمة «الترويج» مقابل «prospection» (وهي المستعملة في هذه الحزمة)، بينما تستعمل النسخة العربية من المرسوم كلمة «البحث» في المادة 52 ولا تكرر عبارة «بشكل منفصل عن أي معلومة أخرى» (المادة 52) ولا «بشكل منفصل عن أي سؤال آخر» (المادة 53). لم يُقرأ باقي النسختين العربيتين، ولا تحدد هذه الحزمة أي الصيغتين اللغويتين هي المرجّحة. قُرئ النظام الداخلي في ملف PDF الفرنسي الذي نشرته السلطة (يحتوي على نص)، وقورن نصه العربي الذي نشرته السلطة أيضاً في المواد 21 و29 و32 إلى 34 و43 و44، وهو يورد الآجال نفسها مع فرق واحد في المادة 34 (النقطة 4 أدناه). قُرئت المداولتان بالعربية على موقع السلطة (صفحات ويب بلا ملف PDF). كلمة «verified» في هذه الحزمة تعني المطابقة مع نص الطبعة الفرنسية من الجريدة الرسمية، ومع النسخة العربية في المواد المذكورة أعلاه. السريان. لا يتضمن القانون (المادة 101) ولا المرسوم (المادة 59) حكماً يحدد تاريخ بدء العمل بهما، فكلاهما يأمر بالنشر فقط. نُشر القانون في العدد 1400 من الجريدة الرسمية بتاريخ 15 نوفمبر 2017 والمرسوم في العدد 1505 بتاريخ 15 مارس 2022. تُرك تاريخ السريان فارغاً لهما لأن النصين لا يذكران تاريخاً لبدء السريان. اعتُبر القانون سارياً لأن المرسوم يطبّقه ولأن السلطة تستند إليه في مداولات مؤرخة بين 2024 و2026. لم يُظهر البحث بالعنوان عن عبارة «données à caractère personnel» في بوابة الجريدة الرسمية يوم 27 ديسمبر 2026 أي قانون معدِّل. تمنح المادة 99 المعالجات مهلة ثلاث سنوات (الدولة والمؤسسات العمومية والمجموعات المحلية والأشخاص الاعتباريون الخواص المسيّرون لمرفق عمومي) أو سنتين (غيرهم) للمطابقة، تُحسب من تاريخ سريان القانون والإنشاء الفعلي للسلطة؛ والنصوص المقروءة لا تذكر تاريخ الإنشاء الفعلي للسلطة، لذلك لا تحدد هذه الحزمة نهاية هاتين المهلتين. النظام الداخلي: تنص المادة 49 على أنه يسري من تاريخ مصادقة الوزير الأول عليه، وتذكر حيثيات المداولتين 004/2025 و005/2025 أن المصادقة تمت بتاريخ 23 أكتوبر 2023، وقد استُعمل هذا التاريخ تاريخاً للسريان. النسخة المحفوظة موقّعة في نواكشوط بتاريخ 23 أكتوبر 2023. وتصف الحيثيات نفسها النظام الداخلي بأنه «المعدل»؛ ولا تبيّن النصوص المحفوظة هل يقصد هذا الوصف النسخة المحفوظة المؤرخة في 23 أكتوبر 2023 أم تغييراً لاحقاً؛ ولا توجد بين النصوص المحفوظة نسخة أخرى. وتنص المادة 47 من النظام الداخلي على أن المداولة المتضمنة اعتماده تُنشر في الجريدة الرسمية، ولم يُعثر على هذا النشر. لا تتضمن المداولتان 004/2025 و005/2025 حكماً يحدد تاريخ السريان. تحمل الصفحتان المقروءتان كلمة «معدَّلة» في العنوان؛ وينتهي النصان بعبارة «حرر في انواكشوط» بتاريخ 14 يوليو 2025 (004/2025) و30 يوليو 2025 (005/2025)؛ وتحت العنوان تطبع كل صفحة تاريخين: «30 أبريل 2026» و«بتاريخ 17 أبريل 2026» (004/2025) أو «بتاريخ 20 أبريل 2026» (005/2025)، دون بيان ما يشيران إليه. لذلك لا تذكر هذه الحزمة ما الذي غيّره التعديل ولا متى بدأ العمل بالصيغة المعدلة، وتُرك تاريخ السريان فارغاً للمداولتين. نقاط تُقرأ بحذر. (1) تذكر المادة 39 من المرسوم أجل خمسة عشر (15) يوماً، يُحسب من تاريخ الوصل أو إشعار استلام الإيداع، لتبليغ قرار إخضاع معالجة مصرّح بها لنظام الترخيص، بينما تذكر المادة 40 من المرسوم نفسه سبعة (7) أيام موالية ليوم إيداع التصريح؛ ويذكر النظام الداخلي (المادة 29) خمسة عشر (15) يوماً وينسبها إلى المادة 40 من المرسوم. وتنص المادة 33 من القانون على تسليم وصل التصريح «فوراً»، بينما تمنح المادة 39 من المرسوم 24 ساعة. تذكر الملخصات كل أجل مع مادته. (2) البند 2 من المادة 97 من القانون (حل الشخص الاعتباري) مضطرب الصياغة في الجريدة الرسمية وفي النسخة الموقعة وفي النسخة العربية؛ وتذكر الحزمة ذلك ولا تعتمد عليه. (3) أربع مواد عقابية تطبع غرامة لا تتطابق حروفها وأرقامها؛ وتورد الحزمة الصيغتين كما طُبعتا ولا ترجّح. المادة 85: «cinquante (50.000) à cinq cent mille (500.000)»، وبالعربية «خمسين (50.000) إلى خمسمائة ألف (500.000)»؛ والمواد 86 إلى 89 تحيل إلى هذه العقوبات. المادة 90: «cinquante (50.000 ) à cinq cent mille (500.000)»، وبالعربية كما في المادة 85؛ والمادة 91 تحيل إلى هذه العقوبات. المادة 92: «cent (100.000) à cinq cent mille (500.000)»، وبالعربية «مائة (100.000) إلى خمسمائة (500.000)». الفقرة الثانية من المادة 94: «cinquante mille (50.000) à deux cents (200.000)»، وبالعربية «خمسين (50.000) إلى مائتي ألف (200.000)»، مع مدة حبس مطبوعة «quinze jours (15) à (2) mois»، وبالعربية «خمسة عشر يوما (15) إلى شهرين (2)». الأرقام واحدة في اللغتين، والاختلاف في الحروف فقط. (4) إجراءات العقوبات: تنص المادة 79 من القانون على أن التدابير الاستعجالية تُتخذ بعد إجراءات حضورية، بينما تبدأ المادة 32 من المرسوم بعبارة «باستثناء حالة الاستعجال المنصوص عليها في المادة 79» قبل تحديد ضمانات الاستماع؛ وتحسب المادة 34 من النظام الداخلي أجل الخمسة عشر يوماً السابق للجلسة من إرسال الرسالة المضمونة في النص الفرنسي و«من تاريخ الإشعار المذكور آنفا» في النص العربي. (5) كل المبالغ مذكورة بالأوقية كما وردت في نص يوليو 2017؛ ولم يُتحقق مما إذا كان أي إجراء نقدي لاحق يغيّر طريقة قراءتها. (6) تشترط المادة الأولى من المداولة 004/2025 ترخيصاً مسبقاً لأي نقل إلى الخارج، مهما كان نوعه، إلى دولة غير واردة في لائحة السلطة، وتجيز مادتها 3 الحالات الاستثنائية «بعد إشعار» السلطة، بينما تتحدث المادة 22 من القانون عن إخبار السلطة مسبقاً وتجيز المادة 24 من القانون الحالات الاستثنائية نفسها دون ذكر إشعار أو ترخيص؛ والملخصات تذكر كل قاعدة مع مادتها دون توفيق بينها. (7) التحقق. تُركت ثمانية مداخل دون وسم «verified»: المداخل الستة التي تستند إلى غرامة لا تتطابق حروفها وأرقامها (مدة الاحتفاظ، ومدخلا البيانات الحساسة، والترويج المباشر، ومدخل تدابير الأمن الذي يستشهد بالمادة 88، والعقوبات الجزائية على الأشخاص الطبيعيين)، ومدخل الأشخاص الاعتباريين (البند 2 من المادة 97 مضطرب وغرامته مضاعَف لتلك الحدود القصوى)، ومدخل العقوبات الإدارية (النصان الفرنسي والعربي للمادة 34 من النظام الداخلي يختلفان)."
+}
