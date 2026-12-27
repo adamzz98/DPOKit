@@ -4,8 +4,8 @@ import { cpSync, mkdtempSync, mkdirSync, writeFileSync, rmSync, readdirSync, sta
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { scan } from '../scanner/scan.mjs';
-import { classify } from '../scanner/lib/pii.mjs';
+import { scan } from '../skills/dpokit/scanner/scan.mjs';
+import { classify } from '../skills/dpokit/scanner/lib/pii.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const SECRET = 'FAKE_SECRET_THE_SCANNER_MUST_NOT_READ';

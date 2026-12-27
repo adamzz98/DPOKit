@@ -8,7 +8,7 @@ Replace `<cc>` with the lower-case country code and `XX` with the upper-case one
 
 ## What to check
 
-For each entry in `laws/<cc>/obligations.json` with status `found`:
+For each entry in `skills/dpokit/laws/<cc>/obligations.json` with status `found`:
 
 1. Open the saved official text in `.sources/<cc>/` and find every cited article. Confirm the article exists under that number and says what `summary_en` and `summary_ar` claim: who has the duty, what the duty is, every deadline, amount and threshold, and the `deadline`, `threshold` and `applies_to` fields.
 2. Check that `summary_ar` and `summary_en` say the same thing.
@@ -42,7 +42,7 @@ If only a translation is saved, an entry can be `verified` against it; the repor
 - Use only the saved official text. Never your memory, and never the web for the substance of a rule. You may re-download a source listed in `law.json` if a saved file is unreadable.
 - Do not delete entries. Do not change `review`; it stays `unreviewed` until a lawyer reviews the rule.
 - Keep summaries short and free of any verdict on anyone's compliance.
-- Edit only `laws/<cc>/`. Do not edit `laws/_index.json`.
+- Edit only `skills/dpokit/laws/<cc>/`. Do not edit `skills/dpokit/laws/_index.json`.
 - Finish with `node scripts/validate-laws.mjs --only XX` from the repository root. It must pass.
 
 ## Report

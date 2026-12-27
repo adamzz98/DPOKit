@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { scan } from '../scanner/scan.mjs';
-import { buildReport, loadPack } from '../report/build-report.mjs';
+import { scan } from '../skills/dpokit/scanner/scan.mjs';
+import { buildReport, loadPack } from '../skills/dpokit/report/build-report.mjs';
 import { loadCategories } from '../scripts/validate-laws.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -84,7 +84,7 @@ test('a pack limit is shown above the rules, and each instrument title is printe
 });
 
 test('every covered country renders in both languages with no broken value', () => {
-  const index = JSON.parse(readFileSync(join(HERE, '..', 'laws', '_index.json'), 'utf8'));
+  const index = JSON.parse(readFileSync(join(HERE, '..', 'skills', 'dpokit', 'laws', '_index.json'), 'utf8'));
   const covered = index.countries.filter((c) => c.status === 'covered').map((c) => c.code);
   assert.ok(covered.length > 0);
   for (const code of covered) {

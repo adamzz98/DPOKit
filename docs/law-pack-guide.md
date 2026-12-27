@@ -1,6 +1,6 @@
 # How to write a country law pack
 
-A law pack tells DPOKit what one country's data-protection law requires. It is two JSON files in `laws/<cc>/` (lower-case ISO code, e.g. `laws/eg/`).
+A law pack tells DPOKit what one country's data-protection law requires. It is two JSON files in `skills/dpokit/laws/<cc>/` (lower-case ISO code, e.g. `skills/dpokit/laws/eg/`).
 
 The pack is only as good as its sourcing. A wrong article number in a compliance tool does real harm, so the rules below are strict.
 
@@ -54,7 +54,7 @@ The pack is only as good as its sourcing. A wrong article number in a compliance
 
 ## `obligations.json`
 
-Every category in `schema/categories.json` needs at least one entry. A category may have several entries when the law sets several distinct duties.
+Every category in `skills/dpokit/schema/categories.json` needs at least one entry. A category may have several entries when the law sets several distinct duties.
 
 ```json
 {
@@ -108,7 +108,7 @@ Replace `<cc>` with the lower-case country code and `XX` with the upper-case one
 
 1. Find the official text of the main law, and of its executive regulations or amending laws if they have been issued. A draft or a bill is not an instrument; do not cite it.
 2. Save what you read under `.sources/<cc>/`. Download with `curl -L -A "Mozilla/5.0"` and send no personal details. Convert PDFs with `pdftotext -layout in.pdf out.txt`. If a PDF is a scan with no text layer, read its pages as images and write, for every article you cite, a note with the page number and what the article says into `.sources/<cc>/notes.md`. For HTML, save the page text as `.txt`.
-3. Read the whole of each instrument. Then write `laws/<cc>/law.json` and `laws/<cc>/obligations.json`.
+3. Read the whole of each instrument. Then write `skills/dpokit/laws/<cc>/law.json` and `skills/dpokit/laws/<cc>/obligations.json`.
 4. Run the check below until it passes.
 5. Self-check: for every article you cited, reopen the saved text and confirm the article says what your summary says. Fix it, or downgrade it to `unknown`.
 
@@ -118,7 +118,7 @@ Impact assessments and prior consultation of the regulator go under `records_of_
 
 If the law applies only to one sector (for example telecom licensees), say so plainly in the `scope` entry and in `notes_en` / `notes_ar`.
 
-The report shows `notes_en` / `notes_ar` folded away under the country heading, so keep them for how the texts were found and read. A limit the reader must not miss (one sector only, an implementing regulation that was not retrieved, two language versions that disagree) also goes in `scope_note_en` / `scope_note_ar` on the country's line in `laws/_index.json`; the report and the README print it in full view.
+The report shows `notes_en` / `notes_ar` folded away under the country heading, so keep them for how the texts were found and read. A limit the reader must not miss (one sector only, an implementing regulation that was not retrieved, two language versions that disagree) also goes in `scope_note_en` / `scope_note_ar` on the country's line in `skills/dpokit/laws/_index.json`; the report and the README print it in full view.
 
 ## Check your pack
 
@@ -126,4 +126,4 @@ The report shows `notes_en` / `notes_ar` folded away under the country heading, 
 node scripts/validate-laws.mjs --only XX
 ```
 
-Do not edit `laws/_index.json`; the maintainer flips a country to `covered` once the pack passes.
+Do not edit `skills/dpokit/laws/_index.json`; the maintainer flips a country to `covered` once the pack passes.

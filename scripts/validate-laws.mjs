@@ -9,7 +9,9 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-export const LAWS = join(ROOT, 'laws');
+// Everything the installed skill needs lives in one folder, so it can be copied on its own.
+export const SKILL = join(ROOT, 'skills', 'dpokit');
+export const LAWS = join(SKILL, 'laws');
 
 export const ARAB_LEAGUE = [
   'DZ', 'BH', 'KM', 'DJ', 'EG', 'IQ', 'JO', 'KW', 'LB', 'LY', 'MR',
@@ -40,7 +42,7 @@ const rel = (p) => p.replace(ROOT, '').replace(/^[\\/]/, '').replaceAll('\\', '/
 const isText = (v) => typeof v === 'string' && v.trim().length > 0;
 
 export function loadCategories() {
-  const data = JSON.parse(readFileSync(join(ROOT, 'schema', 'categories.json'), 'utf8'));
+  const data = JSON.parse(readFileSync(join(SKILL, 'schema', 'categories.json'), 'utf8'));
   return data.categories.map((c) => c.id);
 }
 

@@ -86,6 +86,8 @@ See [docs/law-pack-guide.md](docs/law-pack-guide.md).
 - Field detection works on names. It can miss personal data in oddly named columns, and a matching name is not proof.
 - Organisational duties, such as appointing a DPO, registering with the regulator, or having a breach procedure, do not show in code. The report lists them as questions.
 - Laws change. Each pack records the date its text was read.
+- In the Arabic report, the short "deadline" and "threshold" lines and the explanations beside article numbers are still in English in this version. The rule itself is in Arabic.
+- "Status unclear" in the table means the text was read but it could not be confirmed that the instrument is applied today; the report says so at the top of that country's section.
 
 ## Contributing
 
