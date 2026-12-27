@@ -11,6 +11,7 @@
   "scripts": {
     "validate": "node scripts/validate-laws.mjs",
     "coverage": "node scripts/validate-laws.mjs --coverage",
+    "coverage:write": "node scripts/update-coverage.mjs",
     "scan": "node scanner/scan.mjs",
     "report": "node report/build-report.mjs",
     "test": "node --test \"tests/**/*.test.mjs\""

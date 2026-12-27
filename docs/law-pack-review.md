@@ -1,0 +1,50 @@
+# Second pass: checking a law pack
+
+A pack is written by one reader and checked by another. This is the checker's guide. Read [law-pack-guide.md](law-pack-guide.md) first for the file formats and sourcing rules.
+
+Wrong article numbers in a compliance tool do real harm. Be strict and take nothing on trust. The author's `notes.md` is a finding aid, not evidence.
+
+Replace `<cc>` with the lower-case country code and `XX` with the upper-case one.
+
+## What to check
+
+For each entry in `laws/<cc>/obligations.json` with status `found`:
+
+1. Open the saved official text in `.sources/<cc>/` and find every cited article. Confirm the article exists under that number and says what `summary_en` and `summary_ar` claim: who has the duty, what the duty is, every deadline, amount and threshold, and the `deadline`, `threshold` and `applies_to` fields.
+2. Check that `summary_ar` and `summary_en` say the same thing.
+3. Decide:
+   - Everything matches: set `"verification": "verified"`.
+   - The article number is wrong and you find the right one in the text: fix it, then verify.
+   - A deadline, amount or claim is not what the text says: correct both summaries to match the text, then verify.
+   - You cannot confirm it from the saved text: leave it `unverified`.
+   - The text contradicts it and you cannot state the right rule: change the entry to `unknown` with `reason_ar` / `reason_en` and remove its articles.
+
+For entries with status `not_addressed`: search the saved text for the topic. If the text does address it, write the entry properly as `found` with its article and leave it `unverified`, since nobody else has read your reading.
+
+Check `law.json` too: titles, numbers, dates, gazette references, regulator and status. Fix what the text contradicts. Set `in_force_since` only if the text or the gazette states the date. If the text does not settle whether an instrument is in force, the status is `status_unclear`.
+
+## Which language governs
+
+The original-language text governs. For most Arab states that is Arabic; a French or English version is usually a translation, and the gazette often says so.
+
+If the pack was written from a translation and the original is saved, check every deadline, amount, threshold and "who must do it" against the original as well. Where the two disagree, follow the original, say in the summary that the translation differs, and do not mark the entry `verified`.
+
+If only a translation is saved, an entry can be `verified` against it; the report already tells the reader the law was read in translation.
+
+## Tidy the references
+
+- `article` is the short number as printed (`"45 bis 8"`), cited under the instrument whose numbering it belongs to. An article inserted into an older law by an amending law belongs to the older law's instrument.
+- Explanations go in the optional `note` (`"inserted by art. 6 of Law 25-11"`), not inside `article`. Lose no information when moving them.
+- Impact assessments and prior consultation of the regulator go under `records_of_processing`, as their own entry. Move them there if the author filed them elsewhere.
+
+## Rules
+
+- Use only the saved official text. Never your memory, and never the web for the substance of a rule. You may re-download a source listed in `law.json` if a saved file is unreadable.
+- Do not delete entries. Do not change `review`; it stays `unreviewed` until a lawyer reviews the rule.
+- Keep summaries short and free of any verdict on anyone's compliance.
+- Edit only `laws/<cc>/`. Do not edit `laws/_index.json`.
+- Finish with `node scripts/validate-laws.mjs --only XX` from the repository root. It must pass.
+
+## Report
+
+Say how many entries you verified, corrected, left unverified and downgraded. List every correction: what the pack said, what the text says, and the article. Note any change to `law.json`, and what a lawyer should look at first.
