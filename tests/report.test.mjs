@@ -1,0 +1,75 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { scan } from '../scanner/scan.mjs';
+import { buildReport, loadPack } from '../report/build-report.mjs';
+import { loadCategories } from '../scripts/validate-laws.mjs';
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const findings = scan(join(HERE, 'fixtures', 'shop'));
+
+// A made-up country, used only to test rendering. It is not a real law.
+const fakePack = {
+  code: 'ZZ', name_ar: 'دولة اختبار', name_en: 'Testland', status: 'covered',
+  law: {
+    country: 'ZZ',
+    instruments: [{ id: 'law-1', title_ar: 'قانون اختبار', title_en: 'Test Law', source: { url: 'https://example.test/law', publisher: 'Test Gazette', retrieved: '2026-01-01' } }],
+    regulator: { name_ar: 'جهة اختبار', name_en: 'Test Authority' },
+  },
+  obligations: loadCategories().map((category) =>
+    category === 'breach_notification'
+      ? { category, status: 'found', summary_ar: 'إخطار الجهة بالخرق.', summary_en: 'Notify the authority of a breach.', articles: [{ instrument: 'law-1', article: '7' }], deadline: '72 hours', review: 'unreviewed', verification: 'verified' }
+      : category === 'children_data'
+        ? { category, status: 'not_addressed', reason_ar: 'لا يوجد حكم خاص.', reason_en: 'No specific provision.', review: 'unreviewed' }
+        : { category, status: 'unknown', reason_ar: 'لم يُحدَّد.', reason_en: 'Not determined.', review: 'unreviewed' },
+  ),
+};
+
+test('Arabic report ties a found obligation to its article and source', () => {
+  const md = buildReport({ findings, packs: [fakePack], lang: 'ar' });
+  assert.match(md, /^<div dir="rtl">/);
+  assert.match(md, /إخطار الجهة بالخرق\./);
+  assert.match(md, /المادة 7 \(قانون اختبار\)/);
+  assert.match(md, /المهلة: 72 hours/);
+  assert.match(md, /https:\/\/example\.test\/law/);
+  assert.match(md, /لم يراجعها محامٍ/);
+});
+
+test('report shows unknown and not-addressed categories instead of hiding them', () => {
+  const md = buildReport({ findings, packs: [fakePack], lang: 'en' });
+  assert.match(md, /_The text does not address this:_ No specific provision\./);
+  assert.match(md, /_Unknown:_ Not determined\./);
+  for (const heading of ['Breach notification', 'Cross-border transfer', 'Penalties']) assert.ok(md.includes(`### ${heading}`));
+});
+
+test('report lists inventory and relates it to categories', () => {
+  const md = buildReport({ findings, packs: [fakePack], lang: 'en' });
+  assert.match(md, /`users` \| `email` \| Email/);
+  assert.match(md, /`users\.religion` — Religion/);
+  assert.match(md, /Stripe \(Payments\)/);
+  assert.match(md, /Draft record of processing activities/);
+});
+
+test('report never gives a compliance verdict', () => {
+  for (const lang of ['ar', 'en']) {
+    const md = buildReport({ findings, packs: [fakePack], lang });
+    assert.doesNotMatch(md, /non-compliant|is compliant|are compliant|غير متوافق|مخالف للقانون|متوافق مع القانون/i);
+  }
+});
+
+test('uncovered countries are named as uncovered, with no legal content', () => {
+  const md = buildReport({ findings, countries: ['IQ'], lang: 'en' });
+  assert.match(md, /Iraq.*No comprehensive data-protection law found/);
+  assert.doesNotMatch(md, /What the law asks for/);
+  assert.equal(loadPack('IQ').status, 'no_comprehensive_law');
+});
+
+test('report shows changes since a previous scan', () => {
+  const previous = structuredClone(findings);
+  previous.third_parties = previous.third_parties.filter((t) => t.id !== 'stripe');
+  previous.personal_data_fields.push({ table: 'old', column: 'email', kind: 'email' });
+  const md = buildReport({ findings, packs: [], lang: 'en', previous });
+  assert.match(md, /Third parties — new:\*\* `Stripe`/);
+  assert.match(md, /Personal-data fields — no longer present:\*\* `old\.email`/);
+});

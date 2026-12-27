@@ -1,0 +1,75 @@
+{
+  "description": "How scan findings relate to each obligation category, and what to ask the DPO when code cannot answer. `findings` names selectors implemented in report/build-report.mjs.",
+  "categories": {
+    "scope": {
+      "findings": [],
+      "ask_ar": "في أي دول يعمل النشاط، وأين يقيم الأشخاص الذين تُجمع بياناتهم؟",
+      "ask_en": "In which countries does the business operate, and where do the people whose data is collected live?"
+    },
+    "lawful_basis_consent": {
+      "findings": ["forms", "tracking_services", "consent_mechanism"],
+      "ask_ar": "على أي أساس تُجمع كل مجموعة بيانات (موافقة، عقد، التزام قانوني)؟ وهل تُسجَّل الموافقة ويمكن سحبها؟",
+      "ask_en": "On what basis is each set of data collected (consent, contract, legal duty)? Is consent recorded, and can it be withdrawn?"
+    },
+    "data_subject_rights": {
+      "findings": ["personal_data_tables"],
+      "ask_ar": "كيف يطلب الشخص الاطلاع على بياناته أو تصحيحها أو حذفها؟ ومن يرد وخلال كم يوم؟",
+      "ask_en": "How does a person ask to see, correct or delete their data? Who answers, and within how many days?"
+    },
+    "dpo": {
+      "findings": [],
+      "ask_ar": "هل عُيّن مسؤول حماية بيانات؟ وهل هو مسجّل لدى الجهة المختصة إن كان القانون يطلب ذلك؟",
+      "ask_en": "Has a data protection officer been appointed, and registered with the regulator where the law requires it?"
+    },
+    "registration_licensing": {
+      "findings": [],
+      "ask_ar": "هل سُجّل النشاط أو حصل على الترخيص أو التصريح المطلوب من الجهة المختصة؟",
+      "ask_en": "Has the business registered or obtained the licence or permit the regulator requires?"
+    },
+    "breach_notification": {
+      "findings": [],
+      "ask_ar": "هل يوجد إجراء مكتوب للتعامل مع خرق البيانات؟ ومن يخطر الجهة والأشخاص المتأثرين؟",
+      "ask_en": "Is there a written procedure for a data breach? Who notifies the regulator and the people affected?"
+    },
+    "cross_border_transfer": {
+      "findings": ["third_parties", "hosting"],
+      "ask_ar": "في أي دولة تُستضاف قاعدة البيانات والملفات؟ وأين تعالج كل جهة خارجية البيانات؟",
+      "ask_en": "In which country are the database and files hosted? Where does each third party process the data?"
+    },
+    "retention": {
+      "findings": ["personal_data_tables"],
+      "ask_ar": "ما مدة الاحتفاظ بكل نوع من البيانات؟ وهل يوجد حذف دوري أو تلقائي؟",
+      "ask_en": "How long is each kind of data kept? Is there periodic or automatic deletion?"
+    },
+    "sensitive_data": {
+      "findings": ["sensitive_fields"],
+      "ask_ar": "هل تُجمع بيانات صحية أو مالية أو دينية أو حيوية أو غيرها مما يعدّه القانون حساساً؟",
+      "ask_en": "Is health, financial, religious, biometric or other data the law treats as sensitive collected?"
+    },
+    "children_data": {
+      "findings": ["children_fields"],
+      "ask_ar": "هل يمكن أن يستخدم الخدمة أطفال؟ وكيف تؤخذ موافقة ولي الأمر؟",
+      "ask_en": "Could children use the service? How is a guardian's consent obtained?"
+    },
+    "direct_marketing": {
+      "findings": ["messaging_services", "advertising_services"],
+      "ask_ar": "هل تُرسل رسائل تسويقية (بريد، رسائل نصية، واتساب)؟ وهل يوافق المستلم مسبقاً ويستطيع الإيقاف؟",
+      "ask_en": "Are marketing messages sent (email, SMS, WhatsApp)? Does the recipient agree first, and can they opt out?"
+    },
+    "records_of_processing": {
+      "findings": ["personal_data_tables", "third_parties"],
+      "ask_ar": "هل يوجد سجل مكتوب لأنشطة المعالجة؟ مسودة السجل في نهاية هذا التقرير نقطة بداية.",
+      "ask_en": "Is there a written record of processing activities? The draft at the end of this report is a starting point."
+    },
+    "security_measures": {
+      "findings": ["credential_fields", "storage_buckets", "browser_storage", "managed_auth"],
+      "ask_ar": "من يملك صلاحية الدخول على قاعدة البيانات؟ وهل البيانات مشفّرة وتؤخذ منها نسخ احتياطية؟",
+      "ask_en": "Who has access to the database? Is the data encrypted and backed up?"
+    },
+    "penalties": {
+      "findings": [],
+      "ask_ar": null,
+      "ask_en": null
+    }
+  }
+}

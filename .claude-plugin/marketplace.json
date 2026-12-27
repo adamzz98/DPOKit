@@ -1,0 +1,11 @@
+{
+  "name": "dpokit",
+  "owner": { "name": "DPOKit contributors" },
+  "plugins": [
+    {
+      "name": "dpokit",
+      "source": ".",
+      "description": "Data-protection review of a software project for Arab-country laws."
+    }
+  ]
+}
