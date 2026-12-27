@@ -12,6 +12,7 @@
     "validate": "node scripts/validate-laws.mjs",
     "coverage": "node scripts/validate-laws.mjs --coverage",
     "scan": "node scanner/scan.mjs",
+    "report": "node report/build-report.mjs",
     "test": "node --test \"tests/**/*.test.mjs\""
   }
 }

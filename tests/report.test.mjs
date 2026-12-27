@@ -51,6 +51,21 @@ test('report lists inventory and relates it to categories', () => {
   assert.match(md, /Draft record of processing activities/);
 });
 
+test('report states when a law is not clearly in force or was read in translation', () => {
+  const pack = structuredClone(fakePack);
+  pack.law.instruments[0].status = 'status_unclear';
+  pack.law.instruments[0].source.kind = 'official_translation';
+  pack.law.notes_en = 'Applies to telecom licensees only.';
+  const md = buildReport({ findings, packs: [pack], lang: 'en' });
+  assert.match(md, /Test Law \(current status unclear\)/);
+  assert.match(md, /\*\*Test Law\*\* — current status unclear · read in an official translation/);
+  assert.match(md, /> Applies to telecom licensees only\./);
+  const inForce = structuredClone(fakePack);
+  inForce.law.instruments[0].status = 'in_force';
+  inForce.law.instruments[0].in_force_since = '2020-01-01';
+  assert.match(buildReport({ findings, packs: [inForce], lang: 'en' }), /in force since 2020-01-01/);
+});
+
 test('report never gives a compliance verdict', () => {
   for (const lang of ['ar', 'en']) {
     const md = buildReport({ findings, packs: [fakePack], lang });

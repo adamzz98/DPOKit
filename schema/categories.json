@@ -69,9 +69,9 @@
     },
     {
       "id": "records_of_processing",
-      "name_ar": "سجل أنشطة المعالجة",
-      "name_en": "Records of processing",
-      "question_en": "Must a record of processing activities be kept, and what goes in it?"
+      "name_ar": "سجل المعالجة وتقييم الأثر",
+      "name_en": "Records of processing and impact assessments",
+      "question_en": "Must a record of processing be kept, and is a data protection impact assessment or prior consultation required?"
     },
     {
       "id": "security_measures",

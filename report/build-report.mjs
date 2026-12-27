@@ -106,6 +106,19 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile = {
   if (rows.length) p(...rows.map(([k, v]) => `- **${k}:** ${v}`));
   if (!profile.business && !profile.sector) p(t('_لم تُسجَّل بيانات عن النشاط. تُستكمل من الفريق._', '_No business details recorded. To be completed with the team._'));
 
+  const instrumentStatus = (i) => {
+    const since = i.in_force_since ? t(` منذ ${i.in_force_since}`, ` since ${i.in_force_since}`) : '';
+    if (i.status === 'in_force') return t('سارٍ', 'in force') + since;
+    if (i.status === 'enacted_not_in_force') return t('صدر ولم يدخل حيز النفاذ بعد', 'enacted, not yet in force');
+    return t('وضعه الحالي غير محسوم', 'current status unclear');
+  };
+  const sourceCaveat = (i) => {
+    const kind = i.source?.kind;
+    if (kind === 'official_translation') return t('قُرئ في ترجمة رسمية، والنص الأصلي هو المرجع', 'read in an official translation; the original text governs');
+    if (kind === 'official_text_third_party_host') return t('نص رسمي منشور على موقع جهة أخرى', 'official text hosted by a third party');
+    return '';
+  };
+
   // ---------- 2. applicable laws ----------
   const packs = givenPacks ?? countries.map((c) => loadPack(c.toUpperCase()));
   p(`## ${t('٢. القوانين المعروضة في هذا التقرير', '2. Laws shown in this report')}`);
@@ -113,7 +126,7 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile = {
     const name = t(pack.name_ar, pack.name_en) ?? pack.code;
     if (pack.status === 'covered') {
       const reg = t(pack.law.regulator.name_ar, pack.law.regulator.name_en);
-      p(`- **${name}** — ${pack.law.instruments.map((i) => t(i.title_ar, i.title_en)).join(t('؛ ', '; '))}. ${t('الجهة', 'Regulator')}: ${reg}.`);
+      p(`- **${name}** — ${pack.law.instruments.map((i) => `${t(i.title_ar, i.title_en)} (${instrumentStatus(i)})`).join(t('؛ ', '; '))}. ${t('الجهة', 'Regulator')}: ${reg}.`);
     } else if (pack.status === 'no_comprehensive_law') {
       p(`- **${name}** — ${t(`لم يُعثر على قانون شامل لحماية البيانات حتى ${INDEX.checked} (وفق مصادر ثانوية).`, `No comprehensive data-protection law found as of ${INDEX.checked} (per secondary sources).`)}`);
     } else {
@@ -189,6 +202,7 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile = {
     const num = t(section.toLocaleString('ar-EG'), String(section));
     p(`## ${num}. ${t('ما يطلبه القانون', 'What the law asks for')}: ${t(pack.name_ar, pack.name_en)}`);
     const titles = Object.fromEntries(pack.law.instruments.map((i) => [i.id, t(i.title_ar, i.title_en)]));
+    p(...pack.law.instruments.map((i) => `- **${t(i.title_ar, i.title_en)}** — ${instrumentStatus(i)}${sourceCaveat(i) ? ` · ${sourceCaveat(i)}` : ''}`));
     const note = t(pack.law.notes_ar, pack.law.notes_en);
     if (note) p(`> ${note}`);
     const unreviewed = pack.obligations.some((o) => o.review !== 'lawyer_reviewed');
