@@ -233,7 +233,7 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile = {
             ...refs.map((r) => `  - ${t('المرجع', 'Reference')}: ${r}`),
             ...(o.deadline ? [`  - ${t('المهلة', 'Deadline')}: ${en(o.deadline)}`] : []),
             ...(o.threshold ? [`  - ${t('الحد', 'Threshold')}: ${en(o.threshold)}`] : []),
-            ...(o.verification === 'verified' ? [] : [`  - ${t('رقم المادة لم يُراجَع مراجعة ثانية', 'article reference not yet double-checked')}`]),
+            ...(o.verification === 'verified' ? [] : [`  - ${t('لم يؤكد القارئ الثاني هذه القاعدة: النص غير واضح أو نسخه تختلف، والقاعدة نفسها تذكر السبب', 'not confirmed by the second reader: the text is unclear or its versions differ, and the rule says why')}`]),
           );
         } else {
           const label = o.status === 'not_addressed' ? t('النص لا يتناول هذا', 'The text does not address this') : t('غير معروف', 'Unknown');

@@ -35,7 +35,9 @@
       "name_ar": "مصر",
       "name_en": "Egypt",
       "status": "covered",
-      "note_en": "Law 151/2020 read in Arabic from the Official Gazette scan on the Ministry of Communications website, and its Executive Regulations (Decree 816/2025) from a stamped gazette scan hosted on a third-party website."
+      "note_en": "Law 151/2020 read in Arabic from the Official Gazette scan on the Ministry of Communications website, and its Executive Regulations (Decree 816/2025) from a stamped gazette scan hosted on a third-party website.",
+      "scope_note_en": "the Executive Regulations were read from a stamped gazette scan hosted on a commercial website, and that copy was not compared with the regulator's own. It was not checked whether Law 151 was amended after 2020.",
+      "scope_note_ar": "قُرئت اللائحة التنفيذية من صورة مختومة للوقائع المصرية منشورة على موقع شركة تجارية، ولم تُقارن بنسخة المركز. ولم يُتحقق مما إذا كان القانون 151 قد عُدّل بعد 2020."
     },
     {
       "code": "IQ",
@@ -152,8 +154,8 @@
       "name_en": "United Arab Emirates",
       "status": "covered",
       "note_en": "Federal Decree-Law 45/2021, read in Arabic in a Ministry of Justice compilation (October 2025 edition). The Executive Regulations were not retrieved; DIFC and ADGM are not covered.",
-      "scope_note_en": "the federal Decree-Law only. Its Executive Regulations were not retrieved, so the breach-notification period and the penalties are not in this pack. The DIFC and ADGM free zones are not covered.",
-      "scope_note_ar": "المرسوم بقانون الاتحادي فقط. لم تُسترجع لائحته التنفيذية، فمهلة الإخطار بالخرق والعقوبات غير موجودة في هذه الحزمة. المنطقتان الحرتان DIFC و ADGM غير مغطاتين."
+      "scope_note_en": "the federal Decree-Law only. Its Executive Regulations were not retrieved, so the breach-notification period and the penalties are not in this pack. The DIFC and ADGM free zones are not covered. Press and law-firm reports say a new federal authority replaces the UAE Data Office from 1 January 2027; no official text was found, so the pack still names the UAE Data Office.",
+      "scope_note_ar": "المرسوم بقانون الاتحادي فقط. لم تُسترجع لائحته التنفيذية، فمهلة الإخطار بالخرق والعقوبات غير موجودة في هذه الحزمة. المنطقتان الحرتان DIFC و ADGM غير مغطاتين. تذكر تقارير صحفية ومكاتب محاماة أن هيئة اتحادية جديدة تحل محل مكتب الإمارات للبيانات من 1 يناير 2027؛ لم يُعثر على نص رسمي، لذلك ما زالت الحزمة تذكر مكتب الإمارات للبيانات."
     },
     {
       "code": "YE",

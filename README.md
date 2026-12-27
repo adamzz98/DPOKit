@@ -45,9 +45,10 @@ A country is included only when its official legal text was retrieved and read. 
 | Tunisia | Organic Law No. 2004-63 of 27 July 2004 on the protection of personal data<br>Decree No. 2007-3004 of 27 November 2007 setting the conditions and procedures for declaring and authorising the processing of personal data<br>Decree No. 2007-3003 of 27 November 2007 setting the operating rules of the National Authority for the Protection of Personal Data | in force | 34 | 32 | 3 | 0 | 2026-12-27 |
 | United Arab Emirates | Federal Decree-Law No. (45) of 2021 on the Protection of Personal Data<br>Federal Decree-Law No. (44) of 2021 Establishing the UAE Data Office | in force | 14 | 14 | 2 | 1 | 2026-12-27 |
 
+- Egypt: the Executive Regulations were read from a stamped gazette scan hosted on a commercial website, and that copy was not compared with the regulator's own. It was not checked whether Law 151 was amended after 2020.
 - Kuwait: only the CITRA Data Privacy Protection Regulation, which applies to telecom and internet service providers licensed by CITRA. No comprehensive law for other businesses was found (per secondary sources).
 - Somalia: the Act was read in Somali and in English, and the two official versions differ. A second reader checked every rule and every figure, but no rule is counted as double-checked, because the Somali wording could not be confirmed by a reader of Somali.
-- United Arab Emirates: the federal Decree-Law only. Its Executive Regulations were not retrieved, so the breach-notification period and the penalties are not in this pack. The DIFC and ADGM free zones are not covered.
+- United Arab Emirates: the federal Decree-Law only. Its Executive Regulations were not retrieved, so the breach-notification period and the penalties are not in this pack. The DIFC and ADGM free zones are not covered. Press and law-firm reports say a new federal authority replaces the UAE Data Office from 1 January 2027; no official text was found, so the pack still names the UAE Data Office.
 
 **Not covered (official text not retrieved):** none
 
@@ -74,7 +75,7 @@ As an agent skill, the same steps run inside your coding agent, which also does 
 - Only the official text: from the official gazette, the regulator, or the responsible ministry. Where the official text was read in an official translation, or as a gazette copy hosted by a third party such as a university legal database, the pack and the report say so. Law-firm articles and trackers are used to find a text, never as a source.
 - Every rule carries its article number, the official link, and the date the text was read.
 - Rules are written in our own words. Law texts are not redistributed.
-- A second, independent pass re-reads each cited article against the saved text. Rules that passed are marked `verified`; the table above shows how many did in each country.
+- A second, independent pass re-reads each cited article against the saved text. Rules that passed are marked `verified`; the table above shows how many did in each country. A rule stays unconfirmed after that pass when the printed text is unclear, contradicts itself, or says different things in its two language versions; the rule then states both readings.
 - Every rule stays marked `unreviewed` until a lawyer admitted in that country reviews it.
 - Where the text does not settle something, the pack says `unknown` and why.
 

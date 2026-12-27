@@ -29,6 +29,8 @@ The original-language text governs. For most Arab states that is Arabic; a Frenc
 
 If the pack was written from a translation and the original is saved, check every deadline, amount, threshold and "who must do it" against the original as well. Where the two disagree, follow the original, say in the summary that the translation differs, and do not mark the entry `verified`.
 
+If the pack was written from the original and a translation differs: a difference in a deadline, an amount, who must act, or a condition of the rule leaves the entry `unverified`; a difference of wording that changes none of these can be `verified`, with both wordings stated in the summary.
+
 If only a translation is saved, an entry can be `verified` against it; the report already tells the reader the law was read in translation.
 
 ## Tidy the references

@@ -80,7 +80,7 @@ test('a pack limit is shown above the rules, and each instrument title is printe
   assert.match(md, /\*\*Limits of this pack:\*\* the telecom regulation only\./);
   assert.match(md, /Reference: Arts\. 7, 9 \(as amended\) — Test Law/);
   assert.match(md, /Threshold: serious harm/);
-  assert.match(md, /article reference not yet double-checked/);
+  assert.match(md, /not confirmed by the second reader/);
 });
 
 test('every covered country renders in both languages with no broken value', () => {
