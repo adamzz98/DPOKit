@@ -1,0 +1,52 @@
+{
+  "country": "DZ",
+  "name_ar": "الجزائر",
+  "name_en": "Algeria",
+  "instruments": [
+    {
+      "id": "law-18-07",
+      "type": "law",
+      "title_ar": "قانون رقم 18-07 مؤرخ في 25 رمضان عام 1439 الموافق 10 يونيو سنة 2018، يتعلق بحماية الأشخاص الطبيعيين في مجال معالجة المعطيات ذات الطابع الشخصي",
+      "title_en": "Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://www.joradp.dz/FTP/jo-francais/2018/F2018034.pdf",
+        "publisher": "Journal officiel de la République algérienne démocratique et populaire, n° 34 of 10 June 2018, pp. 10-20 (Secrétariat général du Gouvernement, joradp.dz)",
+        "kind": "official_gazette",
+        "language": "fr",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "law-25-11",
+      "type": "law",
+      "title_ar": "قانون رقم 25-11 مؤرخ في 28 محرم عام 1447 الموافق 24 يوليو سنة 2025، يعدل ويتمم القانون رقم 18-07 المؤرخ في 25 رمضان عام 1439 الموافق 10 يونيو سنة 2018 والمتعلق بحماية الأشخاص الطبيعيين في مجال معالجة المعطيات ذات الطابع الشخصي",
+      "title_en": "Law No. 25-11 of 24 July 2025 amending and supplementing Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://www.joradp.dz/FTP/jo-francais/2025/F2025048.pdf",
+        "publisher": "Journal officiel de la République algérienne démocratique et populaire, n° 48 of 24 July 2025, pp. 14-18 (Secrétariat général du Gouvernement, joradp.dz)",
+        "kind": "official_gazette",
+        "language": "fr",
+        "retrieved": "2026-12-27"
+      }
+    }
+  ],
+  "regulator": {
+    "name_ar": "السلطة الوطنية لحماية المعطيات ذات الطابع الشخصي",
+    "name_en": "National Authority for the Protection of Personal Data (Autorité nationale de protection des données à caractère personnel, ANPDP)",
+    "url": "https://anpdp.dz"
+  },
+  "not_covered": [
+    "Implementing regulations that the law leaves to later texts (art. 19 interconnection, arts. 26-27 and 27 bis on the authority's staff and regional poles, art. 28 national register): not retrieved.",
+    "Decisions, lists and regulations of the national authority (art. 15 simplified-declaration lists, art. 29 sector rules, art. 45 bis 11 list of processing subject to consultation, declaration forms): not retrieved.",
+    "Penal Code and Code of Criminal Procedure provisions that the law refers to (art. 62 secrecy penalty, art. 70 liability of legal persons, art. 71 additional penalties).",
+    "Sector laws cited in the preambles (post and electronic communications, ICT offences, electronic signature and certification, health, information).",
+    "Personal data relating to national defence and security, which art. 6 excludes from the law.",
+    "Any text published in the official gazette after issue n° 48 of 24 July 2025."
+  ],
+  "notes_en": "This pack describes Law 18-07 as amended by Law 25-11. Both were read in full in the French edition of the official gazette, which the gazette itself labels a French translation; the Arabic edition (same issue numbers, files A2018034.pdf and A2025048.pdf) is the original and was used only to check official titles, terms and a few key provisions. One difference was seen: in art. 12 the French text says the declaration or authorisation duty applies notwithstanding any contrary legislative provision, while the Arabic text says it applies unless a legal provision states otherwise; the summaries avoid that clause. Citation convention: articles inserted or rewritten by Law 25-11 are cited under instrument law-25-11 with their number in Law 18-07, for example '41 bis of Law 18-07 (inserted by art. 4)'. Arts. 10 and 11 of Law 18-07 were repealed by art. 7 of Law 25-11. In force: neither text has a commencement clause (art. 76 of Law 18-07 and art. 8 of Law 25-11 only order publication); Law 18-07 was published in gazette n° 34 of 10 June 2018 and Law 25-11 in gazette n° 48 of 24 July 2025. in_force_since is null because no entry-into-force date is printed in the texts read. Art. 75 of Law 18-07 gave processing that already existed one year from the installation of the national authority to comply; that installation date is not in the texts read. Placement caveat: the 2025 rules on the impact study, security, five-day breach notification, breach documentation, notice to the data subject and prior consultation (arts. 45 bis 6 to 45 bis 11) sit inside the new Title V bis on processing for crime prevention and detection, investigation, prosecution and enforcement of sentences, and the text does not say expressly whether they reach other controllers. The data protection officer and the register and log duties (arts. 41 bis to 41 bis 3) sit in Title V on the controller's obligations. Law 25-11 changed no penalty article. The regulator's website did not respond when this pack was written.",
+  "notes_ar": "تصف هذه الحزمة القانون رقم 18-07 بصيغته المعدلة بالقانون رقم 25-11. قُرئ النصان كاملين في الطبعة الفرنسية من الجريدة الرسمية، وهي طبعة تصفها الجريدة نفسها بأنها ترجمة فرنسية؛ أما الطبعة العربية (العددان نفسهما، الملفان A2018034.pdf و A2025048.pdf) فهي الأصل، واستُعملت فقط للتحقق من العناوين الرسمية والمصطلحات وبعض الأحكام الأساسية. لوحظ اختلاف واحد: في المادة 12 يقول النص الفرنسي إن واجب التصريح أو الترخيص يسري بصرف النظر عن أي حكم تشريعي مخالف، بينما يقول النص العربي إنه يسري ما لم يوجد نص قانوني يقضي بخلاف ذلك؛ لذلك تتجنب الملخصات هذه العبارة. طريقة الإحالة: المواد التي أضافها أو أعاد صياغتها القانون رقم 25-11 يشار إليها تحت الصك law-25-11 برقمها في القانون رقم 18-07، مثل «41 bis of Law 18-07 (inserted by art. 4)» أي المادة 41 مكرر. ألغت المادة 7 من القانون رقم 25-11 المادتين 10 و11 من القانون رقم 18-07. السريان: لا يتضمن أي من النصين حكماً يحدد تاريخ بدء العمل به (المادة 76 من القانون 18-07 والمادة 8 من القانون 25-11 تأمران بالنشر فقط)؛ نُشر القانون 18-07 في العدد 34 بتاريخ 10 يونيو 2018 والقانون 25-11 في العدد 48 بتاريخ 24 يوليو 2025. تُرك حقل تاريخ السريان فارغاً لأن النصين المقروءين لا يذكران تاريخاً لبدء السريان. منحت المادة 75 من القانون 18-07 المعالجات القائمة مهلة سنة من تاريخ تنصيب السلطة الوطنية للامتثال، وتاريخ التنصيب غير مذكور في النصين. تنبيه بشأن موضع الأحكام: قواعد سنة 2025 الخاصة بدراسة الأثر والأمن والإخطار بالخرق خلال خمسة أيام وتوثيق الخروقات وإخطار الشخص المعني والاستشارة المسبقة (المواد 45 مكرر 6 إلى 45 مكرر 11) وردت داخل الباب الخامس مكرر الجديد المتعلق بالمعالجة لأغراض الوقاية من الجرائم والكشف عنها والتحريات والتحقيقات والمتابعات الجزائية وتنفيذ العقوبات، ولا يذكر النص صراحة هل تشمل غير ذلك من المسؤولين عن المعالجة. أما مندوب حماية المعطيات وواجبات السجل والدفتر (المواد 41 مكرر إلى 41 مكرر 3) فوردت في الباب الخامس المتعلق بالتزامات المسؤول عن المعالجة. لم يغيّر القانون 25-11 أي مادة من مواد العقوبات. لم يستجب موقع السلطة الوطنية عند إعداد هذه الحزمة."
+}

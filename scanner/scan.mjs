@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync, existsSync, statSync, mkdirSync } from 'node:fs';
 import { resolve, basename, dirname, join, relative, isAbsolute } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { walk } from './lib/walk.mjs';
+import { listFiles } from './lib/walk.mjs';
 import {
   newAccumulator, detectThirdParties, detectPackageJson, detectEnvTemplate, detectSql, detectPrisma,
   detectLaravel, detectDjango, detectGeneratedTypes, detectForms, detectHosting, detectMisc,
@@ -16,15 +16,16 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const config = JSON.parse(readFileSync(join(HERE, '..', 'dpokit.config.json'), 'utf8'));
 
 const TRACKING = new Set(['analytics', 'advertising', 'session_recording', 'tag_manager']);
+const isTestFile = (rel) => /(^|\/)(__tests__|__mocks__|tests?|e2e|spec|fixtures|cypress)\//.test(rel) || /\.(test|spec)\.[cm]?[jt]sx?$/.test(rel);
 
 export function scan(rootInput) {
   const root = resolve(rootInput);
   if (!existsSync(root) || !statSync(root).isDirectory()) throw new Error(`Not a folder: ${root}`);
 
-  const stats = { files_scanned: 0, files_too_large: 0, unreadable_dirs: 0, env_files_not_read: [] };
+  const stats = { files_scanned: 0, files_too_large: 0, unreadable_dirs: 0, env_files_not_read: [], file_list: '' };
   const acc = newAccumulator();
 
-  for (const file of walk(root, stats)) {
+  for (const file of listFiles(root, stats)) {
     let text;
     try {
       text = readFileSync(file.path, 'utf8');
@@ -56,11 +57,17 @@ export function scan(rootInput) {
     if (file.ext === '.php') detectLaravel(file, text, acc);
     if (file.ext === '.py') detectDjango(file, text, acc);
     if (file.ext === '.ts') detectGeneratedTypes(file, text, acc);
-    detectThirdParties(file, lines, acc);
+    // Data files and tests mention services without the product using them.
+    if (file.ext !== '.json' && !isTestFile(file.rel)) detectThirdParties(file, lines, acc);
     detectForms(file, text, acc);
     detectMisc(file, text, lines, acc);
   }
 
+  for (const t of acc.third.values()) {
+    // Only named in a Content-Security-Policy allow-list: permitted to load, not proof it is loaded.
+    if (t.evidence_count === t.csp_only_count) t.weak_evidence = 'Only appears in a Content-Security-Policy allow-list.';
+    delete t.csp_only_count;
+  }
   const third = [...acc.third.values()].sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
   const fields = [...acc.fields.values()].sort((a, b) => a.table.localeCompare(b.table) || a.column.localeCompare(b.column));
   const sortedSet = (set, cap = 15) => [...set].sort().slice(0, cap);
@@ -119,6 +126,14 @@ export function scan(rootInput) {
       'لم تظهر في الكود صفحة أو مسار لسياسة الخصوصية.',
     );
   }
+  if (acc.managedAuth.length) {
+    flag(
+      'managed_auth_user_store',
+      'Sign-up or sign-in goes through a managed auth service. It keeps its own user table (emails, phone numbers, password hashes) that does not appear in this project\'s schema files.',
+      'التسجيل أو الدخول يتم عبر خدمة هوية مُدارة. هذه الخدمة تحتفظ بجدول مستخدمين خاص بها (بريد، هاتف، كلمات مرور مشفّرة) لا يظهر في ملفات بنية قاعدة بيانات المشروع.',
+      acc.managedAuth.slice(0, 5),
+    );
+  }
   if (fields.some((f) => f.possibly_sensitive)) {
     flag(
       'possibly_sensitive_data',
@@ -133,6 +148,7 @@ export function scan(rootInput) {
     scanned_at: new Date().toISOString(),
     project: basename(root),
     stats: {
+      file_list: stats.file_list,
       files_scanned: stats.files_scanned,
       files_too_large: stats.files_too_large,
       env_files_not_read: stats.env_files_not_read.length,
@@ -146,7 +162,7 @@ export function scan(rootInput) {
     schema_files: acc.schemaFiles.size,
     forms: acc.forms.sort((a, b) => a.file.localeCompare(b.file)),
     storage_buckets: [...acc.buckets.values()].map((b) => ({ bucket: b.bucket, files: sortedSet(b.files, 5) })),
-    hosting: acc.hosting,
+    hosting: dedupeHosting(acc.hosting),
     consent_mechanism: { seen: acc.consent.length > 0, evidence: acc.consent.slice(0, 10) },
     policy_pages: sortedSet(acc.policyPages),
     browser_storage: {
@@ -163,6 +179,18 @@ export function scan(rootInput) {
       'Organisational duties (appointing a DPO, registration, breach procedures, contracts with processors) are not visible in code.',
     ],
   };
+}
+
+function dedupeHosting(list) {
+  const byPlatform = new Map();
+  for (const h of list) {
+    const entry = byPlatform.get(h.platform) ?? { platform: h.platform, files: [], region: null };
+    if (entry.files.length < 5) entry.files.push(h.file);
+    entry.region ??= h.region;
+    if (h.mentions) entry.mentions = [...new Set([...(entry.mentions ?? []), ...h.mentions])].sort();
+    byPlatform.set(h.platform, entry);
+  }
+  return [...byPlatform.values()];
 }
 
 function main() {

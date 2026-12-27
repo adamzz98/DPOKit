@@ -1,7 +1,8 @@
 // Walks a project folder and yields the text files worth scanning.
 // Read-only: nothing here writes to the scanned project.
 import { readdirSync, lstatSync } from 'node:fs';
-import { join, relative, extname } from 'node:path';
+import { join, relative, extname, basename } from 'node:path';
+import { execFileSync } from 'node:child_process';
 
 export const SKIP_DIRS = new Set([
   'node_modules', '.git', 'dist', 'build', 'out', '.next', '.nuxt', '.output', '.svelte-kit',
@@ -22,6 +23,74 @@ export const MAX_BYTES = 1_500_000;
 export function envKind(name) {
   if (!/^\.env(\.|$)/.test(name) && !/\.env$/.test(name)) return null;
   return /(example|sample|template|dist)/i.test(name) ? 'example' : 'real';
+}
+
+/**
+ * Files git knows about (tracked, plus untracked files that are not ignored).
+ * `git ls-files` only reads; it does not touch the index or the working tree.
+ * Returns null when the folder is not a git repository or git is unavailable.
+ */
+function gitListedFiles(root) {
+  try {
+    const out = execFileSync('git', ['-C', root, 'ls-files', '-co', '--exclude-standard', '-z'], {
+      encoding: 'utf8',
+      maxBuffer: 256 * 1024 * 1024,
+      stdio: ['ignore', 'pipe', 'ignore'],
+    });
+    const files = out.split('\0').filter(Boolean);
+    return files.length ? files : null;
+  } catch {
+    return null;
+  }
+}
+
+function fileEntry(root, rel, stats) {
+  const name = basename(rel);
+  const path = join(root, rel);
+  const env = envKind(name);
+  if (env === 'real') {
+    if (!stats.env_files_not_read.includes(rel)) stats.env_files_not_read.push(rel);
+    return null;
+  }
+  const ext = extname(name).toLowerCase();
+  if (!env && !TEXT_EXT.has(ext) && !NAMED_FILES.has(name)) return null;
+  if (SKIP_FILES.test(name)) return null;
+  let info;
+  try {
+    info = lstatSync(path);
+  } catch {
+    return null;
+  }
+  if (!info.isFile()) return null;
+  if (info.size > MAX_BYTES) {
+    stats.files_too_large += 1;
+    return null;
+  }
+  return { path, rel, name, ext, env, size: info.size };
+}
+
+/** Yields files to scan. Uses git's file list when available so ignored output folders are skipped. */
+export function* listFiles(root, stats) {
+  const listed = gitListedFiles(root);
+  if (!listed) {
+    stats.file_list = 'folder walk';
+    yield* walk(root, stats);
+    return;
+  }
+  stats.file_list = 'git (tracked and unignored files)';
+  // Real .env files are normally ignored by git; note the ones at the top level without reading them.
+  try {
+    for (const entry of readdirSync(root, { withFileTypes: true })) {
+      if (entry.isFile() && envKind(entry.name) === 'real') stats.env_files_not_read.push(entry.name);
+    }
+  } catch {
+    /* ignore */
+  }
+  for (const rel of listed) {
+    if (rel.split('/').some((part) => SKIP_DIRS.has(part))) continue;
+    const entry = fileEntry(root, rel, stats);
+    if (entry) yield entry;
+  }
 }
 
 export function* walk(root, stats) {

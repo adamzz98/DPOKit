@@ -13,6 +13,9 @@ const PERSON_CONTEXT =
 
 const b = (alts) => new RegExp(`(^|_)(${alts})(_|$)`);
 
+const NOT_A_VALUE =
+  /_(enabled|disabled|sent|sent_at|count|verified|verified_at|confirmed_at|template|status|required|optional|label|placeholder|opt_in|notifications?|provider|settings|config|panel|content|section|wrapper|container|icon|error|hint|help)$/;
+
 // Ordered: first match wins. `sensitive` marks categories many laws treat as sensitive;
 // the country pack decides what is actually sensitive under that law.
 const RULES = [
@@ -25,14 +28,15 @@ const RULES = [
   { kind: 'government_id', sensitive: false, re: b('national_id|nid|ssn|passport|passport_no|passport_number|iqama|civil_id|emirates_id|identity_number|id_number|id_card|tax_id|tin|driving_licen[cs]e|driver_licen[cs]e|residency_no|residency_number') },
   { kind: 'credentials', sensitive: false, re: b('password|passwd|pwd|password_hash|hashed_password|encrypted_password|otp|pin_code|security_answer') },
   { kind: 'email', sensitive: false, re: /(^|_)e?_?mail(_address)?(_|$)|email/ },
-  { kind: 'phone', sensitive: false, re: /(^|_)(phone|mobile|msisdn|whatsapp|telephone|tel|cell|fax)(_|$)|phone|mobile_?(no|number)/ },
+  { kind: 'phone', sensitive: false, re: /(^|_)(phone|msisdn|whatsapp|telephone|tel|cell_?phone|fax)(_|$)|phone|^mobile$|mobile_(no|number)/ },
   { kind: 'date_of_birth', sensitive: false, re: /(^|_)(dob|birthday|birthdate|date_of_birth|age)(_|$)|birth/ },
   { kind: 'gender', sensitive: false, re: b('gender|sex') },
   { kind: 'nationality', sensitive: false, re: b('nationality|citizenship') },
   { kind: 'marital_status', sensitive: false, re: b('marital|marital_status|spouse') },
-  { kind: 'online_identifier', sensitive: false, re: b('ip|ip_address|user_agent|device_id|device_fingerprint|browser_fingerprint|session_id|advertising_id|cookie_id|fcm_token|push_token') },
-  { kind: 'photo_or_signature', sensitive: false, re: b('avatar|avatar_url|photo|selfie|profile_picture|profile_image|id_image|id_photo|signature') },
-  { kind: 'address', sensitive: false, re: /(^|_)(address|street|zip|zip_code|postal_code|postcode|governorate|apartment)(_|$)|address/ },
+  { kind: 'online_identifier', sensitive: false, re: b('ip|ip_address|user_agent|device_id|device_fingerprint|browser_fingerprint|advertising_id|cookie_id|fcm_token|push_token') },
+  { kind: 'photo_or_signature', sensitive: false, re: b('avatar|avatar_url|selfie|profile_picture|profile_image|profile_photo|id_image|id_photo|photo_id|signature') },
+  // An address is personal on a table about people; on a table about places or products it usually is not.
+  { kind: 'address', sensitive: false, contextual: true, re: /(^|_)(address|street|zip|zip_code|postal_code|postcode|governorate|apartment)(_|$)|address/ },
   { kind: 'name', sensitive: false, re: b('first_name|last_name|full_name|middle_name|surname|family_name|given_name|display_name|fname|lname|username|nickname|customer_name|client_name|contact_name') },
 ];
 
@@ -41,6 +45,8 @@ const CONTEXT_RULES = [
   { kind: 'name', re: /^name$/ },
   { kind: 'address', re: b('city|country|district|region') },
   { kind: 'location', re: b('lat|latitude|lng|lon|longitude|geo|geolocation|coordinates|gps') },
+  { kind: 'photo_or_signature', re: b('photo|picture|image') },
+  { kind: 'online_identifier', re: b('session_id') },
   { kind: 'free_text', re: b('notes?|message|comments?|bio|about|description|details|inquiry|enquiry|subject') },
   { kind: 'employment', re: b('job_title|occupation|employer|company|profession') },
 ];
@@ -52,10 +58,14 @@ const CONTEXT_RULES = [
  */
 export function classify(name, context = '') {
   const n = snake(name);
-  for (const rule of RULES) {
-    if (rule.re.test(n)) return { kind: rule.kind, sensitive: rule.sensitive, confidence: 'high' };
-  }
+  // Flags, counters and settings about a field are not the field's value (email_enabled, photo_count).
+  if (NOT_A_VALUE.test(n)) return null;
   const personal = context === 'form' || PERSON_CONTEXT.test(snake(context));
+  for (const rule of RULES) {
+    if (!rule.re.test(n)) continue;
+    const confidence = rule.contextual && !personal ? 'low' : 'high';
+    return { kind: rule.kind, sensitive: rule.sensitive, confidence };
+  }
   if (!personal) return null;
   for (const rule of CONTEXT_RULES) {
     if (rule.re.test(n)) {

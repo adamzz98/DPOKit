@@ -17,6 +17,7 @@ export function newAccumulator() {
     consent: [],
     policyPages: new Set(),
     dynamicScripts: [],
+    managedAuth: [],
     browserStorage: { localStorage: new Set(), sessionStorage: new Set(), cookie: new Set() },
     frameworks: new Set(),
     languages: new Map(),
@@ -26,21 +27,33 @@ export function newAccumulator() {
 function addThird(acc, sig, evidence) {
   let entry = acc.third.get(sig.id);
   if (!entry) {
-    entry = { id: sig.id, name: sig.name, category: sig.category, evidence_count: 0, evidence: [] };
+    entry = { id: sig.id, name: sig.name, category: sig.category, evidence_count: 0, csp_only_count: 0, evidence: [] };
     acc.third.set(sig.id, entry);
   }
   entry.evidence_count += 1;
-  if (entry.evidence.length < EVIDENCE_CAP) entry.evidence.push(evidence);
+  if (evidence.via === 'csp_allowlist') {
+    entry.csp_only_count += 1;
+    // Weak evidence goes last so real usage is what a reader sees first.
+    if (entry.evidence.length < EVIDENCE_CAP) entry.evidence.push(evidence);
+    return;
+  }
+  const firstWeak = entry.evidence.findIndex((e) => e.via === 'csp_allowlist');
+  if (firstWeak >= 0) entry.evidence.splice(firstWeak, 0, evidence);
+  else entry.evidence.push(evidence);
+  if (entry.evidence.length > EVIDENCE_CAP) entry.evidence.length = EVIDENCE_CAP;
 }
 
 // ---------- third-party services ----------
+
+const CSP_LINE = /Content-Security-Policy|\b(script|connect|img|frame|font|style)-src\b/i;
 
 export function detectThirdParties(file, lines, acc) {
   for (let i = 0; i < lines.length; i += 1) {
     const line = lines[i];
     if (line.length > 4000 || !PREFILTER.test(line)) continue;
+    const via = CSP_LINE.test(line) ? 'csp_allowlist' : 'code';
     for (const sig of SIGNATURES) {
-      if (sig.patterns.some((p) => p.test(line))) addThird(acc, sig, { file: file.rel, line: i + 1, via: 'code' });
+      if (sig.patterns.some((p) => p.test(line))) addThird(acc, sig, { file: file.rel, line: i + 1, via });
     }
   }
 }
@@ -88,8 +101,11 @@ const cleanIdent = (raw) => {
   return parts.length === 2 && parts[0].toLowerCase() === 'public' ? parts[1] : parts.join('.');
 };
 const NOT_A_COLUMN = new Set(['constraint', 'primary', 'foreign', 'unique', 'check', 'exclude', 'like', 'period', 'index', 'key']);
+// Database-engine schemas, not the application's own data.
+const SYSTEM_SCHEMA = /^(cron|pg_catalog|information_schema|net|pgsodium|vault|supabase_migrations|supabase_functions|extensions|graphql|realtime)\./i;
 
 function addField(acc, source, table, column, file, line) {
+  if (SYSTEM_SCHEMA.test(table)) return;
   const key = `${table}.${column}`.toLowerCase();
   if (acc.fields.has(key)) return;
   const hit = classify(column, table);
@@ -236,12 +252,14 @@ export function detectForms(file, text, acc) {
 
   const lineOf = lineIndex(text);
   const fields = new Map();
-  const add = (rawName, offset, via, minConfidence = 'low') => {
+  // A validation schema is not always about a person, so bare names like "name" need a person-like file path.
+  const schemaContext = file.rel.replace(/[^A-Za-z0-9]+/g, '_');
+  const add = (rawName, offset, via, { context = 'form', onlyNewKind = false } = {}) => {
     const name = rawName.replace(/\[\]$/, '').split('.').pop();
     if (!name || fields.has(name)) return;
-    const hit = classify(name, 'form');
+    const hit = classify(name, context);
     if (!hit) return;
-    if (minConfidence === 'high' && hit.confidence !== 'high') return;
+    if (onlyNewKind && (hit.confidence !== 'high' || [...fields.values()].some((f) => f.kind === hit.kind))) return;
     fields.set(name, { name, kind: hit.kind, possibly_sensitive: hit.sensitive, confidence: hit.confidence, line: lineOf(offset), via });
   };
   const each = (re, fn) => {
@@ -255,14 +273,17 @@ export function detectForms(file, text, acc) {
       if (tagStart >= 0 && /^<meta\b/i.test(before.slice(tagStart))) return;
       add(m[1], m.index, 'input_name');
     });
-    each(/\bid=["']([\w-]+)["']/g, (m) => add(m[1], m.index, 'input_id', 'high'));
-    each(/\btype=["'](email|tel|password)["']/g, (m) => add(TYPE_TO_NAME[m[1]], m.index, 'input_type'));
-    each(/\bautocomplete=["']([\w-]+)["']/gi, (m) => add(m[1], m.index, 'autocomplete', 'high'));
   }
   if (hasRegister) each(/\bregister\(\s*["'`]([\w.]+)["'`]/g, (m) => add(m[1], m.index, 'form_register'));
   if (hasZod) {
     each(/\b(\w+)\s*:\s*z\s*\.\s*(?:string|number|coerce|enum|date|boolean|array|object|union|literal|preprocess|any)\b/g, (m) =>
-      add(m[1], m.index, 'validation_schema'));
+      add(m[1], m.index, 'validation_schema', { context: hasInputs || hasRegister ? 'form' : schemaContext }));
+  }
+  if (hasInputs) {
+    // Weaker signals: only used for a kind of data not already found by name.
+    each(/\btype=["'](email|tel|password)["']/g, (m) => add(TYPE_TO_NAME[m[1]], m.index, 'input_type', { onlyNewKind: true }));
+    each(/\bautocomplete=["']([\w-]+)["']/gi, (m) => add(m[1], m.index, 'autocomplete', { onlyNewKind: true }));
+    each(/\bid=["']([\w-]+)["']/g, (m) => add(m[1], m.index, 'input_id', { onlyNewKind: true }));
   }
 
   const list = [...fields.values()];
@@ -304,7 +325,7 @@ export function detectHosting(file, text, acc) {
   }
   if (/^\.github\/workflows\/.+\.ya?ml$/.test(file.rel)) {
     const words = [...new Set((text.match(DEPLOY_WORDS) ?? []).map((w) => w.toLowerCase()))];
-    if (words.length) acc.hosting.push({ platform: `CI workflow mentions: ${words.join(', ')}`, file: file.rel, region: region() });
+    if (words.length) acc.hosting.push({ platform: 'Deployment workflow (CI)', file: file.rel, region: region(), mentions: words });
   }
 }
 
@@ -314,6 +335,8 @@ const CONSENT_CODE = /cookiebot\.com|cdn\.cookielaw\.org|osano\.com|cookieyes\.c
 const CONSENT_FILE = /cookie[-_ ]?(consent|banner|notice)|consent[-_ ]?(banner|manager|modal|provider)/i;
 const POLICY_FILE = /(^|\/)[\w-]*(privacy|terms|cookie[-_]?policy|data[-_]?protection)[\w-]*\.(tsx|jsx|vue|svelte|astro|html|htm|php|erb)$/i;
 const POLICY_ROUTE = /path\s*[:=]\s*\{?["'`]\/?((?:privacy|terms|cookies?|data-protection)[\w-]*)["'`]/gi;
+
+const MANAGED_AUTH = /\.auth\.(signUp|signInWithPassword|signInWithOtp|signInWithOAuth|admin\.createUser)\b|createUserWithEmailAndPassword|signInWithEmailAndPassword/;
 
 export function detectMisc(file, text, lines, acc) {
   if (CONSENT_FILE.test(file.name)) acc.consent.push({ file: file.rel, via: 'file_name', what: file.name });
@@ -327,6 +350,7 @@ export function detectMisc(file, text, lines, acc) {
     if (/createElement\(\s*["'`]script["'`]\s*\)/.test(line) && acc.dynamicScripts.length < 20) {
       acc.dynamicScripts.push({ file: file.rel, line: i + 1 });
     }
+    if (MANAGED_AUTH.test(line) && acc.managedAuth.length < 20) acc.managedAuth.push({ file: file.rel, line: i + 1 });
     if (/\blocalStorage\.(setItem|getItem)/.test(line)) acc.browserStorage.localStorage.add(file.rel);
     if (/\bsessionStorage\.(setItem|getItem)/.test(line)) acc.browserStorage.sessionStorage.add(file.rel);
     if (/document\.cookie/.test(line)) acc.browserStorage.cookie.add(file.rel);

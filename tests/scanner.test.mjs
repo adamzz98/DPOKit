@@ -124,3 +124,15 @@ test('classify handles naming styles and context', () => {
   assert.equal(classify('trace_id'), null);
   assert.equal(classify('border_color', 'themes'), null);
 });
+
+test('classify ignores flags, counters and non-personal contexts', () => {
+  assert.equal(classify('email_enabled', 'notification_preferences'), null);
+  assert.equal(classify('whatsapp_sent_at', 'leads'), null);
+  assert.equal(classify('uploaded_photo_count', 'import_runs'), null);
+  assert.equal(classify('source-map-mobile-panel', 'form'), null);
+  assert.equal(classify('mobile', 'form').kind, 'phone');
+  assert.equal(classify('address', 'properties').confidence, 'low');
+  assert.equal(classify('address', 'customers').confidence, 'high');
+  assert.equal(classify('blood_type', 'patients').kind, 'health');
+  assert.equal(classify('photo_urls', 'property_progress_photos'), null);
+});
