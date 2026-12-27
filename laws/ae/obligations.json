@@ -1,0 +1,253 @@
+{
+  "country": "AE",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "يسري المرسوم بقانون على معالجة البيانات الشخصية، كلها أو جزء منها، بالأنظمة الإلكترونية التي تعمل بشكل آلي أو بغيرها من الوسائل. يذكر النص ثلاث حالات: كل صاحب بيانات يقيم في الدولة أو له مقر عمل فيها؛ كل متحكم أو معالج موجود في الدولة يعالج بيانات أشخاص داخل الدولة أو خارجها؛ وكل متحكم أو معالج موجود خارج الدولة يعالج بيانات أشخاص في الدولة. لا يسري على: البيانات الحكومية؛ الجهات الحكومية التي تتحكم بالبيانات الشخصية أو تعالجها؛ البيانات الشخصية لدى الجهات الأمنية والقضائية؛ صاحب البيانات الذي يعالج بياناته لأغراض شخصية؛ البيانات الشخصية الصحية التي لها تشريع ينظم حمايتها ومعالجتها؛ البيانات والمعلومات الشخصية المصرفية والائتمانية التي لها تشريع ينظم حمايتها ومعالجتها؛ والشركات والمؤسسات الواقعة في المناطق الحرة في الدولة ولديها تشريعات خاصة بحماية البيانات الشخصية. وللمكتب أن يعفي بعض المنشآت التي لا تعالج حجماً كبيراً من البيانات الشخصية من بعض المتطلبات أو كلها، وفق معايير تحددها اللائحة التنفيذية.",
+      "summary_en": "The Decree-Law applies to the processing of personal data, in whole or in part, by automated electronic systems or by other means. The text lists three cases: every data subject who lives in the State or has a place of work in it; every controller or processor located in the State that processes data of people inside or outside the State; and every controller or processor located outside the State that processes data of people in the State. It does not apply to: government data; government entities that control or process personal data; personal data held by security and judicial authorities; a data subject processing their own data for personal purposes; health personal data that has its own legislation on protection and processing; banking and credit personal data and information that has such legislation; and companies and establishments located in free zones in the State that have their own personal-data-protection legislation. The Office may exempt some establishments that do not process a large volume of personal data from some or all of the requirements, under standards to be set by the Executive Regulations.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "2" },
+        { "instrument": "decree-law-45-2021", "article": "3" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "القاعدة: تُحظر معالجة البيانات الشخصية دون موافقة صاحبها. تُستثنى الحالات الآتية وتعد المعالجة فيها مشروعة: حماية المصلحة العامة؛ بيانات أصبحت متاحة ومعلومة للكافة بفعل صاحبها؛ إقامة المطالبات والدعاوى القانونية أو الدفاع عنها أو الإجراءات القضائية أو الأمنية؛ أغراض الطب المهني أو الوقائي والتشخيص الطبي والرعاية الصحية أو الاجتماعية والتأمين الصحي وفق التشريعات؛ حماية الصحة العامة؛ الأغراض الأرشيفية والدراسات العلمية والتاريخية والإحصائية وفق التشريعات؛ حماية مصالح صاحب البيانات؛ التزامات وحقوق المتحكم أو صاحب البيانات في مجال التوظيف أو الضمان الاجتماعي أو الحماية الاجتماعية بالقدر الذي تسمح به تلك القوانين؛ تنفيذ عقد يكون صاحب البيانات طرفاً فيه أو اتخاذ إجراءات بطلبه لإبرام عقد أو تعديله أو إنهائه؛ تنفيذ التزامات محددة على المتحكم في قوانين أخرى في الدولة؛ وأي حالات أخرى تحددها اللائحة التنفيذية. الموافقة معرّفة بأنها محددة وواضحة لا لبس فيها، تصدر ببيان أو إجراء إيجابي واضح. ويشترط للاعتداد بها أن يكون المتحكم قادراً على إثباتها، وأن تكون معدة بطريقة واضحة وبسيطة وغير مبهمة وسهلة الوصول، كتابية أو إلكترونية، وأن تتضمن ما يفيد حق صاحب البيانات في العدول عنها بطريقة سهلة. يجوز العدول في أي وقت، ولا يؤثر على مشروعية المعالجة التي تمت قبله. وتخضع كل معالجة لضوابط المادة 5: أن تكون عادلة وشفافة ومشروعة، ولغرض محدد وواضح، وأن تكون البيانات كافية ومقتصرة على الضروري، ودقيقة ومحدّثة، ومحفوظة بشكل آمن.",
+      "summary_en": "Rule: processing personal data without the data subject's consent is prohibited. The following cases are excepted and the processing is then lawful: protecting the public interest; data the data subject has made public; establishing or defending legal claims, or judicial or security procedures; occupational or preventive medicine, medical diagnosis, health or social care and health insurance, under the legislation in force; protecting public health; archiving and scientific, historical and statistical studies, under the legislation in force; protecting the data subject's interests; obligations and rights of the controller or the data subject under employment, social security or social protection laws, to the extent those laws allow; performing a contract to which the data subject is a party, or taking steps at their request to conclude, amend or end a contract; specific obligations placed on the controller by other laws of the State; and any other cases set by the Executive Regulations. Consent is defined as specific, clear and unambiguous, given by a statement or a clear affirmative action. For consent to count, the controller must be able to prove it; it must be presented clearly, simply, unambiguously and accessibly, in writing or electronically; and it must tell the data subject of the right to withdraw it, in an easy way. Consent can be withdrawn at any time, without affecting processing done before withdrawal. All processing is subject to the controls in art. 5: fair, transparent and lawful; for a specific and clear purpose; data adequate and limited to what is necessary, accurate and updated, and kept securely.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "1", "note": "definition of consent" },
+        { "instrument": "decree-law-45-2021", "article": "4" },
+        { "instrument": "decree-law-45-2021", "article": "5" },
+        { "instrument": "decree-law-45-2021", "article": "6" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "حق الحصول على المعلومات. لصاحب البيانات، بطلب يقدمه إلى المتحكم ومن دون مقابل، أن يحصل على: أنواع بياناته التي تُعالج؛ أغراض المعالجة؛ القرارات المتخذة بناءً على المعالجة المؤتمتة بما فيها التنميط؛ القطاعات أو المنشآت التي ستُشارك بياناته معها داخل الدولة وخارجها؛ ضوابط ومعايير مدد التخزين؛ إجراءات التصحيح والمحو وتقييد المعالجة والاعتراض؛ تدابير الحماية الخاصة بالمعالجة عبر الحدود؛ الإجراءات التي ستُتخذ عند اختراق بياناته؛ وكيفية تقديم الشكاوى للمكتب. وفي جميع الأحوال، على المتحكم قبل البدء بالمعالجة أن يزود صاحب البيانات بأغراض المعالجة، والجهات التي ستُشارك البيانات معها، وتدابير الحماية في المعالجة عبر الحدود. يجوز للمتحكم رفض الطلب إذا كان لا يتعلق بهذه المعلومات أو كان متكرراً بشكل مبالغ به، أو يتعارض مع الإجراءات القضائية أو التحقيقات، أو قد يؤثر سلباً على جهوده في حماية أمن المعلومات، أو يمس خصوصية وسرية بيانات الغير. لا يحدد النص مدة للرد على الطلب.",
+      "summary_en": "Right to obtain information. On a request to the controller, and free of charge, the data subject can obtain: the types of their data being processed; the purposes; decisions made on the basis of automated processing, including profiling; the sectors or establishments their data will be shared with, inside and outside the State; the controls and standards for storage periods; the procedures for correction, erasure, restriction and objection; the safeguards for cross-border processing; the actions to be taken if their data is breached; and how to complain to the Office. In all cases, before processing starts, the controller must give the data subject the purposes, the parties the data will be shared with, and the cross-border safeguards. The controller may refuse a request that is unrelated to this information or excessively repeated, conflicts with judicial procedures or investigations, may harm the controller's information-security efforts, or affects the privacy and confidentiality of other people's data. The text sets no time limit for answering a request.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "13" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "حقوق نقل البيانات والتصحيح والمحو وتقييد المعالجة. النقل: لصاحب البيانات الحصول على البيانات التي زود بها المتحكم بشكل منظم وقابل للقراءة آلياً، متى كانت المعالجة مبنية على موافقته أو ضرورية لتنفيذ التزام عقدي ومنفذة بوسائل مؤتمتة، وله طلب نقلها إلى متحكم آخر متى كان ذلك ممكناً تقنياً. التصحيح: له طلب تصحيح بياناته غير الدقيقة أو استكمالها دون تأخير غير مبرر. المحو: دون الإخلال بالتشريعات السارية وما تتطلبه المصلحة العامة، له طلب المحو إذا لم تعد البيانات ضرورية للغرض، أو عدل عن موافقته، أو اعترض على المعالجة أو غابت الأسباب المشروعة لاستمرارها، أو تمت المعالجة بالمخالفة للمرسوم بقانون والتشريعات السارية وكان المحو ضرورياً للامتثال للتشريعات والمعايير المعمول بها. لا يحق له طلب المحو إذا تعلق الطلب ببيانات متعلقة بالصحة العامة لدى المنشآت الخاصة، أو كان يؤثر على إجراءات التحقيق والمطالبات القانونية، أو يتعارض مع تشريعات أخرى يخضع لها المتحكم، أو في حالات أخرى تحددها اللائحة التنفيذية. التقييد: له إلزام المتحكم بتقييد وإيقاف المعالجة إذا اعترض على دقة البيانات (لفترة تسمح بالتحقق منها)، أو كانت المعالجة مخالفة للأغراض المتفق عليها، أو تمت بالمخالفة للمرسوم بقانون. وللمتحكم مع ذلك المضي في المعالجة إذا اقتصرت على التخزين، أو كانت ضرورية للمطالبات القانونية أو الإجراءات القضائية، أو لحماية حقوق الغير، أو لحماية المصلحة العامة. وعلى المتحكم إخطار صاحب البيانات عند رفع التقييد. لا يحدد النص مدداً أخرى للرد.",
+      "summary_en": "Rights to portability, correction, erasure and restriction. Portability: the data subject can obtain the data they gave the controller in a structured, machine-readable form where processing is based on their consent or is needed for a contractual obligation and is done by automated means, and can ask for it to be transferred to another controller where technically feasible. Correction: they can ask for inaccurate data to be corrected or completed without undue delay. Erasure: without prejudice to the legislation in force and the public interest, they can ask for erasure where the data is no longer needed for the purpose, they withdrew consent, they objected to the processing or there are no legitimate reasons to continue it, or the processing breached the Decree-Law and the legislation in force and erasure is needed to comply with the applicable legislation and standards. There is no right to erasure where the request concerns public-health data held by private establishments, would affect investigation procedures and legal claims, conflicts with other legislation binding the controller, or in other cases set by the Executive Regulations. Restriction: they can make the controller restrict and stop processing where they contest the accuracy of the data (for a period that allows it to be checked), the processing goes against the agreed purposes, or it breached the Decree-Law. The controller may still process where processing is limited to storage, or is needed for legal claims or judicial procedures, to protect the rights of others, or to protect the public interest. The controller must tell the data subject when it lifts a restriction. The text sets no other response periods.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "14" },
+        { "instrument": "decree-law-45-2021", "article": "15" },
+        { "instrument": "decree-law-45-2021", "article": "16" }
+      ],
+      "deadline": "Correction or completion: without undue delay (art. 15(1)). No other period is stated.",
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "حق الاعتراض، والقرارات المؤتمتة، وطرق التواصل والشكوى. لصاحب البيانات الاعتراض على المعالجة وإيقافها إذا كانت لأغراض التسويق المباشر، أو لأغراض المسوح الإحصائية (إلا إذا كانت لازمة لتحقيق المصلحة العامة)، أو كانت مخالفة لضوابط المادة 5. وله الاعتراض على القرارات الصادرة عن المعالجة المؤتمتة، بما فيها التنميط، التي لها تبعات قانونية أو تؤثر عليه بشكل جسيم، إلا إذا كانت المعالجة المؤتمتة ضمن شروط التعاقد بينه وبين المتحكم، أو ضرورية وفق تشريعات أخرى نافذة، أو تمت بموافقته المسبقة؛ وفي هذه الحالات على المتحكم تطبيق تدابير مناسبة لحماية خصوصية وسرية بياناته وعدم المساس بحقوقه. وعلى المتحكم إدخال العنصر البشري في مراجعة قرارات المعالجة المؤتمتة بناءً على طلب صاحب البيانات. على المتحكم توفير طرق مناسبة وواضحة للتواصل معه وطلب ممارسة الحقوق، ولصاحب البيانات التواصل مباشرة مع مسؤول حماية البيانات. وله تقديم شكوى إلى المكتب وفق الإجراءات التي يحددها المكتب. ويجوز لكل ذي مصلحة التظلم خطياً لمدير عام المكتب من أي قرار أو جزاء إداري أو إجراء اتخذه المكتب بحقه، ولا يجوز الطعن على قرار للمكتب قبل التظلم منه.",
+      "summary_en": "Right to object, automated decisions, contact and complaint. The data subject can object to processing and have it stopped where it is for direct marketing, for statistical surveys (unless needed for the public interest), or in breach of the controls in art. 5. They can object to decisions produced by automated processing, including profiling, that have legal consequences or seriously affect them, except where the automated processing is part of the contract terms between them and the controller, is necessary under other legislation in force, or has their prior consent; in those cases the controller must apply suitable measures to protect the privacy and confidentiality of their data and not prejudice their rights. The controller must bring a human into the review of automated-processing decisions when the data subject asks. The controller must provide suitable and clear ways to contact it and ask to exercise rights, and the data subject may contact the data protection officer directly. The data subject can complain to the Office under procedures the Office sets. Any interested person may file a written grievance with the Office's Director General against a decision, administrative penalty or action the Office took against them; an Office decision cannot be challenged before a grievance has been filed.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "17" },
+        { "instrument": "decree-law-45-2021", "article": "18" },
+        { "instrument": "decree-law-45-2021", "article": "19" },
+        { "instrument": "decree-law-45-2021", "article": "12(2)" },
+        { "instrument": "decree-law-45-2021", "article": "24" },
+        { "instrument": "decree-law-45-2021", "article": "25" },
+        { "instrument": "decree-law-44-2021", "article": "3(6)", "note": "the Office's power to receive and verify complaints" }
+      ],
+      "deadline": "Grievance against an Office decision: within 30 days of being notified; decided within 30 days of filing (art. 25). No period is stated for the controller's replies.",
+      "threshold": null,
+      "applies_to": ["controller", "dpo", "data_subject", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "يجب على المتحكم والمعالج تعيين مسؤول لحماية البيانات تتوفر فيه المهارات والدراية الكافية بحماية البيانات الشخصية في أي من الأحوال الآتية: إذا كانت المعالجة من شأنها إحداث خطر ذي مستوى عالٍ على سرية وخصوصية البيانات الشخصية نتيجة اعتماد تقنيات جديدة أو مرتبطة بحجم البيانات؛ إذا كانت المعالجة ستتضمن تقييماً ممنهجاً وشاملاً للبيانات الشخصية الحساسة بما يشمل التنميط والمعالجة المؤتمتة؛ أو إذا كانت المعالجة ستتم على حجم كبير من البيانات الشخصية الحساسة. تحدد اللائحة التنفيذية أنواع التقنيات ومعايير تحديد حجم البيانات. يجوز أن يكون المسؤول موظفاً لدى المتحكم أو المعالج أو مخولاً من قبلهما، من داخل الدولة أو خارجها. لا يذكر النص تسجيلاً للمسؤول، لكن على المتحكم أو المعالج تحديد عنوان الاتصال به وإخطار المكتب بذلك. يتولى المسؤول التأكد من الامتثال، ومنه: التحقق من جودة وصحة الإجراءات، تلقي الطلبات والشكاوى المتعلقة بالبيانات الشخصية، تقديم الاستشارات الفنية بشأن التقييم والفحص الدوري لأنظمة الحماية، والعمل كحلقة وصل مع المكتب، وعليه الحفاظ على السرية. وعلى المتحكم والمعالج إشراكه في الوقت الملائم في كل مسائل حماية البيانات، وتزويده بالموارد والدعم، وعدم إنهاء خدماته أو معاقبته بسبب أداء مهامه، وعدم تكليفه بمهام تؤدي إلى تعارض في المصالح.",
+      "summary_en": "The controller and the processor must appoint a data protection officer with sufficient skills and knowledge of personal data protection in any of these cases: the processing would create a high level of risk to the confidentiality and privacy of personal data as a result of adopting new technologies or because of the volume of data; the processing will involve a systematic and comprehensive assessment of sensitive personal data, including profiling and automated processing; or the processing will be carried out on a large volume of sensitive personal data. The Executive Regulations are to define the types of technologies and the standards for data volume. The officer may be an employee of the controller or processor or a person authorised by them, inside or outside the State. The text does not mention registering the officer, but the controller or processor must set the officer's contact address and notify the Office of it. The officer checks compliance, including: verifying the quality and soundness of procedures, receiving requests and complaints about personal data, giving technical advice on assessment and periodic checks of protection systems, and acting as the link with the Office; the officer must keep information confidential. The controller and processor must involve the officer in good time in all data-protection matters, provide resources and support, not dismiss or penalise the officer for doing the job, and not assign tasks that create a conflict of interest.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "10" },
+        { "instrument": "decree-law-45-2021", "article": "11" },
+        { "instrument": "decree-law-45-2021", "article": "12" }
+      ],
+      "deadline": null,
+      "threshold": "High-level risk from new technologies or data volume; systematic and comprehensive assessment of sensitive personal data; or a large volume of sensitive personal data. The technologies and volume standards are left to the Executive Regulations (not retrieved).",
+      "applies_to": ["controller", "processor", "dpo"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "not_addressed",
+      "reason_ar": "قُرئ المرسوم بقانون كاملاً ولا يتضمن واجباً على المتحكم أو المعالج بالتسجيل لدى المكتب أو الحصول على ترخيص أو تصريح. أقرب الواجبات إلى ذلك هي إخطار المكتب بعنوان الاتصال بمسؤول حماية البيانات (المادة 10(3)) وتوفير سجل البيانات الشخصية للمكتب متى طلبه (المادتان 7(4) و8(7)). ألفاظ الترخيص والتصريح لا ترد في النص إلا بمعنى «المأذون به» (المواد 1 و5(6) و7(4) و8(5) و8(7) و20(2))، ولفظ «تسجيلها» يرد فقط كصورة من صور المعالجة (المادة 1). لم نحصل على اللائحة التنفيذية، فلا نعلم هل تضيف شيئاً في هذا الشأن.",
+      "reason_en": "The Decree-Law was read in full and has no duty for a controller or processor to register with the Office or to obtain a licence or permit. The nearest duties are notifying the Office of the data protection officer's contact address (art. 10(3)) and giving the Office the record of personal data when it asks (arts. 7(4) and 8(7)). The words for licence and permit appear in the text only in the sense of 'authorised' (arts. 1, 5(6), 7(4), 8(5), 8(7) and 20(2)), and the word for registration (تسجيل) only as 'recording', one form of processing (art. 1). The Executive Regulations were not retrieved, so we do not know whether they add anything on this.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "على المتحكم، بمجرد علمه بوجود أي اختراق أو انتهاك للبيانات الشخصية من شأنه المساس بخصوصية وسرية وأمن بيانات صاحب البيانات، إبلاغ المكتب بالاختراق ونتائج التحقيق، خلال المدة ووفق الإجراءات والشروط التي تحددها اللائحة التنفيذية. يُرفق بالإبلاغ: طبيعة الاختراق وصورته وأسبابه والعدد التقريبي له وسجلاته؛ بيانات مسؤول حماية البيانات؛ الآثار المحتملة والمتوقعة؛ الإجراءات والتدابير المتخذة والمقترحة لمواجهته والتقليل من آثاره؛ توثيق الاختراق والإجراءات التصحيحية؛ وأي متطلبات أخرى يطلبها المكتب. وفي جميع الأحوال على المتحكم إخطار صاحب البيانات إذا كان الانتهاك من شأنه المساس بخصوصية وسرية وأمن بياناته، خلال المدة ووفق الإجراءات التي تحددها اللائحة التنفيذية، وإعلامه بالإجراءات المتخذة. وإذا علم المعالج بالاختراق فعليه إخطار المتحكم فور علمه، ليقوم المتحكم بإبلاغ المكتب. يتحقق المكتب من أسباب الانتهاك وله توقيع الجزاءات الإدارية. لا يذكر المرسوم بقانون نفسه عدداً من الساعات أو الأيام.",
+      "summary_en": "As soon as the controller learns of any breach of personal data that would prejudice the privacy, confidentiality and security of the data subject's data, it must report the breach and the results of its investigation to the Office, within the period and under the procedures and conditions to be set by the Executive Regulations. The report must include: the nature, form and causes of the breach, its approximate number and its records; the data protection officer's details; the likely and expected effects; the measures taken and proposed to deal with it and reduce its effects; documentation of the breach and of the corrective actions; and anything else the Office asks for. In all cases the controller must also notify the data subject where the breach would prejudice the privacy, confidentiality and security of their data, within the period and under the procedures set by the Executive Regulations, and tell them what has been done. A processor that learns of a breach must notify the controller as soon as it knows, so the controller can report to the Office. The Office checks the causes of the breach and may impose administrative penalties. The Decree-Law itself gives no number of hours or days.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "9" }
+      ],
+      "deadline": "Controller: on becoming aware; the exact period is left to the Executive Regulations (not retrieved). Processor: notify the controller as soon as it becomes aware.",
+      "threshold": "A breach that would prejudice the privacy, confidentiality and security of the data subject's personal data.",
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "يجوز نقل البيانات الشخصية إلى خارج الدولة في الأحوال الآتية المعتمدة من المكتب: أن تكون للدولة أو الإقليم المنقول إليه تشريعات خاصة بحماية البيانات الشخصية تتضمن أهم الأحكام والتدابير والضوابط لحماية خصوصية وسرية بيانات صاحب البيانات وقدرته على ممارسة حقوقه، وأحكاماً لفرض التدابير المناسبة على المتحكم أو المعالج من خلال جهة رقابية أو قضائية؛ أو انضمام الدولة إلى اتفاقيات ثنائية أو متعددة الأطراف متعلقة بحماية البيانات الشخصية مع الدول المنقول إليها. واستثناءً من ذلك يجوز النقل في الحالات الآتية: في الدول التي لا يتوفر فيها قانون لحماية البيانات، يجوز للمنشآت العاملة في الدولة وفي تلك الدول النقل بموجب عقد أو اتفاقية تُلزم المنشأة هناك بتطبيق أحكام وتدابير وضوابط المرسوم بقانون، بما يشمل فرض التدابير المناسبة من خلال جهة رقابية أو قضائية في تلك الدولة تُحدد في العقد؛ الموافقة الصريحة من صاحب البيانات على النقل بما لا يتعارض مع المصلحة العامة والأمنية للدولة؛ إذا كان النقل ضرورياً لتنفيذ التزامات وإثبات حقوق أمام الجهات القضائية أو ممارستها أو الدفاع عنها؛ إذا كان ضرورياً لإبرام أو تنفيذ عقد بين المتحكم وصاحب البيانات، أو بين المتحكم والغير لتحقيق مصلحة صاحب البيانات؛ إذا كان ضرورياً لإجراء متعلق بتعاون قضائي دولي؛ أو لحماية المصلحة العامة. تحدد اللائحة التنفيذية ضوابط واشتراطات هذه الحالات.",
+      "summary_en": "Personal data may be transferred outside the State in the following cases approved by the Office: the destination country or territory has its own personal-data-protection legislation that covers the main provisions, measures and controls protecting the privacy and confidentiality of the data subject's data and their ability to exercise their rights, with provisions for imposing appropriate measures on the controller or processor through a supervisory or judicial body; or the State has joined bilateral or multilateral agreements on personal data protection with the destination countries. By exception, transfer is also allowed where: for countries with no data-protection law, establishments operating in the State and in those countries transfer under a contract or agreement that binds the establishment there to apply the provisions, measures and controls of the Decree-Law, including enforcement through a supervisory or judicial body in that country named in the contract; the data subject gives explicit consent to the transfer, in a way that does not conflict with the public and security interest of the State; the transfer is needed to perform obligations and to establish, exercise or defend rights before judicial bodies; it is needed to conclude or perform a contract between the controller and the data subject, or between the controller and a third party in the data subject's interest; it is needed for an act of international judicial cooperation; or it is needed to protect the public interest. The Executive Regulations are to set the controls and requirements for these exception cases.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "22" },
+        { "instrument": "decree-law-45-2021", "article": "23" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "لا يحدد النص مدة احتفاظ بالأرقام. القاعدة هي عدم الاحتفاظ بالبيانات الشخصية بعد استنفاد الغرض من معالجتها، ويجوز الإبقاء عليها إذا أُخفيت هوية صاحب البيانات باستخدام «آلية إخفاء الهوية». على المتحكم تطبيق تدابير الإعدادات التلقائية التي تقصر المعالجة على غرضها، ومنها فترة تخزين البيانات، وأن يبين في سجله المدد الزمنية للمعالجة وآلية محو البيانات. على المعالج إجراء المعالجة وفق الغرض والمدة المحددة لها، وإذا تجاوزت المعالجة المدة فعليه إخطار المتحكم ليأذن بتمديدها أو يصدر توجيهاته، وعليه محو البيانات بعد انقضاء مدة المعالجة أو تسليمها للمتحكم. لصاحب البيانات طلب المحو إذا لم تعد بياناته ضرورية للأغراض التي جُمعت من أجلها، وله أن يطلب من المتحكم الاستمرار في الاحتفاظ ببياناته بعد انتهاء أغراض المعالجة إذا كانت ضرورية له لاستكمال إجراءات المطالبة بالحقوق والدعاوى القضائية أو الدفاع عنها.",
+      "summary_en": "The text sets no retention period in numbers. The rule is that personal data must not be kept after the purpose of processing is exhausted; it may be kept if the data subject's identity has been removed using the 'anonymisation mechanism'. The controller must apply default-setting measures that limit processing to its purpose, including the storage period, and must show the processing time periods and the erasure mechanism in its record. The processor must process for the purpose and the period set; if processing goes beyond that period it must tell the controller, who may authorise an extension or give instructions, and it must erase the data when the processing period ends or hand it to the controller. The data subject can ask for erasure where the data is no longer needed for the purposes it was collected for, and can ask the controller to keep their data after the purposes end where they need it to pursue or defend legal claims.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "5(7)" },
+        { "instrument": "decree-law-45-2021", "article": "7(3)" },
+        { "instrument": "decree-law-45-2021", "article": "7(4)" },
+        { "instrument": "decree-law-45-2021", "article": "8(3)" },
+        { "instrument": "decree-law-45-2021", "article": "8(4)" },
+        { "instrument": "decree-law-45-2021", "article": "15(2)" },
+        { "instrument": "decree-law-45-2021", "article": "16(2)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "البيانات الشخصية الحساسة هي أي بيانات تكشف بشكل مباشر أو غير مباشر عن عائلة الشخص الطبيعي أو أصله العرقي أو آرائه السياسية أو الفلسفية أو معتقداته الدينية، أو سجل السوابق الجنائية الخاص به، أو بيانات القياسات الحيوية البيومترية، أو أي بيانات تتعلق بصحته، وتشمل حالته الجسدية أو النفسية أو الذهنية أو العقلية أو البدنية أو الجينية أو الجنسية، بما في ذلك المعلومات المتعلقة بتوفير خدمات الرعاية الصحية التي تكشف عن وضعه الصحي. الشروط الإضافية المذكورة في النص: يجب تعيين مسؤول حماية بيانات إذا كانت المعالجة ستتضمن تقييماً ممنهجاً وشاملاً للبيانات الحساسة أو ستتم على حجم كبير منها، ويجب إجراء تقييم أثر حماية البيانات إذا كانت المعالجة ستتم على حجم كبير من البيانات الحساسة. لا يضع المرسوم بقانون شرط موافقة خاصاً أو أساساً قانونياً مستقلاً للبيانات الحساسة؛ تسري عليها قاعدة الموافقة العامة واستثناءاتها في المادة 4.",
+      "summary_en": "Sensitive personal data is any data that directly or indirectly reveals a natural person's family or ethnic origin, political or philosophical opinions or religious beliefs, their criminal record, their biometric data, or any data about their health, covering their physical, psychological, mental, intellectual, bodily, genetic or sexual condition, including information about the provision of healthcare services that reveals their health status. The extra conditions stated in the text: a data protection officer must be appointed where processing will involve a systematic and comprehensive assessment of sensitive data or will be carried out on a large volume of it, and a data protection impact assessment is required where processing will be carried out on a large volume of sensitive data. The Decree-Law sets no special consent condition or separate legal basis for sensitive data; the general consent rule and its exceptions in art. 4 apply.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "1", "note": "definitions of sensitive personal data and biometric data" },
+        { "instrument": "decree-law-45-2021", "article": "10(1)" },
+        { "instrument": "decree-law-45-2021", "article": "21(2)" }
+      ],
+      "deadline": null,
+      "threshold": "DPO and impact assessment: a large volume of sensitive personal data (no figure in the text; the standards are left to the Executive Regulations).",
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "not_addressed",
+      "reason_ar": "قُرئ المرسوم بقانون كاملاً (المواد 1 إلى 31) ولا يتضمن حكماً خاصاً ببيانات الأطفال أو القاصرين، ولا سناً محددة، ولا موافقة ولي الأمر.",
+      "reason_en": "The Decree-Law was read in full (arts. 1 to 31) and has no provision specific to the data of children or minors, no age, and no guardian consent.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "الحكم الوحيد الخاص بالتسويق في النص هو حق الاعتراض: لصاحب البيانات الاعتراض على معالجة بياناته الشخصية وإيقافها إذا كانت المعالجة لأغراض التسويق المباشر، بما في ذلك التنميط ذو العلاقة بالتسويق المباشر. لا يتضمن المرسوم بقانون قواعد خاصة بالرسائل التسويقية نفسها (مثل موافقة مسبقة خاصة أو وسيلة لإلغاء الاشتراك)؛ تسري قاعدة الموافقة العامة واستثناءاتها في المادة 4. قرارات مجلس الوزراء الخاصة بالتسويق عبر المكالمات الهاتفية نصوص مستقلة لا تغطيها هذه الحزمة.",
+      "summary_en": "The only marketing-specific provision in the text is a right to object: the data subject can object to the processing of their personal data and have it stopped where the processing is for direct marketing purposes, including profiling related to direct marketing. The Decree-Law has no rules on marketing messages as such (for example a specific prior consent or an unsubscribe mechanism); the general consent rule and its exceptions in art. 4 apply. The Cabinet decisions on marketing by telephone calls are separate texts that this pack does not cover.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "17(1)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "على المتحكم مسك سجل خاص للبيانات الشخصية يتضمن: بيانات المتحكم ومسؤول حماية البيانات؛ وصف فئات البيانات الشخصية لديه؛ بيانات الأشخاص المصرح لهم بالوصول إلى البيانات الشخصية؛ المدد الزمنية للمعالجة وقيودها ونطاقها؛ آلية محو البيانات الشخصية أو تعديلها أو معالجتها؛ الغرض من المعالجة؛ أي بيانات متعلقة بحركة ومعالجة البيانات عبر الحدود؛ وبيان الإجراءات التقنية والتنظيمية الخاصة بأمن المعلومات وعمليات المعالجة. وعلى المعالج مسك سجل خاص للبيانات الشخصية التي يعالجها نيابة عن المتحكم يتضمن بيانات المتحكم والمعالج ومسؤول حماية البيانات والعناصر نفسها. يجب توفير السجل للمكتب متى طلب ذلك.",
+      "summary_en": "The controller must keep a special record of personal data containing: the details of the controller and of the data protection officer; a description of the categories of personal data it holds; details of the persons authorised to access the personal data; the time periods, restrictions and scope of processing; the mechanism for erasing, amending or processing the personal data; the purpose of processing; any data on cross-border movement and processing of the data; and a statement of the technical and organisational measures for information security and processing operations. The processor must keep a special record of the personal data it processes on the controller's behalf, containing the details of the controller, the processor and the data protection officer and the same items. The record must be given to the Office whenever it asks.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "7(4)" },
+        { "instrument": "decree-law-45-2021", "article": "8(7)" }
+      ],
+      "deadline": "Provide the record to the Office whenever requested.",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "على المتحكم والمعالج وضع واتخاذ إجراءات وتدابير تقنية وتنظيمية ملائمة لضمان مستوى أمن معلومات يتناسب مع المخاطر المصاحبة للمعالجة، وفق أفضل المعايير والممارسات الدولية. يمكن أن يشمل ذلك: تشفير البيانات الشخصية وتطبيق آلية إخفاء البيانات؛ تدابير تضمن استمرار سرية أنظمة وخدمات المعالجة وسلامتها وصحتها ومرونتها؛ تدابير تضمن استرجاع البيانات والوصول إليها في الوقت المحدد عند حدوث عطل فعلي أو فني؛ وإجراءات لاختبار وتقييم فاعلية التدابير. يراعى عند تقييم مستوى الأمن: مخاطر المعالجة (تلف البيانات أو ضياعها أو تعديلها العرضي أو غير القانوني أو إفشاؤها أو الوصول غير المصرح به إليها)، وتكاليف المعالجة وطبيعتها ونطاقها وأغراضها. وعلى المتحكم تطبيق التدابير الملائمة عند تحديد وسائل المعالجة وأثناء المعالجة نفسها، وتطبيق تدابير الإعدادات التلقائية التي تقصر المعالجة على غرضها المحدد، وتعيين معالج تتوفر لديه ضمانات كافية. وعلى المعالج تطبيق التدابير في مرحلة التصميم، وحماية وتأمين عملية المعالجة والوسائط والأجهزة الإلكترونية المستخدمة فيها. ومن ضوابط المعالجة أن تُحفظ البيانات بشكل آمن يحميها من أي انتهاك أو اختراق أو معالجة غير مشروعة أو غير مصرح بها.",
+      "summary_en": "The controller and the processor must put in place appropriate technical and organisational measures to ensure a level of information security proportionate to the risks of the processing, following best international standards and practices. This may include: encrypting personal data and applying pseudonymisation; measures that keep processing systems and services confidential, intact, sound and resilient; measures that allow data to be restored and accessed in time after a physical or technical failure; and a process for testing and evaluating how effective the measures are. Assessing the security level takes account of the risks of the processing (destruction, loss, accidental or unlawful alteration, disclosure or unauthorised access) and of the cost, nature, scope and purposes of the processing. The controller must apply appropriate measures both when choosing the means of processing and during the processing itself, apply default-setting measures that limit processing to its specified purpose, and appoint a processor that offers sufficient guarantees. The processor must apply measures at the design stage and must protect and secure the processing operation and the media and electronic devices used in it. One of the processing controls is that data be kept securely, protected from any breach, intrusion or unlawful or unauthorised processing.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "20" },
+        { "instrument": "decree-law-45-2021", "article": "5(6)" },
+        { "instrument": "decree-law-45-2021", "article": "7(1)" },
+        { "instrument": "decree-law-45-2021", "article": "7(2)" },
+        { "instrument": "decree-law-45-2021", "article": "7(3)" },
+        { "instrument": "decree-law-45-2021", "article": "7(5)" },
+        { "instrument": "decree-law-45-2021", "article": "8(2)" },
+        { "instrument": "decree-law-45-2021", "article": "8(6)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "تقييم أثر حماية البيانات الشخصية. على المتحكم، قبل القيام بالمعالجة، تقييم أثر عمليات المعالجة المقترحة على حماية البيانات الشخصية عند استخدام أي من التقنيات الحديثة التي من شأنها أن تشكل خطراً عالياً على خصوصية وسرية بيانات صاحب البيانات. يكون التقييم ضرورياً إذا كانت المعالجة تتضمن تقييماً ممنهجاً وشاملاً للجوانب الشخصية لصاحب البيانات يعتمد على المعالجة المؤتمتة بما فيها التنميط وله تبعات قانونية أو يؤثر عليه بشكل جسيم، أو إذا كانت المعالجة ستتم على حجم كبير من البيانات الشخصية الحساسة. يتضمن التقييم بحد أدنى: شرحاً واضحاً وممنهجاً لعمليات المعالجة المقترحة والغرض منها؛ تقييم مدى ضرورة وتناسب العمليات مع الغرض؛ تقييم المخاطر المحتملة على الخصوصية والسرية؛ والإجراءات والتدابير المقترحة للحد من المخاطر. يجوز إجراء تقييم واحد لمجموعة من العمليات المتماثلة في طبيعتها ومخاطرها. على المتحكم التنسيق مع مسؤول حماية البيانات، ومراجعة مخرجات التقييم بشكل دوري إذا اختلف مستوى المخاطر. وعلى المكتب إعداد قائمة بأنواع عمليات المعالجة غير الملزمة بالتقييم وإتاحتها للعموم على موقعه الإلكتروني.",
+      "summary_en": "Data protection impact assessment. Before processing, the controller must assess the impact of the proposed processing operations on personal data protection when using any modern technology likely to pose a high risk to the privacy and confidentiality of the data subject's data. The assessment is required where the processing involves a systematic and comprehensive evaluation of the data subject's personal aspects based on automated processing, including profiling, that has legal consequences or seriously affects them, or where the processing will be carried out on a large volume of sensitive personal data. As a minimum it must contain: a clear and systematic description of the proposed operations and their purpose; an assessment of how necessary and proportionate the operations are to the purpose; an assessment of the likely risks to privacy and confidentiality; and the measures proposed to limit those risks. One assessment may cover a set of operations that are similar in nature and risk. The controller must coordinate with the data protection officer and review the outcome periodically where the level of risk changes. The Office is to prepare a list of the types of processing that do not need an assessment and make it public on its website.",
+      "articles": [
+        { "instrument": "decree-law-45-2021", "article": "21" }
+      ],
+      "deadline": "Before the processing is carried out.",
+      "threshold": "Use of modern technologies likely to pose a high risk; automated evaluation of personal aspects (including profiling) with legal or serious effect; or a large volume of sensitive personal data.",
+      "applies_to": ["controller", "dpo", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "unknown",
+      "reason_ar": "لا يحدد المرسوم بقانون نفسه غرامات ولا عقوبات سالبة للحرية ولا جرائم. المادة 26 تترك تحديد الأفعال التي تشكل مخالفة والجزاءات الإدارية لقرار يصدره مجلس الوزراء بناءً على اقتراح مدير عام المكتب، والمواد 9(4) و24(3) تجيز للمكتب توقيع تلك الجزاءات الإدارية. لم نحصل على قرار مجلس الوزراء المذكور، ولم نتمكن من التأكد من مصدر رسمي هل صدر.",
+      "reason_en": "The Decree-Law itself sets no fines, no prison terms and no offences. Art. 26 leaves the acts that count as violations and the administrative penalties to a decision of the Cabinet issued on the proposal of the Office's Director General, and arts. 9(4) and 24(3) let the Office impose those administrative penalties. That Cabinet decision was not retrieved, and we could not confirm from an official source whether it has been issued.",
+      "review": "unreviewed"
+    }
+  ]
+}

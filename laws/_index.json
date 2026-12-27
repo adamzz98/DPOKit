@@ -148,8 +148,10 @@
       "code": "AE",
       "name_ar": "الإمارات",
       "name_en": "United Arab Emirates",
-      "status": "not_covered",
-      "note_en": "Federal Decree-Law 45/2021. DIFC and ADGM have their own regimes and are not covered. Official text not yet retrieved."
+      "status": "covered",
+      "note_en": "Federal Decree-Law 45/2021, read in Arabic in a Ministry of Justice compilation (October 2025 edition). The Executive Regulations were not retrieved; DIFC and ADGM are not covered.",
+      "scope_note_en": "the federal Decree-Law only. Its Executive Regulations were not retrieved, so the breach-notification period and the penalties are not in this pack. The DIFC and ADGM free zones are not covered.",
+      "scope_note_ar": "المرسوم بقانون الاتحادي فقط. لم تُسترجع لائحته التنفيذية، فمهلة الإخطار بالخرق والعقوبات غير موجودة في هذه الحزمة. المنطقتان الحرتان DIFC و ADGM غير مغطاتين."
     },
     {
       "code": "YE",
