@@ -1,0 +1,9 @@
+{
+  "name": "DPOKit",
+  "slug": "dpokit",
+  "version": "0.1.0",
+  "tagline_ar": "أداة مفتوحة المصدر تساعد مسؤول حماية البيانات يعرف البيانات الشخصية في المشروع وما يطلبه القانون",
+  "tagline_en": "Open-source toolkit that shows a DPO what personal data a project holds and what the law asks for",
+  "disclaimer_ar": "أداة تقنية وليست استشارة قانونية. القواعد مكتوبة من النصوص الرسمية ولم يراجعها محامون بعد.",
+  "disclaimer_en": "A technical tool, not legal advice. Rules are written from official texts and have not yet been reviewed by lawyers."
+}

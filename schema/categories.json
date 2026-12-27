@@ -1,0 +1,89 @@
+{
+  "description": "The obligation categories every country pack must answer. Same list for every country.",
+  "categories": [
+    {
+      "id": "scope",
+      "name_ar": "نطاق التطبيق",
+      "name_en": "Scope of application",
+      "question_en": "Who and what does the law apply to (territorial reach, who is exempt)?"
+    },
+    {
+      "id": "lawful_basis_consent",
+      "name_ar": "الأساس القانوني والموافقة",
+      "name_en": "Lawful basis and consent",
+      "question_en": "When may personal data be processed, and what must consent look like?"
+    },
+    {
+      "id": "data_subject_rights",
+      "name_ar": "حقوق صاحب البيانات",
+      "name_en": "Data subject rights",
+      "question_en": "Which rights do individuals have (access, correction, deletion, objection) and what are the response deadlines?"
+    },
+    {
+      "id": "dpo",
+      "name_ar": "مسؤول حماية البيانات",
+      "name_en": "Data protection officer",
+      "question_en": "Must a DPO be appointed, by whom, and must they be registered?"
+    },
+    {
+      "id": "registration_licensing",
+      "name_ar": "التسجيل أو الترخيص لدى الجهة",
+      "name_en": "Registration or licensing with the regulator",
+      "question_en": "Must the controller or processor register, notify, or obtain a licence or permit?"
+    },
+    {
+      "id": "breach_notification",
+      "name_ar": "الإخطار بخرق البيانات",
+      "name_en": "Breach notification",
+      "question_en": "Who must be notified of a breach and within what time?"
+    },
+    {
+      "id": "cross_border_transfer",
+      "name_ar": "نقل البيانات خارج الدولة",
+      "name_en": "Cross-border transfer",
+      "question_en": "Under what conditions may personal data leave the country?"
+    },
+    {
+      "id": "retention",
+      "name_ar": "مدة الاحتفاظ",
+      "name_en": "Retention",
+      "question_en": "How long may data be kept, and when must it be deleted?"
+    },
+    {
+      "id": "sensitive_data",
+      "name_ar": "البيانات الحساسة",
+      "name_en": "Sensitive data",
+      "question_en": "What counts as sensitive data and what extra conditions apply?"
+    },
+    {
+      "id": "children_data",
+      "name_ar": "بيانات الأطفال",
+      "name_en": "Children's data",
+      "question_en": "What rules apply to children's data (age, guardian consent)?"
+    },
+    {
+      "id": "direct_marketing",
+      "name_ar": "التسويق المباشر",
+      "name_en": "Direct marketing",
+      "question_en": "What rules apply to marketing messages (consent, opt-out)?"
+    },
+    {
+      "id": "records_of_processing",
+      "name_ar": "سجل أنشطة المعالجة",
+      "name_en": "Records of processing",
+      "question_en": "Must a record of processing activities be kept, and what goes in it?"
+    },
+    {
+      "id": "security_measures",
+      "name_ar": "إجراءات الأمان",
+      "name_en": "Security measures",
+      "question_en": "What security measures must be in place?"
+    },
+    {
+      "id": "penalties",
+      "name_ar": "العقوبات",
+      "name_en": "Penalties",
+      "question_en": "What are the main penalties (fines, imprisonment) and for what?"
+    }
+  ]
+}

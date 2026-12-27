@@ -1,0 +1,7 @@
+node_modules/
+# Downloaded law texts used only to check article numbers. Not redistributed.
+.sources/
+# Reports generated from real projects stay local.
+examples/*
+!examples/.gitkeep
+*.log

@@ -1,0 +1,17 @@
+{
+  "name": "dpokit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source data-protection toolkit for Arab-country laws: scans a project and maps findings to legal obligations.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate-laws.mjs",
+    "coverage": "node scripts/validate-laws.mjs --coverage",
+    "scan": "node scanner/scan.mjs",
+    "test": "node --test tests/"
+  }
+}
