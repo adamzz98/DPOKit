@@ -22,7 +22,7 @@ Run it again later and the report shows what changed since the last scan.
 A country is included only when its official legal text was retrieved and read. Countries whose text could not be retrieved are left out instead of being filled in from secondary sources.
 
 <!-- coverage:start -->
-**Covered (16)**
+**Covered (17)**
 
 | Country | Instruments | Status | Rules | Double-checked | Not addressed | Unknown | Read on |
 |---|---|---|---|---|---|---|---|
@@ -35,6 +35,7 @@ A country is included only when its official legal text was retrieved and read. 
 | Kuwait | Data Privacy Protection Regulation (version 2.5), attached to Decision No. 26/2024 of the Chairman of the Board of the Communication and Information Technology Regulatory Authority<br>Decision No. 26/2024 of 7 February 2024 issuing the Data Privacy Protection Regulation | in force | 15 | 15 | 1 | 1 | 2026-12-27 |
 | Lebanon | Law No. 81 of 10 October 2018 on Electronic Transactions and Personal Data | in force | 15 | 15 | 4 | 0 | 2026-12-27 |
 | Mauritania | Law No. 2017-020 of 22 July 2017 on the protection of personal data<br>Decree No. 2022-13 of 18 February 2022 on the composition, organisation and operation of the Personal Data Protection Authority<br>Internal Rules of the Personal Data Protection Authority (23 October 2023)<br>Deliberation No. 004/2025, as amended, setting the conditions and procedural rules for transferring personal data abroad<br>Deliberation No. 005/2025, as amended, on the minimum conditions for using cloud services abroad | in force | 23 | 15 | 4 | 0 | 2026-12-27 |
+| Morocco | Law No. 09-08 on the protection of natural persons with regard to the processing of personal data, promulgated by Dahir No. 1-09-15 of 22 Safar 1430 (18 February 2009)<br>Decree No. 2-09-165 of 25 Joumada I 1430 (21 May 2009) implementing Law No. 09-08 on the protection of natural persons with regard to the processing of personal data | in force | 23 | 17 | 4 | 0 | 2026-12-27 |
 | Oman | Royal Decree No. 6/2022 promulgating the Personal Data Protection Law<br>Royal Decree No. 68/2026 amending some provisions of the Personal Data Protection Law<br>Ministerial Decision No. 34/2024 issuing the Executive Regulations of the Personal Data Protection Law<br>Ministerial Decision No. 6/2025 amending Ministerial Decision No. 34/2024 issuing the Executive Regulations of the Personal Data Protection Law<br>Ministerial Decision No. 448/2025 setting the fees for the personal data processing permit | in force | 20 | 20 | 0 | 1 | 2026-12-28 |
 | Palestine | Decree-Law No. (24) of 2026 on the Protection of Personal Data | in force | 18 | 18 | 1 | 10 | 2026-12-27 |
 | Qatar | Law No. (13) of 2016 on Personal Data Privacy Protection<br>Cabinet Decision No. (1) of 2018 extending the period for those subject to Law No. (13) of 2016 on Personal Data Privacy Protection to regularise their position<br>Amiri Decision No. (1) of 2021 establishing the National Cyber Security Agency<br>Personal Data Breach Notifications - Guidelines for Regulated Entities (PDPPL-02050217E, version 2.0, September 2022)<br>Individuals' Rights - Guidelines for Regulated Entities (PDPPL-02050205E, version 2.0, September 2022)<br>Record of Processing Activities - Guidelines for Regulated Entities (PDPPL-02050212E, version 2.0, September 2022)<br>Special Nature Processing - Guidelines for Regulated Entities (PDPPL-02050215E, version 2.0, September 2022) | in force | 21 | 20 | 1 | 2 | 2026-12-27 |
@@ -47,7 +48,7 @@ A country is included only when its official legal text was retrieved and read. 
 - Somalia: the Act was read in Somali and in English, and the two official versions differ. A second reader checked every rule and every figure, but no rule is counted as double-checked, because the Somali wording could not be confirmed by a reader of Somali.
 - United Arab Emirates: the federal Decree-Law only. Its Executive Regulations were not retrieved, so the breach-notification period and the penalties are not in this pack. The DIFC and ADGM free zones are not covered.
 
-**Not covered (official text not retrieved):** Morocco, Tunisia
+**Not covered (official text not retrieved):** Tunisia
 
 **No comprehensive law found (per secondary sources):** Iraq, Libya, Sudan, Yemen
 <!-- coverage:end -->

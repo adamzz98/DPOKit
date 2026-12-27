@@ -1,0 +1,441 @@
+{
+  "country": "MA",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "يسري القانون على المعالجة الآلية الكلية أو الجزئية للمعطيات ذات الطابع الشخصي، وعلى المعالجة غير الآلية للمعطيات الواردة أو المرتقب ورودها في ملفات يدوية. المعطيات ذات الطابع الشخصي هي كل معلومة، أياً كان نوعها أو دعامتها، بما فيها الصوت والصورة، تتعلق بشخص ذاتي (طبيعي) معرَّف أو قابل للتعرف عليه. يسري القانون عندما يكون المسؤول عن المعالجة مقيماً في المغرب، ويُعدّ مقيماً فيه كل مسؤول يمارس نشاطاً على التراب المغربي في إطار منشأة أياً كان شكلها القانوني. ويسري كذلك عندما يكون المسؤول غير مقيم في المغرب لكنه يستعمل لمعالجة المعطيات وسائل آلية أو غير آلية موجودة في المغرب، ما عدا المعالجات المستعملة لأغراض العبور فقط عبر التراب الوطني أو عبر تراب دولة يُعترف بأن تشريعها معادل للتشريع المغربي في حماية المعطيات الشخصية؛ وعلى هذا المسؤول أن يبلّغ اللجنة الوطنية بهوية ممثل له مقيم في المغرب يحل محله في كل حقوقه والتزاماته بموجب القانون، دون إخلال بمسؤوليته الشخصية. لا يسري القانون على: المعالجة التي يقوم بها شخص ذاتي لممارسة أنشطة شخصية أو منزلية حصراً؛ المعطيات المحصل عليها والمعالجة لمصلحة الدفاع الوطني والأمن الداخلي أو الخارجي للدولة؛ المعطيات المحصل عليها تطبيقاً لنص تشريعي خاص. أما المعطيات المحصل عليها والمعالجة لأغراض الوقاية من الجرائم والجنح وزجرها فلا يسري عليها القانون إلا وفق الشروط التي يحددها القانون أو النص التنظيمي المحدِث للملف المعني.",
+      "summary_en": "The law covers processing of personal data that is wholly or partly automated, and non-automated processing of personal data held or meant to be held in manual files. Personal data is any information, whatever its nature or medium, including sound and image, about an identified or identifiable natural person. The law applies where the controller is established in Morocco; a controller that carries on an activity in Morocco through an installation of any legal form counts as established there. It also applies where the controller is not established in Morocco but uses automated or non-automated means located in Morocco to process personal data, except processing used only for transit through Morocco or through a state whose legislation is recognised as equivalent to Morocco's on personal data protection; such a controller must notify the National Commission (CNDP) of the identity of a representative based in Morocco who, without prejudice to the controller's own liability, stands in for it in all its rights and duties under the law. The law does not apply to: processing by a natural person for exclusively personal or household activities; personal data collected and processed in the interest of national defence and the internal or external security of the state; personal data collected under a specific law. For data collected and processed to prevent and punish crimes and offences, the law applies only under the conditions set by the law or regulation that creates the file concerned.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "1", "note": "definitions" },
+        { "instrument": "law-09-08", "article": "2" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "لا يجوز القيام بمعالجة المعطيات ذات الطابع الشخصي إلا إذا عبّر الشخص المعني، بما لا يترك مجالاً للشك، عن رضاه عن العملية أو مجموع العمليات المزمع إنجازها. الرضى هو كل تعبير عن الإرادة، حر ومحدد وعن علم، يقبل به الشخص المعني معالجة معطياته. لا يُشترط الرضى إذا كانت المعالجة ضرورية: لاحترام التزام قانوني يخضع له الشخص المعني أو المسؤول عن المعالجة؛ لتنفيذ عقد يكون الشخص المعني طرفاً فيه أو إجراءات سابقة للعقد تُتخذ بطلبه؛ للحفاظ على المصالح الحيوية للشخص المعني إذا كان غير قادر بدنياً أو قانونياً على التعبير عن رضاه؛ لتنفيذ مهمة تدخل في الصالح العام أو في ممارسة السلطة العمومية يتولاها المسؤول عن المعالجة أو الغير الذي تُبلَّغ إليه المعطيات؛ أو لتحقيق مصلحة مشروعة للمسؤول عن المعالجة أو للمرسل إليه، بشرط عدم تجاهل مصلحة الشخص المعني أو حقوقه وحرياته الأساسية. ولا يجوز إطلاع الغير على المعطيات الخاضعة للمعالجة إلا لغايات مرتبطة مباشرة بوظائف من يسلّمها ومن يتسلّمها، ومع مراعاة الرضى المسبق للشخص المعني.",
+      "summary_en": "Personal data may be processed only if the data subject has unambiguously given consent to the operation or set of operations planned. Consent is any free, specific and informed expression of will by which the data subject accepts the processing of their data. Consent is not required where the processing is necessary: to comply with a legal obligation of the data subject or the controller; to perform a contract to which the data subject is party, or pre-contractual steps taken at their request; to protect the data subject's vital interests when they are physically or legally unable to consent; to carry out a task in the public interest or in the exercise of public authority vested in the controller or in the third party to whom the data are disclosed; or for a legitimate interest pursued by the controller or the recipient, provided the data subject's interest or fundamental rights and freedoms are not disregarded. Data being processed may be disclosed to a third party only for purposes directly linked to the functions of the party handing them over and of the party receiving them, and subject to the data subject's prior consent.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "1", "note": "point 9: definition of consent" },
+        { "instrument": "law-09-08", "article": "4" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "يجب أن تكون المعطيات ذات الطابع الشخصي: معالَجة بطريقة نزيهة ومشروعة؛ مجمَّعة لغايات محددة ومعلنة ومشروعة وألا تعالَج لاحقاً بطريقة تتنافى مع تلك الغايات؛ ملائمة ومناسبة وغير مفرطة بالنظر إلى تلك الغايات؛ صحيحة ومحيَّنة عند الاقتضاء، مع اتخاذ كل التدابير المعقولة لمسح أو تصحيح المعطيات الخاطئة أو غير المكتملة. يقع على المسؤول عن المعالجة ضمان احترام هذه القواعد تحت مراقبة اللجنة الوطنية. استعمال المعطيات لغايات أخرى غير التي جُمعت من أجلها يتطلب إذناً مسبقاً من اللجنة الوطنية.",
+      "summary_en": "Personal data must be: processed fairly and lawfully; collected for specified, explicit and legitimate purposes and not further processed in a way incompatible with them; adequate, relevant and not excessive for those purposes; accurate and, where necessary, kept up to date, with all reasonable steps taken to erase or correct inaccurate or incomplete data. The controller is responsible for making sure these rules are respected, under the control of the CNDP. Using personal data for purposes other than those for which they were collected requires prior authorisation from the CNDP.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "3" },
+        { "instrument": "law-09-08", "article": "12", "note": "point 1-b: use for other purposes needs authorisation" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الحق في الإخبار: كل شخص تُجمع معطياته منه مباشرة يجب أن يخبره المسؤول عن المعالجة أو ممثله مسبقاً، بشكل صريح ودقيق ولا لبس فيه، ما لم يكن على علم بذلك، بما يلي: هوية المسؤول عن المعالجة وهوية ممثله عند الاقتضاء؛ غايات المعالجة؛ كل معلومة إضافية لازمة لمعالجة نزيهة بحسب ظروف الجمع، مثل المرسل إليهم أو فئاتهم، وهل الجواب إجباري أم اختياري وعواقب عدم الجواب، ووجود حق الولوج إلى المعطيات وتصحيحها؛ وخصائص وصل التصريح لدى اللجنة الوطنية أو الإذن المسلَّم منها. ويجب أن تتضمن الوثائق المستعملة لجمع المعطيات هذه المعلومات. إذا لم تُجمع المعطيات من الشخص المعني نفسه، وجب تزويده على الأقل بالهوية والغايات والمعلومات الإضافية قبل تسجيل المعطيات، أو عند أول تبليغ لها على أبعد تقدير إذا كان تبليغها للغير مزمعاً، ما لم يكن على علم بها. عند جمع المعطيات في شبكات مفتوحة يجب إعلام الشخص، ما لم يكن يعلم، بأن معطياته قد تتداول في الشبكات دون ضمانات أمان وقد يقرؤها ويستعملها غير مرخص لهم. لا يسري واجب الإخبار على: المعطيات التي يكون جمعها ومعالجتها ضروريين للدفاع الوطني أو أمن الدولة الداخلي أو الخارجي أو للوقاية من الجريمة أو زجرها؛ الحالات التي يتعذر فيها إخبار الشخص، خاصة المعالجة لأغراض إحصائية أو تاريخية أو علمية، وعندئذ يُشعر المسؤول اللجنة الوطنية بالاستحالة وسببها؛ الحالات التي ينص فيها التشريع صراحة على تسجيل المعطيات أو تبليغها؛ المعالجة المنجزة حصراً لأغراض صحافية أو فنية أو أدبية. وبحسب المرسوم يمكن تقديم هذه المعلومات بأي وسيلة، مثل البريد الإلكتروني أو الورق، أو الملصق أو الاستمارة الإلكترونية، أو إعلان في وسيلة مناسبة، أو خلال مقابلة فردية.",
+      "summary_en": "Right to information: a person from whom personal data are collected directly must be told beforehand, expressly, precisely and unambiguously, by the controller or its representative, unless they already know: the identity of the controller and of any representative; the purposes of the processing; any further information needed for fair processing in the circumstances, such as the recipients or categories of recipients, whether answers are compulsory or optional and the possible consequences of not answering, and the existence of the rights of access and rectification; and the characteristics of the CNDP declaration receipt or authorisation. Documents used to collect the data must carry this information. Where data are not collected from the data subject, the controller must give at least the identity, the purposes and the further information before the data are recorded or, if disclosure to a third party is planned, at the latest at the first disclosure, unless the person already has it. Where data are collected on open networks, the person must be told, unless they already know, that their data may circulate on networks without security guarantees and may be read and used by unauthorised third parties. The duty does not apply to: data whose collection and processing are necessary for national defence, internal or external state security, or the prevention or punishment of crime; cases where informing the person proves impossible, notably processing for statistical, historical or scientific purposes, in which case the controller must tell the CNDP that it is impossible and why; cases where legislation expressly provides for the recording or disclosure of the data; processing carried out solely for journalistic, artistic or literary purposes. Under the decree the information may be given by any means, such as email or paper, a poster or electronic form, a notice in a suitable medium, or an individual interview.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "5" },
+        { "instrument": "law-09-08", "article": "6" },
+        { "instrument": "decree-2-09-165", "article": "34" }
+      ],
+      "deadline": "Before collection; where data are not obtained from the data subject, before recording or at the latest at the first disclosure to a third party (art. 5)",
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الحق في الولوج (الاطلاع): يحق للشخص المعني، بعد إثبات هويته، أن يحصل من المسؤول عن المعالجة، في فترات معقولة وعلى الفور ودون مقابل، على: تأكيد أن معطياته تعالَج أو لا تعالَج، مع معلومات على الأقل عن غايات المعالجة وفئات المعطيات والمرسل إليهم أو فئاتهم؛ إحاطته، بشكل مفهوم، بالمعطيات الخاضعة للمعالجة وبكل معلومة متاحة عن مصدرها؛ ومعرفة المنطق الذي يحكم كل معالجة آلية لمعطياته. يجوز للمسؤول أن يطلب من اللجنة الوطنية آجالاً للإجابة على طلبات الولوج المشروعة، وأن يعترض على الطلبات التعسفية بشكل ظاهر، خاصة من حيث عددها وتكرارها، وعليه هو إثبات طابعها التعسفي. وبحسب المرسوم: تُقدَّم طلبات ممارسة الحقوق الواردة في المواد 7 إلى 9 كتابةً أو إلكترونياً أو في عين المكان؛ والطلب الكتابي يكون موقَّعاً ومرفقاً بنسخة من وثيقة هوية ويحدد موضوعه بدقة؛ ويتضمن طلب الولوج الكتابي كذلك اسم الطالب العائلي والشخصي وتاريخ ميلاده. إذا تعذرت تلبية طلب الولوج فوراً، يُسلَّم لصاحبه إشعار بالتوصل مؤرخ وموقَّع يذكر سبب تأجيل الجواب، ويرفع المسؤول الأمر فوراً إلى اللجنة الوطنية لتحديد أجل للجواب. إذا كان الطلب غير دقيق أو ناقصاً، يدعو المسؤول صاحبه إلى استكماله، وهذا يوقف الآجال. إذا كان عدة مسؤولين يدبّرون ملفاً أو ملفات بشكل مشترك، يمكن ممارسة الحق لدى كل واحد منهم، إلا إذا اعتُبر أحدهم مسؤولاً عن مجموع المعالجات.",
+      "summary_en": "Right of access: a data subject who proves their identity is entitled to obtain from the controller, at reasonable intervals, without delay and free of charge: confirmation of whether their personal data are being processed, with information at least on the purposes, the categories of data and the recipients or categories of recipients; communication, in an intelligible form, of the data being processed and of any available information on their source; and knowledge of the logic behind any automated processing of their data. The controller may ask the CNDP for time limits to answer legitimate access requests and may oppose manifestly abusive requests, notably because of their number and repetition; the controller bears the burden of proving that they are manifestly abusive. Under the decree: requests to exercise the rights in arts. 7 to 9 may be made in writing, electronically or on the spot; a written request must be signed, come with a copy of an identity document and state its object precisely; a written access request also gives the requester's name, first name and date of birth. When an access request cannot be met immediately, the requester is given a dated and signed acknowledgement stating the reason for the delay, and the controller immediately asks the CNDP to set a response time. If a request is imprecise or incomplete, the controller asks the requester to complete it, which suspends the time limits. Where several controllers jointly manage one or more files, access may be exercised with each of them, unless one is regarded as responsible for all the processing.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "7" },
+        { "instrument": "decree-2-09-165", "article": "35" },
+        { "instrument": "decree-2-09-165", "article": "36" },
+        { "instrument": "decree-2-09-165", "article": "37" },
+        { "instrument": "decree-2-09-165", "article": "38" },
+        { "instrument": "decree-2-09-165", "article": "39" }
+      ],
+      "deadline": "Without delay (art. 7); no number of days is printed. If the request cannot be met immediately, the controller asks the CNDP to set a response time (decree art. 36)",
+      "threshold": null,
+      "applies_to": ["controller", "data_subject", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الحق في التصحيح: يحق للشخص المعني، بعد إثبات هويته، أن يحصل من المسؤول عن المعالجة على تحيين أو تصحيح أو مسح أو إغلاق الولوج إلى المعطيات التي لا تطابق معالجتها القانون، خاصة لكونها غير مكتملة أو غير صحيحة. على المسؤول إجراء التصحيحات اللازمة دون مقابل داخل أجل عشرة أيام كاملة. في حالة الرفض أو عدم الجواب داخل هذا الأجل، يمكن للشخص المعني تقديم طلب تصحيح إلى اللجنة الوطنية، فتكلّف أحد أعضائها بإجراء التحقيقات والعمل على إجراء التصحيحات في أقرب الآجال، وتُبقي الشخص على علم بمآل طلبه. وعلى المسؤول كذلك تبليغ الغير الذين أُوصلت إليهم المعطيات بكل تحيين أو تصحيح أو مسح أو إغلاق للولوج، ما لم يتعذر ذلك. وبحسب المرسوم: يمكن تقديم طلب التصحيح مباشرة إلى المسؤول عن المعالجة أو بطلب كتابي موقَّع ومؤرخ يوجَّه إلى اللجنة الوطنية؛ وإذا تعذرت تلبية الطلب داخل أجل العشرة أيام، يُسلَّم للطالب إشعار بالتوصل مؤرخ وموقَّع يتضمن السبب، ويرفع المسؤول الأمر فوراً إلى اللجنة الوطنية لتحديد أجل للجواب؛ ويجب على المسؤول أو اللجنة الوطنية إخبار الشخص كتابةً بما اتُّخذ من إجراءات؛ ووارث الشخص المتوفى الذي يرغب في تحيين معطيات المتوفى يثبت هويته وصفته كوارث بوثيقة عدلية أو دفتر للحالة المدنية كما ورد في النص العربي للمادة 42 من المرسوم (وفي النشرة الفرنسية: acte notarié ou livret de famille).",
+      "summary_en": "Right of rectification: a data subject who proves their identity is entitled to obtain from the controller the updating, rectification, erasure or blocking of personal data whose processing does not comply with the law, in particular because the data are incomplete or inaccurate. The controller must make the necessary corrections free of charge within ten clear days. If the controller refuses or does not answer within that time, the data subject may file a rectification request with the CNDP, which assigns one of its members to investigate and have the corrections made as soon as possible, and keeps the person informed of the outcome. The controller must also notify third parties to whom the data were disclosed of any updating, rectification, erasure or blocking, unless that proves impossible. Under the decree: a rectification request may be made directly to the controller or by a signed and dated written request to the CNDP; where the request cannot be met within the ten days, the requester is given a dated and signed acknowledgement stating the reason, and the controller immediately asks the CNDP to set a response time; the controller or the CNDP must tell the person in writing what was done; an heir who wants a deceased person's data updated must prove their identity and their status as heir by an adoul deed or a civil-status booklet, as the Arabic text of decree art. 42 prints it (وثيقة عدلية أو دفتر للحالة المدنية); the French edition says 'acte notarié ou livret de famille'.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "8" },
+        { "instrument": "decree-2-09-165", "article": "36" },
+        { "instrument": "decree-2-09-165", "article": "40" },
+        { "instrument": "decree-2-09-165", "article": "41" },
+        { "instrument": "decree-2-09-165", "article": "42" }
+      ],
+      "deadline": "Ten clear days to make the corrections (art. 8)",
+      "threshold": null,
+      "applies_to": ["controller", "data_subject", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الحق في التعرض (الاعتراض): يحق للشخص المعني، بعد إثبات هويته، أن يعترض لأسباب مشروعة على معالجة معطيات تخصه. وله أن يعترض دون مصاريف على استعمال معطياته لأغراض الاستقراء (التسويق)، خاصة التجاري، من قبل المسؤول الحالي عن المعالجة أو المسؤول عن معالجة لاحقة. لا يسري حق الاعتراض لأسباب مشروعة إذا كانت المعالجة تستجيب لالتزام قانوني، أو إذا استُبعد تطبيقه بمقتضى صريح في المحرر الذي يأذن بالمعالجة. وبحسب المرسوم: إذا جُمعت المعطيات كتابةً من الشخص المعني، يسأله المسؤول في وثيقة الجمع نفسها هل يرغب في ممارسة حق الاعتراض، ويجب أن يتمكن من التعبير عن اختياره قبل التأكيد النهائي لأجوبته؛ وإذا جُمعت بغير الكتابة، يسأله المسؤول قبل نهاية الجمع ويحتفظ بما يثبت أنه أتيحت له إمكانية الاعتراض؛ والمسؤول الذي مورس لديه حق الاعتراض يخبر به دون تأخير كل مسؤول آخر عن المعالجة أرسل إليه المعطيات موضوع الاعتراض.",
+      "summary_en": "Right to object: a data subject who proves their identity may object, on legitimate grounds, to the processing of data about them. They may object, free of charge, to the use of their data for prospecting, in particular commercial prospecting, by the current controller or by the controller of a later processing. The right to object on legitimate grounds does not apply where the processing meets a legal obligation, or where it has been set aside by an express provision of the act authorising the processing. Under the decree: where data are collected in writing from the data subject, the controller asks on the collection document whether the person wishes to exercise the right to object, and the person must be able to state their choice before finally validating their answers; where data are collected otherwise than in writing, the controller asks before the end of the collection and keeps proof that the person was able to object; a controller with which the right to object has been exercised informs without delay every other controller to which it has sent the data concerned.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "9" },
+        { "instrument": "decree-2-09-165", "article": "43" },
+        { "instrument": "decree-2-09-165", "article": "44" },
+        { "instrument": "decree-2-09-165", "article": "45" }
+      ],
+      "deadline": "No response time is printed; other controllers that received the data are informed without delay (decree art. 45)",
+      "threshold": null,
+      "applies_to": ["controller", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "القرارات المبنية على المعالجة الآلية: لا يجوز أن يُبنى أي حكم قضائي يتضمن تقييماً لسلوك شخص على معالجة آلية لمعطيات ذات طابع شخصي غرضها تقييم بعض جوانب شخصيته. ولا يجوز اتخاذ أي قرار آخر تنشأ عنه آثار قانونية تجاه شخص بناءً فقط على معالجة آلية لمعطيات غرضها تحديد صفات الشخص (ملفه التعريفي) أو تقييم بعض جوانب شخصيته. لا تُعدّ متخذة بناءً فقط على معالجة آلية القراراتُ المتخذة في إطار إبرام عقد أو تنفيذه والتي أتيحت فيها للشخص المعني إمكانية تقديم ملاحظاته، ولا القراراتُ التي تستجيب لطلبات الشخص المعني.",
+      "summary_en": "Decisions based on automated processing: no court decision involving an assessment of a person's behaviour may be based on automated processing of personal data intended to evaluate aspects of their personality. No other decision producing legal effects for a person may be taken solely on the basis of automated processing of data intended to define the person's profile or to evaluate aspects of their personality. Decisions taken when entering into or performing a contract, where the data subject was able to present their observations, and decisions that satisfy the data subject's requests, are not regarded as taken solely on the basis of automated processing.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "11" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "not_addressed",
+      "reason_ar": "لا ينص القانون رقم 09.08 ولا المرسوم رقم 2.09.165 على تعيين مسؤول عن حماية البيانات. يكتفي النصان باشتراط أن يذكر التصريح أو طلب الإذن المصلحة أو وظيفة الشخص الذي يمارس الأشخاص المعنيون حقوقهم لديه (المادة 15 من القانون والمادة 27 من المرسوم)، وبأن يعيّن المسؤول غير المقيم في المغرب ممثلاً له مقيماً فيه (المادة 2 من القانون).",
+      "reason_en": "Neither Law 09-08 nor Decree 2-09-165 provides for a data protection officer. The texts only require the declaration or the authorisation request to name the service, or the function of the person, with which data subjects exercise their rights (law art. 15, decree art. 27), and a controller not established in Morocco to name a representative based there (law art. 2).",
+      "review": "unreviewed"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "التصريح المسبق: ما لم يوجد نص تشريعي خاص، كل معالجة لمعطيات ذات طابع شخصي لا تتطلب إذناً مسبقاً يجب أن تكون موضوع تصريح مسبق لدى اللجنة الوطنية. يودعه المسؤول عن المعالجة أو ممثله قبل الشروع في معالجة آلية كلياً أو جزئياً أو في مجموعة معالجات لها غاية واحدة أو غايات مرتبطة، ويتضمن الالتزام بإجراء المعالجة وفق القانون. يجب أن يتضمن التصريح: اسم وعنوان المسؤول وممثله عند الاقتضاء؛ تسمية المعالجة وخصائصها وغاياتها؛ فئات الأشخاص المعنيين وفئات المعطيات؛ المرسل إليهم أو فئاتهم؛ عمليات نقل المعطيات المزمعة إلى دول أجنبية؛ مدة حفظ المعطيات؛ المصلحة التي يمارس لديها الشخص المعني حقوقه والإجراءات المتخذة لتسهيل ذلك؛ وصفاً عاماً يسمح بتقييم أولي لتدابير السرية والأمن؛ وعمليات المقابلة أو الربط البيني أو التقريب بين المعطيات وكذا تفويتها أو إسنادها للغير كمعالجة من الباطن. تسلّم اللجنة الوطنية وصلاً داخل 24 ساعة من إيداع التصريح، ويمكن للمسؤول أن يباشر المعالجة فور تسلّمه، ويجب أن تظهر خصائص الوصل في كل عمليات جمع المعطيات أو إرسالها. إذا تبيّن للجنة عند دراسة التصريح أن المعالجة المزمعة تنطوي على أخطار ظاهرة على الحياة الخاصة والحريات والحقوق الأساسية، قررت إخضاعها لنظام الإذن المسبق، ويكون مقررها معلَّلاً ويبلَّغ إلى المصرِّح داخل الثمانية أيام التي تلي تاريخ إيداع التصريح (المادة 20 من القانون). أما المادة 24 من المرسوم، بنصّيها العربي والفرنسي، فتصف القرار نفسه المتخذ تطبيقاً للمادة 20 من القانون بأنه قرار «إخضاع المعالجة لنظام التصريح»، وتجعل أجل الثمانية أيام يبدأ من تاريخ الإشعار بالتوصل أو الوصل أو الإفادة بالاستلام الإلكتروني؛ يُذكر الحكمان هنا جنباً إلى جنب دون ترجيح. يجب إخبار اللجنة دون تأخير بكل تغيير في المعلومات المصرَّح بها وبكل حذف للمعالجة، وعلى من فُوِّت إليه ملف معطيات أن يتمّ إجراءات التصريح بنفسه. تحدد اللجنة، بمقررات تصادق عليها الحكومة، قوائم فئات المعالجات التي يكفي فيها تصريح مبسط. لا يلزم التصريح للمعالجات التي غرضها الوحيد مسك سجل معدّ بموجب نصوص تشريعية أو تنظيمية لإخبار العموم ومفتوح لاطلاع العموم أو لكل من له مصلحة مشروعة؛ لكن يجب في هذه الحالة تعيين مسؤول عن المعالجة تُعلن هويته للعموم وتبلَّغ إلى اللجنة، وعليه أن يزوّد كل من يطلب ذلك بالمعلومات الأساسية عن المعالجة. وبحسب المرسوم تحدد اللجنة نماذج التصريح، وتوجَّه التصاريح برسالة مضمونة، أو تودَع لدى كتابة اللجنة مقابل وصل، أو ترسَل إلكترونياً مع إشعار بالتوصل، ويمكن تسليم الوصل إلكترونياً.",
+      "summary_en": "Prior declaration: unless a specific law provides otherwise, every processing of personal data that does not need prior authorisation must be declared to the CNDP beforehand. The controller or its representative files the declaration, which includes an undertaking that the processing will comply with the law, before implementing a wholly or partly automated processing or a set of such processing operations with the same or linked purposes. It must state: the name and address of the controller and of any representative; the name, characteristics and purposes of the processing; the categories of data subjects and of data; the recipients or categories of recipients; planned transfers to foreign states; the retention period; the service with which data subjects can exercise their rights and the steps taken to make that easier; a general description allowing a first assessment of the confidentiality and security measures; and any matching, interconnection or other linking of the data, and any assignment or subcontracting to third parties. The CNDP issues a receipt within 24 hours of filing; the controller may start once it has the receipt, and the characteristics of the receipt must appear in all data collection or transmission operations. Where, on examining the declaration, the CNDP finds that the planned processing presents manifest dangers for privacy and fundamental rights and freedoms, it decides to place the processing under the prior authorisation regime; its reasoned decision is notified to the declarant within the eight days following the filing of the declaration (law art. 20). Decree art. 24, in both its Arabic and French texts, describes that same decision taken under art. 20 of the law as a decision to place the processing under 'the declaration regime', and counts the eight days from the date of the acknowledgement of receipt, the receipt or the electronic acknowledgement; the two provisions are stated here side by side and are not reconciled. Any change to the declared information and any deletion of the processing must be reported to the CNDP without delay, and a party to whom a data file is assigned must complete the declaration formalities itself. The CNDP sets, by decisions approved by the government, lists of processing categories for which a simplified declaration is enough. No declaration is needed for processing whose sole purpose is keeping a register that, under laws or regulations, is meant to inform the public and is open to consultation by the public or by anyone with a legitimate interest; a controller must still be designated, its identity made public and notified to the CNDP, and it must give basic information about the processing to anyone who asks. Under the decree the CNDP sets the declaration forms; declarations are sent by registered letter, handed to the commission's secretariat against receipt, or sent electronically with acknowledgement of receipt, and the receipt may be issued electronically.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "12", "note": "point 2" },
+        { "instrument": "law-09-08", "article": "13" },
+        { "instrument": "law-09-08", "article": "14" },
+        { "instrument": "law-09-08", "article": "15" },
+        { "instrument": "law-09-08", "article": "16" },
+        { "instrument": "law-09-08", "article": "17" },
+        { "instrument": "law-09-08", "article": "18" },
+        { "instrument": "law-09-08", "article": "19" },
+        { "instrument": "law-09-08", "article": "20", "note": "the CNDP decides to place the processing under the prior authorisation regime" },
+        { "instrument": "decree-2-09-165", "article": "23" },
+        { "instrument": "decree-2-09-165", "article": "24", "note": "Arabic and French both call the decision under art. 20 of the law 'the declaration regime'" },
+        { "instrument": "decree-2-09-165", "article": "26" }
+      ],
+      "deadline": "Before the processing starts. The CNDP issues the receipt within 24 hours of filing (law art. 19). A CNDP decision to place the processing under prior authorisation is notified within the eight days following filing (law art. 20; decree art. 24 calls it the declaration regime)",
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "الإذن المسبق: ما لم يوجد نص تشريعي خاص، يلزم إذن مسبق من اللجنة الوطنية للمعالجات التي تهم: المعطيات الحساسة (وتُعفى الجمعيات أو المجموعات التي لا تستهدف الربح وذات الطابع الديني أو الفلسفي أو السياسي أو النقابي أو الثقافي أو الرياضي وفق الشروط الواردة في المادة 12)؛ استعمال المعطيات لغايات أخرى غير التي جُمعت من أجلها؛ المعطيات الجينية، ما عدا المعالجات التي يقوم بها مستخدمو الصحة لأغراض طبية (الطب الوقائي أو التشخيص أو العلاج)؛ المعطيات المتعلقة بالمخالفات أو الإدانات أو التدابير الوقائية، ما عدا المعالجات التي ينفذها أعوان القضاء؛ المعطيات التي تتضمن رقم بطاقة التعريف الوطنية للشخص المعني؛ والربط البيني لملفات تابعة لشخص أو عدة أشخاص معنويين يدبّرون مرفقاً عمومياً وتختلف غايات المصلحة العامة لديهم، أو لملفات تابعة لأشخاص معنويين آخرين تختلف غاياتهم الرئيسية. وبحسب المرسوم يجب أن يبيّن طلب الإذن على الخصوص: هوية وعنوان المسؤول عن المعالجة أو، إذا لم يكن مقيماً في المغرب، ممثله المفوَّض؛ غايات المعالجة وتسميتها وخصائصها؛ عمليات الربط البيني المزمعة؛ المعطيات المعالَجة ومصدرها وفئات الأشخاص المعنيين؛ مدة حفظ المعلومات؛ المصالح المكلفة بالمعالجة وفئات الأشخاص الذين لهم ولوج مباشر إلى المعطيات؛ المرسل إليهم؛ وظيفة الشخص أو المصلحة التي يمارَس لديها حق الولوج؛ تدابير الأمن؛ اللجوء إلى معالج من الباطن؛ وعمليات النقل المزمعة إلى بلد أجنبي. على المسؤول عن معالجة سبق التصريح بها أو الإذن لها أن يقدم طلباً جديداً عند تغيّر هذه المعلومات، وأن يخبر اللجنة عند حذف المعالجة. تبتّ اللجنة داخل أجل شهرين من تسلّم الطلب، ويمكن تمديد هذا الأجل مرة واحدة بقرار معلَّل، وإذا لم تبتّ اللجنة داخل هذه الآجال اعتُبر الإذن ممنوحاً.",
+      "summary_en": "Prior authorisation: unless a specific law provides otherwise, prior authorisation from the CNDP is required for processing that concerns: sensitive data (non-profit associations or groups of a religious, philosophical, political, trade-union, cultural or sporting character are exempt under the conditions listed in art. 12); the use of personal data for purposes other than those for which they were collected; genetic data, except processing by health personnel for medical purposes (preventive medicine, diagnosis or care); data on offences, convictions or security measures, except processing by court officers (auxiliaires de justice); data that include the data subject's national identity card number; and the interconnection of files held by one or more legal persons managing a public service whose public-interest purposes differ, or of files held by other legal persons whose main purposes differ. Under the decree the request must state in particular: the identity and address of the controller or, if it is not established in Morocco, of its duly mandated representative; the purposes, name and characteristics of the processing; planned interconnections; the data processed, their source and the categories of data subjects; the retention period; the services in charge of the processing and the categories of persons with direct access to the data; the recipients; the function of the person, or the service, with which the right of access is exercised; the security measures; any use of a processor; and planned transfers to a foreign country. The controller of a processing already declared or authorised files a new request if this information changes, and informs the CNDP if the processing is deleted. The CNDP decides within two months of receiving the request; that period can be extended once by a reasoned decision, and if the CNDP has not decided within these periods the authorisation is deemed granted.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "12", "note": "point 1" },
+        { "instrument": "law-09-08", "article": "21" },
+        { "instrument": "decree-2-09-165", "article": "27", "note": "the article opens 'in application of art. 21 of the law'" },
+        { "instrument": "decree-2-09-165", "article": "28" }
+      ],
+      "deadline": "Before the processing starts. The CNDP decides within two months of receiving the request, extendable once; no decision within those periods counts as authorisation (decree art. 28)",
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "السجل الوطني: تمسك اللجنة الوطنية سجلاً وطنياً لحماية المعطيات ذات الطابع الشخصي وتضعه رهن إشارة العموم. يُقيَّد فيه: الملفات التي تكون السلطات العمومية مسؤولة عن معالجتها؛ الملفات التي يعالجها الخواص؛ الإحالات على القوانين أو النصوص التنظيمية المنشورة المحدِثة لملفات عمومية؛ الأذون المسلَّمة تطبيقاً للقانون؛ والمعطيات المتعلقة بالملفات اللازمة لتمكين الأشخاص المعنيين من ممارسة حقوق الإخبار والولوج والتصحيح والحذف والتعرض. تُعفى من التقييد الملفات التي غرضها الوحيد مسك سجل معدّ قانوناً لإخبار العموم ومفتوح لاطلاعهم، لكن يجب أن تُدرج في السجل الوطني هوية المسؤول عن معالجتها. كيفيات التقييد في السجل وتحيينه تحددها الحكومة بعد استشارة اللجنة الوطنية؛ والمرسوم المقروء لإعداد هذه الحزمة لا يحددها.",
+      "summary_en": "National register: the CNDP keeps a national register of personal data protection and makes it available to the public. It records: files for which public authorities are the controllers; files processed by private persons; references to published laws or regulations creating public files; authorisations issued under the law; and the details of files that data subjects need in order to exercise their rights of information, access, rectification, deletion and objection. Files whose sole purpose is keeping a register that is by law meant to inform the public and open to public consultation are not entered, but the identity of the person responsible for the processing must still appear in the national register. How entries are made and kept up to date is to be set by the government after the CNDP's opinion; the decree read for this pack does not set it.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "45" },
+        { "instrument": "law-09-08", "article": "46" },
+        { "instrument": "law-09-08", "article": "47" },
+        { "instrument": "law-09-08", "article": "48" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["regulator", "controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "not_addressed",
+      "reason_ar": "لا يتضمن القانون رقم 09.08 ولا المرسوم رقم 2.09.165 أي التزام بإخطار اللجنة الوطنية أو الأشخاص المعنيين بوقوع خرق للمعطيات ذات الطابع الشخصي. يضع النصان التزامات أمنية (المادتان 23 و24 من القانون) وعقوبة على عدم تطبيقها (المادة 58)، دون أي واجب إخطار أو أجل له.",
+      "reason_en": "Neither Law 09-08 nor Decree 2-09-165 contains a duty to notify the CNDP or the data subjects of a personal data breach. The texts set security duties (law arts. 23 and 24) and a penalty for not applying them (art. 58), but no notification duty and no time limit for one.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "لا يجوز للمسؤول عن المعالجة نقل معطيات ذات طابع شخصي إلى دولة أجنبية إلا إذا كانت هذه الدولة تضمن مستوى كافياً من حماية الحياة الخاصة والحريات والحقوق الأساسية للأشخاص إزاء المعالجة. تُقدَّر كفاية الحماية خصوصاً بحسب الأحكام المعمول بها في تلك الدولة، وتدابير الأمن المطبقة فيها، وخصائص المعالجة مثل غاياتها ومدتها، وطبيعة المعطيات ومصدرها ووجهتها. تعدّ اللجنة الوطنية قائمة الدول المستوفية لهذه المعايير. استثناءً، يجوز النقل إلى دولة لا تستوفيها إذا وافق الشخص المعني صراحةً على النقل، أو إذا كان النقل ضرورياً: للمحافظة على حياة هذا الشخص؛ للمحافظة على المصلحة العامة؛ لاحترام التزامات تسمح بإثبات حق أمام القضاء أو ممارسته أو الدفاع عنه؛ لتنفيذ عقد بين المسؤول عن المعالجة والشخص المعني أو إجراءات سابقة للتعاقد متخذة بطلبه؛ لإبرام أو تنفيذ عقد لمصلحة الشخص المعني بين المسؤول عن المعالجة والغير؛ لتنفيذ إجراء تعاون قضائي دولي؛ أو للوقاية من أمراض أو تشخيصها أو علاجها. ويجوز النقل كذلك إذا تمّ تطبيقاً لاتفاق ثنائي أو متعدد الأطراف يكون المغرب طرفاً فيه، أو بإذن صريح ومعلَّل من اللجنة الوطنية إذا كانت المعالجة تضمن مستوى كافياً من الحماية، خاصة بفضل بنود تعاقدية أو قواعد داخلية. ومن صلاحيات اللجنة الوطنية الإذن بنقل المعطيات في الحالات المنصوص عليها في المادة 43، ويحدد المرسوم ما يجب أن يتضمنه طلب النقل حتى نحو بلد يوفّر حماية كافية. يجب ذكر عمليات النقل المزمعة إلى الخارج في التصريح وفي طلب الإذن. وبحسب المرسوم، يتضمن طلب النقل إلى بلد يوفّر حماية كافية: اسم وعنوان الشخص الذي يبلّغ المعطيات واسم وعنوان المرسل إليه؛ اسم الملف ووصفه الكامل؛ فئات المعطيات المنقولة؛ الأشخاص المعنيين وعددهم التقريبي؛ الغرض من المعالجة التي يقوم بها المرسل إليه؛ طريقة النقل وتواتره؛ وتاريخ أول نقل. المسؤول الذي يستند إلى أحد الاستثناءات للنقل إلى بلد غير وارد في قائمة اللجنة يبيّن للجنة كذلك حالة الاستثناء التي يستند إليها؛ وإذا كان النقل يتطلب إذناً صريحاً من اللجنة، يبيّن كذلك، زيادة على البيانات المنصوص عليها في المادة 46 من المرسوم بحسب نصه العربي (والنشرة الفرنسية تحيل على «المادة 44 من هذا المرسوم»)، التدابير أو الآلية التي تضمن مستوى كافياً من الحماية، وتبتّ اللجنة وفق المسطرة الخاصة بالأذون. يجب إنهاء كل تغيير في هذه المعلومات إلى علم اللجنة «بلا تأخير أو داخل أجل 8 أيام عمل» كما ورد في النص العربي للمادة 49 من المرسوم؛ أما النشرة الفرنسية فتقول «داخل أجل 8 أيام عمل» فقط. النقل داخل مجموعة شركات، أو إلى عدة مرسل إليهم بخصوص نفس فئات المعطيات ونفس الغايات، يمكن أن يكون موضوع تصريح مشترك واحد.",
+      "summary_en": "A controller may transfer personal data to a foreign state only if that state ensures a sufficient level of protection of privacy and of fundamental rights and freedoms with regard to the processing. Sufficiency is assessed in particular from the provisions in force in that state, the security measures applied there, the characteristics of the processing such as its purposes and duration, and the nature, origin and destination of the data. The CNDP draws up the list of states that meet these criteria. By derogation, data may be transferred to a state that does not meet them if the data subject has expressly consented to the transfer, or if the transfer is necessary: to protect that person's life; to preserve the public interest; to meet obligations that allow a legal claim to be established, exercised or defended; to perform a contract between the controller and the person, or pre-contractual steps taken at the person's request; to conclude or perform a contract, in the data subject's interest, between the controller and a third party; to carry out a measure of international judicial assistance; or for the prevention, diagnosis or treatment of medical conditions. A transfer is also allowed where it is made under a bilateral or multilateral agreement to which Morocco is party, or with the express and reasoned authorisation of the CNDP where the processing guarantees a sufficient level of protection, notably through contractual clauses or internal rules. Among its powers, the CNDP authorises data transfers in the cases provided in art. 43, and the decree sets what a transfer request must contain even for a country offering sufficient protection. Planned transfers abroad must be stated in the declaration and in the authorisation request. Under the decree, a transfer request for a country offering sufficient protection must give: the name and address of the person communicating the data and of the recipient; the name and full description of the file; the categories of personal data transferred; the data subjects and their approximate number; the purpose of the recipient's processing; the method and frequency of the transfers; and the date of the first transfer. A controller relying on a derogation for a country that is not on the CNDP list must also tell the CNDP which derogation it relies on; where the transfer needs the CNDP's express authorisation, the controller must also describe, in addition to the information listed in art. 46 of the decree as the Arabic text has it (the French edition refers to 'art. 44 of this decree'), the measures or mechanism meant to guarantee sufficient protection, and the CNDP decides under the procedure for authorisations. Any change to this information must be reported to the CNDP 'without delay or within 8 working days' in the Arabic text of decree art. 49; the French edition says only 'within 8 working days'. A transfer within a group of companies, or to several recipients for the same categories of data and the same purposes, may be covered by one common declaration.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "43" },
+        { "instrument": "law-09-08", "article": "44" },
+        { "instrument": "law-09-08", "article": "28", "note": "point 11: the CNDP authorises transfers in the cases of art. 43" },
+        { "instrument": "law-09-08", "article": "15", "note": "item e: transfers stated in the declaration" },
+        { "instrument": "decree-2-09-165", "article": "27", "note": "item 11: transfers stated in the authorisation request" },
+        { "instrument": "decree-2-09-165", "article": "46" },
+        { "instrument": "decree-2-09-165", "article": "47" },
+        { "instrument": "decree-2-09-165", "article": "48", "note": "the Arabic refers to art. 46 of the decree, the French edition to art. 44" },
+        { "instrument": "decree-2-09-165", "article": "49", "note": "Arabic: without delay or within 8 working days; French edition: within 8 working days" },
+        { "instrument": "decree-2-09-165", "article": "50" }
+      ],
+      "deadline": "Changes to the transfer information must be reported to the CNDP without delay or within eight working days (decree art. 49, Arabic text; the French edition says only within eight working days)",
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "يجب حفظ المعطيات ذات الطابع الشخصي في شكل يسمح بالتعرف على الأشخاص المعنيين لمدة لا تتجاوز المدة الضرورية لتحقيق الغايات التي جُمعت وعولجت لاحقاً من أجلها. لا يحدد القانون عدداً معيناً من السنوات. بطلب من المسؤول عن المعالجة، وإذا وُجدت مصلحة مشروعة، يمكن للجنة الوطنية أن تأذن بحفظ المعطيات بعد تلك المدة لغايات تاريخية أو إحصائية أو علمية. يجب ذكر مدة الحفظ في التصريح وفي طلب الإذن. الاحتفاظ بالمعطيات مدة تزيد على المدة المنصوص عليها في التشريع الجاري به العمل أو المذكورة في التصريح أو الإذن، أو خرقاً لقاعدة مدة الحفظ، جريمة يعاقب عليها القانون، وكذلك معالجة المعطيات المحتفظ بها بعد تلك المدة لأغراض غير تاريخية أو إحصائية أو علمية. وبحسب المرسوم، إذا بلّغ المسؤول المعطيات إلى الغير من أجل معالجة لاحقة لأغراض تاريخية أو إحصائية أو علمية، وجب على المسؤول المذكور أو أي جهاز مؤهل أن يجعل هذه المعطيات مجهولة الاسم أو مشفَّرة؛ والنص العربي للمادة 31 من المرسوم لا يحدد متى، أما النشرة الفرنسية فتنص على أن ذلك يتم «قبل تبليغها» (préalablement à leur communication).",
+      "summary_en": "Personal data must be kept in a form that allows data subjects to be identified for no longer than is necessary for the purposes for which they were collected and later processed. The law sets no fixed number of years. At the controller's request, and where there is a legitimate interest, the CNDP may authorise data to be kept beyond that period for historical, statistical or scientific purposes. The retention period must be stated in the declaration and in the authorisation request. Keeping data longer than the period set by the legislation in force or stated in the declaration or authorisation, or in breach of the retention rule, is a criminal offence, as is processing data kept beyond that period for purposes other than historical, statistical or scientific ones. Under the decree, when a controller passes data to a third party for later processing for historical, statistical or scientific purposes, the controller or any qualified body must make the data anonymous or coded; the Arabic text of decree art. 31 does not say when, while the French edition says this is done 'before they are communicated' (préalablement à leur communication).",
+      "articles": [
+        { "instrument": "law-09-08", "article": "3", "note": "points 1-e and 2" },
+        { "instrument": "law-09-08", "article": "15", "note": "item f" },
+        { "instrument": "law-09-08", "article": "55" },
+        { "instrument": "decree-2-09-165", "article": "27", "note": "item 5" },
+        { "instrument": "decree-2-09-165", "article": "31", "note": "the French edition adds 'before communication'; the Arabic does not" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "المعطيات الحساسة هي المعطيات ذات الطابع الشخصي التي تبيّن الأصل العرقي أو الإثني للشخص المعني أو آراءه السياسية أو قناعاته الدينية أو الفلسفية أو انتماءه النقابي، أو التي تتعلق بصحته، بما فيها المعطيات الجينية. تخضع معالجة المعطيات الحساسة لإذن يمنحه القانون الذي يحدد شروطها؛ وفي غياب ذلك يجب أن تأذن بها اللجنة الوطنية. يُمنح الإذن بناءً على الرضى الصريح للشخص المعني، أو عندما تكون المعالجة ضرورية لممارسة المسؤول عن المعالجة مهامه القانونية أو النظامية. ويمكن للجنة أن تمنح الإذن كذلك: إذا كانت المعالجة ضرورية لحماية المصالح الحيوية للشخص المعني أو لشخص آخر وكان الشخص المعني عاجزاً بدنياً أو قانونياً عن إعطاء رضاه؛ إذا تعلقت المعالجة بمعطيات أعلنها الشخص المعني للعموم بشكل ظاهر وأمكن استنتاج رضاه بوجه مشروع من تصريحاته؛ أو إذا كانت المعالجة ضرورية للاعتراف بحق أمام القضاء أو ممارسته أو الدفاع عنه وتمّت حصراً لهذه الغاية. تُعفى من الإذن الجمعيات أو المجموعات التي لا تستهدف الربح وذات الطابع الديني أو الفلسفي أو السياسي أو النقابي أو الثقافي أو الرياضي وفق الشروط الواردة في المادة 12. معالجة هذه المعطيات دون الرضى الصريح للأشخاص المعنيين جريمة تعاقب عليها المادة 57.",
+      "summary_en": "Sensitive data are personal data that reveal the data subject's racial or ethnic origin, political opinions, religious or philosophical beliefs or trade-union membership, or that relate to their health, including genetic data. Processing sensitive data requires an authorisation given by a law that sets its conditions; failing that, it must be authorised by the CNDP. The authorisation is granted on the basis of the data subject's express consent, or where the processing is indispensable for the controller to carry out its legal or statutory functions. The CNDP may also grant it where: the processing is necessary to protect the vital interests of the data subject or of another person and the data subject is physically or legally unable to consent; the processing concerns data that the data subject has manifestly made public and consent can legitimately be inferred from their statements; or the processing is necessary to establish, exercise or defend a legal claim and is carried out solely for that purpose. Non-profit associations or groups of a religious, philosophical, political, trade-union, cultural or sporting character are exempt from authorisation under the conditions listed in art. 12. Processing these data without the express consent of the persons concerned is an offence under art. 57.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "1", "note": "point 3: definition of sensitive data" },
+        { "instrument": "law-09-08", "article": "12", "note": "point 1-a" },
+        { "instrument": "law-09-08", "article": "21" },
+        { "instrument": "law-09-08", "article": "57" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "المعطيات الصحية والجينية: استثناءً من قاعدة الإذن، يُخضع القانون معالجة المعطيات المتعلقة بالصحة لتصريح لدى اللجنة الوطنية عندما يكون غرضها الوحيد الطب الوقائي أو التشخيص الطبي أو تقديم العلاجات أو تدبير مصالح الصحة، وتتمّ على يد «طبيب ممارس» خاضع للسر المهني أو أي شخص آخر ملزم قانوناً بكتمان السر، كما ورد في النص العربي للمادة 22 (والنشرة الفرنسية تقول «ممارس صحي»: praticien de la santé)؛ وكذلك عندما يكون غرضها الوحيد اختيار الأشخاص الذين يمكن أن يستفيدوا من حق أو خدمة أو عقد، ما دام لا يقصيهم منه أي مقتضى قانوني أو تنظيمي. المعطيات الجينية تتطلب إذناً، ما عدا المعالجات التي يقوم بها مستخدمو الصحة لأغراض طبية. أما المادة 29 من المرسوم، بنصّيها العربي والفرنسي، فتنص على أن المعالجات المتعلقة بالمعطيات الجينية وتلك الخاصة بالصحة يجب أن تكون موضوع إذن من اللجنة الوطنية، تطبيقاً للفقرتين 1-أ و1-ج من المادة 12 والفقرة 1 من المادة 21 من القانون، بينما تُخضع المادة 22 من القانون المعالجات الصحية المذكورة أعلاه للتصريح؛ يُذكر الحكمان هنا جنباً إلى جنب دون ترجيح. وبحسب المرسوم يتضمن ملف طلب الإذن بمعالجة معطيات صحية: هوية وعنوان المسؤول عن المعالجة والشخص المسؤول عنها، مع ألقابهما وخبرتهما ووظائفهما، وفئات الأشخاص الذين سينجزون المعالجة أو يلجون إلى المعطيات؛ بروتوكول البحث أو عناصره المفيدة إذا تعلق الأمر ببحث طبي؛ آراء الهيئات العلمية أو الأخلاقية الصادرة سابقاً عند الاقتضاء؛ خصائص المعالجة؛ التزام المسؤول بتشفير المعطيات التي تسمح بتحديد هوية الأشخاص المعنيين؛ وعند الاقتضاء التبرير العلمي والتقني لكل طلب إعفاء من إلزامية التشفير أو من منع حفظ المعطيات بعد المدة اللازمة للبحث. ويجب إبلاغ اللجنة بكل تغيير في هذه العناصر.",
+      "summary_en": "Health and genetic data: by derogation from the authorisation rule, the law makes processing of health data subject to a declaration to the CNDP where its sole purpose is preventive medicine, medical diagnosis, the provision of care or treatment or the management of health services, and it is carried out by a practising physician bound by professional secrecy (طبيب ممارس in the Arabic text of art. 22; the French edition says 'health practitioner', praticien de la santé) or by any other person legally bound to secrecy; the same applies where its sole purpose is selecting persons who may benefit from a right, a service or a contract, as long as no law or regulation excludes them from it. Genetic data require authorisation, except processing by health personnel for medical purposes. Decree art. 29, in both its Arabic and French texts, states that processing of genetic data and of health data must be authorised by the CNDP, in application of art. 12 points 1-a and 1-c and art. 21 paragraph 1 of the law, while art. 22 of the law puts the health processing described above under declaration; the two provisions are stated here side by side and are not reconciled. Under the decree, an authorisation file for health data must include: the identity and address of the controller and of the person responsible for the processing, with their titles, experience and functions, and the categories of persons who will carry out the processing or have access to the data; for medical research, the research protocol or its useful elements; any earlier opinions of scientific or ethics bodies; the characteristics of the processing; the controller's undertaking to code the data that identify the persons; and, where applicable, the scientific and technical justification for any request to be exempted from coding or from the ban on keeping the data beyond the time needed for the research. Any change to these elements must be reported to the CNDP.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "12", "note": "points 1-a and 1-c" },
+        { "instrument": "law-09-08", "article": "22", "note": "declaration for some health processing; Arabic: practising physician, French edition: health practitioner" },
+        { "instrument": "decree-2-09-165", "article": "29", "note": "authorisation for genetic and health data" },
+        { "instrument": "decree-2-09-165", "article": "30" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "معطيات المخالفات والإدانات ورقم بطاقة التعريف الوطنية: لا يجوز أن يعالج المعطيات المتعلقة بالمخالفات والإدانات والتدابير الوقائية إلا: المحاكم والسلطات العمومية والأشخاص المعنويون الذين يدبّرون مرفقاً عمومياً، في إطار اختصاصاتهم القانونية؛ مساعدو القضاء، حصراً لممارسة المهام التي يسندها إليهم القانون؛ والهيئة المكلفة بحماية حقوق المؤلف والحقوق المجاورة المشار إليها في قانون حقوق المؤلف. تتطلب هذه المعالجات إذناً مسبقاً من اللجنة الوطنية، ما عدا التي ينفذها أعوان القضاء (المادة 12). إحداث ومسك ومعالجة سجلات مركزية عن الأشخاص المشتبه في قيامهم بأنشطة غير مشروعة أو جنح أو مخالفات إدارية، وعن المقررات القاضية بعقوبات، من اختصاص المصالح العمومية وحدها التي لها اختصاص صريح بموجب قانون تنظيمها وتسييرها. وتتطلب معالجة المعطيات التي تتضمن رقم بطاقة التعريف الوطنية للشخص المعني إذناً مسبقاً كذلك. وتطبّق المادة 57، بصيغتها، عقوباتها على كل من يعالج معطيات متعلقة بمخالفات أو إدانات أو تدابير وقائية.",
+      "summary_en": "Offence data and the national identity card number: data on offences, convictions and security measures may be processed only by: courts, public authorities and legal persons managing a public service, acting within their legal remit; court officers (auxiliaires de justice), strictly for the tasks the law gives them; and the body in charge of protecting copyright and related rights referred to in the copyright law. Such processing requires prior authorisation from the CNDP, except when carried out by court officers. Creating, keeping and processing central registers of persons suspected of unlawful activities, offences or administrative infringements, and of decisions imposing penalties, is reserved to public services that are expressly empowered by the law organising them. Processing data that include a data subject's national identity card number also requires prior authorisation. As worded, art. 57 applies its penalties to anyone who processes data on offences, convictions or security measures.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "12", "note": "points 1-d and 1-e" },
+        { "instrument": "law-09-08", "article": "49" },
+        { "instrument": "law-09-08", "article": "50" },
+        { "instrument": "law-09-08", "article": "57" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "not_addressed",
+      "reason_ar": "لا يتضمن القانون رقم 09.08 ولا المرسوم رقم 2.09.165 حكماً خاصاً ببيانات الأطفال: لا سنّ محددة ولا قاعدة لموافقة الولي. يتناول النصان فقط، بصيغة عامة، حالة الشخص العاجز بدنياً أو قانونياً عن إعطاء رضاه (المادتان 4 و21 من القانون).",
+      "reason_en": "Neither Law 09-08 nor Decree 2-09-165 has a provision specific to children's data: no age threshold and no guardian-consent rule. The texts only deal, in general terms, with a person who is physically or legally unable to consent (law arts. 4 and 21).",
+      "review": "unreviewed"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "يُمنع الاستقراء المباشر (التسويق المباشر) بواسطة آلة اتصال آلية أو فاكس أو بريد إلكتروني أو أي وسيلة تستعمل تكنولوجيا مماثلة، إذا استُعملت فيه بيانات الاتصال لشخص ذاتي لم يعبّر عن رضاه المسبق عن تلقي الاستقراءات المباشرة بهذه الوسيلة. الرضى هنا هو تعبير عن الإرادة، حر ومحدد وعن علم، يقبل به الشخص استعمال معطياته لأغراض الاستقراء المباشر. والاستقراء المباشر هو إرسال أي رسالة غرضها الترويج، بشكل مباشر أو غير مباشر، لسلع أو خدمات أو لسمعة شخص يبيع سلعاً أو يقدم خدمات (النشرة الفرنسية تقول «صورة»: image). يُسمح بالاستقراء المباشر بالبريد الإلكتروني دون ذلك الرضى المسبق إذا: جُمعت بيانات المرسل إليه منه مباشرة، وفق أحكام القانون، بمناسبة بيع أو تقديم خدمة؛ وتعلّق الاستقراء بمنتجات أو خدمات مماثلة يقدمها نفس الشخص الذاتي أو المعنوي؛ وأُتيحت للمرسل إليه، بشكل صريح وواضح وبسيط، إمكانية الاعتراض دون مصاريف (ما عدا تكلفة إرسال الرفض) عند جمع بياناته وفي كل مرة يوجَّه إليه بريد إلكتروني للاستقراء. وفي كل الحالات يُمنع: إرسال رسائل الاستقراء بآلات الاتصال الآلية أو الفاكس أو البريد الإلكتروني دون ذكر بيانات اتصال صحيحة يمكن للمرسل إليه أن يوجّه إليها طلب إيقاف هذه الرسائل دون مصاريف غير تكلفة إرساله؛ إخفاء هوية الشخص الذي تُرسل الرسالة لحسابه؛ وذكر موضوع لا علاقة له بالخدمة أو المنتج المقترح. ولكل شخص معني كذلك أن يعترض دون مصاريف على استعمال معطياته لأغراض الاستقراء، خاصة التجاري. معالجة معطيات شخص لأغراض الاستقراء رغم اعتراضه، أو بالوسائل الإلكترونية المنصوص عليها في المادة 10، جريمة تعاقب عليها المادة 59.",
+      "summary_en": "Direct prospecting by automated calling machine, fax, email or any similar technology is prohibited when it uses the contact details of a natural person who has not given prior consent to receive direct prospecting by that means. Consent here is a free, specific and informed expression of will by which the person accepts that their personal data be used for direct prospecting. Direct prospecting is the sending of any message meant to promote, directly or indirectly, goods, services or the reputation of a person who sells goods or provides services (the Arabic says 'سمعة', reputation; the French edition says 'image'). Email prospecting is allowed without that prior consent if: the recipient's contact details were collected directly from them, in compliance with the law, during a sale or a provision of services; the prospecting concerns similar products or services supplied by the same natural or legal person; and the recipient is offered, expressly, unambiguously and simply, the possibility to object free of charge (apart from the cost of sending the refusal) when the details are collected and each time a prospecting email is sent. In all cases it is forbidden: to send prospecting messages by automated calling machine, fax or email without giving valid contact details to which the recipient can send a request to stop the messages at no cost other than that of sending it; to conceal the identity of the person on whose behalf the message is sent; and to state a subject unrelated to the service or product offered. Every data subject may also object, free of charge, to the use of their data for prospecting, in particular commercial prospecting. Processing a person's data for prospecting despite their objection, or by the electronic means covered by art. 10, is an offence under art. 59.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "9" },
+        { "instrument": "law-09-08", "article": "10" },
+        { "instrument": "law-09-08", "article": "59" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "not_addressed",
+      "reason_ar": "لا يُلزم أي من النصين المسؤول عن المعالجة بمسك سجل داخلي لأنشطة المعالجة، ولا ينص أي منهما على دراسة لأثر المعالجة. ما ينص عليه القانون هو سجل وطني عمومي تمسكه اللجنة الوطنية انطلاقاً من التصاريح والأذون (المواد 45 إلى 48)، وتدبير أمني خاص بالمعطيات الحساسة والصحية يسمح بالتحقق لاحقاً من المعطيات التي أُدخلت ومتى ولصالح من (المادة 24). أما الرأي المسبق للجنة الوطنية بشأن ملفات الوقاية من الجرائم والسجلات المركزية فيرد في بند مستقل.",
+      "reason_en": "Neither text requires the controller to keep an internal record of its processing activities, and neither provides for an impact assessment. What the law provides instead is a public national register kept by the CNDP from declarations and authorisations (arts. 45 to 48) and, for sensitive and health data only, a security measure that allows later verification of which data were entered, when and for whom (art. 24). The CNDP's prior opinion on crime-prevention files and central registers is in a separate entry.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "الرأي المسبق للجنة الوطنية (ولا ينص النصان على دراسة لأثر المعالجة): لا يُلزم النصان المسؤول عن المعالجة باستشارة اللجنة الوطنية قبل المعالجة خارج نظام التصريح والإذن. لكنهما يشترطان رأي اللجنة مسبقاً في الحالات التالية: النظام (النص التنظيمي) الذي تُحدث بموجبه ملفات المعطيات المحصل عليها والمعالجة لأغراض الوقاية من الجرائم والجنح وزجرها يُعرض مسبقاً على اللجنة الوطنية من أجل إبداء رأيها، ويُعتبر الرأي المطلوب في هذه الحالة بمثابة تصريح؛ وإحداث ومسك ومعالجة السجلات المركزية عن الأشخاص المشكوك في قيامهم بأنشطة غير مشروعة أو جنح أو مخالفات إدارية وعن المقررات التي تنص على عقوبات، من اختصاص المصالح العمومية المختصة وحدها، مع احترام القواعد المسطرية وقواعد حماية المعطيات، وذلك بعد استشارة اللجنة الوطنية. وبحسب المرسوم تبدي اللجنة رأيها المطلوب في إطار الفقرة (أ) من المادة 27 وفي إطار المادة 50 من القانون داخل أجل شهرين من تاريخ التوصل بطلب الاستشارة؛ ويمكن تمديد هذا الأجل شهراً بقرار معلَّل يتخذه رئيس اللجنة؛ وفي حالة الاستعجال يمكن ردّه إلى شهر بطلب من الحكومة أو البرلمان.",
+      "summary_en": "Prior opinion of the CNDP (the texts provide no impact assessment): the texts do not require a controller to consult the CNDP before processing, other than through the declaration and authorisation regime. They do require the CNDP's opinion beforehand in these cases: the regulation creating files of personal data collected and processed to prevent and punish crimes and offences is submitted to the CNDP for its prior opinion, and the opinion requested in that case counts as a declaration; and the creation, keeping and processing of central registers of persons suspected of unlawful activities, offences and administrative infringements, and of decisions imposing penalties, is reserved to the competent public services, which must respect the rules of procedure and data protection, after the CNDP's opinion. Under the decree the CNDP gives the opinions requested under art. 27-A and art. 50 of the law within two months of receiving the request; its president may extend that period by one month by a reasoned decision; in urgent cases it can be cut to one month at the request of the government or parliament.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "2", "note": "point 4: the regulation creating a crime-prevention file is submitted for the CNDP's prior opinion" },
+        { "instrument": "law-09-08", "article": "27", "note": "A, point 2: the opinion requested counts as a declaration" },
+        { "instrument": "law-09-08", "article": "50" },
+        { "instrument": "decree-2-09-165", "article": "25" }
+      ],
+      "deadline": "The CNDP gives its opinion within two months of receiving the request, extendable by one month; one month in urgent cases at the request of the government or parliament (decree art. 25)",
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "على المسؤول عن المعالجة أن يطبّق الإجراءات التقنية والتنظيمية الملائمة لحماية المعطيات ذات الطابع الشخصي من الإتلاف العرضي أو غير المشروع، ومن الضياع العرضي، ومن التلف، ومن الإذاعة أو الولوج غير المرخص، خاصة عندما تتضمن المعالجة إرسال معطيات عبر شبكة، ومن كل شكل آخر من المعالجة غير المشروعة. ويجب أن تضمن هذه الإجراءات، مع مراعاة التقنيات المتاحة وتكاليف تطبيقها، مستوى من الأمان يلائم مخاطر المعالجة وطبيعة المعطيات. عندما تُجرى المعالجة لحسابه، على المسؤول أن يختار معالجاً من الباطن يقدم ضمانات كافية بخصوص إجراءات الأمان التقنية والتنظيمية، وأن يسهر على احترامها. يجب أن تنظَّم المعالجة من الباطن بعقد أو محرر قانوني يربط المعالج من الباطن بالمسؤول، وينص خصوصاً على ألا يتصرف المعالج من الباطن إلا بتعليمات المسؤول وعلى أن التزامات الأمان تقع عليه كذلك؛ وتُدوَّن بنود حماية المعطيات ومتطلبات الأمان كتابةً أو في شكل معادل. لا يجوز لأي شخص يعمل تحت سلطة المسؤول أو المعالج من الباطن، ولا للمعالج من الباطن نفسه، أن يعالج المعطيات إلا بتعليمات المسؤول، ما لم يقتضِ ذلك التزام قانوني. يلتزم المسؤول والأشخاص الذين يطّلعون على المعطيات أثناء ممارسة مهامهم بالسر المهني حتى بعد توقفهم عن مهامهم. يجب أن يتضمن التصريح وصفاً عاماً لتدابير السرية والأمن، وأن يبيّن طلب الإذن التدابير المتخذة لتأمين المعالجات والمعطيات. إجراء معالجة دون تطبيق إجراءات الأمان الواردة في المادتين 23 و24 جريمة تعاقب عليها المادة 58.",
+      "summary_en": "The controller must apply appropriate technical and organisational measures to protect personal data against accidental or unlawful destruction, accidental loss, alteration, and unauthorised disclosure or access, in particular where the processing involves transmitting data over a network, and against any other unlawful form of processing. Taking account of the state of the art and the cost of implementation, the measures must ensure a level of security appropriate to the risks of the processing and the nature of the data. When processing is carried out on its behalf, the controller must choose a processor that offers sufficient guarantees on technical and organisational security measures and must make sure those measures are respected. Processing by a processor must be governed by a contract or legal act that binds the processor to the controller and provides in particular that the processor acts only on the controller's instructions and that the security duties also apply to it; the data protection terms and the security requirements must be recorded in writing or in an equivalent form. No one acting under the authority of the controller or the processor, nor the processor itself, may process the data except on the controller's instructions, unless a legal obligation requires it. The controller and persons who learn of personal data in the course of their duties are bound by professional secrecy, even after leaving those duties. The declaration must contain a general description of the confidentiality and security measures, and the authorisation request must state the measures taken to secure the processing and the data. Processing without the security measures of arts. 23 and 24 is an offence under art. 58.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "23" },
+        { "instrument": "law-09-08", "article": "25" },
+        { "instrument": "law-09-08", "article": "26" },
+        { "instrument": "law-09-08", "article": "15", "note": "item h" },
+        { "instrument": "law-09-08", "article": "58" },
+        { "instrument": "decree-2-09-165", "article": "27", "note": "item 9" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "إجراءات خاصة بالمعطيات الحساسة والصحية: على المسؤولين عن معالجة المعطيات الحساسة أو المتعلقة بالصحة اتخاذ الإجراءات الملائمة من أجل: منع ولوج أي شخص غير مأذون له إلى المنشآت المستعملة لمعالجة هذه المعطيات؛ منع قراءة دعامات المعطيات أو نسخها أو تعديلها أو سحبها من قبل أشخاص غير مأذون لهم؛ منع الإدخال غير المأذون به للمعطيات، ومنع الاطلاع على المعطيات المدخلة أو تعديلها أو حذفها دون إذن؛ منع استعمال أنظمة المعالجة الآلية من قبل أشخاص غير مأذون لهم عبر معدات إرسال المعطيات؛ ضمان ألا يلج إلى المعطيات المشمولة بالإذن إلا الأشخاص المرخص لهم؛ ضمان التحقق من الهيئات التي يمكن أن تُرسل إليها المعطيات عبر معدات الإرسال؛ ضمان إمكانية التحقق لاحقاً، داخل أجل يلائم طبيعة المعالجة ويُحدَّد في النصوص التنظيمية الخاصة بكل قطاع، من المعطيات التي أُدخلت ومتى أُدخلت ولصالح من؛ ومنع قراءة المعطيات أو نسخها أو تعديلها أو حذفها دون إذن أثناء إرسالها أو نقل دعاماتها. يمكن للجنة الوطنية أن تعفي من بعض هذه الإجراءات بحسب طبيعة الهيئة المسؤولة عن المعالجة ونوع المنشآت المستعملة، بشرط ضمان احترام حقوق الأشخاص المعنيين وحرياتهم وضماناتهم.",
+      "summary_en": "Specific measures for sensitive and health data: controllers of sensitive data or health data must take appropriate measures to: prevent any unauthorised person from entering the installations used to process these data; prevent data media from being read, copied, altered or removed by unauthorised persons; prevent unauthorised entry of data and unauthorised viewing, alteration or deletion of the data entered; prevent automated processing systems from being used by unauthorised persons through data transmission equipment; ensure that only authorised persons have access to the data covered by the authorisation; ensure that the bodies to which data may be sent through transmission equipment can be verified; ensure that it can be verified afterwards, within a period suited to the type of processing and to be set in the rules applying to each sector, which data were entered, when and for whom; and prevent data from being read, copied, altered or deleted without authorisation while they are transmitted or their media are transported. The CNDP may waive some of these measures, depending on the nature of the body responsible for the processing and the type of installations used, provided the rights, freedoms and guarantees of data subjects are respected.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "24" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "الإجراءات الإدارية والغرامات: دون إخلال بالعقوبات الجنائية، يمكن للجنة الوطنية أن تسحب دون أجل وصل التصريح أو الإذن إذا تبيّن، بعد الشروع في المعالجة، أنها تمسّ بالأمن أو بالنظام العام أو تنافي الأخلاق والآداب العامة. وللجنة كذلك سلطة الأمر بإغلاق المعطيات أو مسحها أو إتلافها ومنع المعالجة مؤقتاً أو نهائياً، وفق مسطرة تضمن حقوق الدفاع. الغرامات: من 10.000 إلى 100.000 درهم لكل من أنجز ملف معطيات ذات طابع شخصي دون التصريح أو الإذن المطلوب، أو واصل نشاط المعالجة بعد سحب الوصل أو الإذن؛ ومن 20.000 إلى 200.000 درهم عن كل مخالفة لكل مسؤول عن معالجة المعطيات ذات الطابع الشخصي يرفض «حقوق الولوج أو التصريح أو التعرض المنصوص عليها في المواد 7 و8 و9» كما ورد في النص العربي للمادة 53 بالجريدة الرسمية؛ أما نشرة الترجمة الرسمية الفرنسية فتقول «الولوج أو التصحيح أو التعرض» (d'accès, de rectification ou d'opposition)، والمادة 8 المحال عليها عنوانها «الحق في التصحيح».",
+      "summary_en": "Administrative measures and fines: without prejudice to criminal penalties, the CNDP may withdraw the declaration receipt or the authorisation without delay where, once the processing has been implemented, it appears to harm security or public order or to be contrary to morality. The CNDP also has the power to order data to be blocked, erased or destroyed and to ban the processing temporarily or permanently, under a procedure that guarantees the rights of the defence. Fines: 10,000 to 100,000 dirhams for anyone who implements a personal data file without the required declaration or authorisation, or continues the processing after the receipt or authorisation has been withdrawn; 20,000 to 200,000 dirhams per offence for a controller that refuses 'the rights of access, declaration or objection provided in arts. 7, 8 and 9', as the Arabic gazette text of art. 53 prints it (التصريح, declaration); the French official-translation edition says 'access, rectification or objection', and art. 8, to which the article refers, is headed 'right of rectification'.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "30" },
+        { "instrument": "law-09-08", "article": "31" },
+        { "instrument": "law-09-08", "article": "51" },
+        { "instrument": "law-09-08", "article": "52" },
+        { "instrument": "law-09-08", "article": "53", "note": "Arabic gazette: 'التصريح' (declaration); French edition: rectification" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "regulator"],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "الجرائم المعاقب عليها بالحبس والغرامة أو بإحدى هاتين العقوبتين فقط. الحبس من ثلاثة أشهر إلى سنة وغرامة من 20.000 إلى 200.000 درهم: جمع المعطيات بطريقة تدليسية أو غير نزيهة أو غير مشروعة، أو إنجاز معالجة لأغراض غير المصرَّح بها أو المأذون بها، أو معالجة لاحقة تتعارض مع تلك الأغراض (المادة 54)؛ الاحتفاظ بالمعطيات مدة تزيد على المدة المنصوص عليها في التشريع الجاري به العمل أو في التصريح أو الإذن، أو خرقاً لقاعدة مدة الحفظ في المادة 3، ومعالجة هذه المعطيات لأغراض غير تاريخية أو إحصائية أو علمية (المادة 55)؛ المعالجة خرقاً لأحكام الرضى في المادة 4 (المادة 56)؛ المعالجة دون تطبيق إجراءات الأمان الواردة في المادتين 23 و24 (المادة 58)؛ معالجة معطيات شخص رغم اعتراضه المبني على أسباب مشروعة، أو لأغراض الاستقراء المشمولة بالمادتين 9 و10 (المادة 59)؛ نقل المعطيات إلى دولة أجنبية خرقاً للمادتين 43 و44 (المادة 60). الحبس من ستة أشهر إلى سنتين وغرامة من 50.000 إلى 300.000 درهم: معالجة معطيات تبيّن الأصل العرقي أو الإثني أو الآراء السياسية أو الفلسفية أو الدينية أو الانتماء النقابي أو تتعلق بالصحة دون الرضى الصريح للأشخاص المعنيين؛ وتطبَّق العقوبات نفسها، بصيغة النص، على كل من يعالج معطيات متعلقة بمخالفات أو إدانات أو تدابير وقائية (المادة 57). الحبس من ستة أشهر إلى سنة وغرامة من 20.000 إلى 300.000 درهم: كل مسؤول عن المعالجة أو معالج من الباطن أو شخص مكلف بحكم مهامه بمعالجة المعطيات يتسبب، ولو بإهمال، في الاستعمال التعسفي أو التدليسي للمعطيات أو يسهّله، أو يوصلها إلى أغيار غير مؤهلين (المادة 61). الحبس من ثلاثة إلى ستة أشهر وغرامة من 10.000 إلى 50.000 درهم: عرقلة ممارسة اللجنة الوطنية لمهام المراقبة، أو رفض استقبال المراقبين أو تمكينهم من إنجاز مهمتهم، أو رفض إرسال الوثائق أو المعلومات المطلوبة، أو رفض إرسال الوثائق التي ينص عليها القانون (المادة 62). الحبس من ثلاثة أشهر إلى سنة وغرامة من 10.000 إلى 100.000 درهم: كل مسؤول يرفض تطبيق قرارات اللجنة الوطنية (المادة 63).",
+      "summary_en": "Offences punished by imprisonment and a fine, or by only one of the two. Three months to one year and 20,000 to 200,000 dirhams: collecting personal data by fraudulent, unfair or unlawful means, processing for purposes other than those declared or authorised, or further processing incompatible with those purposes (art. 54); keeping data longer than the period set by the legislation in force or stated in the declaration or authorisation, or in breach of the retention rule of art. 3, and processing such data for purposes other than historical, statistical or scientific ones (art. 55); processing in breach of the consent rules of art. 4 (art. 56); processing without the security measures of arts. 23 and 24 (art. 58); processing a person's data despite their objection on legitimate grounds, or for prospecting as covered by arts. 9 and 10 (art. 59); transferring data to a foreign state in breach of arts. 43 and 44 (art. 60). Six months to two years and 50,000 to 300,000 dirhams: processing, without the express consent of the persons concerned, data that reveal racial or ethnic origin, political, philosophical or religious opinions or trade-union membership, or that relate to health; as worded, the same penalties apply to anyone who processes data on offences, convictions or security measures (art. 57). Six months to one year and 20,000 to 300,000 dirhams: a controller, a processor or a person in charge of processing data by virtue of their duties who, even through negligence, causes or facilitates abusive or fraudulent use of the data or passes them to unauthorised third parties (art. 61). Three to six months and 10,000 to 50,000 dirhams: obstructing the CNDP's control missions, refusing to receive its inspectors or to let them carry out their mission, refusing to send requested documents or information, or refusing to transmit documents required by law (art. 62). Three months to one year and 10,000 to 100,000 dirhams: a person in charge who refuses to apply the CNDP's decisions (art. 63).",
+      "articles": [
+        { "instrument": "law-09-08", "article": "54" },
+        { "instrument": "law-09-08", "article": "55" },
+        { "instrument": "law-09-08", "article": "56" },
+        { "instrument": "law-09-08", "article": "57" },
+        { "instrument": "law-09-08", "article": "58" },
+        { "instrument": "law-09-08", "article": "59" },
+        { "instrument": "law-09-08", "article": "60" },
+        { "instrument": "law-09-08", "article": "61" },
+        { "instrument": "law-09-08", "article": "62" },
+        { "instrument": "law-09-08", "article": "63" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "تشديد العقوبات والمعاينة: إذا كان مرتكب إحدى هذه الجرائم شخصاً معنوياً ضوعفت الغرامات، دون إخلال بالعقوبات التي قد تطبَّق على مسيّريه؛ ويمكن كذلك الحكم على الشخص المعنوي بالمصادرة الجزئية لأمواله، أو بالمصادرة المنصوص عليها في الفصل 89 من القانون الجنائي، أو بإغلاق مؤسسته أو مؤسساته التي ارتُكبت فيها الجريمة. في حالة العود تضاعَف العقوبات؛ ويُعدّ في حالة عود، بحسب النص العربي للمادة 65، كل شخص صدر في حقه مقرر قضائي نهائي بسبب أحد الأفعال المنصوص عليها في هذا الباب ثم ارتكب نفس الأفعال «خلال نفس السنة التي صدر في حقه مقرر قضائي نهائي بشأنها»؛ أما النشرة الفرنسية فتقول «خلال السنة التي تلي صدور ذلك المقرر» (dans l'année qui suit le prononcé). وفي الجريمة المنصوص عليها في المادة 61 يمكن للمحكمة أيضاً أن تقضي بحجز المعدات المستعملة وبمسح كل المعطيات موضوع المعالجة أو جزء منها. يبحث عن الجرائم ويعاينها بمحاضر ضباط الشرطة القضائية وأعوان اللجنة الوطنية المفوَّضون خصيصاً من رئيسها والمحلَّفون، وتوجَّه محاضرهم إلى وكيل الملك خلال خمسة أيام من عمليات البحث والمعاينة. وبحسب المرسوم: تكون عملية المراقبة موضوع قرار من اللجنة يحدد، بحسب النص العربي للمادة 17، «اسم وعنوان العون المسؤول عن المعالجة المعنية» و«اسم وعنوان العون المفوض أو الأعوان المكلفين بالعملية» وموضوع العملية ومدتها (والنشرة الفرنسية تذكر اسم وعنوان المسؤول عن المعالجة المعنية، واسم العون المفوض أو الأعوان المكلفين دون عنوانهم)؛ ويُشعَر مسبقاً وكيل الملك المختص ترابياً «على الأكثر قبل أربع وعشرين (24) ساعة» من التاريخ الذي تُجرى فيه المراقبة في عين المكان، كما ورد في النص العربي للمادة 19 (والنشرة الفرنسية تقول: au plus tard vingt-quatre (24) heures avant، أي قبل 24 ساعة على أبعد تقدير)؛ ويُحرَّر محضر عن كل مراقبة؛ ويمكن لأعوان اللجنة، بإذن من وكيل الملك، حجز المعدات موضوع الجريمة.",
+      "summary_en": "Heavier penalties and enforcement: where the offender is a legal person, the fines are doubled, without prejudice to the penalties that may apply to its managers; the legal person may also be sentenced to partial confiscation of its assets, to the confiscation provided in art. 89 of the Penal Code, or to closure of the establishment or establishments where the offence was committed. For a repeat offence the penalties are doubled; under the Arabic text of art. 65 a repeat offender is a person who, after a final court decision against them for one of the acts covered by this chapter, commits the same acts 'during the same year in which the final decision was issued'; the French edition says 'in the year following' that decision. For the offence in art. 61 the court may also order seizure of the equipment used and erasure of all or part of the data concerned. Offences are investigated and recorded in reports by judicial police officers and by sworn CNDP agents specially commissioned by its president; their reports are sent to the King's prosecutor within five days of the operations. Under the decree: an inspection is ordered by a CNDP decision which, in the Arabic text of art. 17, states 'the name and address of the agent responsible for the processing concerned', 'the name and address of the commissioned agent or of the agents in charge of the operation', and the object and duration of the operation (the French edition says the name and address of the controller concerned, and only the name of the commissioned agent or agents); the King's prosecutor with territorial jurisdiction is informed beforehand, 'at the latest twenty-four (24) hours before' the date of the on-site inspection in the French edition (au plus tard vingt-quatre (24) heures avant), where the Arabic text of art. 19 prints 'على الأكثر قبل أربع وعشرين (24) ساعة', literally 'at the most 24 hours before'; a report is drawn up for each inspection; and CNDP agents may, with the prosecutor's authorisation, seize the equipment that is the object of the offence.",
+      "articles": [
+        { "instrument": "law-09-08", "article": "61" },
+        { "instrument": "law-09-08", "article": "64" },
+        { "instrument": "law-09-08", "article": "65", "note": "Arabic: same year as the final decision; French edition: the year following it" },
+        { "instrument": "law-09-08", "article": "66" },
+        { "instrument": "decree-2-09-165", "article": "17", "note": "the Arabic and French wording of the decision's contents differ" },
+        { "instrument": "decree-2-09-165", "article": "19", "note": "Arabic: 'على الأكثر قبل 24 ساعة'; French edition: 'au plus tard 24 heures avant'" },
+        { "instrument": "decree-2-09-165", "article": "20" },
+        { "instrument": "decree-2-09-165", "article": "21" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "unverified"
+    }
+  ]
+}
