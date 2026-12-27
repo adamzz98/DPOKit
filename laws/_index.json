@@ -48,8 +48,8 @@
       "code": "JO",
       "name_ar": "الأردن",
       "name_en": "Jordan",
-      "status": "not_covered",
-      "note_en": "Law 24/2023. Official text not yet retrieved."
+      "status": "covered",
+      "note_en": "Law 24/2023, Regulation 28/2025 and the Council instructions on the register and on security measures, read in Arabic from archived copies of the Ministry of Digital Economy files. The gazette issue was not seen, so no in-force date is given."
     },
     {
       "code": "KW",
@@ -134,8 +134,8 @@
       "code": "SY",
       "name_ar": "سوريا",
       "name_en": "Syria",
-      "status": "not_covered",
-      "note_en": "Law 12/2024. Its status after December 2024 is unclear. Official text not yet retrieved."
+      "status": "covered",
+      "note_en": "Law 12/2024 and its Executive Instructions (Decision 29/2024), read in Arabic from the Ministry of Communications website. Issued in March 2024; whether they are applied after December 2024 could not be confirmed, so the status is shown as unclear."
     },
     {
       "code": "TN",

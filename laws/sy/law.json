@@ -1,0 +1,53 @@
+{
+  "country": "SY",
+  "name_ar": "سوريا",
+  "name_en": "Syria",
+  "instruments": [
+    {
+      "id": "law-12-2024",
+      "type": "law",
+      "title_ar": "قانون حماية البيانات الشخصية رقم 12 لعام 2024",
+      "title_en": "Personal Data Protection Law No. 12 of 2024",
+      "status": "status_unclear",
+      "in_force_since": null,
+      "source": {
+        "url": "https://moct.gov.sy/api/file/download/73",
+        "publisher": "Ministry of Communications and Information Technology (moct.gov.sy), 'Laws and regulations' page; the ministry's typed full text, not an image of the Official Gazette",
+        "kind": "ministry",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "exec-instr-29-2024",
+      "type": "regulation",
+      "title_ar": "التعليمات التنفيذية لقانون حماية البيانات الشخصية رقم 12 لعام 2024 (قرار مجلس الوزراء رقم 29/م.و)",
+      "title_en": "Executive Instructions of Personal Data Protection Law No. 12 of 2024 (Council of Ministers Decision No. 29/M.W)",
+      "status": "status_unclear",
+      "in_force_since": null,
+      "source": {
+        "url": "https://moct.gov.sy/api/file/download/173",
+        "publisher": "Ministry of Communications and Information Technology (moct.gov.sy), 'Laws and regulations' page; signed scan of the Council of Ministers decision",
+        "kind": "ministry",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    }
+  ],
+  "regulator": {
+    "name_ar": "هيئة حماية البيانات الشخصية (أحدثتها المادة 19 من القانون رقم 12 لعام 2024 وترتبط بالوزير؛ غير معروف إن كانت تعمل حالياً)",
+    "name_en": "Personal Data Protection Authority (created by Article 19 of Law 12/2024, attached to the Minister; whether it operates now is unknown)",
+    "url": null
+  },
+  "not_covered": [
+    "Any Official Gazette issue publishing the Law or the Executive Instructions (none retrieved; both texts were read from the ministry's website)",
+    "Rules, standards, forms, sector guides, fee decisions and the list of countries with adequate protection that the Authority or its board are to issue under the Law and the Executive Instructions (none retrieved)",
+    "The January 2025 circular of the Presidency of the Council of Ministers on collecting personal data through electronic forms only through the Ministry of Communications and Information Technology (reported by the state news agency SANA; its text was not retrieved)",
+    "Any instrument issued after December 2024 that confirms, amends, suspends or replaces Law 12/2024 (none found)",
+    "The law on network communication and cybercrime that Article 12 of Law 12/2024 refers to for digital evidence, and the Penal Code that Article 38 refers to for attempt (neither was read)",
+    "Personal data kept only on paper: the Law defines processing as an electronic or technical operation on data in electronic form",
+    "Sector rules (banking, telecom, health) on confidentiality of customer or patient data"
+  ],
+  "notes_en": "Law No. 12 of 2024 was issued on 28 March 2024, under the previous government. Its Article 46 prints 1 January 2025 as the date it takes effect. Whether it is applied after December 2024 could not be confirmed: no official text confirming, amending, suspending or repealing it was found, so both instruments are marked as status unclear and no in-force date is recorded. Evidence seen, none of it conclusive: the ministry's current website lists both texts among its laws (checked 27 December 2026); the state news agency SANA reported in January 2025 a circular of the Presidency of the Council of Ministers on collecting personal data through electronic forms, whose text was not retrieved; a SANA item of 26 November 2026 says the ministry is working on 'developing the personal data protection law'. Check the current position with Syrian counsel or the ministry before relying on this pack. Executive Instructions: Council of Ministers Decision No. 29/M.W, dated 4 July 2024 on the document (the ministry's web page says 4/7/2025); it states no date of effect. Sources: both texts come from the ministry's website, not from the Official Gazette. The Law is the ministry's typed text (its Articles 8, 36, 37 and 46 were also compared with an older copy archived on 7 December 2024 and match); the Instructions are a signed scan, read as page images. Scope: personal data in electronic form only. Regulator: Article 19 creates the Personal Data Protection Authority; whether it operates now is unknown, and many duties depend on licences, forms and standards it is to issue. The deadline for telling the data subject of a breach differs between Law art. 8(ج) (three working days) and Instructions art. 9(هـ) (72 hours); both are stated, not reconciled. Amounts are in Syrian pounds as printed in 2024.",
+  "notes_ar": "صدر القانون رقم 12 لعام 2024 في 28 آذار/مارس 2024، في عهد الحكومة السابقة. تنص المادة 46 منه على أنه يُعدّ نافذاً من 1 كانون الثاني/يناير 2025. ولم يتسنَّ التأكد من أنه مطبّق بعد كانون الأول/ديسمبر 2024: لم يُعثر على نص رسمي يؤكده أو يعدّله أو يوقف العمل به أو يلغيه، ولذلك وُصف وضع النصين بأنه غير واضح ولم يُسجَّل تاريخ نفاذ. ما عُثر عليه، ولا يحسم شيء منه المسألة: موقع الوزارة الحالي يدرج النصين ضمن قوانينها (تاريخ الاطلاع 27 كانون الأول/ديسمبر 2026)؛ ذكرت وكالة الأنباء الرسمية سانا في كانون الثاني/يناير 2025 بلاغاً من رئاسة مجلس الوزراء عن جمع البيانات الشخصية بالنماذج الإلكترونية، ولم يُسترجع نصه؛ وخبر لسانا في 26 تشرين الثاني/نوفمبر 2026 يذكر أن الوزارة تعمل على «تطوير قانون حماية البيانات الشخصية». يُنصح بمراجعة محامٍ سوري أو الوزارة قبل الاعتماد على هذه الحزمة. التعليمات التنفيذية: قرار مجلس الوزراء رقم 29/م.و، مؤرخ على الوثيقة في 4 تموز/يوليو 2024 (صفحة الوزارة تذكر 4/7/2025)، ولا يذكر تاريخاً لنفاذه. المصادر: النصان من موقع الوزارة لا من الجريدة الرسمية. القانون نص مطبوع أعدّته الوزارة (وقورنت مواده 8 و36 و37 و46 بنسخة أقدم مؤرشفة في 7 كانون الأول/ديسمبر 2024 فتطابقت)؛ والتعليمات صورة ممسوحة موقّعة قُرئت كصور صفحات. النطاق: البيانات الشخصية بصيغتها الإلكترونية فقط. الجهة الرقابية: تُحدث المادة 19 هيئة حماية البيانات الشخصية؛ وغير معروف إن كانت تعمل حالياً، وكثير من الالتزامات يتوقف على تراخيص ونماذج ومعايير تصدرها. تختلف مهلة إعلام صاحب البيانات بالخرق بين المادة 8(ج) من القانون (ثلاثة أيام عمل) والمادة 9(هـ) من التعليمات (72 ساعة)؛ وقد ذُكرت المهلتان دون توفيق بينهما. المبالغ بالليرة السورية كما طُبعت عام 2024."
+}

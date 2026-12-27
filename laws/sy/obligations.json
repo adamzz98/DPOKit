@@ -1,0 +1,406 @@
+{
+  "country": "SY",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "يسري القانون على معالجة البيانات الشخصية بصيغتها الإلكترونية فقط، كلياً أو جزئياً، لدى أي متحكم أو معالج سواء كان شخصاً طبيعياً أو اعتبارياً. البيانات الشخصية هي أي معلومة عن شخص طبيعي محدد أو يمكن تحديده. لا توجد مادة تحدد النطاق المكاني، لكن المتحكم أو المعالج الموجود خارج سوريا مُلزم بتعيين ممثل له فيها. لا يطبق القانون على: بيانات يحتفظ بها شخص طبيعي ويعالجها ضمن أنشطته الشخصية بشرط عدم كشفها لطرف آخر دون موافقة صاحبها والامتثال لالتزامات حماية البيانات، الإحصاءات الرسمية، الأغراض الإعلامية أو العلمية بشروط، متطلبات الأمن الوطني والنظام العام والمصلحة العامة ومنع الجريمة وكشفها، محاضر الضبط القضائي والتحقيقات والدعاوى، والبيانات المتبادلة بين الدول أو الوزارات لمواجهة الكوارث والأوبئة. ويحدد مجلس إدارة الهيئة الجهات العامة والخاصة المستهدفة بالقانون التي تحتاج إلى ترخيص أو تصريح.",
+      "summary_en": "The Law covers processing of personal data in electronic form only, wholly or partly, by any controller or processor, natural or legal person. Personal data is any information about an identified or identifiable natural person. No article sets territorial reach, but a controller or processor located outside Syria must appoint a representative in Syria. The Law does not apply to: data a natural person keeps and processes within personal activities, provided it is not disclosed to another party without the data subject's consent and data-protection obligations are met; official statistics; media or scientific purposes, on conditions; national security, public order, public interest and crime prevention or detection; judicial-police records, investigations and court cases; data exchanged between states or ministries to face disasters and epidemics. The Authority's board determines which public and private bodies the Law targets and that need a licence or permit.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "1", "note": "definitions of personal data, processing, controller, processor" },
+        { "instrument": "law-12-2024", "article": "2", "note": "aims of the Law; item (ج) speaks of Syrian citizens' data in electronic form published on the network" },
+        { "instrument": "law-12-2024", "article": "5(أ)(7)", "note": "representative in Syria for a controller outside it" },
+        { "instrument": "law-12-2024", "article": "6(ب)", "note": "representative in Syria for a processor outside it" },
+        { "instrument": "law-12-2024", "article": "40(أ)", "note": "exclusions" },
+        { "instrument": "exec-instr-29-2024", "article": "14(د)", "note": "board determines the bodies targeted" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "تُحظر معالجة البيانات الشخصية أو الإفصاح عنها أو إفشاؤها إلا بموافقة صريحة من صاحبها أو في الأحوال المصرح بها قانوناً. تعدّ المعالجة مشروعة في حالات منها: الموافقة لغرض محدد أو أكثر، تنفيذ التزام تعاقدي أو تصرف قانوني أو إبرام عقد لصالح صاحب البيانات أو المطالبة بحقوقه والدفاع عنها، تنفيذ التزام قانوني أو قرار قضائي، وتمكين المتحكم أو المعالج من القيام بالتزاماته ما لم يتعارض ذلك مع حقوق صاحب البيانات. وتدرج المادة نفسها ضمن قائمة الحالات ذاتها ثلاثة بنود مصوغة كشروط: أن تستند المعالجة إلى بيانات صحيحة ومحدثة، وألا تضر بصاحب البيانات، وأن تضمن السرية والسلامة. على المتحكم أخذ الموافقة قبل الحصول على البيانات وإثباتها عند الاعتماد عليها. وتشترط التعليمات للاعتداد بالموافقة أن تصدر عن شخص كامل الأهلية، بطريقة واضحة ودون إكراه أو تدليس، كتابياً أو إلكترونياً أو بوسيلة أخرى يحددها المتحكم أو المعالج. لصاحب البيانات العدول عن موافقته في أي وقت، وعلى المتحكم إيقاف المعالجة دون تأخير، ولا يمس ذلك مشروعية ما سبق.",
+      "summary_en": "Processing, disclosing or divulging personal data is prohibited without the data subject's explicit consent or a case authorised by law. Processing is lawful in cases that include: consent for one or more specified purposes; performing a contractual obligation or legal act, concluding a contract in the data subject's favour, or pursuing or defending their legal claims; a legal obligation or judicial decision; and enabling the controller or processor to perform its obligations unless that conflicts with the data subject's rights. The same article puts three more items in that same list of cases, though they are worded as conditions: that processing rests on accurate, up-to-date data, does not harm the data subject, and keeps confidentiality and integrity. The controller must obtain consent before obtaining the data and be able to prove it where processing relies on it. Under the Instructions consent counts only if given by a person with full capacity, clearly, without coercion or deceit, in writing, electronically or by another means the controller or processor sets. The data subject may withdraw consent at any time; the controller must then stop processing without delay; earlier processing stays lawful.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "3(أ)" },
+        { "instrument": "law-12-2024", "article": "3(ب)(4)", "note": "withdrawal, no retroactive effect" },
+        { "instrument": "law-12-2024", "article": "5(أ)(1)" },
+        { "instrument": "law-12-2024", "article": "5(أ)(6)" },
+        { "instrument": "law-12-2024", "article": "7", "note": "items هـ to ز are printed in the list of cases but worded as conditions" },
+        { "instrument": "exec-instr-29-2024", "article": "4(أ)" },
+        { "instrument": "exec-instr-29-2024", "article": "5" }
+      ],
+      "deadline": "Stop processing without delay once told of the withdrawal of consent",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "على المتحكم والمعالج وضع سياسة لحماية ومعالجة البيانات الشخصية في مكان ظاهر وواضح، وعرضها إلكترونياً عند الاشتراك في المنظومات أو التطبيقات، بحيث يستطيع صاحب البيانات قراءتها قبل إعطاء موافقته. يجب أن تبيّن السياسة آلية ونوع البيانات التي تُجمع، والغرض من معالجتها أو مشاركتها، ومدة الاحتفاظ بها، وإجراءات ممارسة صاحب البيانات لحقوقه وواجباته، وطريقة الشكوى. ولا تجوز مشاركة البيانات مع طرف آخر إلا بعد موافقة صاحبها، على أن تتضمن الموافقة نوع البيانات والغرض من المشاركة، ولا تجوز المشاركة مع طرف غير محدد في الترخيص أو التصريح، ويجب أن يكون كل أطراف المشاركة حاصلين على ترخيص أو تصريح. ولا ينقل المتحكم البيانات إلى الغير دون إعلام صاحبها.",
+      "summary_en": "The controller and processor must set a personal data protection and processing policy, show it in a clear, visible place and display it electronically at sign-up to systems or applications, so the data subject can read it before consenting. The policy must state how and what data is collected, the purpose of processing or sharing, the retention period, how the data subject exercises their rights and duties, and how to complain. Sharing data with another party needs the data subject's consent, which must name the type of data and the purpose of sharing; sharing with a party not named in the licence or permit is barred, and every party to the sharing must hold a licence or permit. The controller may not transfer data to a third party without informing the data subject.",
+      "articles": [
+        { "instrument": "exec-instr-29-2024", "article": "3" },
+        { "instrument": "exec-instr-29-2024", "article": "8", "note": "sharing with another party" },
+        { "instrument": "law-12-2024", "article": "5(أ)(3)" }
+      ],
+      "deadline": "Policy available before consent is given",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "لصاحب البيانات أن: يعلم بطبيعة بياناته التي تُعالج والغرض والأساليب وبحقوقه؛ يطّلع على بياناته لدى أي متحكم أو معالج ويحصل عليها؛ يعرف مدة التخزين أو معاييرها؛ يعدل عن موافقته؛ يصحح بياناته أو يعدلها أو يمحوها أو يضيف إليها أو يحدّثها؛ يخصص المعالجة في أغراض أو نطاق محدد؛ يُخطَر بأي خرق لبياناته؛ يعترض على المعالجة أو نتائجها إذا خالفت حقوقه وحرياته الأساسية؛ ويشكو إلى الهيئة. يُقدَّم الطلب إلى أي متحكم أو معالج ويجب الرد خلال سبعة أيام عمل. تفصّل التعليمات: عند التصحيح يُحدّث المتحكم البيانات ويُعلم صاحبها ويوثق التغييرات؛ يجوز طلب المحو عند انتهاء الغرض أو إلغاء الموافقة أو إذا كانت المعالجة غير متوافقة مع القانون، ويجوز رفضه لتنفيذ قرار قضائي أو لوجود نزاع قانوني مع صاحب البيانات أو لمتطلبات الأمن الوطني، والبيانات المرتبطة بتقديم خدمة لا يُطلب محوها إلا بعد انقضاء المدة المحددة في شروط الخدمة. وفي مادة العدول عن الموافقة تجيز التعليمات للمتحكم رفض طلب صاحب البيانات جزئياً أو كلياً إذا كان متكرراً بلا مبرر أو يتطلب جهداً غير عادي، بقرار معلّل، ولصاحب البيانات عندئذ اللجوء إلى الهيئة؛ ولا يمدّ النص هذا الحكم إلى الطلبات الأخرى. وللمتحكم أو المعالج تقديم خدمات لصاحب البيانات لقاء أجور تحددها الهيئة.",
+      "summary_en": "The data subject may: know the nature of the data processed, the purpose, the methods and their rights; access and obtain their data held by any controller or processor; know the storage period or its criteria; withdraw consent; correct, amend, erase, add to or update their data; restrict processing to specified purposes or scope; be notified of any breach of their data; object to processing or its results where they violate fundamental rights and freedoms; and complain to the Authority. A request goes to any controller or processor, which must reply within seven working days. The Instructions add detail: on correction the controller updates the data, tells the data subject and documents the changes; erasure may be requested when the purpose has ended, consent was cancelled or processing does not comply with the Law, and may be refused to carry out a judicial decision, because of a legal dispute with the data subject or for national security requirements; data tied to a service can be erased only after the period set in the service terms. In the article on withdrawal of consent, the Instructions let the controller refuse the data subject's request, wholly or partly, where it is unjustifiably repeated or needs unusual effort, with reasons, and the data subject may then go to the Authority; the text does not extend this to other requests. The controller or processor may charge fees set by the Authority for services to the data subject.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "3(ب)" },
+        { "instrument": "law-12-2024", "article": "3(ج)", "note": "fees set by the Authority" },
+        { "instrument": "law-12-2024", "article": "33" },
+        { "instrument": "exec-instr-29-2024", "article": "5(ج)", "note": "refusal of repeated or burdensome requests; sits in the article on withdrawal of consent" },
+        { "instrument": "exec-instr-29-2024", "article": "6", "note": "correction" },
+        { "instrument": "exec-instr-29-2024", "article": "7", "note": "erasure" }
+      ],
+      "deadline": "Reply within seven working days of the request",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "data_subject"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "لصاحب البيانات حق الشكوى عند الاعتداء على حقه في حماية بياناته، أو الامتناع عن تمكينه من حقوقه، أو ضد قرارات مسؤول حماية البيانات في طلباته. تُقدَّم الشكوى إلى الهيئة، فتصدر قرارها خلال ثلاثين يوماً من تقديمها وتخطر الطرفين، وعلى المشكو منه تنفيذ القرار خلال سبعة أيام عمل من تبلّغه وإعلام الهيئة بالتنفيذ. وتضيف التعليمات مرحلة لا تذكرها المادة 34 من القانون: لصاحب البيانات أو كل ذي صفة تقديم طلب اعتراض على المعالجة (تتحدث المادة 10(ج) عن استجابة المتحكم أو المعالج له) أو تظلم لدى مسؤول حماية البيانات، فإذا لم يُستجب له خلال سبعة أيام عمل من تقديمه جاز تقديم شكوى إلى الهيئة، وعليها إبلاغ المتحكم أو المعالج بها وطلب رده.",
+      "summary_en": "The data subject may complain about an infringement of their data protection right, a refusal to let them exercise their rights, or the data protection officer's decisions on their requests. The complaint goes to the Authority, which decides within thirty days of its filing and notifies both sides; the respondent must carry out the decision within seven working days of being notified and tell the Authority. The Instructions add a step that the Law's Article 34 does not mention: the data subject, or anyone with standing, may file an objection to the processing (art. 10(ج) speaks of the controller or processor answering it) or a grievance with the data protection officer; with no response within seven working days of filing, a complaint may be made to the Authority, which must inform the controller or processor and ask for its reply.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "34" },
+        { "instrument": "exec-instr-29-2024", "article": "10" }
+      ],
+      "deadline": "Seven working days for the controller, processor or data protection officer to respond; thirty days for the Authority to decide; seven working days to carry out the Authority's decision",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "dpo", "data_subject", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "عند تلقي طلب لإتاحة بيانات شخصية، على المتحكم والمعالج التحقق من وجود مسوّغ قانوني مؤيد بالثبوتيات المرفقة بالطلب، والبت فيه خلال خمسة أيام عمل من تاريخ تسجيله، مع تعليل قرار الرفض. لا يحدد النص من هو مقدّم الطلب. وتعرّف المادة 1 «إتاحة البيانات الشخصية» بأنها أي وسيلة تحقق وصول الغير إلى البيانات؛ أما طلبات صاحب البيانات نفسه فتنظمها المادة 33 (سبعة أيام عمل).",
+      "summary_en": "When asked to make personal data available, the controller and processor must check that a legal justification exists, backed by the documents attached to the request, and decide within five working days of registering it; a refusal must give reasons. The text does not say who the requester is. Article 1 defines 'making personal data available' as any means that gives others (الغير) access to the data; the data subject's own requests are dealt with in Article 33 (seven working days).",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "11" },
+        { "instrument": "law-12-2024", "article": "1", "note": "definition of making personal data available" }
+      ],
+      "deadline": "Five working days from registering the request",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "المتحكم أو المعالج إذا كان شخصاً اعتبارياً يعيّن عاملاً مختصاً مسؤولاً عن حماية البيانات الشخصية، وإذا كان شخصاً طبيعياً كان هو المسؤول. يُقيَّد المسؤول في سجل مسؤولي حماية البيانات لدى الهيئة ويُعلن عنه على موقعها، ويُعتمد وفق ضوابطها. بحسب التعليمات تُعلَم الهيئة بكتاب رسمي باسمه الكامل ومعلومات التواصل وصفته الوظيفية وأي تغيير، ويُختار بعد موافقة الهيئة على أن يكون مؤهلاً وملمّاً بالقانون وذا كفاءة مهنية، ويجوز لجهة عامة بالتنسيق مع الهيئة تعيين مسؤول واحد لعدة جهات تتبع لها. على المتحكم والمعالج إشراكه في الوقت المناسب في كل ما يخص حماية البيانات، وتوفير ما يلزمه والوصول إلى البيانات وعمليات المعالجة، ومنع التدخل في عمله، وتجنب تضارب المصالح. من واجباته: التقييم والفحص الدوري لنظم الحماية وتوثيق النتائج، التنسيق مع الهيئة وتنفيذ قراراتها، تمكين أصحاب البيانات من حقوقهم والرد على طلباتهم، إعلام الهيئة بأي خرق وبالتظلمات، متابعة السجلات، وتصحيح المخالفات، واتباع خطط وسياسات أمن المعلومات التي تضعها الهيئة.",
+      "summary_en": "A controller or processor that is a legal person must appoint a competent employee as personal data protection officer; a natural person is the officer themselves. The officer is entered in the Authority's register of data protection officers, announced on its website, and accredited under its rules. Under the Instructions the Authority is told by official letter of the officer's full name, contact details, job title and any change; the officer is chosen with the Authority's approval and must be qualified, familiar with the Law and professionally competent; a public body may, in coordination with the Authority, appoint one officer for several bodies attached to it. The controller and processor must involve the officer in time in all data protection matters, give resources and access to data and processing operations, prevent interference and avoid conflicts of interest. The officer's duties include periodic assessment and testing of protection systems with documented results, liaison with the Authority and carrying out its decisions, enabling data subjects' rights and answering their requests, informing the Authority of any breach and of grievances, following up the registers, correcting violations, and following the information-security plans and policies the Authority sets.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "2(ج)" },
+        { "instrument": "law-12-2024", "article": "9" },
+        { "instrument": "law-12-2024", "article": "10" },
+        { "instrument": "law-12-2024", "article": "14" },
+        { "instrument": "exec-instr-29-2024", "article": "20" }
+      ],
+      "deadline": null,
+      "threshold": "No size or volume threshold: every controller or processor has an officer (a legal person appoints one; a natural person is the officer)",
+      "applies_to": ["controller", "processor", "dpo"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "على المتحكم الحصول على ترخيص أو تصريح من الهيئة للتعامل مع البيانات الشخصية، وعلى المعالج الحصول على ترخيص أو تصريح لمعالجتها، قبل البدء بالمعالجة. الترخيص يُمنح لشخص اعتباري لمدة محددة قابلة للتجديد، والتصريح يُمنح لشخص طبيعي أو اعتباري لمهام جزئية محددة ولفترة محددة. معالجة البيانات الحساسة محظورة إلا بترخيص أو تصريح. يتضمن الطلب بحسب التعليمات: بيانات الطالب ومسؤول حماية البيانات، الغرض، تصنيف البيانات (شخصية أو حساسة أو كلاهما)، البيانات التي ستُشارك والجهات والغاية، المعالج المتعاقد معه إن وجد، مراكز المعطيات التي تُحفظ فيها البيانات، المعايير والإجراءات الفنية والتنظيمية، وسياسة الحماية وتدابير مواجهة الاختراق. تبت الهيئة في الطلب خلال تسعين يوماً من استيفاء المستندات، ويكون الرفض معلّلاً، ويجوز التظلم منه أمام الوزير خلال ثلاثين يوماً من التبلّغ. يصدر الترخيص لثلاث سنوات قابلة للتجديد. ويجوز الحصول على أكثر من ترخيص أو تصريح بحسب نوعية البيانات بعد موافقة الهيئة. القانون يضع الالتزام على كل متحكم ومعالج (المادتان 5(أ)(4) و6(أ)(1))، أما المادة 14(د) من التعليمات فتجعل مجلس إدارة الهيئة يحدد الجهات الخاصة والعامة المستهدفة بالقانون التي تستلزم ترخيصاً أو تصريحاً؛ وقد ذُكر النصان هنا دون توفيق بينهما.",
+      "summary_en": "The controller must hold a licence or permit from the Authority to deal with personal data, and the processor a licence or permit to process it, before processing starts. A licence goes to a legal person for a renewable fixed term; a permit goes to a natural or legal person for specific partial tasks and a set period. Processing sensitive data is prohibited without a licence or permit. Under the Instructions the application gives: details of the applicant and of the data protection officer, the purpose, the classification of the data (personal, sensitive or both), the data to be shared, with whom and why, any contracted processor, the data centres where the data will be kept, the technical and organisational standards and measures, and the protection policy with breach precautions. The Authority decides within ninety days of a complete file; a refusal must give reasons and may be challenged before the Minister within thirty days of notification. A licence is issued for three years, renewable. More than one licence or permit may be held according to the type of data, with the Authority's approval. The Law puts the duty on every controller and processor (arts. 5(أ)(4) and 6(أ)(1)), while Instructions art. 14(د) has the Authority's board determine which private and public bodies targeted by the Law need a licence or permit; both are stated here, not reconciled.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "1", "note": "definitions of licence and permit" },
+        { "instrument": "law-12-2024", "article": "5(أ)(4)" },
+        { "instrument": "law-12-2024", "article": "6(أ)(1)" },
+        { "instrument": "law-12-2024", "article": "13(أ)" },
+        { "instrument": "law-12-2024", "article": "27" },
+        { "instrument": "law-12-2024", "article": "28" },
+        { "instrument": "exec-instr-29-2024", "article": "11" },
+        { "instrument": "exec-instr-29-2024", "article": "13" },
+        { "instrument": "exec-instr-29-2024", "article": "14" }
+      ],
+      "deadline": "Licence or permit before processing starts; Authority decides within ninety days of a complete file; thirty days to challenge a refusal before the Minister; licence term three years",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "من يرغب، شخصاً طبيعياً أو اعتبارياً، في تقديم الاستشارات أو العمل في مجال حماية البيانات الشخصية يحتاج إلى اعتمادية من الهيئة. يتضمن الطلب بيانات الطالب ومجال عمل الاعتمادية ووثائق الخبرة. تصدر الاعتمادية عن المدير العام سنوياً بعد استكمال المستندات وتسديد الأجور التي يحددها مجلس الإدارة. لا يذكر النص هل يحتاج مسؤول حماية البيانات إلى هذه الاعتمادية: المادة 9(ج) من القانون تنص على «اعتماد» مسؤولي حماية البيانات وفق ضوابط الهيئة، والوثيقة هنا اسمها «الاعتمادية»، ولا يربط النص بينهما.",
+      "summary_en": "A natural or legal person who wants to give consultancy or work in the field of personal data protection needs an accreditation from the Authority. The application gives the applicant's details, the field of the accreditation and proof of experience. The Director General issues the accreditation annually once the documents are complete and the fees set by the board are paid. The text does not say whether a data protection officer needs this accreditation: Article 9(ج) of the Law says officers are accredited (اعتماد) under the Authority's rules, the document here is called an accreditation (اعتمادية), and the text does not link the two.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "1", "note": "definition of accreditation" },
+        { "instrument": "law-12-2024", "article": "27" },
+        { "instrument": "exec-instr-29-2024", "article": "12" },
+        { "instrument": "exec-instr-29-2024", "article": "14(ج)" },
+        { "instrument": "law-12-2024", "article": "9(ج)", "note": "data protection officers accredited (اعتماد) under the Authority's rules" }
+      ],
+      "deadline": "Accreditation issued annually",
+      "threshold": null,
+      "applies_to": ["regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "عند العلم بخرق لبيانات شخصية، على المتحكم والمعالج إبلاغ الهيئة فوراً، ثم موافاتها خلال اثنتين وسبعين ساعة من العلم به بـ: وصف طبيعة الخرق وصورته وأسبابه والعدد التقريبي للسجلات والأشخاص المعنيين وفئاتهم، بيانات مسؤول حماية البيانات، الآثار المحتملة، الإجراءات المتخذة والمقترحة، توثيق الخرق والإجراءات التصحيحية، وأي وثائق تطلبها الهيئة. بحسب التعليمات تُقدَّم التفاصيل عن طريق مسؤول حماية البيانات وفق نموذج تعتمده الهيئة، وعليه جمع وحفظ أصل البيانات الفنية للخرق (الآثار المحتملة، مواصفات المنظومة، الحسابات المستخدمة، ملفات تسجيل الأحداث، العناوين الرقمية وأوقات استخدامها). على المتحكم أو المعالج إعلام المسؤول بأي عمليات معالجة مشبوهة، وتسهيل عمل فريق التقصي التقني المكلف من الهيئة.",
+      "summary_en": "On learning of a breach of personal data, the controller and processor must notify the Authority immediately, then within seventy-two hours of learning of it give the Authority: a description of the nature, form and causes of the breach and the approximate number of records and persons concerned and their categories; the data protection officer's details; the likely effects; the measures taken and proposed; documentation of the breach and corrective measures; and any documents the Authority asks for. Under the Instructions the details go through the data protection officer on a form adopted by the Authority, and the officer must collect and preserve the original technical data of the breach (likely effects, system specification, accounts used, event logs, IP addresses and times of use). The controller or processor must tell the officer of any suspicious processing and help the technical investigation team assigned by the Authority.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "8(أ)" },
+        { "instrument": "law-12-2024", "article": "8(ب)" },
+        { "instrument": "law-12-2024", "article": "10(د)" },
+        { "instrument": "exec-instr-29-2024", "article": "9" }
+      ],
+      "deadline": "Notify the Authority immediately on learning of the breach; full details within seventy-two hours of learning of it",
+      "threshold": "Any breach of personal data held by the controller or processor",
+      "applies_to": ["controller", "processor", "dpo"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "إعلام صاحب البيانات بالخرق: النصان مختلفان، وقد ذُكرا هنا جنباً إلى جنب دون توفيق بينهما. المادة 8(ج) من القانون: على المتحكم والمعالج إعلام صاحب البيانات، خلال ثلاثة أيام عمل من تاريخ الإبلاغ، بما تم اتخاذه من إجراءات. لا تحدد الفقرة أي إبلاغ هو المقصود؛ والمادة 8(أ) تستعمل الكلمة نفسها لإبلاغ الهيئة فوراً. ولا تذكر الفقرة حداً أدنى لجسامة الخرق. المادة 9(هـ) من التعليمات التنفيذية: عند حدوث الخرق يلتزم المتحكم أو المعالج بإخطار صاحب البيانات بالحادثة خلال 72 ساعة إذا أدى الخرق إلى تسريب أو إفشاء البيانات الشخصية، ويتضمن الإخطار على الأقل نوع الخرق، وتفاصيل ونوع البيانات المخترقة، والمعالجات التي تمت للتقليل من آثاره. ولا تحدد الفقرة متى تبدأ مهلة الـ72 ساعة. ولصاحب البيانات عموماً الحق في إبلاغه بأي خرق لبياناته (المادة 3(ب)(7) من القانون).",
+      "summary_en": "Telling the data subject about a breach: the two texts differ and are set side by side here, not reconciled. Law art. 8(ج): the controller and the processor must inform the data subject, within three working days from the date of the notification, of the measures taken. The paragraph does not say which notification is meant; art. 8(أ) uses the same word for notifying the Authority immediately. It states no threshold of seriousness. Instructions art. 9(هـ): when a breach occurs, the controller or the processor must notify the data subject of the incident within 72 hours if the breach led to a leak or disclosure of personal data, giving at least the type of breach, the details and type of the data breached, and what was done to reduce its effects. The paragraph does not say when the 72 hours start. The data subject also has a general right to be told of any breach of their data (Law art. 3(ب)(7)).",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "8(ج)" },
+        { "instrument": "law-12-2024", "article": "3(ب)(7)", "note": "right to be notified of a breach" },
+        { "instrument": "exec-instr-29-2024", "article": "9(هـ)" }
+      ],
+      "deadline": "Law art. 8(ج): three working days from the date of the notification (the word art. 8(أ) uses for notifying the Authority), to tell the data subject of the measures taken. Instructions art. 9(هـ): 72 hours, starting point not stated, to tell the data subject of the incident where the breach led to a leak or disclosure",
+      "threshold": "Instructions art. 9(هـ) applies where the breach led to a leak or disclosure of personal data; Law art. 8(ج) states no threshold",
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "يُحظر نقل البيانات الشخصية أو تخزينها أو مشاركتها إلى دولة عربية أو أجنبية إلا بعد التحقق من مستوى الحماية المقبول من الهيئة وبترخيص منها. ويجوز بموافقة صريحة من صاحب البيانات أو من ينوب عنه النقل إلى دولة لا يتوافر فيها ذلك المستوى في حالات: حماية حياته أو رعايته الطبية، إثبات حق أو ممارسته أو الدفاع عنه أمام القضاء، إبرام أو تنفيذ عقد بين المتحكم والغير لمصلحته، التعاون القضائي الدولي، ضرورة أو التزام قانوني لحماية المصلحة العامة، أو تنفيذ اتفاق دولي سوريا طرف فيه. ويجوز إتاحة البيانات لمتحكم أو معالج في الخارج بترخيص من الهيئة إذا اتفقت طبيعة العمل أو الغرض، وتوافرت مصلحة مشروعة، ولم يقل مستوى الحماية في الخارج عن المحدد في التعليمات التنفيذية. تضيف التعليمات قبل النقل: موافقة صريحة من صاحب البيانات، وألا يضر النقل بالأمن الوطني، والالتزام بضوابط مجلس إدارة الهيئة، ووجود هيئة فعالة لحماية البيانات في بلد المقصد، وتقييم يجريه المتحكم أو المعالج لمستوى الحماية والمخاطر يُقدَّم إلى الهيئة للحصول على موافقتها. تنشر الهيئة على موقعها قائمة بالبلدان والمنظمات الدولية التي تقرر أن فيها مستوى مناسباً من الحماية أو التي لم تعد الحماية فيها مضمونة. ويُحظر على المرخص له نقل بيانات أكثر من صاحب بيانات عبر الحدود إلا بموافقة الهيئة.",
+      "summary_en": "Transferring, storing or sharing personal data to an Arab or foreign state is prohibited unless the level of protection accepted by the Authority has been verified and the Authority has licensed it. With the explicit consent of the data subject or their representative, transfer to a state without that level is allowed in these cases: protecting their life or medical care; establishing, exercising or defending a right before the courts; concluding or performing a contract between the controller and a third party in their interest; international judicial cooperation; a necessity or legal obligation to protect the public interest; or an international agreement to which Syria is party. Data may be made available to a controller or processor abroad with the Authority's licence where the nature of the work or the purpose matches, a legitimate interest exists, and protection abroad is not below the level set in the Executive Instructions. The Instructions add, before transfer: explicit consent of the data subject, no harm to national security, compliance with the rules of the Authority's board, an effective data protection body in the destination country, and an assessment by the controller or processor of the level of protection and the risks, sent to the Authority for its approval. The Authority publishes on its website a list of the countries and international organisations found to have an adequate level of protection, or where protection is no longer assured. A licensee may not transfer the data of more than one data subject across borders without the Authority's approval.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "15" },
+        { "instrument": "law-12-2024", "article": "16" },
+        { "instrument": "exec-instr-29-2024", "article": "19" }
+      ],
+      "deadline": "Before any transfer",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "لا يُحتفظ بالبيانات الشخصية مدة أطول مما يلزم للغرض المحدد لها، إلا لأغراض الأرشفة للمصلحة العامة أو البحث العلمي أو التاريخي أو الإحصاء. على المتحكم محو البيانات فور انقضاء الغرض، وإذا احتُفظ بها لسبب مشروع بعد ذلك فيجب ألا تبقى في صورة تسمح بتحديد صاحبها. على المعالج محو البيانات عند انقضاء مدة المعالجة أو تسليمها للمتحكم. ويُمنع الاحتفاظ بالبيانات المعالجة بعد انتهاء غرض معالجتها ما لم تنص القوانين النافذة على خلاف ذلك. لا يحدد النصان مدة احتفاظ عامة بالسنوات؛ ويجب أن تذكر سياسة حماية البيانات مدة الاحتفاظ. وتُتلف الوثائق الرسمية المحددة للهوية فور انتهاء الغرض منها ما لم يوجد متطلب نظامي للاحتفاظ بها (المادة 18(ب) من التعليمات؛ انظر إجراءات الأمان).",
+      "summary_en": "Personal data must not be kept longer than needed for its specified purpose, except for archiving in the public interest, scientific or historical research, or statistics. The controller must erase the data as soon as the purpose ends; if it is kept afterwards for a legitimate reason it must not stay in a form that identifies the data subject. The processor must erase the data when the processing period ends or hand it to the controller. Keeping processed data after the purpose of processing has ended is barred unless laws in force provide otherwise. Neither text sets a general retention period in years; the data protection policy must state the retention period. Official identity documents must be destroyed as soon as their purpose ends unless a regulatory requirement says to keep them (Instructions art. 18(ب); see security measures).",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "4(ج)" },
+        { "instrument": "law-12-2024", "article": "5(أ)(8)" },
+        { "instrument": "law-12-2024", "article": "6(أ)(8)" },
+        { "instrument": "law-12-2024", "article": "40(ب)" },
+        { "instrument": "exec-instr-29-2024", "article": "3(ب)", "note": "policy states the retention period" },
+        { "instrument": "exec-instr-29-2024", "article": "18(ب)", "note": "destruction of official identity documents; full entry under security measures" }
+      ],
+      "deadline": "Erase as soon as the purpose ends (controller); at the end of the processing period (processor)",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "البيانات الشخصية الحساسة هي ما يفصح عن الصحة النفسية أو العقلية أو البدنية أو الجينية، وبيانات القياسات الحيوية، والبيانات المالية، والمعتقدات الدينية، والآراء السياسية، والحالة الجنائية، وبيانات الأطفال وفاقدي الأهلية. تُحظر معالجتها إلا بترخيص أو تصريح من الهيئة، وتلزم موافقة كتابية وصريحة من صاحب البيانات عدا الأحوال المصرح بها قانوناً. بحسب التعليمات يجب أن يبيّن سجل الموافقة أن الموافقة على البيانات الحساسة كتابية وصريحة، ويُحدَّد في طلب الترخيص هل البيانات شخصية أم حساسة أم كلاهما، وتُحظر مشاركة البيانات الحساسة إلا بموافقة الهيئة. وتشدَّد العقوبة الجزائية إذا تعلق الفعل ببيانات حساسة.",
+      "summary_en": "Sensitive personal data is data revealing mental, psychological, physical or genetic health, biometric data, financial data, religious beliefs, political opinions, criminal status, and the data of children and of persons lacking legal capacity. Processing it is prohibited without a licence or permit from the Authority, and needs the data subject's written and explicit consent, except in cases authorised by law. Under the Instructions the consent record must show that consent for sensitive data was written and explicit, the licence application must say whether the data is personal, sensitive or both, and sharing sensitive data is barred without the Authority's approval. The criminal penalty is heavier where the act concerns sensitive data.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "1", "note": "definition of sensitive personal data" },
+        { "instrument": "law-12-2024", "article": "13(أ)" },
+        { "instrument": "law-12-2024", "article": "13(ب)" },
+        { "instrument": "law-12-2024", "article": "37(ج)(2)", "note": "aggravated penalty" },
+        { "instrument": "exec-instr-29-2024", "article": "4(ج)(5)" },
+        { "instrument": "exec-instr-29-2024", "article": "8(و)" },
+        { "instrument": "exec-instr-29-2024", "article": "11(د)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "found",
+      "summary_ar": "بيانات الأطفال تُعدّ بيانات شخصية حساسة. يجب أخذ موافقة النائب الشرعي في أي عملية تتعلق ببيانات الأطفال، وإذا شارك الطفل في لعبة أو مسابقة أو نشاط آخر فلا تزيد البيانات المطلوبة على ما هو ضروري للمشاركة. بحسب التعليمات يجب أن تتضمن سجلات الموافقة ما يدل على التأكد من عمر الطفل وموافقة النائب الشرعي. وعند أخذ موافقة النائب الشرعي يُراعى: ألا تضر المعالجة بمصالح الطفل أو عديم الأهلية، أن يكون الهدف واضحاً ومباشراً وآمناً، الاقتصار على الحد الأدنى من البيانات، طلب الحد الأدنى من بيانات النائب الشرعي للتحقق من هويته، وتمكين الطفل من ممارسة حقوقه عند اكتمال أهليته. ولا يجوز الإفصاح عن بيانات الطفل أو مشاركتها مع الغير إلا بموافقة صريحة من النائب الشرعي. لا يحدد النصان سناً للطفل.",
+      "summary_en": "Children's data counts as sensitive personal data. The legal guardian's consent is required for any operation on children's data; where a child takes part in a game, competition or other activity, the data asked for must not exceed what participation needs. Under the Instructions consent records must show that the child's age was checked and that the guardian consented. When taking the guardian's consent: processing must not harm the interests of the child or the person lacking capacity; the purpose must be clear, direct and safe; only the minimum data is processed; only the minimum data about the guardian is asked for, to verify identity; and the child must be able to exercise their rights on reaching full capacity. A child's data may not be disclosed to or shared with third parties without the guardian's explicit consent. Neither text states an age for a child.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "1", "note": "children's data listed as sensitive" },
+        { "instrument": "law-12-2024", "article": "13(ج)" },
+        { "instrument": "exec-instr-29-2024", "article": "4(د)" },
+        { "instrument": "exec-instr-29-2024", "article": "16" },
+        { "instrument": "exec-instr-29-2024", "article": "17" }
+      ],
+      "deadline": null,
+      "threshold": "No age stated in either text",
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "التسويق الإلكتروني هو إرسال رسالة أو محتوى إعلاني أو تسويقي بأي وسيلة تقنية للترويج لسلع أو خدمات أو لأنشطة تجارية أو سياسية أو اجتماعية أو خيرية إلى أشخاص معينين. لا يجوز للمرسل إجراء اتصال إلكتروني بغرض التسويق إلا إذا: حصل على موافقة صاحب البيانات، وتضمّن الاتصال هوية منشئه ومرسله، وكان للمرسل عنوان صحيح وكافٍ، وذُكر أن الاتصال للتسويق المباشر، ووُضعت آليات واضحة وميسرة لرفض الاتصال أو العدول عن الموافقة. وعلى المرسل الالتزام بالغرض التسويقي المحدد، وعدم الإفصاح عن بيانات الاتصال بصاحب البيانات، والاحتفاظ بسجلات إلكترونية تثبت الموافقة وتعديلاتها أو عدم الاعتراض على استمرار تلقي الرسائل لمدة ثلاث سنوات من تاريخ آخر إرسال.",
+      "summary_en": "Electronic marketing is sending an advertising or marketing message or content by any technical means to promote goods, services or commercial, political, social or charitable activities to specific persons. A sender may make an electronic communication for marketing only if: the data subject has consented; the communication carries the identity of its originator and sender; the sender has a valid and sufficient address; it says it is sent for direct marketing; and there are clear, easy ways to refuse it or withdraw consent. The sender must keep to the specified marketing purpose, not disclose the data subject's contact details, and keep electronic records proving consent and its changes, or non-objection to continued receipt, for three years from the date of the last sending.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "1", "note": "definition of electronic marketing" },
+        { "instrument": "law-12-2024", "article": "17" },
+        { "instrument": "law-12-2024", "article": "18" }
+      ],
+      "deadline": "Keep consent records for three years from the date of the last sending",
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "على المتحكم مسك سجل خاص يتضمن على الأقل: وصف فئات البيانات الشخصية لديه، من سيُفصح لهم عنها أو تُتاح لهم وسند ذلك، المدد الزمنية وقيودها ونطاقها، آليات محو البيانات أو تعديلها، أي بيانات تتعلق بنقلها عبر الحدود، ووصف الإجراءات التقنية والتنظيمية لأمن البيانات. وعلى المعالج إعداد سجل خاص يتضمن: فئات المعالجة التي يجريها نيابة عن أي متحكم، بيانات الاتصال به وبمسؤول حماية البيانات لديه، مدد المعالجة وقيودها ونطاقها، آليات المحو أو التعديل أو التحديث، ووصف الإجراءات التقنية والتنظيمية. يتابع مسؤول حماية البيانات قيد هذه السجلات وتحديثها. وعلى المتحكم والمعالج توفير ما يثبت التزامهما وتمكين الهيئة من التفتيش. وبحسب التعليمات تُحفظ سجلات إلكترونية للموافقات (تسمّي المادة 4(ب) المعالج بوصفه من يجب أن يكون قادراً على إثبات الموافقة، أما المادة 5(أ)(6) من القانون فتضع الإثبات على المتحكم) تتضمن على الأقل: معلومات عن الشخص الموافق، تاريخ الموافقة، التفاصيل المقدَّمة له عند الموافقة والغرض، طريقة تحقيق الموافقة، والعدول وتاريخه إن وقع.",
+      "summary_en": "The controller must keep a special register with at least: a description of the categories of personal data it holds; who the data will be disclosed or made available to, and on what basis; the time periods, their limits and scope; the mechanisms for erasing or amending data; any data on cross-border transfer; and a description of the technical and organisational security measures. The processor must keep a special register with: the categories of processing done on behalf of each controller; the contact details of that controller and of its data protection officer; the processing periods, limits and scope; the mechanisms for erasing, amending or updating data; and a description of the technical and organisational measures. The data protection officer follows up the entry and updating of these registers. The controller and processor must be able to prove compliance and let the Authority inspect. Under the Instructions electronic consent records are kept (art. 4(ب) names the processor as the one who must be able to prove consent, while Law art. 5(أ)(6) puts proof on the controller) with at least: who consented, the date, the details given at the time and the purpose, how consent was obtained, and any withdrawal and its date.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "5(أ)(12)" },
+        { "instrument": "law-12-2024", "article": "5(أ)(13)" },
+        { "instrument": "law-12-2024", "article": "6(أ)(10)" },
+        { "instrument": "law-12-2024", "article": "6(أ)(11)" },
+        { "instrument": "law-12-2024", "article": "10(و)" },
+        { "instrument": "law-12-2024", "article": "5(أ)(6)", "note": "controller proves consent" },
+        { "instrument": "exec-instr-29-2024", "article": "4(ب)" },
+        { "instrument": "exec-instr-29-2024", "article": "4(ج)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "dpo"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "تقييم يسبق النقل عبر الحدود: على المتحكم أو المعالج إجراء تقييم لمستوى الحماية في الدولة المراد نقل البيانات إليها ومخاطر النقل، وتزويد الهيئة به للحصول على موافقتها. يتضمن التقييم: طبيعة البيانات ومدى حساسيتها، أسباب الحاجة إلى المعالجة خارج سوريا، الجهات المستلمة، المدة، الدول التي تمر بها البيانات والوجهة النهائية ومستوى الحماية فيها، المخاطر ومدى تأثر صاحب البيانات، ومستوى الحماية لدى الجهة المستلمة. لا يتضمن النصان التزاماً عاماً بتقييم الأثر لعمليات المعالجة الأخرى؛ وأقرب ما فيهما التقييم والفحص الدوري لنظم الحماية الذي يجريه مسؤول حماية البيانات (المادة 10(أ) من القانون) وتشاوره مع الهيئة عند الاقتضاء (المادة 10(ب)). والمعالجة عموماً تستلزم ترخيصاً أو تصريحاً مسبقاً من الهيئة (انظر التسجيل أو الترخيص).",
+      "summary_en": "Assessment before a cross-border transfer: the controller or processor must assess the level of protection in the destination state and the risks of the transfer, and send the assessment to the Authority to obtain its approval. It covers: the nature and sensitivity of the data; why processing outside Syria is needed; the recipients; the duration; the states the data passes through, the final destination and their level of protection; the risks and how the data subject may be affected; and the recipient's level of protection. Neither text contains a general impact-assessment duty for other processing; the nearest provisions are the periodic assessment and testing of protection systems by the data protection officer (Law art. 10(أ)) and the officer's consulting the Authority where needed (art. 10(ب)). Processing in general needs the Authority's licence or permit beforehand (see registration or licensing).",
+      "articles": [
+        { "instrument": "exec-instr-29-2024", "article": "19(د)" },
+        { "instrument": "law-12-2024", "article": "10(أ)", "note": "periodic assessment by the data protection officer" },
+        { "instrument": "law-12-2024", "article": "10(ب)", "note": "officer consults the Authority where needed" }
+      ],
+      "deadline": "Before the transfer",
+      "threshold": "Transfers of personal data outside Syria",
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "تُعالج البيانات الشخصية بطريقة تضمن أمناً مناسباً لها، بما يشمل الحماية من المعالجة غير المصرح بها أو غير القانونية ومن الفقد أو التلف، باستخدام تدابير فنية أو تنظيمية مناسبة. على المتحكم اتخاذ الإجراءات التقنية والتنظيمية وتطبيق المعايير القياسية المعتمدة من الهيئة حفاظاً على سرية البيانات وسلامتها، وعلى المعالج الحفاظ على أمن المعلومات أثناء المعالجة وعدم إشراك معالج آخر دون إذن مسبق من المتحكم. بحسب التعليمات على المتحكم والمعالج تنصيب وتشغيل أنظمة متخصصة لحماية البيانات من الاختراق، وضمان عدم العبث بها أو إساءة استخدامها واستعادتها عند وقوع خرق، وتنفيذ إجراءات لاختبار فعالية المنظومات التقنية. وعلى مسؤول حماية البيانات والعاملين تحت إشرافه اتباع خطط وسياسات وإجراءات أمن المعلومات التي تضعها الهيئة. لا يحدد النصان تدابير تقنية بعينها؛ المعايير القياسية تصدر عن الهيئة ولم تُسترجع.",
+      "summary_en": "Personal data must be processed in a way that ensures appropriate security, including protection against unauthorised or unlawful processing and against loss or damage, using appropriate technical or organisational measures. The controller must take technical and organisational measures and apply the standards approved by the Authority to keep data confidential and intact; the processor must keep information secure during processing and may not bring in another processor without the controller's prior permission. Under the Instructions the controller and processor must install and run specialised systems that protect data from intrusion, make sure data is not tampered with or misused and can be recovered after a breach, and carry out procedures to test the effectiveness of their technical systems. The data protection officer and the staff under their supervision must follow the information-security plans, policies and procedures the Authority sets. Neither text names specific technical measures; the standards come from the Authority and were not retrieved.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "4(د)" },
+        { "instrument": "law-12-2024", "article": "5(أ)(5)" },
+        { "instrument": "law-12-2024", "article": "6(أ)(4)" },
+        { "instrument": "law-12-2024", "article": "6(أ)(9)", "note": "no sub-processor without the controller's prior permission" },
+        { "instrument": "law-12-2024", "article": "7(ز)" },
+        { "instrument": "law-12-2024", "article": "14" },
+        { "instrument": "exec-instr-29-2024", "article": "9(ب)(1)" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "dpo"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "الوثائق الرسمية المحددة للهوية: دون إخلال بالقوانين والأنظمة ذات العلاقة، على المتحكم الامتناع عن تصوير أو نسخ الوثائق الرسمية الورقية الصادرة عن الجهات العامة التي تحدد هوية صاحب البيانات، إلا بناءً على طلب من جهة عامة مختصة أو تنفيذاً لقانون أو نظام نافذ. وعليه توفير الحماية اللازمة لتلك الوثائق وإتلافها فور انتهاء الغرض منها، ما لم يوجد متطلب نظامي للاحتفاظ بها.",
+      "summary_en": "Official identity documents: without prejudice to related laws and regulations, the controller must not photograph or copy official paper documents issued by public bodies that identify the data subject, except at the request of a competent public body or to implement a law or regulation in force. The controller must give such documents the protection they need and destroy them as soon as their purpose ends, unless a regulatory requirement says they must be kept.",
+      "articles": [
+        { "instrument": "exec-instr-29-2024", "article": "18" }
+      ],
+      "deadline": "Destroy as soon as the purpose ends",
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "غرامات مالية تُفرض بقرار من الهيئة (بالليرة السورية كما وردت في النص): 1,000,000 عند امتناع المتحكم أو المعالج عن تمكين صاحب البيانات من حقوقه في المادة 3؛ 5,000,000 على المتحكم الذي يخالف البنود 1 إلى 8 من الفقرة (أ) من المادة 5، و10,000,000 إذا خالف البنود 9 إلى 13 منها؛ 15,000,000 على المعالج الذي يخالف المادة 6؛ 3,000,000 على الممثل القانوني للشخص الاعتباري الذي لا يلتزم بالمادة 9 (تعيين مسؤول حماية البيانات)؛ 10,000,000 على مسؤول حماية البيانات الذي يخالف أحد واجباته في المادة 10؛ 4,000,000 على المتحكم أو المعالج الذي لا يتبع إجراءات المادة 11 عند طلب إتاحة البيانات؛ 3,000,000 على من يخالف أحكام التسويق الإلكتروني في المادتين 17 و18؛ 3,000,000 على عضو مجلس الإدارة أو العامل في الهيئة الذي يخالف المادة 23؛ و10,000,000 على المتحكم أو المعالج الذي يخالف أحكام التراخيص أو التصاريح أو الاعتماديات الممنوحة له. مقدمة الوزارة المطبوعة قبل نص القانون تذكر أن العقوبات المالية قد تصل إلى 12 مليون ليرة؛ أما المادة 36(ج) نفسها فتنص على 15,000,000، وهذا الملخص يتبع المواد.",
+      "summary_en": "Fines imposed by decision of the Authority (Syrian pounds, as printed in the text): 1,000,000 where a controller or processor refuses to let the data subject exercise the Article 3 rights; 5,000,000 on a controller breaching items 1 to 8 of Article 5(أ), and 10,000,000 for items 9 to 13; 15,000,000 on a processor breaching Article 6; 3,000,000 on the legal representative of a legal person that does not comply with Article 9 (appointing a data protection officer); 10,000,000 on a data protection officer breaching one of the Article 10 duties; 4,000,000 on a controller or processor not following the Article 11 procedure for requests to make data available; 3,000,000 on anyone breaching the electronic marketing rules in Articles 17 and 18; 3,000,000 on a board member or member of the Authority's staff breaching Article 23; and 10,000,000 on a controller or processor breaching the terms of its licences, permits or accreditations. The ministry's introduction printed above the text of the Law says fines may reach 12 million pounds; Article 36(ج) itself prints 15,000,000, and this summary follows the articles.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "36" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "dpo", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "عقوبات جزائية (الغرامات بالليرة السورية كما وردت في النص): الحبس من شهر إلى ستة أشهر وغرامة من 1,000,000 إلى 3,000,000 لمن يجمع بيانات شخصية دون توافر معايير المادة 4. الحبس من شهر إلى ستة أشهر وغرامة من 5,000,000 إلى 7,000,000 لمن يجمع أو يعالج أو يفشي أو يتيح أو يتداول أو يخزن أو ينقل أو يحفظ أو يحذف بيانات شخصية معالجة إلكترونياً دون موافقة صاحبها أو في غير الأحوال المصرح بها قانوناً؛ وتشدَّد إلى الحبس من ستة أشهر إلى سنتين وغرامة من 7,000,000 إلى 10,000,000 إذا ارتُكب الفعل بقصد منفعة أو إضرار بصاحب البيانات أو تعلق ببيانات حساسة. الحبس من ثلاثة أشهر إلى سنتين وغرامة من 7,000,000 إلى 10,000,000 للمتحكم أو المعالج الذي لا يلتزم بواجبات الإبلاغ عن الخرق في المادة 8. السجن من ثلاث إلى سبع سنوات وغرامة من 10,000,000 إلى 20,000,000 لمن يخالف أحكام النقل إلى الخارج في المادتين 15 و16. الحبس من سنة إلى ثلاث سنوات وغرامة من 7,000,000 إلى 12,000,000 لمن يمارس عملاً يستوجب ترخيصاً أو تصريحاً قبل الحصول عليه. الحبس من شهر إلى ثلاثة أشهر وغرامة من 5,000,000 إلى 7,000,000 لمن يمنع أو يعيق دون عنف أحد عاملي الهيئة ذوي صفة الضابطة العدلية. يعاقب على الشروع في الجنح المنصوص عليها في القانون وفق قانون العقوبات، وتأمر المحكمة بنشر حكم الإدانة في صحيفتين محليتين وعلى موقع الهيئة على نفقة المحكوم عليه. مقدمة الوزارة المطبوعة قبل نص القانون تذكر غرامات تصل إلى 12 مليون ليرة وحبساً يصل إلى ثلاث سنوات؛ أما المادة 37(هـ) نفسها فتنص على السجن حتى سبع سنوات وغرامة حتى 20,000,000، وهذا الملخص يتبع المواد.",
+      "summary_en": "Criminal penalties (fines in Syrian pounds, as printed in the text): imprisonment of one to six months and a fine of 1,000,000 to 3,000,000 for collecting personal data without meeting the Article 4 standards. Imprisonment of one to six months and a fine of 5,000,000 to 7,000,000 for collecting, processing, divulging, making available, circulating, storing, transferring, keeping or deleting electronically processed personal data without the data subject's consent or outside the cases authorised by law; raised to six months to two years and a fine of 7,000,000 to 10,000,000 where the act is done for gain or to endanger or harm the data subject, or concerns sensitive data. Imprisonment of three months to two years and a fine of 7,000,000 to 10,000,000 for a controller or processor that does not comply with the breach-notification duties in Article 8. Imprisonment (sijn) of three to seven years and a fine of 10,000,000 to 20,000,000 for breaching the cross-border rules in Articles 15 and 16. Imprisonment of one to three years and a fine of 7,000,000 to 12,000,000 for carrying on an activity that needs a licence or permit before obtaining it. Imprisonment of one to three months and a fine of 5,000,000 to 7,000,000 for obstructing, without violence, an Authority officer with judicial-police status. Attempt at the misdemeanours in the Law is punished under the Penal Code, and the court orders the conviction published in two local newspapers and on the Authority's website at the convicted person's expense. The ministry's introduction printed above the text of the Law speaks of fines of up to 12 million pounds and imprisonment of up to three years; Article 37(هـ) itself prints up to seven years and up to 20,000,000, and this summary follows the articles.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "37" },
+        { "instrument": "law-12-2024", "article": "38" },
+        { "instrument": "law-12-2024", "article": "39" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "تدابير على الترخيص أو التصريح أو الاعتمادية: يحق للهيئة إلغاء أي منها عند مخالفة شروطه، أو عدم تسديد أجور التجديد، أو التنازل عنه للغير دون موافقة الهيئة، أو صدور حكم قضائي مبرم بإفلاس المتحكم أو المعالج. في المخالفات الأخرى تبلّغ الهيئة المخالف بالتوقف وإزالة أسباب المخالفة أو آثارها خلال مدة تحددها، لا تتجاوز 30 يوماً بحسب التعليمات. فإذا لم ينفّذ: إنذار لمدة 10 أيام بالإيقاف، ثم إيقاف جزئي أو كلي لمدة 60 يوماً، ثم إلغاء جزئي أو كلي. ولا يحق لمن أُلغي ترخيصه أو تصريحه أو اعتماديته التقدم بطلب جديد إلا بعد سنة من الإلغاء. وتنشر الهيئة بياناً بالمخالفات الثابتة على نفقة المخالف، ويجيز القانون كذلك إخضاعه للإشراف الفني للهيئة على نفقته.",
+      "summary_en": "Measures against a licence, permit or accreditation: the Authority may cancel any of them for breach of its conditions, non-payment of renewal fees, assignment to another without the Authority's approval, or a final judgment declaring the controller or processor bankrupt. For other violations the Authority notifies the violator to stop and remove the causes or effects within a period it sets, which under the Instructions may not exceed 30 days. If that is not done: a 10-day warning of suspension, then partial or total suspension for 60 days, then partial or total cancellation. A person whose licence, permit or accreditation was cancelled may not apply again until one year after cancellation. The Authority publishes a statement of the established violations at the violator's expense, and the Law also allows placing the violator under the Authority's technical supervision at its expense.",
+      "articles": [
+        { "instrument": "law-12-2024", "article": "30" },
+        { "instrument": "law-12-2024", "article": "31" },
+        { "instrument": "exec-instr-29-2024", "article": "15" }
+      ],
+      "deadline": "Up to 30 days to stop the violation; 10-day warning; 60-day suspension; one year before a new application after cancellation",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    }
+  ]
+}
