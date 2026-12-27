@@ -1,0 +1,747 @@
+{
+  "country": "SA",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "يسري النظام على أي معالجة لبيانات شخصية تتعلق بأفراد تتم داخل المملكة بأي وسيلة، وعلى معالجة بيانات الأفراد المقيمين في المملكة التي تجريها أي جهة خارج المملكة. ويشمل بيانات المتوفى إذا كانت تؤدي إلى معرفته أو معرفة أحد أفراد أسرته تحديداً. يُستثنى الفرد الذي يعالج البيانات لأغراض لا تتجاوز الاستخدام الشخصي أو العائلي ما دام لم ينشرها أو يفصح عنها للغير؛ ولا يُعدّ استخداماً شخصياً النشرُ للجمهور ولا الاستخدام المهني أو التجاري أو غير الربحي. ولا يخلّ النظام بأي حماية أفضل يقررها نظام آخر أو اتفاقية دولية.",
+      "summary_en": "The law covers any processing of personal data about individuals that takes place in the Kingdom by any means, and processing of data about individuals residing in the Kingdom by any party outside it. It includes a deceased person's data if it would identify them or a family member. An individual processing data for purposes that do not go beyond personal or family use is exempt, as long as the data is not published or disclosed to others; publishing to the public and professional, commercial or non-profit use are not personal use. The law does not override better protection given by another law or a treaty.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "2"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "3"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "2"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "الأصل أنه لا تجوز معالجة البيانات الشخصية ولا تغيير غرض معالجتها إلا بموافقة صاحبها. لا تلزم الموافقة في أربع أحوال: (1) إذا حققت المعالجة مصلحة متحققة لصاحب البيانات وتعذّر الاتصال به أو صعُب (مع الاحتفاظ بما يثبت ذلك)؛ (2) إذا كانت بمقتضى نظام آخر أو تنفيذاً لاتفاق سابق هو طرف فيه؛ (3) إذا كانت جهة التحكم جهة عامة والمعالجة مطلوبة لأغراض أمنية أو لمتطلبات قضائية؛ (4) إذا كانت ضرورية لمصالح مشروعة لجهة التحكم دون إخلال بحقوق صاحب البيانات ومصالحه وبشرط ألا تكون البيانات حساسة. المصلحة المشروعة غير متاحة للجهات العامة، ويجب قبل الاعتماد عليها إجراء تقويم موثّق لأثر المعالجة. وتُجمع البيانات من صاحبها مباشرة وتُعالج للغرض الذي جُمعت له، إلا في الأحوال التي يعددها النظام.",
+      "summary_en": "By default personal data may not be processed, and the purpose may not be changed, without the data subject's consent. Consent is not needed in four cases: (1) the processing serves an actual interest of the data subject who cannot be reached or is hard to reach (the controller must keep evidence of both); (2) it is required by another law or performs an earlier agreement to which the data subject is a party; (3) the controller is a public entity and the processing is required for security purposes or judicial requirements; (4) it is necessary for the controller's legitimate interests, without harming the data subject's rights and interests, and the data is not sensitive. Legitimate interest is not available to public entities and needs a documented assessment before processing starts. Data must be collected directly from the data subject and used for the purpose of collection, except in the cases the law lists.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "5(1)",
+          "note": "the word 'explicit' replaced 'written' by item 6 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "6",
+          "note": "paragraph 4 (legitimate interests) added by item 7 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "10",
+          "note": "as replaced by item 10 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "14"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "16"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "شروط الموافقة: يجوز الحصول عليها بأي شكل ملائم (كتابة أو شفاهة أو إلكترونياً)، ويشترط أن تصدر بإرادة حرة ودون طرق مضللة، وأن تكون أغراض المعالجة واضحة ومحددة ومبيّنة لصاحب البيانات عند طلب الموافقة أو قبله، وأن تصدر من كامل الأهلية، وأن توثَّق بما يتيح التحقق منها لاحقاً مع بيان وقتها ووسيلتها، وأن تكون موافقة مستقلة لكل غرض. يجب أن تكون الموافقة صريحة إذا تضمنت المعالجة بيانات حساسة أو بيانات ائتمانية أو قرارات مبنية بالكامل على المعالجة الآلية. لا يجوز جعل الموافقة شرطاً لتقديم خدمة أو منفعة لا علاقة لها بالمعالجة. ولصاحب البيانات العدول عن موافقته في أي وقت، ويجب أن يكون العدول بسهولة منح الموافقة أو أسهل، وأن تتوقف المعالجة دون تأخير غير مبرر.",
+      "summary_en": "Conditions for consent: it may be obtained in any suitable form (written, verbal or electronic), but it must be freely given and not obtained by misleading means; the purposes must be clear, specific and explained at or before the request; it must come from a person with full legal capacity; it must be documented so it can be verified later, with the time and means; and each purpose needs its own consent. Consent must be explicit where the processing involves sensitive data, credit data, or decisions based solely on automated processing. Consent may not be made a condition for a service or benefit that is unrelated to the processing. The data subject may withdraw consent at any time; withdrawing must be as easy as giving it or easier, and processing must stop without undue delay.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "5",
+          "note": "in paragraph 1 the word 'explicit' replaced 'written' by item 6 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "7"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "11"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "12"
+        }
+      ],
+      "deadline": "Stop processing without undue delay after consent is withdrawn (Implementing Regulation Art. 12(3))",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "حقوق صاحب البيانات في المادة الرابعة من النظام خمسة: العلم بالمسوغ النظامي لجمع بياناته وبالغرض منه؛ الوصول إلى بياناته لدى جهة التحكم؛ طلب الحصول عليها بصيغة مقروءة وواضحة؛ طلب تصحيحها أو إتمامها أو تحديثها؛ طلب إتلاف ما انتهت الحاجة إليه منها. لا تذكر المادة حقاً مستقلاً في الاعتراض، لكن يجوز العدول عن الموافقة في أي وقت، ويجوز طلب تقييد المعالجة أثناء التحقق من صحة البيانات. على جهة التحكم تنفيذ الطلب خلال مدة لا تتجاوز 30 يوماً، ولها التمديد 30 يوماً إضافية على الأكثر إذا تطلّب التنفيذ جهداً غير متوقع أو غير معتاد أو تعددت طلبات صاحب البيانات، بشرط إشعار صاحب البيانات مسبقاً بالتمديد ومبرراته. وعليها التحقق من هوية مقدم الطلب وتوثيق الطلبات كلها، ولها عدم معالجة الطلب المتكرر بلا مبرر أو الذي يتطلب جهداً غير عادي مع التسبيب والإشعار. ولصاحب البيانات تقديم شكوى إلى الجهة المختصة خلال 90 يوماً من الحادثة أو من علمه بها.",
+      "summary_en": "Article 4 of the law gives the data subject five rights: to be informed of the legal basis and purpose of collection; to access their data held by the controller; to request a copy in a readable and clear format; to request correction, completion or updating; and to request destruction of data that is no longer needed. The article does not list a separate right to object, but consent can be withdrawn at any time and the data subject may ask for processing to be restricted while accuracy is checked. The controller must carry out a request within 30 days, and may extend by up to 30 more days where the request needs unexpected or unusual effort or the data subject has made several requests, provided it tells the data subject beforehand with reasons. It must verify the requester's identity and document all requests, and may decline a request that is repeated without justification or needs unusual effort, giving reasons and notice. The data subject may complain to the competent authority within 90 days of the incident or of learning of it.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "4",
+          "note": "as replaced by item 5 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "5(2)"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "21"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "34"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "3"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "5"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "6"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "7"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "8"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "37(1)"
+        }
+      ],
+      "deadline": "Respond within 30 days; may be extended by up to 30 more days with prior notice and reasons. Complaint to the authority within 90 days.",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "الحق في العلم عملياً: على جهة التحكم اعتماد سياسة خصوصية وإتاحتها لأصحاب البيانات عند جمع بياناتهم، تبيّن الغرض والبيانات المطلوبة وطريقة جمعها ووسيلة حفظها وكيفية معالجتها وإتلافها وحقوق أصحابها وكيفية ممارستها. وعند الجمع من صاحب البيانات مباشرة يجب إبلاغه، قبل الجمع أو عنده، باسم جهة التحكم وبيانات التواصل معها، وبيانات مسؤول حماية البيانات إن وجد، والمسوغ النظامي والغرض، ومدة الاحتفاظ أو معايير حسابها، وحقوقه وكيفية ممارستها، وكيفية العدول عن الموافقة، وهل الجمع إلزامي أم اختياري، ومن ستُفصح له البيانات وهل ستُنقل خارج المملكة، والآثار المحتملة لعدم إتمام جمع البيانات. وإذا جُمعت البيانات من غير صاحبها وجب إبلاغه بذلك وبفئات البيانات ومصدرها دون تأخر غير مبرر وخلال 30 يوماً على الأكثر، مع استثناءات محددة.",
+      "summary_en": "The right to be informed in practice: the controller must adopt a privacy policy and make it available to data subjects when their data is collected, covering the purpose, the data collected, how it is collected, stored, processed and destroyed, and the data subjects' rights and how to use them. When collecting directly from the data subject it must tell them, before or at collection, the controller's name and contact details, the data protection officer's contact details if there is one, the legal basis and purpose, the retention period or how it is worked out, their rights and how to use them, how to withdraw consent, whether providing the data is mandatory or optional, who the data will be disclosed to and whether it will go outside the Kingdom, and the possible consequences of not completing the collection. When data is collected from another source, the data subject must be told this, together with the categories of data and the source, without undue delay and within 30 days at most, subject to listed exceptions.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "12",
+          "note": "as replaced by item 12 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "13",
+          "note": "opening words and paragraph 1 amended by item 13 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "4"
+        }
+      ],
+      "deadline": "Without undue delay and within 30 days at most, on receiving data that was not collected directly from the data subject (Implementing Regulation Art. 4(3))",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "يترك النظام للوائح تحديد الأحوال التي يجب فيها تعيين مسؤول حماية البيانات الشخصية وبيان مسؤولياته. توجب اللائحة التنفيذية على جهة التحكم تعيين أو تحديد شخص أو أكثر مسؤولاً عن حماية البيانات الشخصية في ثلاث حالات: (أ) جهة عامة تقدم خدمات تتضمن معالجة بيانات شخصية على نطاق واسع؛ (ب) جهة تحكم تقوم أنشطتها الأساسية على معالجة تتطلب بطبيعتها مراقبة منتظمة وممنهجة لأصحاب البيانات؛ (ج) جهة تحكم تقوم أنشطتها الأساسية على معالجة بيانات حساسة. يجوز أن يكون المسؤول مسؤولاً أو موظفاً لدى الجهة أو متعاقداً خارجياً. يتابع المسؤول تنفيذ النظام ولوائحه داخل الجهة ويتلقى الطلبات المتعلقة بالبيانات الشخصية، ومن مهامه أن يكون مسؤول الاتصال المباشر مع الجهة المختصة، والإشراف على تقويم الأثر، وتمكين أصحاب البيانات من حقوقهم، وإشعار الجهة المختصة بحوادث التسرب، ومتابعة سجلات المعالجة. لا ينص النظام ولا اللائحة التنفيذية على تسجيل المسؤول لدى الجهة المختصة؛ وتحيل اللائحة إلى قواعد تعيين تصدرها الجهة المختصة (انظر البند الخاص بقواعد تعيين المسؤول الصادرة عن الهيئة).",
+      "summary_en": "The law leaves it to the regulations to say when a personal data protection officer (DPO) must be appointed and what the DPO is responsible for. The Implementing Regulation requires the controller to appoint or designate one or more persons as DPO in three cases: (a) a public entity providing services that involve large-scale processing of personal data; (b) a controller whose core activities consist of processing that by its nature requires regular and systematic monitoring of data subjects; (c) a controller whose core activities consist of processing sensitive data. The DPO may be an officer or employee of the controller or an external contractor. The DPO follows up the application of the law and regulations inside the controller and receives requests about personal data; tasks include being the direct contact point for the competent authority, overseeing impact assessments, enabling data subject rights, notifying breaches to the authority and following up the records of processing. Neither the law nor the Implementing Regulation says the DPO must be registered with the authority; the regulation refers to appointment rules to be issued by the authority (see the separate entry on SDAIA's DPO appointment rules).",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "30(2)",
+          "note": "as replaced by item 20 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "32"
+        }
+      ],
+      "deadline": null,
+      "threshold": "Public entity with large-scale processing; or core activities requiring regular and systematic monitoring of data subjects; or core activities based on processing sensitive data",
+      "applies_to": [
+        "controller",
+        "dpo"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "تنبيه: حالة هذا المستند غير مؤكدة. يستند هذا البند فقط إلى «قواعد تعيين مسؤول حماية البيانات الشخصية» المنسوبة إلى الهيئة (مكتوب عليها: الإصدار 1.0، أغسطس 2024)، وقد قُرئت بنسختها الإنجليزية من نسخة مؤرشفة والصياغة العربية هنا ترجمتنا عنها؛ واسم الملف في بوابة الهيئة يتضمن كلمة «مشروع»، ولم نتمكن من التأكد من صدورها بصفة نهائية (انظر الملاحظات). بحسب هذا المستند: يُشترط في المسؤول مؤهلات علمية وخبرة مناسبة في حماية البيانات الشخصية، ومعرفة كافية بإدارة المخاطر وبالمتطلبات النظامية، والأمانة والنزاهة وألا يكون قد أُدين بجريمة تتعلق بعدم الأمانة أو خيانة الثقة (المادة 4)؛ وتكرر المادة 5 حالات التعيين الثلاث الواردة في اللائحة التنفيذية وتضيف معايير لتحديد «النطاق الواسع» و«المراقبة المنتظمة والممنهجة» و«الأنشطة الأساسية»؛ ويكون التعيين كتابةً، بتوثيقه إذا كان المسؤول موظفاً أو باتفاق مع المتعاقد الخارجي، ويُعلن التعيين وبيانات التواصل داخل الجهة دون إبطاء (المادة 6)؛ وعلى جهة التحكم توفير وسيلة تواصل واضحة وميسّرة لأصحاب البيانات مع المسؤول، وتزويد الجهة المختصة ببيانات التواصل مع المسؤول فور تعيينه عبر المنصة الوطنية لحوكمة البيانات وتحديثها عند تغييره (المادة 7). ومن جهة أخرى، توجب قواعد السجل الوطني (المادتان 7 و8، وقد قُرئت كذلك بنسختها الإنجليزية من نسخة مؤرشفة) على ممثل جهة التحكم المسجَّلة إدخال بيانات المسؤول في المنصة نفسها عند تعيينه.",
+      "summary_en": "Status not confirmed: this entry rests only on SDAIA's 'Rules for Appointing Personal Data Protection Officer' (marked Version 1.0, August 2024), read in English from an archive capture. The file name on SDAIA's portal contains the word 'draft', and we could not confirm that the rules were finally issued (see notes). According to that document: the DPO must have suitable academic qualifications and experience in personal data protection, sufficient knowledge of risk management and of the legal requirements, and honesty and integrity, with no conviction for an offence involving dishonesty or breach of trust (Art. 4); Art. 5 repeats the three appointment cases of the Implementing Regulation and adds criteria for 'large scale', 'regular and systematic monitoring' and 'core activities'; the appointment must be in writing, documented where the DPO is an employee or made by agreement with an external contractor, and the appointment and contact details must be announced promptly inside the controller (Art. 6); the controller must give data subjects a clear and accessible way to contact the DPO, and must give the competent authority the DPO's contact details immediately upon appointment through the National Data Governance Platform and update them when the DPO changes (Art. 7). Separately, the National Register rules (Arts. 7 and 8, also read in English from an archive capture) require the representative of a registered controller to enter the DPO's details on the same platform when a DPO is appointed.",
+      "articles": [
+        {
+          "instrument": "dpo-rules-sdaia-2024",
+          "article": "4",
+          "note": "document status not confirmed; read in SDAIA's English version from an archive capture"
+        },
+        {
+          "instrument": "dpo-rules-sdaia-2024",
+          "article": "5",
+          "note": "document status not confirmed; read in SDAIA's English version from an archive capture"
+        },
+        {
+          "instrument": "dpo-rules-sdaia-2024",
+          "article": "6",
+          "note": "document status not confirmed; read in SDAIA's English version from an archive capture"
+        },
+        {
+          "instrument": "dpo-rules-sdaia-2024",
+          "article": "7",
+          "note": "document status not confirmed; read in SDAIA's English version from an archive capture"
+        },
+        {
+          "instrument": "national-register-rules-sdaia",
+          "article": "7",
+          "note": "read in SDAIA's English version from an archive capture"
+        },
+        {
+          "instrument": "national-register-rules-sdaia",
+          "article": "8",
+          "note": "read in SDAIA's English version from an archive capture"
+        }
+      ],
+      "deadline": "DPO contact details to the authority immediately upon appointment (DPO appointment rules Art. 7(2); the status of that document is not confirmed)",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "dpo"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "أُلغيت بالبند 21 من التعديلات (المرسوم الملكي م/148) المادة 32 من النظام التي كانت تلزم جميع جهات التحكم بالتسجيل في بوابة (مع رسم سنوي على الجهات ذات الصفة الاعتبارية الخاصة). النص النافذ يجيز للجهة المختصة بناء سجل وطني لجهات التحكم، واللائحة التنفيذية تحيل إلى قواعد تصدرها الجهة المختصة لتحديد الجهات الملزمة بالتسجيل. وبحسب قواعد السجل الوطني الصادرة عن الهيئة (قُرئت بنسختها الإنجليزية من نسخة مؤرشفة)، تلتزم جهة التحكم داخل المملكة بالتسجيل في المنصة الوطنية لحوكمة البيانات في أي من الحالات الآتية: أن تكون جهة عامة؛ أن يقوم نشاطها الرئيس على معالجة البيانات الشخصية؛ أن تعالج بيانات حساسة؛ أو أن يكون فرداً يعالج بيانات شخصية لأغراض تتجاوز الاستخدام الشخصي أو العائلي. تصدر شهادة تسجيل مدتها خمس سنوات على الأكثر، وعلى الجهة تحديث بياناتها بانتظام. أما التراخيص المذكورة في النظام فهي لجهات إصدار شهادات الاعتماد ولجهات التدقيق والفحص، ولا يشترط ما قرأناه من نصوص ترخيصاً أو تصريحاً لمعالجة البيانات الشخصية ذاتها.",
+      "summary_en": "Article 32 of the law, which required every controller to register on a portal (with an annual fee for private legal entities), was repealed by item 21 of the amendments (Royal Decree M/148). The current text lets the authority build a national register of controllers, and the Implementing Regulation refers to rules issued by the authority to say which controllers must register. Under SDAIA's National Register rules (read in SDAIA's English version from an archive capture), a controller within the Kingdom must register on the National Data Governance Platform in any of these cases: it is a public entity; its main activity is based on processing personal data; it processes sensitive data; or it is an individual processing personal data for purposes beyond personal or family use. A registration certificate is issued for up to five years, and the registrant must keep its data up to date. The licences mentioned in the law are for bodies that issue accreditation certificates and bodies that audit or inspect; the texts we read do not require a licence or permit for processing personal data as such.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "30(4)",
+          "note": "as replaced by item 20 of the amendments, Royal Decree M/148 (sub-paragraph (c): national register of controllers); item 21 of the same amendments repealed Art. 32, the former duty of every controller to register"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "33",
+          "note": "as replaced by item 22 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "34"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "35"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "36(3)"
+        },
+        {
+          "instrument": "national-register-rules-sdaia",
+          "article": "2",
+          "note": "read in SDAIA's English version from an archive capture"
+        },
+        {
+          "instrument": "national-register-rules-sdaia",
+          "article": "4",
+          "note": "read in SDAIA's English version from an archive capture"
+        },
+        {
+          "instrument": "national-register-rules-sdaia",
+          "article": "8",
+          "note": "read in SDAIA's English version from an archive capture"
+        },
+        {
+          "instrument": "national-register-rules-sdaia",
+          "article": "10",
+          "note": "read in SDAIA's English version from an archive capture"
+        }
+      ],
+      "deadline": null,
+      "threshold": "Public entity; or main activity based on personal data processing; or processes sensitive data; or an individual processing beyond personal or family use (National Register rules Art. 2)",
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "unknown",
+      "reason_ar": "قواعد تسجيل جهات التحكم الموجودة خارج المملكة: تذكر مقدمة قواعد السجل الوطني أن الجهة المختصة ستصدر لها قواعد مستقلة، ولم نتمكن من استرجاعها (تعذّر الوصول إلى موقع الهيئة). كما لا تذكر قواعد السجل الوطني التي قرأناها مهلة محددة لإتمام التسجيل ولا رسماً له.",
+      "reason_en": "Registration of controllers located outside the Kingdom: the introduction to the National Register rules says the authority will issue separate rules for them, and we could not retrieve those (the regulator's site was unreachable). The National Register rules we read also state no deadline for completing registration and no fee.",
+      "review": "unreviewed"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "على جهة التحكم إشعار الجهة المختصة بحادثة تسرب البيانات الشخصية (إفصاح أو تلف أو وصول غير مشروع) خلال مدة لا تتجاوز 72 ساعة من علمها بها، إذا كان من شأنها الإضرار بالبيانات أو بصاحبها أو كانت تتعارض مع حقوقه أو مصالحه. يتضمن الإشعار وصف الحادثة ووقتها وكيفية وقوعها ووقت العلم بها، وفئات وأعداد أصحاب البيانات ونوع البيانات، والمخاطر والتدابير المتخذة والمقبلة، وهل أُشعر أصحاب البيانات، وبيانات التواصل. وإذا تعذّر تقديم بعض المعلومات خلال 72 ساعة فتُقدَّم في أقرب وقت مع مبررات التأخير. وعليها إشعار صاحب البيانات دون تأخير غير مبرر وبلغة مبسطة إذا كان من شأن الحادثة أن ترتب ضرراً على بياناته أو تتعارض مع حقوقه أو مصالحه. وتحتفظ بنسخة من التقارير وتوثّق التدابير التصحيحية. ويجب أن يتضمن الاتفاق مع جهة المعالجة التزامها بإشعار جهة التحكم بالتسرب دون تأخر غير مبرر. ولا يخلّ ذلك بأي إبلاغ تطلبه الهيئة الوطنية للأمن السيبراني أو أنظمة أخرى.",
+      "summary_en": "The controller must notify the competent authority of a personal data breach (disclosure, destruction or unauthorised access) within 72 hours of becoming aware of it, where the incident could harm the personal data or the data subject, or conflicts with the data subject's rights or interests. The notice covers what happened, when and how, when the controller became aware, the categories and numbers of data subjects and the type of data, the risks and the measures taken and planned, whether data subjects have been or will be told, and contact details. Information that cannot be given within 72 hours must follow as soon as possible with reasons for the delay. The controller must also notify the data subject without undue delay, in simple language, where the incident could harm their data or conflicts with their rights or interests. It must keep a copy of the reports and document corrective measures. The contract with a processor must oblige the processor to notify the controller of a breach without undue delay. Reporting duties to the National Cybersecurity Authority or under other laws are not affected.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "20",
+          "note": "as replaced by item 17 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "24"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "1(3)"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "17(1)(d)"
+        }
+      ],
+      "deadline": "Authority: within 72 hours of becoming aware. Data subject: without undue delay.",
+      "threshold": "Incident could harm the personal data or the data subject, or conflicts with the data subject's rights or interests",
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "يجوز نقل البيانات الشخصية إلى خارج المملكة أو الإفصاح عنها لجهة خارجها لتحقيق أحد الأغراض الآتية: تنفيذ التزام بموجب اتفاقية تكون المملكة طرفاً فيها؛ خدمة مصالح المملكة؛ تنفيذ التزام يكون صاحب البيانات طرفاً فيه؛ أو أغراض أخرى تحددها اللوائح، وهي بحسب لائحة النقل: العمليات التشغيلية الضرورية للمعالجة المركزية، وتقديم خدمة أو منفعة لصاحب البيانات، والبحوث والدراسات العلمية. ويشترط: ألا يمسّ النقل الأمن الوطني أو مصالح المملكة الحيوية؛ أن يتوافر خارج المملكة مستوى حماية مناسب لا يقل عن المقرر في النظام واللوائح وفق تقويم تجريه الجهة المختصة؛ وأن يقتصر النقل على الحد الأدنى من البيانات. لا تسري هذه الشروط في حالات الضرورة القصوى للمحافظة على حياة صاحب البيانات أو مصالحه الحيوية أو الوقاية من عدوى مرضية أو فحصها أو معالجتها. تنشر الجهة المختصة في موقعها قائمة الدول والمنظمات الدولية التي توفر مستوى حماية مناسباً وتراجعها كل أربع سنوات أو عند الاقتضاء.",
+      "summary_en": "Personal data may be transferred outside the Kingdom, or disclosed to a party outside it, for one of these purposes: performing an obligation under an agreement to which the Kingdom is a party; serving the Kingdom's interests; performing an obligation to which the data subject is a party; or other purposes set by the regulations, which the transfer regulation lists as operations necessary for centralised processing, providing a service or benefit to the data subject, and scientific research and studies. Conditions: the transfer must not prejudice national security or the Kingdom's vital interests; there must be an adequate level of protection outside the Kingdom, not lower than under the law and regulations, according to an assessment by the competent authority; and the transfer must be limited to the minimum data needed. These conditions do not apply in cases of extreme necessity to preserve the data subject's life or vital interests or to prevent, examine or treat an infectious disease. The authority publishes on its website a list of countries and international organisations with an adequate level of protection and reviews it every four years or when needed.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "29",
+          "note": "as replaced by item 19 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "transfer-reg-1840-1446",
+          "article": "2"
+        },
+        {
+          "instrument": "transfer-reg-1840-1446",
+          "article": "3"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "النقل دون مستوى حماية مناسب: تعفي لائحة النقل جهة التحكم من شرط مستوى الحماية المناسب أو شرط الحد الأدنى أو كليهما في حالات محددة، بشرط استخدام ضمانات مناسبة هي: البنود التعاقدية القياسية التي تصدرها الجهة المختصة، أو القواعد المشتركة الملزمة داخل مجموعة كيانات متعددة الجنسيات، أو شهادة اعتماد صادرة من جهة مرخصة. الحالات هي: النقل بين الجهات العامة تنفيذاً لاتفاقية أو خدمةً لمصالح المملكة؛ النقل غير المتكرر أو المحدود المدة ولعدد محدود من أصحاب البيانات؛ العمليات التشغيلية المركزية داخل مجموعة متعددة الجنسيات؛ تقديم خدمة أو منفعة مباشرة لصاحب البيانات؛ والبحوث والدراسات العلمية. وتشترط بعض الحالات ألا تكون البيانات حساسة. على جهة التحكم إجراء تقويم مخاطر قبل النقل استناداً إلى هذه الإعفاءات، وكذلك عند نقل بيانات حساسة بصفة مستمرة أو على نطاق واسع. ويتوقف النقل وتُشعَر الجهات المستقبِلة إذا أخلّت جهة التحكم بالضمانات أو تبيّن للجهة المختصة عدم كفايتها. وتسري أحكام النظام واللوائح على النقل اللاحق.",
+      "summary_en": "Transfers without an adequate level of protection: the transfer regulation exempts the controller from the adequacy condition, the minimum-data condition, or both, in listed cases, provided it uses appropriate safeguards: the standard contractual clauses issued by the authority, binding common rules within a multinational group, or an accreditation certificate from a licensed body. The cases are: transfers between public entities to perform an agreement or serve the Kingdom's interests; transfers that are non-recurring or for a limited period and concern a limited number of data subjects; centralised operations within a multinational group; providing a service or benefit directly to the data subject; and scientific research and studies. Some cases require that the data is not sensitive. The controller must carry out a risk assessment before transferring under these exemptions, and also before transferring sensitive data on a continuous basis or a large scale. Transfers must stop, and the recipients be notified, if the controller breaches the safeguards or the authority finds them insufficient. The law and regulations also apply to onward transfers.",
+      "articles": [
+        {
+          "instrument": "transfer-reg-1840-1446",
+          "article": "1"
+        },
+        {
+          "instrument": "transfer-reg-1840-1446",
+          "article": "4"
+        },
+        {
+          "instrument": "transfer-reg-1840-1446",
+          "article": "5"
+        },
+        {
+          "instrument": "transfer-reg-1840-1446",
+          "article": "6"
+        },
+        {
+          "instrument": "transfer-reg-1840-1446",
+          "article": "7"
+        }
+      ],
+      "deadline": null,
+      "threshold": "Risk assessment needed when transferring under an Article 4 exemption, or when transferring sensitive data continuously or on a large scale",
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "لا يحدد النص مدة احتفاظ عامة بالسنوات. على جهة التحكم إتلاف البيانات الشخصية دون تأخير بعد انتهاء الغرض من جمعها، ولها الاحتفاظ بها بعد ذلك إذا أُزيل كل ما يؤدي إلى معرفة صاحبها تحديداً. ويجب الاحتفاظ بها بعد انتهاء الغرض في حالتين: إذا وُجد مسوغ نظامي يوجب الاحتفاظ بها مدة محددة، فتُتلف بعد انتهاء تلك المدة أو انتهاء الغرض أيهما أطول؛ أو إذا كانت متصلة اتصالاً وثيقاً بقضية منظورة أمام جهة قضائية، فتُتلف بعد استكمال الإجراءات القضائية. وإذا تبيّن أن بيانات تُجمع لم تعد ضرورية وجب التوقف عن جمعها وإتلاف ما جُمع منها دون تأخير. وتُتلف البيانات كذلك بناءً على طلب صاحبها، أو إذا عدل عن موافقته وكانت هي المسوغ الوحيد، أو إذا عولجت بالمخالفة للنظام؛ ويشمل الإتلاف كل النسخ ومنها النسخ الاحتياطية مع إشعار من أُفصح لهم عنها وطلب إتلافها. ويُبلَّغ صاحب البيانات بمدة الاحتفاظ أو بمعايير حسابها عند الجمع.",
+      "summary_en": "The text sets no general retention period in years. The controller must destroy personal data without delay once the purpose of collection has ended, and may keep it after that only if everything that identifies the data subject has been removed. Data must be kept after the purpose ends in two cases: where a legal basis requires keeping it for a set period, in which case it is destroyed when that period or the purpose ends, whichever is longer; or where it is closely connected to a case before a judicial body, in which case it is destroyed once the proceedings are complete. If data being collected turns out to be no longer necessary, collection must stop and what was collected must be destroyed without delay. Data must also be destroyed on the data subject's request, when consent is withdrawn and was the only legal basis, or when it was processed in breach of the law; destruction covers all copies including backups, and those the data was disclosed to must be notified and asked to destroy it. The data subject must be told the retention period, or how it is worked out, at collection.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "18",
+          "note": "paragraph 1 as replaced by item 16 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "11(4)",
+          "note": "as replaced by item 11 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "8"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "4(1)(d)"
+        }
+      ],
+      "deadline": "Destroy without delay after the purpose of collection ends, unless a retention case in Article 18 applies",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "البيانات الحساسة بحسب التعريف المعدَّل: كل بيان شخصي يتعلق بالأصل العرقي أو الإثني، أو المعتقد الديني أو الفكري أو السياسي، والبيانات الأمنية والجنائية، وبيانات السمات الحيوية التي تحدد الهوية، والبيانات الوراثية، والبيانات الصحية، والبيانات التي تدل على أن الفرد مجهول الأبوين أو أحدهما. الشروط الإضافية: لا يجوز الاستناد إلى المصلحة المشروعة لمعالجتها؛ وإذا كانت الموافقة هي الأساس وجب أن تكون صريحة؛ ولا يجوز معالجتها لأغراض تسويقية؛ ويجب إجراء تقويم أثر مكتوب عند معالجتها؛ ويلزم تعيين مسؤول حماية بيانات إذا قامت الأنشطة الأساسية لجهة التحكم على معالجتها. وللبيانات الصحية ضوابط خاصة، منها قصر الاطلاع والمعالجة على أقل عدد ممكن من العاملين وتوثيق مراحل المعالجة وتحديد المسؤول عن كل مرحلة. والبيانات الائتمانية ليست ضمن التعريف المعدَّل، لكن يلزمها موافقة صريحة ولها ضوابط خاصة.",
+      "summary_en": "Sensitive data, under the amended definition, is personal data about racial or ethnic origin; religious, intellectual or political belief; security and criminal data; biometric data that identifies the person; genetic data; health data; and data showing that a person's parents, or one of them, are unknown. Extra conditions: it cannot be processed on the legitimate-interest basis; where consent is the basis it must be explicit; it may not be processed for marketing; a written impact assessment is required when it is processed; and a DPO is required where the controller's core activities consist of processing it. Health data has its own controls, including limiting access and processing to the fewest staff possible, documenting each stage of processing and identifying who is responsible for it. Credit data is not in the amended definition, but it needs explicit consent and has its own controls.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "1(11)",
+          "note": "as replaced by item 3 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "6(4)",
+          "note": "added by item 7 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "23"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "24",
+          "note": "in paragraph 1 the word 'explicit' replaced 'written' by item 18 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "26"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "11(2)"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "16(1)(c)"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "25(1)(a)"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "26"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "27"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "32(1)(c)"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "found",
+      "summary_ar": "لا يستخدم النص لفظ «الطفل» ولا يحدد سناً. الأحكام تخص «ناقص أو عديم الأهلية» و«الولي الشرعي». يشترط في الموافقة أن تصدر من كامل الأهلية، وإذا كان صاحب البيانات ناقص أو عديم الأهلية فالموافقة وممارسة الحقوق لوليه الشرعي، الذي عليه أن يتصرف بما يحقق مصلحة صاحب البيانات. وعلى جهة التحكم: اتخاذ الوسائل المناسبة للتحقق من صحة الولاية الشرعية؛ ألا ينتج عن موافقة الولي ضرر على مصالح صاحب البيانات؛ تمكين ناقص الأهلية من ممارسة حقوقه عند اكتمال أهليته؛ وتقديم المعلومات بلغة مناسبة إذا علمت أن صاحب البيانات ناقص الأهلية. وإذا تضمن نشاط جهة التحكم معالجة بيانات ناقصي أو عديمي الأهلية على نطاق واسع أو بصورة متكررة، لزمها تقويم أثر ومعلومات إضافية في الإشعار. ولا يجوز الإفصاح المستند إلى الموافقة أو إلى مصدر متاح للعموم أو إلى معالجة لاحقة لا تكشف الهوية أو إلى المصلحة المشروعة إذا كان يتعارض مع مصلحة ناقص أو عديم الأهلية.",
+      "summary_en": "The text does not use the word 'child' and sets no age. Its rules concern a person who 'fully or partially lacks legal capacity' and the 'legal guardian'. Consent must come from a person with full legal capacity; where the data subject lacks capacity, the legal guardian consents and exercises the rights, and must act in the data subject's interest. The controller must: take suitable steps to verify the guardianship; make sure the guardian's consent does not harm the data subject's interests; let a person with partial capacity exercise their rights once they reach full capacity; and give information in suitable language when it knows the data subject has partial capacity. A controller whose activities include processing the data of people lacking capacity on a large scale or repeatedly must carry out an impact assessment and give extra information in its notice. Disclosure based on consent, a public source, later non-identifying processing or legitimate interest is not allowed where it conflicts with the interest of a person lacking capacity.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "5(1)",
+          "note": "the word 'explicit' replaced 'written' by item 6 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "16(6)",
+          "note": "opening words of Art. 16 amended by item 15 of the amendments, Royal Decree M/148; the disclosure cases it refers to are in Art. 15 as replaced by item 14"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "3(3)"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "4(5)"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "4(7)"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "11(1)(c)"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "13"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "25(1)(c)"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "فيما عدا المواد التوعوية التي ترسلها الجهات العامة، لا يجوز استخدام وسائل الاتصال الشخصية (ومنها العناوين البريدية والإلكترونية) لإرسال مواد دعائية أو توعوية إلا بموافقة المتلقي وبتوفير آلية واضحة لإيقاف الاستقبال. بحسب اللائحة تُطلب هذه الموافقة قبل الإرسال إذا لم يوجد تعامل مسبق بين جهة التحكم والمتلقي، ويجب أن تكون حرة وموثّقة وأن يُمكَّن المتلقي من تخصيص خياراته. ويجب ذكر اسم الجهة المرسلة بوضوح، وأن يكون إيقاف الاستقبال سهلاً ومماثلاً أو أسهل من إجراءات الموافقة ودون مقابل مالي، وأن يتوقف الإرسال فور تلقي الطلب، مع الاحتفاظ بما يثبت الموافقة. أما التسويق المباشر فيتطلب موافقة صاحب البيانات وفق شروط الموافقة العامة، وآلية إيقاف سهلة، وذكر اسم المرسل، والتوقف دون تأخير غير مبرر عند العدول. ويشترط النظام للمعالجة لأغراض تسويقية أن تكون البيانات جُمعت من صاحبها مباشرة ووافق على ذلك، وألا تكون بيانات حساسة.",
+      "summary_en": "Apart from awareness material sent by public entities, personal contact channels (including postal and email addresses) may not be used to send advertising or awareness material unless the recipient has consented and a clear way to stop receiving it is provided. Under the regulation this consent is needed before sending where there has been no prior dealing between the controller and the recipient; it must be freely given and documented, and the recipient must be able to tailor their choices. The sender's name must be stated clearly; opting out must be simple, as easy as consenting or easier, and free of charge; sending must stop as soon as the request is received; and proof of consent must be kept. Direct marketing requires the data subject's consent under the general consent conditions, an easy opt-out, the sender's name, and stopping without undue delay after withdrawal. The law allows processing for marketing only where the data was collected directly from the data subject, who consented, and the data is not sensitive.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "25"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "26"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "1(2)"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "28"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "29"
+        }
+      ],
+      "deadline": "Stop sending immediately on an opt-out request (Art. 28(3)(c)); stop direct marketing without undue delay after consent is withdrawn (Art. 29(3))",
+      "threshold": "Consent before sending advertising or awareness material is required where there was no prior dealing between the controller and the recipient (Art. 28(1))",
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "على جهة التحكم الاحتفاظ بسجل مكتوب لأنشطة معالجة البيانات الشخصية طوال مدة استمرار المعالجة، وخمس سنوات إضافية تبدأ من تاريخ انتهاء نشاط المعالجة، وأن تضمن دقته وحداثته وتتيحه للجهة المختصة عند طلبها. الحد الأدنى لمحتواه: اسم جهة التحكم وتفاصيل الاتصال بها؛ بيانات مسؤول حماية البيانات متى كان تعيينه واجباً؛ أغراض المعالجة؛ وصف فئات البيانات وفئات أصحابها؛ مدد الاحتفاظ لكل فئة ما أمكن؛ فئات الجهات التي يُفصح لها عن البيانات؛ وصف عمليات النقل إلى خارج المملكة ومسوغاتها النظامية والجهات المنقول إليها؛ ووصف الإجراءات التنظيمية والإدارية والتقنية لحماية البيانات ما أمكن. وتُدرج في السجل كذلك عمليات الإفصاح مع تواريخها وطرقها وأغراضها.",
+      "summary_en": "The controller must keep a written record of its personal data processing activities for as long as the processing continues, plus five years from the date the processing activity ends, keep it accurate and up to date, and make it available to the competent authority on request. Minimum contents: the controller's name and contact details; the DPO's details where one is required; the purposes of processing; a description of the categories of data and of data subjects; retention periods for each category where possible; the categories of recipients; a description of transfers outside the Kingdom, with their legal basis and the recipients; and a description of the organisational, administrative and technical protection measures where possible. Disclosures must also be entered in the record, with their dates, methods and purposes.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "31"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "33"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "20(6)"
+        }
+      ],
+      "deadline": "Keep for the duration of the processing plus five years after the processing activity ends",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "تقويم الأثر: على جهة التحكم إعداد تقويم مكتوب وموثّق للآثار والمخاطر على صاحب البيانات في الحالات الآتية: معالجة بيانات حساسة؛ جمع أو مقارنة أو ربط مجموعتين أو أكثر من البيانات الشخصية من مصادر مختلفة؛ إذا تضمن نشاطها على نطاق واسع أو بصورة متكررة معالجة بيانات ناقصي أو عديمي الأهلية، أو مراقبة مستمرة لأصحاب البيانات، أو استخدام تقنيات ناشئة، أو قرارات مبنية على المعالجة الآلية؛ أو تقديم منتج أو خدمة يُحتمل أن تسبب معالجتها أضراراً جسيمة على الخصوصية. يتضمن التقويم الغرض والمسوغ النظامي، ووصف المعالجة ونطاقها وسياقها، وضرورة التدابير وتناسبها، والآثار المحتملة واحتمال وقوعها، وتدابير الحد من المخاطر. وتُقدَّم نسخة منه لجهة المعالجة المعنية، وإذا أظهر أن المعالجة ستضر بالخصوصية وجبت معالجة الأسباب وإعادة التقويم. ولا توجب النصوص التي قرأناها استشارة الجهة المختصة مسبقاً ولا إيداع التقويم لديها.",
+      "summary_en": "Impact assessment: the controller must prepare a written, documented assessment of the effects and risks to the data subject in these cases: processing sensitive data; collecting, comparing or linking two or more sets of personal data from different sources; where its activity includes, on a large scale or repeatedly, processing the data of people lacking legal capacity, continuous monitoring of data subjects, use of emerging technologies, or decisions based on automated processing; or offering a product or service whose processing is likely to cause serious harm to privacy. The assessment covers the purpose and legal basis, a description of the processing, its scope and context, the necessity and proportionality of the measures, the likely effects and their probability, and the measures to reduce risk. A copy goes to any processor involved, and if the assessment shows the processing would harm privacy, the causes must be addressed and the assessment repeated. The texts read do not require the controller to consult the authority beforehand or to file the assessment with it.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "22"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "25"
+        }
+      ],
+      "deadline": null,
+      "threshold": "Any of the four cases in Implementing Regulation Art. 25(1)",
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "على جهة التحكم اتخاذ ما يلزم من إجراءات ووسائل تنظيمية وإدارية وتقنية تضمن المحافظة على البيانات الشخصية، بما في ذلك عند نقلها. وتوجب اللائحة تطبيق التدابير الأمنية والتقنية الضرورية للحد من مخاطر تسرب البيانات، والالتزام بالضوابط والمعايير الصادرة عن الهيئة الوطنية للأمن السيبراني، أو بأفضل ممارسات ومعايير الأمن السيبراني المتعارف عليها إذا لم تكن الجهة ملزمة بضوابط الهيئة. ولا تسمّي هذه الأحكام تدابير تقنية بعينها، ولم ترد كلمة «التشفير» في النصوص التي قرأناها؛ غير أن اللائحة توجب «الترميز» في حالات محددة، كالمعالجة لأغراض بحثية متى لم يؤثر ذلك على تحقيق الغرض من المعالجة (المادة 30/3). ويلتزم كل من باشر عملاً من أعمال المعالجة بالمحافظة على أسرار البيانات حتى بعد انتهاء علاقته الوظيفية أو التعاقدية.",
+      "summary_en": "The controller must take the organisational, administrative and technical measures needed to safeguard personal data, including when it is transferred. The regulation requires the security and technical measures necessary to limit the risk of a breach, and compliance with the controls and standards of the National Cybersecurity Authority, or with recognised cybersecurity best practice and standards where the controller is not bound by that authority's controls. These provisions name no specific technical measure, and the word 'encryption' does not appear in the texts read; the regulation does separately call for pseudonymisation of identifiers in certain cases, such as research where this does not defeat the purpose of the processing (Art. 30(3)). Anyone who carries out processing work must keep the data confidential, even after their employment or contract ends.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "19"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "41"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "23"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "30(3)"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "جهات المعالجة: على جهة التحكم اختيار جهة معالجة توفر ضمانات كافية لحماية البيانات والتحقق دورياً من التزامها، وتبقى مسؤولة أمام صاحب البيانات والجهة المختصة. يجب أن يتضمن الاتفاق: غرض المعالجة، وفئات البيانات، ومدة المعالجة، والتزام جهة المعالجة بإشعار جهة التحكم بأي تسرب دون تأخر غير مبرر، وبيان ما إذا كانت تخضع لأنظمة دول أخرى وأثر ذلك، وعدم اشتراط موافقة جهة التحكم المسبقة على الإفصاح الوجوبي بموجب أنظمة المملكة مع إشعارها به، وتحديد جهات المعالجة الفرعية أو أي طرف آخر سيُفصح له عن البيانات. وعلى جهة المعالجة إشعار جهة التحكم كتابةً إذا خالفت تعليماتها الأنظمة، والحصول على موافقتها المسبقة قبل التعاقد مع جهة معالجة فرعية. وإذا خالفت جهة المعالجة تعليمات جهة التحكم أو الاتفاق عُدّت في حكم جهة التحكم وتحملت مسؤولية المخالفة.",
+      "summary_en": "Processors: the controller must choose a processor that gives sufficient guarantees for protecting the data, check its compliance periodically, and remains responsible to the data subject and the authority. The agreement must cover: the purpose of processing, the categories of data, the duration, the processor's duty to notify the controller of any breach without undue delay, whether the processor is subject to other countries' laws and the effect of that, that a disclosure required by Saudi law needs no prior approval from the controller but must be notified to it, and the sub-processors or any other party the data will be disclosed to. The processor must tell the controller in writing if its instructions conflict with the law, and must get the controller's prior approval before engaging a sub-processor. A processor that departs from the controller's instructions or the agreement is treated as a controller and is liable for the violation.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "8",
+          "note": "as replaced by item 8 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "impl-reg-1516-1445",
+          "article": "17"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "عقوبة جزائية: السجن مدة لا تزيد على سنتين وغرامة لا تزيد على ثلاثة ملايين ريال، أو إحدى هاتين العقوبتين، لكل من أفصح عن بيانات حساسة أو نشرها بالمخالفة للنظام بقصد الإضرار بصاحبها أو تحقيق منفعة شخصية؛ وتختص النيابة العامة بالتحقيق والادعاء، وللمحكمة مضاعفة الغرامة في حالة العود. عقوبة إدارية: إنذار أو غرامة لا تزيد على خمسة ملايين ريال على كل شخصية ذات صفة طبيعية أو اعتبارية خاصة مشمولة بأحكام النظام خالفت أياً من أحكام النظام أو اللوائح، وتجوز مضاعفة الغرامة عند تكرار المخالفة؛ توقعها لجنة تُشكَّل بقرار من رئيس الجهة المختصة، ويجوز التظلم من قرارها أمام المحكمة المختصة. ويجوز كذلك مصادرة الأموال المتحصلة من المخالفة ونشر ملخص الحكم أو القرار على نفقة المخالف. وعلى الجهة العامة مساءلة منسوبيها تأديبياً. ولمن لحقه ضرر المطالبة أمام المحكمة بالتعويض عن الضرر المادي أو المعنوي.",
+      "summary_en": "Criminal penalty: imprisonment for up to two years and a fine of up to SAR 3 million, or either of them, for anyone who discloses or publishes sensitive data in breach of the law with intent to harm the data subject or to gain a personal benefit; the Public Prosecution investigates and prosecutes, and the court may double the fine for a repeat offence. Administrative penalty: a warning or a fine of up to SAR 5 million for any natural person or private legal person covered by the law that breaches any provision of the law or the regulations, and the fine may be doubled for a repeated violation; it is imposed by a committee formed by decision of the head of the competent authority, and its decision can be appealed to the competent court. Proceeds of a violation may also be confiscated, and a summary of the judgment or decision published at the violator's expense. Public entities must discipline their own staff. Anyone harmed may claim compensation in court for material or moral damage.",
+      "articles": [
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "35",
+          "note": "as replaced by item 23 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "36",
+          "note": "paragraph 2 as replaced by item 24 of the amendments, Royal Decree M/148"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "38"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "39"
+        },
+        {
+          "instrument": "pdpl-m19-1443",
+          "article": "40"
+        }
+      ],
+      "deadline": null,
+      "threshold": "Fine caps: SAR 3 million (criminal, Art. 35) and SAR 5 million (administrative, Art. 36); each may be doubled on repetition",
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    }
+  ]
+}
