@@ -1,0 +1,502 @@
+{
+  "country": "EG",
+  "obligations": [
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "يسري القانون على البيانات الشخصية للأشخاص الطبيعيين التي تُعالج إلكترونياً جزئياً أو كلياً لدى أي حائز أو متحكم أو معالج. وتسري أحكامه على مرتكب إحدى جرائمه إذا كان مصرياً داخل مصر أو خارجها، أو غير مصري مقيماً في مصر، أو غير مصري خارج مصر متى كان الفعل معاقباً عليه في الدولة التي وقع فيها وكانت البيانات لمصريين أو لأجانب مقيمين في مصر. ولا يسري القانون على: البيانات التي يحتفظ بها الأشخاص الطبيعيون للغير ويعالجونها للاستخدام الشخصي؛ والبيانات المعالَجة للحصول على إحصاءات رسمية أو تطبيقاً لنص قانوني؛ والبيانات المعالَجة حصراً لأغراض إعلامية بشرط صحتها ودقتها وعدم استخدامها في أغراض أخرى؛ والبيانات المتعلقة بمحاضر الضبط القضائي والتحقيقات والدعاوى القضائية؛ والبيانات لدى جهات الأمن القومي وما تقدره لاعتبارات أخرى (وعلى المركز، بناءً على طلب جهات الأمن القومي، إخطار المتحكم أو المعالج بتعديل أو محو أو عدم إظهار أو إتاحة أو تداول البيانات الشخصية خلال مدة محددة، وعلى المتحكم أو المعالج تنفيذ ما ورد بالإخطار خلال تلك المدة)؛ والبيانات لدى البنك المركزي المصري والجهات الخاضعة لرقابته وإشرافه، عدا شركات تحويل الأموال وشركات الصرافة، على أن تُراعى في شأنهما القواعد المقررة من البنك المركزي بشأن التعامل مع البيانات الشخصية. وعلى المتحكم أو المعالج الموجود خارج مصر تعيين ممثل له في مصر.",
+      "summary_en": "The law covers personal data of natural persons that is processed electronically, in part or in whole, whoever holds, controls or processes it. Its provisions reach a person who commits one of its offences if he is an Egyptian inside or outside Egypt, a non-Egyptian living in Egypt, or a non-Egyptian abroad when the act is also punishable in the country where it was done and the data belongs to Egyptians or to foreigners living in Egypt. The law does not apply to: data that natural persons keep for others and process for personal use; data processed to obtain official statistics or in application of a legal text; data processed only for media purposes, if it is correct and accurate and not used for anything else; data in judicial seizure records, investigations and lawsuits; data held by national security bodies, and what those bodies decide for other considerations (the Center must, at the request of the national security bodies, notify a controller or processor to amend, erase, not show, make available or circulate personal data within a set period, and the controller or processor must do what the notice says within that period); and data held by the Central Bank of Egypt and the entities under its supervision, except money-transfer and currency-exchange companies, for which the Central Bank's rules on handling personal data must be observed. A controller or processor outside Egypt must appoint a representative in Egypt.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "1", "note": "issuing article (مواد الإصدار), not article 1 of the Law proper: what the law applies to" },
+        { "instrument": "law-151-2020", "article": "2", "note": "issuing article (مواد الإصدار), not article 2 of the Law proper: offenders the law reaches" },
+        { "instrument": "law-151-2020", "article": "3", "note": "issuing article (مواد الإصدار), not article 3 of the Law proper: exclusions" },
+        { "instrument": "law-151-2020", "article": "1", "note": "article 1 of the Law proper: definitions" },
+        { "instrument": "law-151-2020", "article": "4", "note": "item 11: representative of a controller outside Egypt" },
+        { "instrument": "law-151-2020", "article": "5", "note": "item 12: representative of a processor outside Egypt" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "لا يجوز جمع البيانات الشخصية أو معالجتها أو الإفصاح عنها أو إفشاؤها بأي وسيلة إلا بموافقة صريحة من الشخص المعني بالبيانات أو في الأحوال المصرح بها قانوناً، وللشخص المعني العدول عن موافقته المسبقة. وتُعد المعالجة مشروعة إذا توافرت إحدى الحالات الآتية: موافقة الشخص المعني على المعالجة لغرض محدد أو أكثر؛ أن تكون المعالجة لازمة لتنفيذ التزام تعاقدي أو تصرف قانوني أو لإبرام عقد لصالح الشخص المعني أو لمباشرة إجراءات المطالبة بحقوقه القانونية أو الدفاع عنها؛ تنفيذ التزام ينظمه القانون أو أمر من جهات التحقيق المختصة أو حكم قضائي؛ تمكين المتحكم من القيام بالتزاماته أو أي ذي صفة من ممارسة حقوقه المشروعة ما لم يتعارض ذلك مع الحقوق والحريات الأساسية للشخص المعني. ويجب أن تُجمع البيانات لأغراض مشروعة ومحددة ومعلنة للشخص المعني.",
+      "summary_en": "Personal data may not be collected, processed, disclosed or revealed by any means without the explicit consent of the data subject, except in cases permitted by law; the data subject may withdraw earlier consent. Processing is lawful when one of these applies: the data subject consents to processing for one or more specific purposes; processing is needed to perform a contractual obligation or legal act, to conclude a contract for the data subject, or to pursue or defend his legal claims; processing carries out an obligation regulated by law, an order of the competent investigation authorities or a court judgment; or processing enables the controller to carry out his obligations, or anyone with standing to exercise legitimate rights, unless this conflicts with the data subject's fundamental rights and freedoms. Data must be collected for legitimate, specific purposes that are declared to the data subject.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "2" },
+        { "instrument": "law-151-2020", "article": "3" },
+        { "instrument": "law-151-2020", "article": "4", "note": "item 1" },
+        { "instrument": "law-151-2020", "article": "6" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "وفق اللائحة لا تُجمع البيانات إلا بموافقة الشخص المعني مع إعلامه بوضوح بالغرض من الجمع. ويُعد تقديم الشخص الطبيعي بياناته للحصول على خدمات أو معاملات مشروعة موافقةً على الحصول على بياناته ومعالجتها لهذا الغرض، ولا تُستخدم لأغراض أخرى إلا بموافقة مسبقة. وعلى من يجمع البيانات الحصول على موافقة المركز على الآليات المستخدمة في جمع البيانات وفي الحصول على موافقة الشخص المعني أو ولي الأمر في بيانات الأطفال، وأن يمسك سجلاً إلكترونياً مؤمناً يتضمن موافقة الشخص المعني وتاريخها وصورتها.",
+      "summary_en": "Under the Regulations, data is collected only with the data subject's consent and after clear notice of the purpose. A natural person who gives his data to obtain lawful services or transactions is treated as consenting to the collection and processing of that data for that purpose; it may not be used for other purposes without prior consent. Whoever collects data must have the Center approve the mechanisms used to collect it and to obtain the consent of the data subject, or of the guardian for children's data, and must keep a secured electronic record of the consent, its date and its form.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "2" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "للشخص المعني بالبيانات الحقوق الآتية: العلم ببياناته الشخصية الموجودة لدى أي حائز أو متحكم أو معالج والاطلاع عليها والوصول إليها أو الحصول عليها؛ العدول عن الموافقة المسبقة على الاحتفاظ ببياناته أو معالجتها؛ التصحيح أو التعديل أو المحو أو الإضافة أو التحديث؛ تخصيص المعالجة في نطاق محدد؛ العلم بأي خرق أو انتهاك لبياناته؛ الاعتراض على المعالجة أو نتائجها متى تعارضت مع حقوقه وحرياته الأساسية. ويؤدي الشخص المعني مقابل تكلفة الخدمة عند ممارسة هذه الحقوق، عدا حق العلم بالخرق، ويحدد المركز هذا المقابل بما لا يجاوز عشرين ألف جنيه. وللشخص المعني بالبيانات ولكل ذي صفة أن يتقدم إلى أي حائز أو متحكم أو معالج بطلب يتعلق بممارسة حقوقه المنصوص عليها في القانون، ويلتزم المقدَّم إليه الطلب بالرد عليه خلال ستة أيام عمل من تاريخ تقديمه إليه. وللشخص المعني ولكل ذي صفة ومصلحة مباشرة أن يتقدم بشكوى إلى المركز، الذي يصدر قراره خلال ثلاثين يوم عمل من تاريخ تقديمها، وعلى المشكو في حقه تنفيذ القرار خلال سبعة أيام عمل من تاريخ إخطاره به وإفادة المركز بما تم.",
+      "summary_en": "The data subject has these rights: to know of, see, access or obtain his personal data held by any holder, controller or processor; to withdraw earlier consent to keeping or processing his data; to have data corrected, amended, erased, added to or updated; to limit processing to a specific scope; to know of any breach of his data; and to object to processing or its results where it conflicts with his fundamental rights and freedoms. The data subject pays the cost of the service when using these rights, except the right to know of a breach; the Center sets that charge, which may not exceed twenty thousand Egyptian pounds. The data subject, and anyone with standing, may submit to any holder, controller or processor a request about exercising his rights under the law; whoever receives the request must reply within six working days of its submission to him. The data subject, and anyone with standing and a direct interest, may complain to the Center, which decides within thirty working days of submission; the party complained about must carry out the decision within seven working days of being notified and tell the Center what was done.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "2" },
+        { "instrument": "law-151-2020", "article": "32" },
+        { "instrument": "law-151-2020", "article": "33" }
+      ],
+      "deadline": "Reply to a rights request within six working days from the date it is submitted (art. 32). Complaints: the Center decides within thirty working days from submission; the party complained about carries out the decision within seven working days from being notified (art. 33).",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "data_subject", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "هذا البند يخص طلبات إتاحة البيانات الشخصية (المادة 10)، وهو غير طلبات ممارسة الحقوق المنصوص عليها في المادة 32. من يجوز له الطلب كما ورد في النص: «ذو صفة» أو من يستند إلى «سند قانوني»؛ والمادة لا تسمي الشخص المعني بالبيانات ولا تعرّف «ذا الصفة». ويلتزم المتحكم والمعالج والحائز عند طلب إتاحة بيانات شخصية بأن يكون الطلب كتابياً مقدماً إليه من ذي صفة أو وفقاً لسند قانوني، وبالتحقق من توافر المستندات اللازمة لتنفيذ الإتاحة والاحتفاظ بها، وبالبت في الطلب خلال ستة أيام عمل من تاريخ تقديمه. ويجب أن يكون قرار الرفض مسبباً، ويُعد مضي المدة دون رد رفضاً للطلب.",
+      "summary_en": "This entry is about requests to have personal data made available (article 10); it is separate from the rights requests of article 32. Who may request, as printed: 'a person with standing' (ذي صفة) or someone relying on 'a legal basis' (سند قانوني); the article does not name the data subject and does not define 'a person with standing'. When asked to make personal data available, the controller, the processor and the holder must make sure the request is in writing and comes from a person with standing or under a legal basis, check that the documents needed to make the data available exist and keep them, and decide on the request within six working days of its submission. A refusal must give reasons; if the period passes with no reply, the request counts as refused.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "10" }
+      ],
+      "deadline": "Decide within six working days from the date the request is submitted; no reply in that period counts as refusal.",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "توجب اللائحة إعلام الشخص المعني بحقوقه المنصوص عليها في المادة 2 من القانون. وعلى المتحكم أن يضع آلية يعتمدها المركز تمكّن الشخص المعني من طلب العلم ببياناته والاطلاع عليها، والعدول عن موافقته، والتصحيح، وتخصيص المعالجة، والاعتراض. وعليه محو البيانات فور انتهاء الغرض من الاحتفاظ بها وإخطار الشخص المعني بالمحو. وعليه إمساك سجلات إلكترونية مؤمنة لطلبات الإضافة أو التعديل ولطلبات المحو والعدول عن الموافقة، مع بيان ما تم فيها.",
+      "summary_en": "The Regulations require that the data subject be told of his rights under article 2 of the law. The controller must set up a mechanism, approved by the Center, through which the data subject can ask to know of and see his data, withdraw consent, have data corrected, limit processing or object. The controller must erase data as soon as the purpose of keeping it ends and notify the data subject of the erasure. It must keep secured electronic records of requests to add to or amend data and of requests to erase data and withdrawals of consent, showing what was done with each.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "2" },
+        { "instrument": "exec-reg-816-2025", "article": "3" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "ينشئ المركز سجلاً لقيد مسؤولي حماية البيانات الشخصية. وعلى الممثل القانوني للشخص الاعتباري لأي متحكم أو معالج أن يعين داخل كيانه القانوني وهيكله الوظيفي موظفاً مختصاً مسؤولاً عن حماية البيانات الشخصية، وذلك بقيده في سجل المركز، وأن يعلن عن ذلك. أما المتحكم أو المعالج إذا كان شخصاً طبيعياً فهو المسؤول عن تطبيق القانون. ومسؤول حماية البيانات مسؤول عن تنفيذ القانون ولائحته وقرارات المركز، ومن مهامه: التقييم والفحص الدوري لنظم الحماية وتوثيق النتائج؛ العمل كنقطة اتصال مباشرة مع المركز؛ تمكين الشخص المعني من ممارسة حقوقه؛ إخطار المركز بأي خرق أو انتهاك؛ الرد على طلبات الشخص المعني وكل ذي صفة والرد على المركز في الشكاوى؛ متابعة القيد والتحديث في سجل بيانات المتحكم أو سجل معالجة المعالج؛ إزالة المخالفات داخل كيانه واتخاذ الإجراءات التصحيحية؛ تنظيم برامج تدريب للعاملين. وعليه مع مرؤوسيه اتباع السياسات والإجراءات التأمينية اللازمة لمنع خرق البيانات الشخصية الحساسة.",
+      "summary_en": "The Center keeps a register of data protection officers. The legal representative of any controller or processor that is a legal person must appoint, inside its legal entity and staff structure, a competent employee responsible for personal data protection, by registering him in the Center's register, and must announce the appointment. A controller or processor who is a natural person is himself responsible for applying the law. The data protection officer is responsible for carrying out the law, its Regulations and the Center's decisions. His tasks include: periodic assessment and examination of protection systems and documenting the results; acting as the direct contact point with the Center; enabling data subjects to exercise their rights; notifying the Center of any breach; replying to requests from data subjects and anyone with standing, and to the Center on complaints; following up the entries and updates in the controller's data record or the processor's processing record; removing violations inside the entity and taking corrective action; and organising training for staff. He and his staff must also follow the security policies and procedures needed to prevent a breach of sensitive personal data.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "8" },
+        { "instrument": "law-151-2020", "article": "9" },
+        { "instrument": "law-151-2020", "article": "13" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "dpo", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "تشترط اللائحة لقيد مسؤول حماية البيانات: مؤهلات دراسية أو شهادات احترافية وخبرة عملية وفق معايير يعتمدها مجلس إدارة المركز، واجتياز الاختبارات المعتمدة من المركز، وألا يكون قد سبق إدانته في جريمة مخلة بالشرف والأمانة. يُقدَّم طلب القيد عبر البوابة الإلكترونية للمركز، ويخطر المركز المتقدم بالقبول أو الرفض خلال ثلاثين يوم عمل من تاريخ التقدم للقيد، وإذا طلب مستندات إضافية فخلال خمسة عشر يوماً من تاريخ استيفائها. ويُمنح كل مسؤول مقيد رقماً تعريفياً (كود) يبين طبيعة وحجم البيانات المسموح له بالتعامل عليها. وعلى الممثل القانوني للمتحكم أو المعالج، إذا رغب في إنهاء العلاقة مع مسؤول حماية البيانات، إخطار المركز قبل انتهائها بمدة لا تقل عن خمسة عشر يوماً، وأن يكون قد تقدم بطلب لتسجيل أو تكليف مسؤول آخر. وللمركز إيقاف المسؤول المقيد وطلب تغييره إذا أخل بشروط القيد. ويجوز للمسؤول المقيد العمل لدى أكثر من جهة بموافقة هذه الجهات وموافقة المركز وبشرط عدم تعارض المصالح. ومن التزاماته تقديم تقرير سنوي للمركز عن حالة حماية الخصوصية لدى المتحكم أو المعالج، أو عند طلب ذلك، وعلى المسؤول البديل تقديم تقرير للمركز خلال 15 يوماً من تاريخ قيامه بمهامه. ومن شروط الترخيص تقديم سند العلاقة التعاقدية مع مسؤول حماية البيانات وما يفيد منحه الاستقلالية في تنفيذ مهامه. والشخص الطبيعي الحاصل على تصريح هو القائم بأعمال مسؤول حماية البيانات.",
+      "summary_en": "The Regulations set the conditions for registering a data protection officer: qualifications or professional certificates and practical experience under standards approved by the Center's board, passing the tests approved by the Center, and no earlier conviction for an offence against honour and trust. The application is made through the Center's electronic portal; the Center tells the applicant whether he is accepted or refused within thirty working days of the application, or within fifteen days of receiving any further documents it asked for. Each registered officer gets an identification number (a DPO code) showing the nature and volume of data he may handle. A legal representative of a controller or processor who wants to end the relationship with the officer must notify the Center at least fifteen days before it ends and must already have applied to register or assign another officer. The Center may suspend a registered officer and ask for a replacement if he breaches a registration condition. A registered officer may serve more than one entity with their agreement and the Center's approval and where there is no conflict of interest. His duties include a report to the Center on the state of privacy protection at the controller or processor, every year or when that is asked for; a replacement officer must report to the Center within 15 days of starting. Licence conditions include submitting the contract with the officer and proof that he is given independence in his tasks. A natural person who holds a permit does the work of the data protection officer himself.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "7" },
+        { "instrument": "exec-reg-816-2025", "article": "8" },
+        { "instrument": "exec-reg-816-2025", "article": "9" },
+        { "instrument": "exec-reg-816-2025", "article": "10" },
+        { "instrument": "exec-reg-816-2025", "article": "11" },
+        { "instrument": "exec-reg-816-2025", "article": "12" },
+        { "instrument": "exec-reg-816-2025", "article": "21", "note": "item 5: contract with the officer and his independence" },
+        { "instrument": "exec-reg-816-2025", "article": "38", "note": "natural-person permit holder" }
+      ],
+      "deadline": "Notify the Center at least fifteen days before the relationship with the officer ends (art. 10). A replacement officer reports to the Center within 15 days of starting (art. 12). The Center answers a registration application within thirty working days of the application, or within fifteen days of receiving further documents it asked for (art. 8).",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "dpo", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "يلتزم المتحكم والمعالج بالحصول على ترخيص أو تصريح من المركز للتعامل على البيانات الشخصية، ولا يجوز التعامل على البيانات الشخصية الحساسة إلا بترخيص من المركز. الترخيص يصدر للشخص الاعتباري لمدة ثلاث سنوات قابلة للتجديد، والتصريح يصدر للشخص الطبيعي أو الاعتباري لمدة مؤقتة لا تجاوز سنة ويجوز تجديده. ويصدر المركز أنواعاً من التراخيص والتصاريح والاعتمادات، منها: ترخيص أو تصريح المتحكم أو المعالج، والتسويق الإلكتروني المباشر، ومعالجة الجمعيات والنقابات والنوادي لبيانات أعضائها، ووسائل المراقبة البصرية في الأماكن العامة، والبيانات الشخصية الحساسة، واعتماد من يقدمون الاستشارات، ونقل البيانات عبر الحدود. ولا يجاوز رسم الترخيص مليوني جنيه، ولا يجاوز رسم التصريح أو الاعتماد خمسمائة ألف جنيه. تُقدَّم الطلبات على نماذج المركز مع المستندات، ويبت المركز في الطلب خلال مدة لا تجاوز تسعين يوماً من تاريخ استيفاء المستندات والمعلومات، وإلا عُد الطلب مرفوضاً. وللمركز تعديل شروط الترخيص أو التصريح، وله إلغاؤه في حالات منها مخالفة شروطه، وعدم سداد رسوم التجديد، وتكرار عدم الامتثال لقرارات المركز، والتنازل عنه للغير دون موافقة المركز، وصدور حكم بإفلاس المتحكم أو المعالج.",
+      "summary_en": "The controller and the processor must each obtain a licence or permit from the Center to handle personal data, and sensitive personal data may not be handled without a licence from the Center. A licence is issued to a legal person for three years and is renewable; a permit is issued to a natural or legal person for a temporary period of not more than one year and may be renewed. The Center issues several kinds of licences, permits and accreditations, including: the controller's or processor's licence or permit, direct electronic marketing, processing by associations, unions and clubs of their members' data, visual surveillance in public places, sensitive personal data, accreditation of those who give consultancy, and cross-border transfer. The fee may not exceed two million Egyptian pounds for a licence and five hundred thousand pounds for a permit or accreditation. Applications are made on the Center's forms with supporting documents; the Center decides within not more than ninety days from the date the documents and information are complete, otherwise the application counts as refused. The Center may amend the conditions of a licence or permit, and may cancel it in cases that include breach of its conditions, non-payment of renewal fees, repeated failure to follow the Center's decisions, assigning it to someone else without the Center's approval, and a bankruptcy judgment against the controller or processor.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "1", "note": "definitions of licence, permit and accreditation" },
+        { "instrument": "law-151-2020", "article": "4", "note": "item 10: controller's licence or permit" },
+        { "instrument": "law-151-2020", "article": "5", "note": "item 11: processor's licence or permit" },
+        { "instrument": "law-151-2020", "article": "12" },
+        { "instrument": "law-151-2020", "article": "26" },
+        { "instrument": "law-151-2020", "article": "27" },
+        { "instrument": "law-151-2020", "article": "28" },
+        { "instrument": "law-151-2020", "article": "29" }
+      ],
+      "deadline": "The Center decides within not more than ninety days from the date the documents and information are complete; otherwise the application counts as refused (art. 27).",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "وفق اللائحة يجب أن يكون من يجمع البيانات الشخصية حاصلاً على ترخيص أو تصريح متحكم أو معالج. يصدر المركز ترخيصاً مجمعاً «متحكم/معالج» للأشخاص الاعتبارية برسم سنوي يتدرج بحسب عدد سجلات البيانات الشخصية للأفراد، والشريحة الأولى (من 1 إلى 100 ألف سجل) معفاة من رسوم الترخيص لا من الترخيص نفسه، ورسم ترخيص المتحكم فقط أو المعالج فقط نصف القيمة. ويصدر المركز تصاريح لغرض محدد ومؤقت لمدد لا تزيد على سنة ميلادية، والشريحة من 1 إلى 25 ألف سجل معفاة من رسوم التصريح، ورسم تصريح المتحكم فقط أو المعالج فقط نصف القيمة كذلك. وتلتزم الجمعيات والنقابات والنوادي بالحصول على التراخيص أو التصاريح عند تعاملها على بيانات أعضائها. تُقدَّم الطلبات عبر البوابة الإلكترونية للمركز مع البيانات والمستندات المحددة، ومنها آلية الحصول على الموافقة وآليات ممارسة الحقوق، وما يفيد إمساك السجلات الإلكترونية، وإجراءات التأمين، ومدة الاحتفاظ بالبيانات، وتحديد مسؤول حماية البيانات. يخطر المركز مقدم الطلب بالموافقة أو الرفض خلال مدة لا تجاوز 90 يوم عمل من تاريخ استيفاء البيانات والمستندات للأشخاص الاعتبارية (المادة 36)، و90 يوماً للأشخاص الطبيعية (المادة 38، وليس فيها كلمة «عمل»)، ويُعد عدم الرد رفضاً. والتصريح للشخص الطبيعي لمدة لا تجاوز عاماً. وإذا زاد عدد السجلات على ما صدر عنه الترخيص أو التصريح وجب التقدم للمركز لتعديله. يُقدَّم طلب تجديد الترخيص قبل نهاية مدته بثلاثة أشهر على الأقل، وطلب تجديد التصريح قبل نهاية مدته بشهر على الأقل. وعلى المتحكم أو المعالج الموجود خارج مصر وليس له فرع أو مكتب تمثيل فيها تعيين ممثل له داخلها يعتمده المركز.",
+      "summary_en": "Under the Regulations, whoever collects personal data must hold a controller or processor licence or permit. The Center issues a combined controller/processor licence to legal persons for a yearly fee that rises with the number of individuals' personal-data records; the first band, 1 to 100 thousand records, is exempt from licence fees, not from the licence itself, and a controller-only or processor-only licence costs half. The Center issues permits for a specific, temporary purpose for periods of not more than one calendar year; the band of 1 to 25 thousand records is exempt from permit fees, and a controller-only or processor-only permit also costs half. Associations, unions and clubs must obtain licences or permits when they handle their members' data. Applications are made through the Center's electronic portal with the listed data and documents, which include the mechanism for obtaining consent and for exercising rights, proof that the electronic records are kept, the security measures, the retention period and the identity of the data protection officer. The Center tells the applicant whether the application is approved or refused within not more than 90 working days from the date the data and documents are complete for legal persons (art. 36), and 90 days for natural persons (art. 38, which does not say 'working'); no reply counts as refusal. A natural person's permit is for not more than a year. If the number of records rises above what the licence or permit was issued for, the holder must apply to the Center to amend it. A licence renewal application is made at least three months before the licence ends, and a permit renewal application at least one month before the permit ends. A controller or processor outside Egypt with no branch or representative office there must appoint a representative inside Egypt who is approved by the Center.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "2" },
+        { "instrument": "exec-reg-816-2025", "article": "3", "note": "representative of a controller outside Egypt" },
+        { "instrument": "exec-reg-816-2025", "article": "4", "note": "representative of a processor outside Egypt" },
+        { "instrument": "exec-reg-816-2025", "article": "19" },
+        { "instrument": "exec-reg-816-2025", "article": "20" },
+        { "instrument": "exec-reg-816-2025", "article": "21" },
+        { "instrument": "exec-reg-816-2025", "article": "22" },
+        { "instrument": "exec-reg-816-2025", "article": "35" },
+        { "instrument": "exec-reg-816-2025", "article": "36" },
+        { "instrument": "exec-reg-816-2025", "article": "37" },
+        { "instrument": "exec-reg-816-2025", "article": "38" },
+        { "instrument": "exec-reg-816-2025", "article": "39" },
+        { "instrument": "exec-reg-816-2025", "article": "40" }
+      ],
+      "deadline": "The Center answers within not more than 90 working days from the date the data and documents are complete (legal persons, art. 36) or 90 days, printed without the word 'working' (natural persons, art. 38); no reply counts as refusal. Renewal: apply at least three months before a licence ends and at least one month before a permit ends (art. 40).",
+      "threshold": "Fee exemption only: 1 to 100 thousand records for the licence (art. 19) and 1 to 25 thousand records for the permit (art. 20). The text read sets no record-count threshold for the duty to hold a licence or permit.",
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "يلتزم المتحكم والمعالج، بحسب الأحوال، عند علمه بوجود خرق أو انتهاك للبيانات الشخصية لديه بإبلاغ المركز خلال اثنتين وسبعين ساعة، ويكون الإبلاغ فورياً إذا تعلق الخرق باعتبارات حماية الأمن القومي. وعليه أن يوافي المركز خلال اثنتين وسبعين ساعة من تاريخ علمه بما يأتي: وصف طبيعة الخرق وصورته وأسبابه والعدد التقريبي للبيانات الشخصية وسجلاتها؛ بيانات مسؤول حماية البيانات لديه؛ الآثار المحتملة؛ الإجراءات المتخذة والمقترحة؛ توثيق الخرق والإجراءات التصحيحية؛ أي مستندات أو معلومات يطلبها المركز. وفي جميع الأحوال يخطر المتحكم والمعالج الشخص المعني بالبيانات خلال ثلاثة أيام عمل من تاريخ الإبلاغ، مع بيان ما اتُّخذ من إجراءات.",
+      "summary_en": "The controller and the processor, as the case may be, must report a breach of personal data they hold to the Center within seventy-two hours of becoming aware of it; the report must be immediate if the breach relates to national security considerations. Within seventy-two hours of the date of becoming aware they must also give the Center: a description of the nature, form and causes of the breach and the approximate number of personal data and records; the details of their data protection officer; the likely effects; the measures taken and proposed; documentation of the breach and the corrective measures; and any documents or information the Center asks for. In all cases they must notify the data subject within three working days from the date of the report, with the measures taken.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "7" }
+      ],
+      "deadline": "Report to the Center within seventy-two hours of becoming aware (immediately if national security is concerned); notify the data subject within three working days from the date of the report.",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "breach_notification",
+      "status": "found",
+      "summary_ar": "تضيف اللائحة أن الإبلاغ يكون عبر البوابة الإلكترونية أو الخط الساخن الذي يعده المركز لهذا الغرض، خلال اثنتين وسبعين ساعة من تاريخ العلم بحصول الخرق أو الانتهاك، وأن يُقيَّد ذلك في سجل إلكتروني مؤمن يتضمن: ساعة وتاريخ العلم بالخرق وتوقيت الإبلاغ به؛ وصف طبيعة الخرق وتوقيت حدوثه؛ الآثار المحتملة وحجم الضرر المتوقع؛ التدابير العاجلة والإجراءات التصحيحية؛ بيانات مسؤول حماية البيانات؛ أي وثائق أو بيانات إضافية يطلبها المركز. وإذا كان الخرق ذا صلة باعتبارات حماية الأمن القومي أو الجهات القائمة عليها يكون الإبلاغ فوراً مع بيان هذه الصلة وحجم البيانات المتأثرة وتقدير الضرر. ويُخطَر الشخص المعني خلال ثلاثة أيام عمل من تاريخ إبلاغ المركز، مع بيان إجراءات التأمين المتخذة، بالوسيلة المتفق عليها (رسالة نصية أو بريد إلكتروني أو اتصال هاتفي) التي حددها عند الموافقة على جمع بياناته.",
+      "summary_en": "The Regulations add that the report is made through the electronic portal or hotline the Center sets up for this purpose, within seventy-two hours from the date of becoming aware of the breach, and is entered in a secured electronic record that holds: the hour and date of becoming aware and the time of reporting; a description of the nature of the breach and when it happened; the likely effects and expected damage; the urgent and corrective measures; the details of the data protection officer; and any further documents or data the Center asks for. If the breach relates to national security considerations or to the bodies in charge of national security, the report is immediate and also states that link, the volume of data affected and the estimated damage. The data subject is notified within three working days from the date the Center was told, with the security measures taken, by the agreed channel (text message, email or phone call) that he chose when consenting to collection of his data.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "5" }
+      ],
+      "deadline": "Report to the Center within seventy-two hours from the date of becoming aware (immediately if national security or the bodies in charge of it are concerned); notify the data subject within three working days from the date the Center was told.",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "يُحظر نقل البيانات الشخصية التي جُمعت أو جُهزت للمعالجة إلى دولة أجنبية أو تخزينها أو مشاركتها فيها إلا بتوافر مستوى حماية لا يقل عن المستوى المنصوص عليه في القانون، وبترخيص أو تصريح من المركز. واستثناءً من ذلك يجوز، بموافقة صريحة من الشخص المعني بالبيانات أو من ينوب عنه، النقل أو المشاركة أو التداول أو المعالجة إلى دولة لا يتوافر فيها هذا المستوى في الحالات الآتية: المحافظة على حياة الشخص المعني وتوفير الرعاية الطبية أو العلاج أو إدارة الخدمات الصحية له؛ تنفيذ التزامات لإثبات حق أو ممارسته أو الدفاع عنه أمام القضاء؛ إبرام عقد أو تنفيذ عقد مبرم أو سيُبرم بين المسؤول عن المعالجة والغير لمصلحة الشخص المعني؛ تنفيذ إجراء خاص بتعاون قضائي دولي؛ وجود ضرورة أو إلزام قانوني لحماية المصلحة العامة؛ إجراء تحويلات نقدية إلى دولة أخرى وفق تشريعاتها النافذة؛ إذا كان النقل أو التداول تنفيذاً لاتفاق دولي ثنائي أو متعدد الأطراف تكون مصر طرفاً فيه. ويجوز للمتحكم أو المعالج إتاحة البيانات لمتحكم أو معالج آخر خارج مصر بترخيص من المركز إذا توافر: اتفاق طبيعة عمل كل منهما أو وحدة الغرض الذي يحصلان به على البيانات؛ توافر مصلحة مشروعة لكل منهما أو للشخص المعني؛ ألا يقل مستوى الحماية القانونية والتقنية لدى المتحكم أو المعالج في الخارج عن المستوى المتوافر في مصر.",
+      "summary_en": "Transferring personal data that was collected or prepared for processing to a foreign country, or storing or sharing it there, is prohibited unless the level of protection there is not lower than the level in the law and the Center has given a licence or permit. By way of exception, with the explicit consent of the data subject or his representative, data may be transferred, shared, circulated or processed to a country without that level of protection in these cases: to protect the data subject's life or give him medical care, treatment or health-service management; to perform obligations in order to establish, exercise or defend a right before the courts; to conclude a contract, or perform one already concluded or to be concluded, between the person responsible for processing and a third party in the data subject's interest; to carry out an act of international judicial cooperation; where there is a legal necessity or obligation to protect the public interest; to make money transfers to another country under its laws in force; or where the transfer or circulation carries out a bilateral or multilateral international agreement to which Egypt is a party. A controller or processor may also make data available to another controller or processor outside Egypt with a licence from the Center where: the nature of work of the two, or the purpose for which they obtain the data, is the same; each of them, or the data subject, has a legitimate interest in the data; and the level of legal and technical protection at the controller or processor abroad is not lower than the level in Egypt.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "14" },
+        { "instrument": "law-151-2020", "article": "15" },
+        { "instrument": "law-151-2020", "article": "16" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "cross_border_transfer",
+      "status": "found",
+      "summary_ar": "وفق اللائحة يلتزم المتحكم أو المعالج عند نقل البيانات إلى دولة أجنبية لمعالجتها أو تخزينها أو مشاركتها بالحصول على ترخيص أو تصريح من المركز بذلك بناءً على تقدير المركز لمدى كفاية الحماية في تلك الدولة، وبالحصول على موافقة الشخص المعني، وباستخدام تقنيات تضمن حماية كافية أثناء النقل والتداول والمشاركة والتخزين، وبألا ينقل البيانات إلا إلى الدولة أو الدول المحددة في الترخيص أو التصريح مع تحديثه عند إضافة دول أخرى. ويحدد المركز الدول التي تكفل مستوى حماية كافياً ويراجعها دورياً وفق معايير هي: التشريعات أو الضوابط الخاصة بحماية البيانات ومدى اتساقها مع القانون؛ القواعد والإجراءات التقنية والتأمينية؛ القواعد القانونية للتعويض عن إساءة استخدام البيانات. وتحدد اللائحة شروط إتاحة البيانات لمتحكم أو معالج آخر خارج مصر بترخيص من المركز. ويتضمن طلب ترخيص أو تصريح النقل عبر الحدود: الوجهة، وطبيعة نشاط الجهة المنقول إليها، وطبيعة البيانات، ونظم التأمين وأماكن التخزين المؤقتة والنهائية، والغرض من النقل، ووصف فئات البيانات المنقولة وحجمها ومدة الاحتفاظ بها. يُقدَّم الطلب عبر البوابة الإلكترونية، ويخطر المركز مقدم الطلب بالموافقة أو الرفض خلال مدة لا تجاوز 90 يوم عمل من تاريخ استيفاء المعلومات والمستندات، ويُعد عدم الرد رفضاً. ورسم ترخيص أو تصريح النقل عبر الحدود 50% من رسم ترخيص أو تصريح المتحكم أو المعالج.",
+      "summary_en": "Under the Regulations, a controller or processor that transfers data to a foreign country to process, store or share it must: hold a licence or permit from the Center for that transfer, based on the Center's assessment of whether protection in that country is adequate; obtain the data subject's consent; use technologies that give adequate protection while the data is transferred, circulated, shared or stored; and transfer data only to the country or countries named in the licence or permit, updating it to add other countries. The Center decides which countries give an adequate level of protection and reviews the list periodically, using these criteria: data-protection legislation or controls and how far they match the law; technical and security rules and measures; and legal rules on compensation for misuse of data. The Regulations also set the conditions for making data available to another controller or processor outside Egypt under a licence from the Center. An application for a cross-border licence or permit states the destination, the nature of the recipient's activity, the nature of the data, the security systems and the temporary and final storage locations, the purpose of the transfer, and the categories, volume and retention period of the data transferred. It is made through the electronic portal; the Center tells the applicant whether it is approved or refused within not more than 90 working days from the date the information and documents are complete, and no reply counts as refusal. The fee for a cross-border licence or permit is 50% of the fee for the controller's or processor's licence or permit.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "16" },
+        { "instrument": "exec-reg-816-2025", "article": "17" },
+        { "instrument": "exec-reg-816-2025", "article": "23" },
+        { "instrument": "exec-reg-816-2025", "article": "24" },
+        { "instrument": "exec-reg-816-2025", "article": "25" },
+        { "instrument": "exec-reg-816-2025", "article": "26" },
+        { "instrument": "exec-reg-816-2025", "article": "27" }
+      ],
+      "deadline": "The Center answers a cross-border licence or permit application within not more than 90 working days from the date the information and documents are complete; no reply counts as refusal (art. 26).",
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "لا يُحتفظ بالبيانات الشخصية مدة أطول من المدة اللازمة للوفاء بالغرض المحدد لها. وعلى المتحكم محو البيانات لديه فور انقضاء الغرض المحدد منها، وإذا احتُفظ بها لأي سبب مشروع بعد انتهاء الغرض وجب ألا تبقى في صورة تسمح بتحديد الشخص المعني. وعلى المعالج محو البيانات بانقضاء مدة المعالجة أو تسليمها للمتحكم. وعلى مرسل الاتصال الإلكتروني بغرض التسويق المباشر الاحتفاظ بسجلات إلكترونية تثبت موافقة الشخص المعني وتعديلاتها، أو عدم اعتراضه على استمرارها، لمدة ثلاث سنوات من تاريخ آخر إرسال.",
+      "summary_en": "Personal data may not be kept longer than is needed for its stated purpose. The controller must erase the data it holds as soon as the stated purpose ends; if the data is kept for any lawful reason after that, it must not stay in a form that allows the data subject to be identified. The processor must erase the data when the processing period ends, or hand it to the controller. The sender of an electronic direct-marketing communication must keep electronic records that prove the data subject's consent and its changes, or his non-objection to its continuing, for three years from the date of the last sending.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "3", "note": "item 4" },
+        { "instrument": "law-151-2020", "article": "4", "note": "item 7" },
+        { "instrument": "law-151-2020", "article": "5", "note": "item 4" },
+        { "instrument": "law-151-2020", "article": "18", "note": "item 3: marketing consent records" }
+      ],
+      "deadline": "Erase as soon as the purpose ends (controller) or when the processing period ends (processor). Marketing consent records: three years from the date of the last sending (art. 18).",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "توجب اللائحة تحديد المدة اللازمة للاحتفاظ بالبيانات بحسب الغرض منها، وقيد مدة الاحتفاظ بكل فئة من البيانات وارتباطها بالغرض في السجل الإلكتروني المؤمن. وعلى المتحكم محو البيانات فور انتهاء الغرض من الاحتفاظ بها وإخطار الشخص المعني بذلك. وإذا احتُفظ بالبيانات لأسباب قانونية أو لاعتبارات الأمن القومي وجب أن تكون في صورة غير مقروءة وألا تبقى في صورة تسمح بتحديد الشخص المعني، وأن تُمحى بانتهاء السبب القانوني أو الغرض منها. وعلى المعالج قيد تاريخ وتوقيت محو البيانات بعد انتهاء المعالجة أو ما يثبت تسليمها للمتحكم. وفي التسويق الإلكتروني المباشر تُمحى البيانات عند عدول الشخص المعني عن موافقته أو عند انتهاء مدة الاحتفاظ المحددة أو زوال الغرض التسويقي، أيهما أقرب. ومن المتطلبات اللازمة لإصدار نماذج التراخيص والتصاريح والاعتمادات بيان بالمدد الزمنية للاحتفاظ بالبيانات والتزام المرخص أو المصرح له بمحوها فور انقضاء الغرض المحدد منها.",
+      "summary_en": "The Regulations require that the retention period be set according to the purpose, and that the retention period for each category of data and its link to the purpose be entered in the secured electronic record. The controller must erase data as soon as the purpose of keeping it ends and notify the data subject. Data kept for legal reasons or national security considerations must be in unreadable form, must not stay in a form that allows the data subject to be identified, and must be erased when the legal reason or the purpose ends. The processor must record the date and time data was erased after processing, or proof that it was handed to the controller. In direct electronic marketing the data must be erased when the data subject withdraws consent, or when the set retention period ends or the marketing purpose ceases, whichever comes first. The requirements for issuing the licence, permit and accreditation forms include a statement of the retention periods and the commitment of the licence or permit holder to erase the data as soon as its stated purpose ends.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "2" },
+        { "instrument": "exec-reg-816-2025", "article": "3" },
+        { "instrument": "exec-reg-816-2025", "article": "4" },
+        { "instrument": "exec-reg-816-2025", "article": "18" },
+        { "instrument": "exec-reg-816-2025", "article": "41", "note": "item 2: licence, permit and accreditation forms" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "البيانات الشخصية الحساسة هي البيانات التي تفصح عن الصحة النفسية أو العقلية أو البدنية أو الجينية، وبيانات القياسات الحيوية (البيومترية)، والبيانات المالية، والمعتقدات الدينية، والآراء السياسية، والحالة الأمنية، وتُعد بيانات الأطفال في جميع الأحوال بيانات حساسة. ويُحظر على المتحكم أو المعالج، سواء كان شخصاً طبيعياً أو اعتبارياً، جمع البيانات الحساسة أو نقلها أو تخزينها أو حفظها أو معالجتها أو إتاحتها إلا بترخيص من المركز. وفي غير الأحوال المصرح بها قانوناً يلزم الحصول على موافقة كتابية وصريحة من الشخص المعني. وعلى مسؤول حماية البيانات ومرؤوسيه اتباع السياسات والإجراءات التأمينية اللازمة لمنع خرق هذه البيانات. كما ورد في النص: المادة 12 تذكر «ترخيص» فقط وتخاطب الشخص الطبيعي والاعتباري، والمادة 1 تعرّف الترخيص بأنه يصدر للشخص الاعتباري، والمادة 26 (البند 6) تذكر «التراخيص أو التصاريح» الخاصة بالبيانات الحساسة.",
+      "summary_en": "Sensitive personal data is data that reveals psychological, mental, physical or genetic health, biometric data, financial data, religious beliefs, political opinions or security status; children's data is sensitive data in all cases. A controller or processor, whether a natural or a legal person, may not collect, transfer, store, keep, process or make available sensitive data without a licence from the Center. Outside the cases permitted by law, the written and explicit consent of the data subject is required. The data protection officer and his staff must follow the security policies and procedures needed to prevent a breach of this data. As printed: article 12 says 'licence' only and addresses natural and legal persons, article 1 defines a licence as issued to a legal person, and article 26 (item 6) speaks of 'licences or permits' for sensitive data.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "1", "note": "definitions of sensitive personal data and of licence" },
+        { "instrument": "law-151-2020", "article": "12" },
+        { "instrument": "law-151-2020", "article": "13" },
+        { "instrument": "law-151-2020", "article": "26", "note": "item 6: licences or permits for sensitive data" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "dpo"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "وفق اللائحة يلتزم المتحكم أو المعالج، سواء كان شخصاً طبيعياً أو اعتبارياً، عند التعامل على البيانات الشخصية الحساسة بما يأتي: الحصول على ترخيص أو تصريح من المركز بحسب نشاطه (المادة 14 من اللائحة تذكر «ترخيص أو تصريح»، والمادة 12 من القانون تذكر «ترخيص» فقط)؛ الحصول على موافقة كتابية صريحة (ورقية أو إلكترونية) من الشخص المعني، أو من ولي الأمر في بيانات الأطفال، في غير الأحوال المصرح بها قانوناً؛ أن تكون البيانات أساسية وضرورية للغرض من عمله وألا يضر استخدامها بالشخص المعني؛ اتباع معايير التأمين الصادرة عن المركز للبيانات الحساسة؛ إمساك سجلات إلكترونية مؤمنة لموافقات الشخص المعني أو ولي أمر الطفل ولطلبات الحذف أو المحو أو التعديل أو وقف المعالجة وما يثبت تنفيذها.",
+      "summary_en": "Under the Regulations, a controller or processor, whether a natural or a legal person, that handles sensitive personal data must: hold a licence or permit from the Center that fits its activity (article 14 of the Regulations says 'licence or permit'; article 12 of the law says 'licence' only); obtain explicit written consent, on paper or electronically, from the data subject, or from the guardian for children's data, outside the cases permitted by law; make sure the data is essential and necessary for the purpose of its work and that its use does not harm the data subject; follow the Center's security standards for sensitive data; and keep secured electronic records of the consents of the data subject or the child's guardian and of requests to delete, erase, amend or stop processing, with proof of what was done.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "14" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "found",
+      "summary_ar": "تُعد بيانات الأطفال في جميع الأحوال بيانات شخصية حساسة. ويلزم الحصول على موافقة ولي الأمر عند إجراء أي من عمليات الجمع أو النقل أو التخزين أو الحفظ أو المعالجة أو الإتاحة على بيانات الأطفال. ولا يجوز أن تكون مشاركة الطفل في لعبة أو مسابقة أو أي نشاط آخر مشروطة بتقديم بيانات شخصية تزيد على ما هو ضروري للمشاركة. القانون لا يحدد سن الطفل.",
+      "summary_en": "Children's data is sensitive personal data in all cases. The guardian's consent is required for any collection, transfer, storage, keeping, processing or making available of children's data. A child's participation in a game, competition or any other activity may not be made conditional on giving more personal data than is necessary to take part. The law does not state the age of a child.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "1", "note": "definition of sensitive personal data" },
+        { "instrument": "law-151-2020", "article": "12" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "children_data",
+      "status": "found",
+      "summary_ar": "وفق المادة 15 من اللائحة يلتزم الحائزون أو المتحكمون أو المعالجون لبيانات الأطفال الأقل من 15 سنة بالحصول، قبل جمع بياناتهم، على موافقة كتابية صريحة (ورقية أو إلكترونية) من ولي الأمر على جمع بياناتهم ومعالجتها في سبيل تقديم خدمة أو لغرض ما، على أن تتضمن الموافقة النطاق الزمني لها، دون الإخلال بحق ولي الأمر في العدول عن موافقته أو تعديلها، ويعتمد المركز الآليات والصور التي تصدر عنها تلك الموافقات. وفي حالة الأطفال من 15 سنة حتى 18 سنة يقول النص: «يلتزم الطفل أو ولي أمره، بحسب الأحوال، بتقديم موافقة الأخير على جمع بيانات الطفل ومعالجتها، ويتولى المركز تحديد آليات ذلك لولي الأمر». هذه العبارة غير واضحة كما طُبعت: «الأخير» يعود لغةً على ولي الأمر، والالتزام موضوع على الطفل أو ولي أمره لا على الحائز أو المتحكم أو المعالج، ولا يبين النص هل تدخل سن 18 نفسها؛ وهذا البند لا يحسم معناها. ووفق البند 5 من المادة 14، عند مشاركة الطفل في لعبة أو مسابقة أو أي نشاط آخر لا يُحصل على بيانات شخصية تزيد على ما هو ضروري للمشاركة، ولا تُستخدم البيانات في عمليات تصنيف أو تتبع أو مراقبة سلوكية للأطفال.",
+      "summary_en": "Under article 15 of the Regulations, holders, controllers or processors of the data of children under 15 years must, before collecting it, obtain the guardian's explicit written consent, on paper or electronically, to the collection and processing of the data in order to provide a service or for some purpose. The consent must include the period it covers, the guardian keeps the right to withdraw or amend it, and the Center approves the mechanisms and forms through which these consents are given. For children from 15 years up to 18 years the text says: 'the child or his guardian, as the case may be, must submit the latter's consent (موافقة الأخير) to the collection and processing of the child's data, and the Center sets the mechanisms for this for the guardian'. This sentence is unclear as printed: read literally 'the latter' is the guardian, the duty is placed on the child or the guardian and not on the holder, controller or processor, and the text does not say whether the age of 18 itself is included; this entry does not settle its meaning. Under item 5 of article 14, when a child takes part in a game, competition or any other activity, no more personal data than is necessary to take part may be obtained, and the data may not be used for classification (تصنيف), tracking or behavioural monitoring of children.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "14", "note": "item 5: games and competitions" },
+        { "instrument": "exec-reg-816-2025", "article": "15" }
+      ],
+      "deadline": "Guardian's consent must be obtained before the data of a child under 15 years is collected (art. 15).",
+      "threshold": "Children under 15 years: guardian's explicit written consent before collection. Children from 15 years up to 18 years: the wording is unclear as printed (see the summary). The ages are printed in digits (١٥ and ١٨) in art. 15.",
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "يُحظر إجراء أي اتصال إلكتروني بغرض التسويق المباشر للشخص المعني بالبيانات إلا بتوافر الشروط الآتية: الحصول على موافقة الشخص المعني؛ أن يتضمن الاتصال هوية منشئه ومرسله؛ أن يكون للمرسل عنوان صحيح وكافٍ للوصول إليه؛ الإشارة إلى أن الاتصال مرسل لأغراض التسويق المباشر؛ وضع آليات واضحة وميسرة تمكّن الشخص المعني من رفض الاتصال أو العدول عن موافقته. ويلتزم المرسل بالغرض التسويقي المحدد، وبعدم الإفصاح عن بيانات الاتصال الخاصة بالشخص المعني، وبالاحتفاظ بسجلات إلكترونية تثبت موافقة الشخص المعني وتعديلاتها أو عدم اعتراضه على استمرارها لمدة ثلاث سنوات من تاريخ آخر إرسال.",
+      "summary_en": "Any electronic communication for direct marketing to the data subject is prohibited unless these conditions are met: the data subject's consent has been obtained; the communication shows the identity of its originator and sender; the sender has a correct and sufficient address at which he can be reached; the communication says it is sent for direct marketing; and there are clear and easy mechanisms for the data subject to refuse the communication or withdraw consent. The sender must keep to the specific marketing purpose, must not disclose the data subject's contact details, and must keep electronic records proving the data subject's consent and its changes, or his non-objection to its continuing, for three years from the date of the last sending.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "17" },
+        { "instrument": "law-151-2020", "article": "18" }
+      ],
+      "deadline": "Keep consent records for three years from the date of the last sending (art. 18).",
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "direct_marketing",
+      "status": "found",
+      "summary_ar": "وفق اللائحة يلتزم مرسل أي اتصال إلكتروني بغرض التسويق المباشر، متحكماً كان أو معالجاً، بالحصول على ترخيص من المركز لمزاولة التسويق الإلكتروني المباشر، وبالحصول على موافقة صريحة من الشخص المعني على تلقي الاتصال التسويقي. وتُمحى البيانات عند عدول الشخص المعني عن موافقته أو عند انتهاء مدة الاحتفاظ المحددة أو زوال الغرض التسويقي، أيهما أقرب. ولا تُستخدم البيانات المجمعة للتسويق في غرض آخر إلا بموافقة صريحة. ويجب أن يبدأ الاتصال ببيان هوية المتصل والغرض التسويقي بما يمكّن الشخص من رفض الاتصال أو العدول عن موافقته عبر القنوات التي يعتمدها المركز. وعلى المرسل الذي يعمل وسيطاً تسويقياً التحقق من حصول المتحكم أو المعالج على موافقة الشخص المعني والاحتفاظ بمصدر البيانات، وإلا توقف فوراً عن استخدامها. وتُمسك سجلات إلكترونية تُتاح للمركز عند الطلب تبين كيفية وتوقيت الحصول على الموافقة والغرض منها، وطلبات المحو أو التعديل وما اتُّخذ بشأنها، وآليات التأمين. وتراخيص وتصاريح التسويق الإلكتروني المباشر فئتان: للغير وللنفس، ورسمها 25% من رسم ترخيص أو تصريح المتحكم أو المعالج للتسويق للغير و10% للتسويق للنفس، ويشترط للحصول عليها الحصول أولاً على ترخيص أو تصريح متحكم أو معالج.",
+      "summary_en": "Under the Regulations, the sender of any electronic direct-marketing communication, whether controller or processor, must hold a licence from the Center to carry on direct electronic marketing and must have the data subject's explicit consent to receive marketing communication. The data must be erased when the data subject withdraws consent, or when the set retention period ends or the marketing purpose ceases, whichever comes first. Data collected for marketing may not be used for another purpose without explicit consent. The communication must begin by stating who is calling and that the purpose is marketing, so that the person can refuse it or withdraw consent through the channels the Center approves. A sender acting as a marketing intermediary must check that the controller or processor obtained the data subject's consent and must keep the source of the data; otherwise it must stop using the data at once. Electronic records must be kept and made available to the Center on request, showing how and when consent was obtained and for what purpose, requests to erase or amend and the action taken, and the security mechanisms. Direct electronic marketing licences and permits come in two categories, marketing for others and marketing for oneself; the fee is 25% of the controller's or processor's licence or permit fee for marketing for others and 10% for marketing for oneself, and the applicant must first hold a controller or processor licence or permit.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "18" },
+        { "instrument": "exec-reg-816-2025", "article": "28" },
+        { "instrument": "exec-reg-816-2025", "article": "29" },
+        { "instrument": "exec-reg-816-2025", "article": "30" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "على المتحكم إمساك سجل خاص للبيانات يتضمن: وصف فئات البيانات الشخصية لديه؛ تحديد من سيُفصح لهم عن البيانات أو تُتاح لهم وسند ذلك؛ المدد الزمنية وقيودها ونطاقها؛ آليات محو البيانات أو تعديلها؛ أي بيانات أخرى متعلقة بنقل البيانات عبر الحدود؛ وصف الإجراءات التقنية والتنظيمية الخاصة بأمن البيانات. وعلى المعالج إعداد سجل خاص بعمليات المعالجة يتضمن: فئات المعالجة التي يجريها نيابة عن أي متحكم؛ بيانات الاتصال بالمتحكم ومسؤول حماية البيانات لديه؛ المدد الزمنية للمعالجة وقيودها ونطاقها؛ آليات محو البيانات أو تعديلها؛ وصف الإجراءات التقنية والتنظيمية الخاصة بأمن البيانات وعمليات المعالجة. وعلى المتحكم توفير الإمكانيات اللازمة لإثبات التزامه بتطبيق أحكام القانون وتمكين المركز من التفتيش والرقابة للتأكد من ذلك، وعلى المعالج توفير الإمكانيات لإثبات التزامه بتطبيق أحكام القانون عند طلب المتحكم وتمكين المركز من التفتيش والرقابة.",
+      "summary_en": "The controller must keep a special data record that holds: a description of the categories of personal data it has; who the data will be disclosed or made available to, and on what basis; the time periods, their limits and scope; the mechanisms for erasing or amending data; any other data on cross-border transfer; and a description of the technical and organisational data-security measures. The processor must prepare a special record of processing operations that holds: the categories of processing it carries out for any controller; the contact details of the controller and of its data protection officer; the processing periods, their limits and scope; the mechanisms for erasing or amending data; and a description of the technical and organisational measures for the security of the data and of processing. The controller must provide the means needed to prove it applies the law and enable the Center to inspect and check this; the processor must provide the means to prove it applies the law when the controller asks, and enable the Center to inspect and check.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "4", "note": "items 9 and 12" },
+        { "instrument": "law-151-2020", "article": "5", "note": "items 9 and 10" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "تفصّل اللائحة السجلات الإلكترونية المؤمنة الواجب إمساكها. عند الجمع: سجل يتضمن موافقة الشخص المعني وتاريخها وصورتها، ووصف فئات البيانات المجمعة ونطاق استخدامها، ومدة الاحتفاظ بكل فئة وارتباطها بالغرض، والتدابير التنظيمية والتقنية للتأمين. وعلى المتحكم فوق ذلك سجلات لطلبات الإضافة أو التعديل، ولطلبات المحو والعدول عن الموافقة، وللبيانات المحتفظ بها لأسباب قانونية أو لاعتبارات الأمن القومي. وعلى المعالج سجل يتضمن: عمليات المعالجة وفئات البيانات ونطاق استخدامها، وبيانات المعالج، ونسخة من عقد المعالجة مع المتحكم، وبيانات مسؤول حماية البيانات لدى المتحكم وممثله القانوني، والدول التي تُنقل إليها البيانات عند النقل عبر الحدود، والمدد الزمنية لمعالجة كل فئة، وتدابير التأمين، وتاريخ وتوقيت المحو بعد المعالجة أو ما يثبت التسليم للمتحكم. ويُقيَّد كل خرق أو انتهاك في سجل إلكتروني مؤمن. وتُمسك سجلات خاصة بموافقات وطلبات البيانات الحساسة، وسجلات بموافقات التسويق الإلكتروني المباشر. ويُمكَّن مفتشو المركز من الاطلاع على السجلات الإلكترونية.",
+      "summary_en": "The Regulations spell out the secured electronic records that must be kept. On collection: a record holding the data subject's consent, its date and form; a description of the categories of data collected and the scope of their use; the retention period for each category and its link to the purpose; and the organisational and technical security measures. The controller must in addition keep records of requests to add to or amend data, of requests to erase data and withdrawals of consent, and of data kept for legal reasons or national security considerations. The processor must keep a record holding: the processing operations, categories of data and scope of use; the processor's details; a copy of the processing contract with the controller; the details of the controller's data protection officer and legal representative; for cross-border transfers, the countries the data is sent to; the processing periods for each category; the security measures; and the date and time of erasure after processing or proof of hand-over to the controller. Every breach is entered in a secured electronic record. Separate records are kept of consents and requests for sensitive data, and of consents for direct electronic marketing. The Center's inspectors must be allowed to see the electronic records.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "2" },
+        { "instrument": "exec-reg-816-2025", "article": "3" },
+        { "instrument": "exec-reg-816-2025", "article": "4" },
+        { "instrument": "exec-reg-816-2025", "article": "5", "note": "breach record" },
+        { "instrument": "exec-reg-816-2025", "article": "14", "note": "item 7: sensitive data records" },
+        { "instrument": "exec-reg-816-2025", "article": "18", "note": "marketing records" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "على المتحكم اتخاذ جميع الإجراءات التقنية والتنظيمية وتطبيق المعايير القياسية اللازمة لحماية البيانات الشخصية وتأمينها حفاظاً على سريتها ومنعاً لاختراقها أو إتلافها أو تغييرها أو العبث بها. وعلى المعالج حماية وتأمين عملية المعالجة والوسائط والأجهزة الإلكترونية المستخدمة فيها وما عليها من بيانات شخصية. ويجب أن تكون البيانات صحيحة وسليمة ومؤمنة. وعلى مسؤول حماية البيانات ومرؤوسيه اتباع السياسات والإجراءات التأمينية اللازمة لمنع خرق البيانات الشخصية الحساسة.",
+      "summary_en": "The controller must take all technical and organisational measures and apply the standards needed to protect and secure personal data, so as to keep it confidential and prevent it being hacked, damaged, altered or tampered with. The processor must protect and secure the processing operation and the media and electronic devices used in it, with the personal data on them. Data must be correct, sound and secured. The data protection officer and his staff must follow the security policies and procedures needed to prevent a breach of sensitive personal data.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "3", "note": "item 2" },
+        { "instrument": "law-151-2020", "article": "4", "note": "item 6" },
+        { "instrument": "law-151-2020", "article": "5", "note": "item 7" },
+        { "instrument": "law-151-2020", "article": "13" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "dpo"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "توجب اللائحة تطبيق إجراءات وبرامج التأمين الصادرة عن المركز. وعلى المتحكم اتخاذ ما يلزم لإلزام العاملين لديه بالسرية، واتخاذ التدابير التقنية للحفاظ على سرية البيانات ومنع اختراقها، واتخاذ التدابير التقنية والتنظيمية التي تمكّنه من استعادة البيانات والوصول إليها وحصرها في وقت مناسب عند وقوع حادث مادي أو تقني، وإجراء اختبار وتقييم دوري لدقة البيانات وسلامتها وفق آليات المركز. وعلى المعالج اتخاذ تدابير تأمين عملية المعالجة والأجهزة والوسائط، وأن يكون قادراً على استعادة البيانات والوصول إليها في وقت مناسب بعد أي حادث. وعند معالجة البيانات لتدريب الذكاء الاصطناعي والتقنيات الناشئة يتبع المعالج المبادئ المعترف بها محلياً وإقليمياً ودولياً حتى لا يلحق ضرر بالشخص المعني. وتُتبع معايير التأمين الصادرة عن المركز للبيانات الشخصية الحساسة.",
+      "summary_en": "The Regulations require the security procedures and programmes issued by the Center to be applied. The controller must take steps to bind its staff to confidentiality, take technical measures to keep data confidential and prevent hacking, take technical and organisational measures that let it restore, reach and take stock of data in good time after a physical or technical incident, and test and assess the accuracy and integrity of data periodically under the Center's mechanisms. The processor must take measures to secure the processing operation, devices and media, and be able to restore and reach data in good time after any incident. When processing data to train artificial intelligence and emerging technologies, the processor must follow principles recognised locally, regionally and internationally so that no harm comes to the data subject. The Center's security standards for sensitive personal data must be followed.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "2" },
+        { "instrument": "exec-reg-816-2025", "article": "3" },
+        { "instrument": "exec-reg-816-2025", "article": "4" },
+        { "instrument": "exec-reg-816-2025", "article": "14", "note": "item 4" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "العقوبات الجنائية في القانون (بالجنيه المصري)، مع عدم الإخلال بأي عقوبة أشد في قانون آخر: المادة 36: غرامة من 100 ألف إلى مليون جنيه لكل حائز أو متحكم أو معالج جمع أو عالج أو أفشى أو أتاح أو تداول بيانات شخصية معالجة إلكترونياً في غير الأحوال المصرح بها قانوناً أو دون موافقة الشخص المعني؛ والحبس مدة لا تقل عن ستة أشهر وغرامة من 200 ألف إلى مليوني جنيه، أو إحدى العقوبتين، إذا كان ذلك مقابل منفعة مادية أو أدبية أو بقصد تعريض الشخص المعني للخطر أو الضرر. المادة 37: غرامة من 100 ألف إلى مليون جنيه لمن امتنع دون مقتضٍ قانوني عن تمكين الشخص المعني من حقوقه في المادة 2؛ وغرامة من 200 ألف إلى مليوني جنيه لمن جمع بيانات شخصية دون توافر شروط المادة 3. المادة 38: غرامة من 300 ألف إلى 3 ملايين جنيه لكل متحكم أو معالج لم يلتزم بواجباته في المواد 4 و5 و7. المادة 39: غرامة من 200 ألف إلى مليوني جنيه للممثل القانوني للشخص الاعتباري الذي لم يلتزم بالمادة 8. المادة 40: غرامة من 200 ألف إلى مليوني جنيه لمسؤول حماية البيانات الذي لم يلتزم بمقتضيات وظيفته في المادة 9، ومن 50 ألف إلى 500 ألف جنيه إذا وقعت الجريمة نتيجة إهماله. المادة 41: الحبس مدة لا تقل عن ثلاثة أشهر وغرامة من 500 ألف إلى 5 ملايين جنيه، أو إحدى العقوبتين، لمن تعامل على بيانات شخصية حساسة دون موافقة الشخص المعني أو في غير الأحوال المصرح بها قانوناً. المادة 42: العقوبة نفسها لمن خالف أحكام حركة البيانات عبر الحدود في المواد 14 و15 و16. المادة 43: غرامة من 200 ألف إلى مليوني جنيه لمن خالف أحكام التسويق الإلكتروني في المادتين 17 و18. المادة 45: غرامة من 500 ألف إلى 5 ملايين جنيه لمن خالف أحكام التراخيص أو التصاريح أو الاعتمادات. المادة 46: الحبس مدة لا تقل عن ستة أشهر وغرامة من 200 ألف إلى مليوني جنيه، أو إحدى العقوبتين، لمن منع أحد العاملين بالمركز ممن لهم صفة الضبطية القضائية من أداء عمله. المادة 44 تعاقب أعضاء مجلس إدارة المركز والعاملين به على مخالفة واجب السرية في المادة 24 بغرامة من 300 ألف إلى 3 ملايين جنيه. ويعاقَب المسؤول عن الإدارة الفعلية للشخص الاعتباري بالعقوبات نفسها إذا ثبت علمه وكان إخلاله بواجباته قد أسهم في وقوع الجريمة، ويكون الشخص الاعتباري مسؤولاً بالتضامن عن الوفاء بالتعويضات إذا ارتكب المخالفة أحد العاملين لديه باسمه ولصالحه (المادة 47). وتقضي المحكمة بنشر حكم الإدانة، وتُضاعف العقوبة في حديها الأدنى والأقصى في حالة العود، ويعاقَب على الشروع بنصف العقوبة (المادة 48). ويجوز الصلح أو التصالح وفق المادة 49. وتختص المحاكم الاقتصادية بنظر هذه الجرائم (المادة الخامسة من مواد الإصدار).",
+      "summary_en": "Criminal penalties in the law (in Egyptian pounds), without prejudice to any harsher penalty in another law. Art. 36: a fine of 100 thousand to 1 million for any holder, controller or processor who collects, processes, discloses, makes available or circulates electronically processed personal data outside the cases permitted by law or without the data subject's consent; imprisonment for not less than six months and a fine of 200 thousand to 2 million, or one of the two, if this is done for a material or moral benefit or with intent to expose the data subject to danger or harm. Art. 37: a fine of 100 thousand to 1 million for refusing without legal cause to let the data subject use his rights under art. 2; a fine of 200 thousand to 2 million for collecting personal data without the conditions of art. 3. Art. 38: a fine of 300 thousand to 3 million for any controller or processor who does not meet his duties under arts. 4, 5 and 7. Art. 39: a fine of 200 thousand to 2 million for the legal representative of a legal person who does not comply with art. 8. Art. 40: a fine of 200 thousand to 2 million for a data protection officer who does not meet the requirements of his post under art. 9, and 50 thousand to 500 thousand if the offence results from his negligence. Art. 41: imprisonment for not less than three months and a fine of 500 thousand to 5 million, or one of the two, for handling sensitive personal data without the data subject's consent or outside the cases permitted by law. Art. 42: the same penalty for breaching the cross-border rules in arts. 14, 15 and 16. Art. 43: a fine of 200 thousand to 2 million for breaching the electronic marketing rules in arts. 17 and 18. Art. 45: a fine of 500 thousand to 5 million for breaching the rules on licences, permits or accreditations. Art. 46: imprisonment for not less than six months and a fine of 200 thousand to 2 million, or one of the two, for preventing a Center employee with judicial-officer status from doing his work. Art. 44 punishes the Center's board members and staff who breach the secrecy duty in art. 24 with a fine of 300 thousand to 3 million. The person in charge of the actual management of a legal person faces the same penalties if his knowledge is proven and his breach of duty contributed to the offence, and the legal person is jointly liable for paying compensation where one of its staff committed the violation in its name and for its benefit (art. 47). The court orders publication of the conviction; on a repeat offence the minimum and maximum penalties are doubled; an attempt is punished with half the penalty (art. 48). Conciliation or settlement is possible under art. 49. The economic courts hear these offences (issuing article 5, not article 5 of the Law proper).",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "35" },
+        { "instrument": "law-151-2020", "article": "36" },
+        { "instrument": "law-151-2020", "article": "37" },
+        { "instrument": "law-151-2020", "article": "38" },
+        { "instrument": "law-151-2020", "article": "39" },
+        { "instrument": "law-151-2020", "article": "40" },
+        { "instrument": "law-151-2020", "article": "41" },
+        { "instrument": "law-151-2020", "article": "42" },
+        { "instrument": "law-151-2020", "article": "43" },
+        { "instrument": "law-151-2020", "article": "44" },
+        { "instrument": "law-151-2020", "article": "45" },
+        { "instrument": "law-151-2020", "article": "46" },
+        { "instrument": "law-151-2020", "article": "47" },
+        { "instrument": "law-151-2020", "article": "48" },
+        { "instrument": "law-151-2020", "article": "49" },
+        { "instrument": "law-151-2020", "article": "5", "note": "issuing article (مواد الإصدار), not article 5 of the Law proper: economic courts" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "dpo", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "الجزاءات الإدارية: مع عدم الإخلال بالمسؤولية المدنية والجنائية، ينذر الرئيس التنفيذي للمركز المخالف بالتوقف عن المخالفة وإزالة أسبابها أو آثارها خلال مدة يحددها. فإذا انقضت المدة دون تنفيذ جاز لمجلس إدارة المركز أن يصدر قراراً مسبباً بأحد الإجراءات الآتية: الإنذار بإيقاف الترخيص أو التصريح أو الاعتماد جزئياً أو كلياً لمدة محددة؛ إيقافه جزئياً أو كلياً؛ سحبه أو إلغاؤه جزئياً أو كلياً؛ نشر بيان بالمخالفات التي ثبت وقوعها في وسيلة إعلام واسعة الانتشار أو أكثر على نفقة المخالف؛ إخضاع المتحكم أو المعالج للإشراف الفني للمركز على نفقته.",
+      "summary_en": "Administrative sanctions: without prejudice to civil and criminal liability, the Center's chief executive warns the violator to stop the violation and remove its causes or effects within a period he sets. If that period passes without compliance, the Center's board may issue a reasoned decision to: warn that the licence, permit or accreditation will be suspended, in part or in whole, for a set period; suspend it in part or in whole; withdraw or cancel it in part or in whole; publish a statement of the proven violations in one or more widely circulated media at the violator's expense; or place the controller or processor under the Center's technical supervision at its own expense.",
+      "articles": [
+        { "instrument": "law-151-2020", "article": "30" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "لا تضع اللائحة عقوبات خاصة بها. لكنها تشترط على طالب الترخيص أو التصريح من الأشخاص الاعتبارية تقديم إقرار بالالتزام بالجزاءات المالية التي يقرها المركز عند مخالفة شروط الترخيص أو التصريح، وتتضمن متطلبات نماذج التراخيص إقراراً بالوفاء بالجزاءات المالية والتعويضات التي يقرها المركز. ولا يذكر النص مقدار هذه الجزاءات.",
+      "summary_en": "The Regulations set no penalties of their own. They do require a legal person applying for a licence or permit to declare that it accepts the financial sanctions the Center sets for breach of the licence or permit conditions, and the requirements for the licence forms include a declaration to pay the financial sanctions and compensation the Center sets. The text does not state the amounts of these sanctions.",
+      "articles": [
+        { "instrument": "exec-reg-816-2025", "article": "21", "note": "item 6" },
+        { "instrument": "exec-reg-816-2025", "article": "41", "note": "item 8" }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": ["controller", "processor", "regulator"],
+      "review": "unreviewed",
+      "verification": "verified"
+    }
+  ]
+}
