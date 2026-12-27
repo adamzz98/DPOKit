@@ -1,0 +1,96 @@
+{
+  "country": "JO",
+  "name_ar": "الأردن",
+  "name_en": "Jordan",
+  "instruments": [
+    {
+      "id": "law-24-2023",
+      "type": "law",
+      "title_ar": "قانون حماية البيانات الشخصية رقم (24) لسنة 2023",
+      "title_en": "Personal Data Protection Law No. (24) of 2023",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://web.archive.org/web/20230925234341/https://www.modee.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%AD%D9%85%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA_%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86%D9%8A.pdf",
+        "publisher": "Official Gazette pages 4338-4354 as posted by the Ministry of Digital Economy and Entrepreneurship (modee.gov.jo); copy retrieved from the Internet Archive",
+        "kind": "official_text_third_party_host",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "reg-28-2025",
+      "type": "regulation",
+      "title_ar": "نظام الإفصاح عن البيانات رقم (28) لسنة 2025",
+      "title_en": "Data Disclosure Regulation No. (28) of 2025",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://web.archive.org/web/20261021102731/https://modee.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D8%A5%D9%81%D8%B5%D8%A7%D8%AD_%D8%B9%D9%86__%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA_%D9%84%D8%B3%D9%86%D8%A9_2025.pdf",
+        "publisher": "Official Gazette pages 2259-2261 as posted by the Ministry of Digital Economy and Entrepreneurship (modee.gov.jo); copy retrieved from the Internet Archive",
+        "kind": "official_text_third_party_host",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "instr-security-measures-2025",
+      "type": "regulation",
+      "title_ar": "تعليمات التدابير الأمنية والتقنية والتنظيمية لسنة 2025",
+      "title_en": "Security, Technical and Organizational Measures Instructions of 2025",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://web.archive.org/web/20261021102734/https://modee.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D8%A8%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9_%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D9%8A%D8%A9_%D9%84%D8%B3%D9%86%D8%A9_2025.pdf",
+        "publisher": "Official Gazette pages 1882-1886 as posted by the Ministry of Digital Economy and Entrepreneurship (modee.gov.jo); copy retrieved from the Internet Archive",
+        "kind": "official_text_third_party_host",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "instr-register",
+      "type": "regulation",
+      "title_ar": "تعليمات سجل مسؤولي ومعالجي ومراقبي حماية البيانات",
+      "title_en": "Instructions on the Register of Data Protection Controllers, Processors and Officers",
+      "status": "in_force",
+      "in_force_since": null,
+      "source": {
+        "url": "https://web.archive.org/web/20261021102900/https://modee.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D8%B9%D8%AF%D8%AF_5980_(22).pdf",
+        "publisher": "Official Gazette pages 1197-1198 as posted by the Ministry of Digital Economy and Entrepreneurship (modee.gov.jo); copy retrieved from the Internet Archive",
+        "kind": "official_text_third_party_host",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    },
+    {
+      "id": "criteria-dpo-accreditation",
+      "type": "guideline",
+      "title_ar": "معايير اعتماد مراقب حماية البيانات الشخصية",
+      "title_en": "Criteria for Accrediting the Personal Data Protection Officer",
+      "status": "status_unclear",
+      "in_force_since": null,
+      "source": {
+        "url": "https://web.archive.org/web/20261021102736/https://modee.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%85%D8%B9%D8%A7%D9%8A%D9%8A%D8%B1_%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF_%D9%85%D8%B1%D8%A7%D9%82%D8%A8_%D8%AD%D9%85%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA_%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-0.pdf",
+        "publisher": "Personal Data Protection Council, as posted by the Ministry of Digital Economy and Entrepreneurship (modee.gov.jo); copy retrieved from the Internet Archive",
+        "kind": "official_text_third_party_host",
+        "language": "ar",
+        "retrieved": "2026-12-27"
+      }
+    }
+  ],
+  "regulator": {
+    "name_ar": "مجلس حماية البيانات الشخصية ووحدة حماية البيانات الشخصية في وزارة الاقتصاد الرقمي والريادة",
+    "name_en": "Personal Data Protection Council and the Personal Data Protection Unit at the Ministry of Digital Economy and Entrepreneurship",
+    "url": "https://www.modee.gov.jo"
+  },
+  "not_covered": [
+    "Regulations the law requires that were not retrieved: licences and permits (Art. 24(A)), conditions and procedures for obtaining and withdrawing prior consent (Art. 24(B)), the Unit's working procedures (Art. 24(D)), the regulation on data subject rights (Art. 4(D)) and the regulation referred to in Art. 6(A)(7). A ministry news item archived in September 2025 says the Cabinet approved a 'Regulation on Data Subject Rights of 2025'; its text was not retrieved. Files on the ministry site with 2024 dates in their names (licences and permits, data subject rights and consent, the Unit's procedures, processing exempt from prior consent) were not opened or used because their status (draft or issued) could not be established.",
+    "Documents on the ministry's list that were not read: the Council's working instructions of 2025, the Council decision adopting data subject request forms, the privacy-policy and DPIA guides, and the forms. Page 2 of the ministry's list was not available, so later instruments may exist. The archive index also shows a file in the same ministry folder whose name refers to Official Gazette issue 6038 dated 5-3-2026; it was not opened and what it contains is not known.",
+    "Rules set by the Central Bank of Jordan for the entities it supervises (the law defers to it in Art. 6(A)(6); the DPO criteria make it the accrediting body for those entities).",
+    "Other Jordanian laws that touch personal data (telecommunications, cybercrime, electronic transactions, health, banking secrecy, access to information).",
+    "The list of named organisations annexed to the DPO accreditation criteria (critical infrastructure sectors). It was read but is not reproduced here."
+  ],
+  "notes_en": "Sources: every text is a copy of a file hosted by the Ministry of Digital Economy and Entrepreneurship (modee.gov.jo) and was read from an Internet Archive snapshot, because neither official site could be reached: the ministry site did not respond and the Official Gazette site showed a human-verification page. The law, Regulation 28 and the two sets of Council instructions are reproductions of Official Gazette pages. The text layers of the Arabic PDFs are broken (digits substituted, letters dropped), so the first reader and the second reader both read the Arabic pages as images. The ministry's official English translation of the law was also read; the Arabic governs. Where the translation differs from the Arabic, the Arabic is followed: Art. 4(B)(7) (Arabic: from the controller to another controller; English: processor to processor), Art. 14(C) (Arabic: 'between' competent public bodies; English: 'with'), Art. 15(A) (banking operations are numbered item 6 in the Arabic and unnumbered in the English), Art. 16(A)(5) (Arabic: two security-agency representatives), Art. 20(B) (Arabic: 'infringement'; English: 'willful misconduct') and Art. 21(B) (Arabic adds 'at the violator's expense'). Dates: no retrieved page prints a gazette issue number or issue date; the gazette pages carry only page numbers. Regulation 28 prints 6/4/2025 as the date of the Cabinet decision and again under its text; that is not a gazette date. The number 5980 in the source link of the register instructions comes only from the ministry's file name and is not printed on the pages. No in-force date is therefore recorded for any instrument. In force: the law says it takes effect six months after its publication in the Official Gazette (Art. 1). It is treated as in force by inference, not from a printed date: the gazette pages were already on the ministry's site on 25 September 2023 (the date of the archive snapshot), so the six months had run by late March 2024 at the latest, and Regulation 28 of 2025 and the Council instructions were later issued under it. A ministry news item archived in September 2025 also says the law 'entered into force last March', without a day or year; no date is taken from it, and it has not been reconciled with the late-March-2024 bound, which is arithmetic from the snapshot date and is not printed in any text. The exact date must be confirmed from the gazette. Art. 23 gives every entity that handled data before the law took effect no more than one year from its entry into force to conform; the end of that year could not be computed either, though on the same inference it had passed by late March 2025. Regulation 28 and both sets of instructions say they take effect on publication in the Official Gazette, and the copies are gazette pages. The DPO accreditation criteria say they apply from the date the Council approves them; the document is on Council letterhead, shows no date or number and is not a gazette page, so its status is marked unclear and the obligations that rest only on it say so and are not marked verified. Types: 'instructions' (ta'limat) issued by the Council are binding subordinate rules; the schema has no such type, so they are recorded as 'regulation', and the Council criteria as 'guideline'. Article references: the Arabic texts letter their paragraphs in Arabic; this pack writes them in Latin letters, following the ministry's official English translation: أ=A, ب=B, ج=C, د=D, هـ=E, و=F, ز=G, ح=H, ط=I, ي=J, ك=K, ل=L, م=M.",
+  "notes_ar": "المصادر: جميع النصوص نسخ من ملفات منشورة على موقع وزارة الاقتصاد الرقمي والريادة (modee.gov.jo)، وقد قُرئت من لقطات محفوظة في أرشيف الإنترنت لتعذر الوصول إلى الموقعين الرسميين: موقع الوزارة لم يستجب وموقع الجريدة الرسمية عرض صفحة تحقق بشري. القانون والنظام رقم 28 وتعليمات المجلس صور لصفحات من الجريدة الرسمية. الطبقة النصية في ملفات PDF العربية معطوبة (أرقام مستبدلة وحروف ساقطة)، ولذلك قرأ القارئ الأول والقارئ الثاني الصفحات العربية كصور. قُرئت كذلك الترجمة الإنجليزية الرسمية للقانون المنشورة من الوزارة، والنص العربي هو المعتمد. وحيث تختلف الترجمة عن النص العربي اعتُمد العربي: المادة 4/ب/7 (العربي: من المسؤول إلى مسؤول آخر؛ الإنجليزي: من معالج إلى معالج)، المادة 14/ج (العربي: «بين» الجهات العامة المختصة؛ الإنجليزي: «مع»)، المادة 15/أ (العمليات المصرفية بند مرقم 6 في العربي وغير مرقم في الإنجليزي)، المادة 16/أ/5 (العربي: ممثلين اثنين عن الأجهزة الأمنية)، المادة 20/ب (العربي: «التعدي»؛ الإنجليزي: willful misconduct)، المادة 21/ب (العربي يضيف «على نفقة المخالف»). التواريخ: لا تحمل أي صفحة مسترجعة رقم عدد الجريدة الرسمية ولا تاريخه؛ صفحات الجريدة تحمل أرقام الصفحات فقط. يحمل النظام رقم 28 التاريخ 6/4/2025 بوصفه تاريخ قرار مجلس الوزراء ثم مرة أخرى أسفل النص، وهذا ليس تاريخ الجريدة. والرقم 5980 الوارد في رابط مصدر تعليمات السجل مأخوذ من اسم الملف على موقع الوزارة فقط وليس مطبوعاً على الصفحات. ولذلك لم يُسجَّل تاريخ نفاذ لأي نص. النفاذ: ينص القانون على أن يُعمل به بعد ستة أشهر من تاريخ نشره في الجريدة الرسمية (المادة 1). وقد عُدَّ نافذاً استنتاجاً لا استناداً إلى تاريخ مطبوع: فصفحات الجريدة كانت منشورة على موقع الوزارة في 25 أيلول 2023 (تاريخ لقطة الأرشيف)، فتكون الأشهر الستة قد انقضت في أواخر آذار 2024 على أبعد تقدير، ثم صدر بمقتضاه النظام رقم 28 لسنة 2025 وتعليمات المجلس. ويذكر خبر للوزارة مؤرشف في أيلول 2025 أن القانون «دخل حيز التنفيذ في آذار الماضي» دون ذكر اليوم أو السنة؛ ولم يُؤخذ منه أي تاريخ، ولم يُوفَّق بينه وبين حد أواخر آذار 2024 المذكور أعلاه، وهذا الحد حساب من تاريخ لقطة الأرشيف وليس مطبوعاً في أي نص. يجب التأكد من التاريخ الدقيق من الجريدة الرسمية. تمنح المادة 23 جميع الجهات التي كانت تتعامل بالبيانات قبل نفاذ القانون مدة لا تتجاوز سنة من تاريخ نفاذه لتوفيق أوضاعها، ولم يمكن حساب نهاية هذه السنة كذلك، وإن كانت بالاستنتاج نفسه قد انقضت في أواخر آذار 2025 على أبعد تقدير. النظام رقم 28 والتعليمات تنص على العمل بها من تاريخ نشرها في الجريدة الرسمية، والنسخ المقروءة صفحات من الجريدة. أما معايير اعتماد المراقب فتنص على العمل بها من تاريخ إقرارها من المجلس، والوثيقة على ورق المجلس ولا تحمل تاريخاً ولا رقماً وليست صفحة من الجريدة، ولذلك وُصفت حالتها بأنها غير واضحة، والبنود التي تستند إليها وحدها تذكر ذلك ولم توصف بأنها مُتحقَّق منها. الأنواع: التعليمات الصادرة عن المجلس قواعد ملزمة، ولا يوجد لها نوع في المخطط، فسُجلت بنوع «regulation»، وسُجلت معايير المجلس بنوع «guideline». الإحالات: كُتبت حروف الفقرات بالحروف اللاتينية وفق الترجمة الإنجليزية الرسمية (أ=A، ب=B، ج=C، د=D، هـ=E، و=F، ز=G، ح=H، ط=I، ي=J، ك=K، ل=L، م=M)."
+}
