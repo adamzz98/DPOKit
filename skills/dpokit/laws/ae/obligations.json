@@ -24,7 +24,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "scope",
@@ -155,7 +156,8 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "data_subject_rights",
@@ -284,7 +286,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "retention",
@@ -329,7 +332,8 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "sensitive_data",

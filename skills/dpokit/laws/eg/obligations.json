@@ -98,7 +98,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "lawful_basis_consent",
@@ -214,7 +215,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "data_subject_rights",
@@ -511,7 +513,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "breach_notification",
@@ -678,7 +681,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "sensitive_data",
@@ -713,7 +717,8 @@
         "dpo"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "sensitive_data",
@@ -839,7 +844,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "records_of_processing",
@@ -908,7 +914,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "security_measures",
@@ -977,7 +984,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "penalties",
@@ -1103,7 +1111,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "penalties",
@@ -1130,7 +1139,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     }
   ]
 }

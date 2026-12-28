@@ -232,7 +232,8 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "data_subject_rights",
@@ -259,7 +260,8 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "data_subject_rights",
@@ -304,7 +306,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "dpo",
@@ -351,7 +354,8 @@
         "dpo"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "registration_licensing",
@@ -388,7 +392,8 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "registration_licensing",
@@ -430,7 +435,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "breach_notification",
@@ -600,7 +606,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "sensitive_data",
@@ -683,7 +690,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "direct_marketing",
@@ -754,7 +762,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "records_of_processing",
@@ -828,7 +837,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "security_measures",
@@ -951,7 +961,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     }
   ]
 }

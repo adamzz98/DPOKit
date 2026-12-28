@@ -448,7 +448,8 @@
         "dpo"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "dpo",
@@ -646,7 +647,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "cross_border_transfer",
@@ -813,7 +815,8 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "children_data",
@@ -863,7 +866,8 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "direct_marketing",
@@ -1004,7 +1008,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "penalties",

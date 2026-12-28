@@ -249,7 +249,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "data_subject_rights",
@@ -274,7 +275,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "data_subject_rights",
@@ -425,7 +427,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "registration_licensing",
@@ -535,7 +538,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "cross_border_transfer",
@@ -689,7 +693,8 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "direct_marketing",
@@ -803,7 +808,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "security_measures",
@@ -936,7 +942,8 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "unverified"
+      "verification": "unverified",
+      "unverified_reason": "text_unclear"
     },
     {
       "category": "penalties",
