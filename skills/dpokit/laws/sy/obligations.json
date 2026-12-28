@@ -227,8 +227,8 @@
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "لصاحب البيانات حق الشكوى عند الاعتداء على حقه في حماية بياناته، أو الامتناع عن تمكينه من حقوقه، أو ضد قرارات مسؤول حماية البيانات في طلباته. تُقدَّم الشكوى إلى الهيئة، فتصدر قرارها خلال ثلاثين يوماً من تقديمها وتخطر الطرفين، وعلى المشكو منه تنفيذ القرار خلال سبعة أيام عمل من تبلّغه وإعلام الهيئة بالتنفيذ. وتضيف التعليمات مرحلة لا تذكرها المادة 34 من القانون: لصاحب البيانات أو كل ذي صفة تقديم طلب اعتراض على المعالجة (تتحدث المادة 10(ج) عن استجابة المتحكم أو المعالج له) أو تظلم لدى مسؤول حماية البيانات، فإذا لم يُستجب له خلال سبعة أيام عمل من تقديمه جاز تقديم شكوى إلى الهيئة، وعليها إبلاغ المتحكم أو المعالج بها وطلب رده.",
-      "summary_en": "The data subject may complain about an infringement of their data protection right, a refusal to let them exercise their rights, or the data protection officer's decisions on their requests. The complaint goes to the Authority, which decides within thirty days of its filing and notifies both sides; the respondent must carry out the decision within seven working days of being notified and tell the Authority. The Instructions add a step that the Law's Article 34 does not mention: the data subject, or anyone with standing, may file an objection to the processing (art. 10(ج) speaks of the controller or processor answering it) or a grievance with the data protection officer; with no response within seven working days of filing, a complaint may be made to the Authority, which must inform the controller or processor and ask for its reply.",
+      "summary_ar": "لصاحب البيانات حق الشكوى عند الاعتداء على حقه في حماية بياناته، أو الامتناع عن تمكينه من حقوقه، أو ضد قرارات مسؤول حماية البيانات في طلباته. تُقدَّم الشكوى إلى الهيئة، فتصدر قرارها خلال ثلاثين يوماً من تقديمها وتخطر الطرفين، وعلى المشكو منه تنفيذ القرار خلال سبعة أيام عمل من تبلّغه وإعلام الهيئة بالتنفيذ. وتضيف التعليمات مرحلة لا تذكرها المادة 34 من القانون: لصاحب البيانات أو كل ذي صفة، عند علمه بمعالجة بياناته بما يخالف أحكام القانون والحقوق والحريات الأساسية لصاحب البيانات، تقديم طلب اعتراض على المعالجة (تتحدث المادة 10(ج) عن استجابة المتحكم أو المعالج له) أو تظلم لدى مسؤول حماية البيانات، فإذا لم يُستجب له خلال سبعة أيام عمل من تقديمه جاز تقديم شكوى إلى الهيئة، وعليها إبلاغ المتحكم أو المعالج بها وطلب رده.",
+      "summary_en": "The data subject may complain about an infringement of their data protection right, a refusal to let them exercise their rights, or the data protection officer's decisions on their requests. The complaint goes to the Authority, which decides within thirty days of its filing and notifies both sides; the respondent must carry out the decision within seven working days of being notified and tell the Authority. The Instructions add a step that the Law's Article 34 does not mention: the data subject, or anyone with standing, on learning that the data is processed contrary to the Law and to the data subject's fundamental rights and freedoms, may file an objection to the processing (art. 10(ج) speaks of the controller or processor answering it) or a grievance with the data protection officer; with no response within seven working days of filing, a complaint may be made to the Authority, which must inform the controller or processor and ask for its reply.",
       "articles": [
         {
           "instrument": "law-12-2024",
@@ -249,7 +249,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
@@ -274,7 +274,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
@@ -425,7 +425,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -535,7 +535,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "cross_border_transfer",
@@ -611,8 +611,8 @@
     {
       "category": "sensitive_data",
       "status": "found",
-      "summary_ar": "البيانات الشخصية الحساسة هي ما يفصح عن الصحة النفسية أو العقلية أو البدنية أو الجينية، وبيانات القياسات الحيوية، والبيانات المالية، والمعتقدات الدينية، والآراء السياسية، والحالة الجنائية، وبيانات الأطفال وفاقدي الأهلية. تُحظر معالجتها إلا بترخيص أو تصريح من الهيئة، وتلزم موافقة كتابية وصريحة من صاحب البيانات عدا الأحوال المصرح بها قانوناً. بحسب التعليمات يجب أن يبيّن سجل الموافقة أن الموافقة على البيانات الحساسة كتابية وصريحة، ويُحدَّد في طلب الترخيص هل البيانات شخصية أم حساسة أم كلاهما، وتُحظر مشاركة البيانات الحساسة إلا بموافقة الهيئة. وتشدَّد العقوبة الجزائية إذا تعلق الفعل ببيانات حساسة.",
-      "summary_en": "Sensitive personal data is data revealing mental, psychological, physical or genetic health, biometric data, financial data, religious beliefs, political opinions, criminal status, and the data of children and of persons lacking legal capacity. Processing it is prohibited without a licence or permit from the Authority, and needs the data subject's written and explicit consent, except in cases authorised by law. Under the Instructions the consent record must show that consent for sensitive data was written and explicit, the licence application must say whether the data is personal, sensitive or both, and sharing sensitive data is barred without the Authority's approval. The criminal penalty is heavier where the act concerns sensitive data.",
+      "summary_ar": "البيانات الشخصية الحساسة هي ما يفصح عن الصحة النفسية أو العقلية أو البدنية أو الجينية، وبيانات القياسات الحيوية، والبيانات المالية، والمعتقدات الدينية، والآراء السياسية، والحالة الجنائية، وبيانات الأطفال وفاقدي الأهلية. تُحظر معالجتها إلا بترخيص أو تصريح من الهيئة، وتلزم موافقة كتابية وصريحة من صاحب البيانات عدا الأحوال المصرح بها قانوناً. بحسب التعليمات يجب أن يبيّن سجل الموافقة أن الموافقة على البيانات الحساسة كتابية وصريحة، ويُحدَّد في طلب الترخيص أو التصريح هل البيانات شخصية أم حساسة أم كلاهما، وتُحظر مشاركة البيانات الحساسة إلا بموافقة الهيئة. وتشدَّد العقوبة الجزائية إذا تعلق الفعل ببيانات حساسة.",
+      "summary_en": "Sensitive personal data is data revealing mental, psychological, physical or genetic health, biometric data, financial data, religious beliefs, political opinions, criminal status, and the data of children and of persons lacking legal capacity. Processing it is prohibited without a licence or permit from the Authority, and needs the data subject's written and explicit consent, except in cases authorised by law. Under the Instructions the consent record must show that consent for sensitive data was written and explicit, the licence or permit application must say whether the data is personal, sensitive or both, and sharing sensitive data is barred without the Authority's approval. The criminal penalty is heavier where the act concerns sensitive data.",
       "articles": [
         {
           "instrument": "law-12-2024",
@@ -689,7 +689,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "direct_marketing",
@@ -803,7 +803,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "security_measures",
@@ -920,7 +920,7 @@
       "category": "penalties",
       "status": "found",
       "summary_ar": "غرامات مالية تُفرض بقرار من الهيئة (بالليرة السورية كما وردت في النص): 1,000,000 عند امتناع المتحكم أو المعالج عن تمكين صاحب البيانات من حقوقه في المادة 3؛ 5,000,000 على المتحكم الذي يخالف البنود 1 إلى 8 من الفقرة (أ) من المادة 5، و10,000,000 إذا خالف البنود 9 إلى 13 منها؛ 15,000,000 على المعالج الذي يخالف المادة 6؛ 3,000,000 على الممثل القانوني للشخص الاعتباري الذي لا يلتزم بالمادة 9 (تعيين مسؤول حماية البيانات)؛ 10,000,000 على مسؤول حماية البيانات الذي يخالف أحد واجباته في المادة 10؛ 4,000,000 على المتحكم أو المعالج الذي لا يتبع إجراءات المادة 11 عند طلب إتاحة البيانات؛ 3,000,000 على من يخالف أحكام التسويق الإلكتروني في المادتين 17 و18؛ 3,000,000 على عضو مجلس الإدارة أو العامل في الهيئة الذي يخالف المادة 23؛ و10,000,000 على المتحكم أو المعالج الذي يخالف أحكام التراخيص أو التصاريح أو الاعتماديات الممنوحة له. مقدمة الوزارة المطبوعة قبل نص القانون تذكر أن العقوبات المالية قد تصل إلى 12 مليون ليرة؛ أما المادة 36(ج) نفسها فتنص على 15,000,000، وهذا الملخص يتبع المواد.",
-      "summary_en": "Fines imposed by decision of the Authority (Syrian pounds, as printed in the text): 1,000,000 where a controller or processor refuses to let the data subject exercise the Article 3 rights; 5,000,000 on a controller breaching items 1 to 8 of Article 5(أ), and 10,000,000 for items 9 to 13; 15,000,000 on a processor breaching Article 6; 3,000,000 on the legal representative of a legal person that does not comply with Article 9 (appointing a data protection officer); 10,000,000 on a data protection officer breaching one of the Article 10 duties; 4,000,000 on a controller or processor not following the Article 11 procedure for requests to make data available; 3,000,000 on anyone breaching the electronic marketing rules in Articles 17 and 18; 3,000,000 on a board member or member of the Authority's staff breaching Article 23; and 10,000,000 on a controller or processor breaching the terms of its licences, permits or accreditations. The ministry's introduction printed above the text of the Law says fines may reach 12 million pounds; Article 36(ج) itself prints 15,000,000, and this summary follows the articles.",
+      "summary_en": "Fines imposed by decision of the Authority (Syrian pounds, as printed in the text): 1,000,000 where a controller or processor refuses to let the data subject exercise the Article 3 rights; 5,000,000 on a controller breaching items 1 to 8 of Article 5(أ), and 10,000,000 for items 9 to 13; 15,000,000 on a processor breaching Article 6; 3,000,000 on every legal representative of a legal person, for not complying with Article 9 (appointing a data protection officer); 10,000,000 on a data protection officer breaching one of the Article 10 duties; 4,000,000 on a controller or processor not following the Article 11 procedure for requests to make data available; 3,000,000 on anyone breaching the electronic marketing rules in Articles 17 and 18; 3,000,000 on a board member or member of the Authority's staff breaching Article 23; and 10,000,000 on a controller or processor breaching the terms of its licences, permits or accreditations. The ministry's introduction printed above the text of the Law says fines may reach 12 million pounds; Article 36(ج) itself prints 15,000,000, and this summary follows the articles.",
       "articles": [
         {
           "instrument": "law-12-2024",
@@ -936,7 +936,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
