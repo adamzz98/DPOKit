@@ -25,13 +25,159 @@
     "url": "https://www.economy.gov.lb"
   },
   "not_covered": [
-    "The other parts of Law 81/2018: electronic writing, evidence and signatures (Part I, arts. 4-29), e-commerce and electronic banking (Part II, arts. 30-64, except art. 32), communication to the public by digital means and technical service providers, including their duty to keep traffic data in art. 72 (Part III, arts. 65-77), domain names (Part IV, arts. 78-84), computer and bank-card offences, Penal Code amendments and the seizure of digital evidence (Part VI, arts. 110-127, except art. 117), consumer-law amendments (Part VII, arts. 128-130). They were read but are not summarised.",
+    "The other parts of Law 81/2018: electronic writing, evidence and signatures (Part I, arts. 4-29), e-commerce and electronic banking (Part II, arts. 30-64, except arts. 32 and 40), communication to the public by digital means and technical service providers (Part III, arts. 65-77, except the reference in art. 71 to arts. 30-32 and the keeping duties and penalty in arts. 72, 74 and 77), domain names (Part IV, arts. 78-84), computer and bank-card offences, Penal Code amendments and the seizure of digital evidence (Part VI, arts. 110-127, except art. 117), consumer-law amendments (Part VII, arts. 128-130). They were read but are not summarised.",
     "Decree No. 14115 of 18 October 2024 applying art. 8 of Law 81/2018 (official electronic deeds; Official Gazette no. 43 of 24 October 2024): it is not a personal-data text.",
     "Any decree exempting further processing from declaration or licence (art. 94) or setting details of application (art. 134), and any declaration form or procedure of the Ministry of Economy and Trade: none was found and none was retrieved.",
     "Laws that art. 132 says must be respected when applying the law: the Banking Secrecy Law of 3 September 1956, art. 151 of the Code of Money and Credit, Law 133 of 26 October 1999 on the tasks of the Banque du Liban, Law 140 of 27 October 1999 on the secrecy of communications, and professional ethics rules set by law.",
     "The legal and regulatory texts on public registers, public files and medical files that art. 104 refers to, and general Penal Code rules.",
     "Banque du Liban regulations and other sector rules."
   ],
-  "notes_en": "This pack covers Part V of Law 81/2018 (arts. 85-109, protection of personal data), the personal-data definitions in art. 1, the rule on unsolicited marketing messages in art. 32 with its fine in art. 117, and art. 132 on other laws to be respected. The whole law (136 articles) was read in Arabic. Source: the text was read from the legal database of the Lebanese University's legal informatics centre. It is a re-keyed database copy with visible typing slips, not a scan of the Official Gazette. No number in this pack (article numbers, time limits, fines) was checked against the printed gazette, neither by the author nor by the second reader, who used the same saved copy; check each one there before relying on it. The entry on art. 32 and art. 117 was written by the second reader and then checked against the same saved copy by a third. The official gazette website (jo.pcm.gov.lb) is open to paying subscribers only and was not used; the UN ESCWA portal entry was behind an automated-access check and was not read. In force: the issuing article and art. 136 say the law applies three months after its publication in the Official Gazette; the database gives the publication as gazette no. 45 of 18 October 2018 and lists the law under legislation in force; the in_force status rests on those two things. Counting three months from the database's publication date gives January 2019, but that is arithmetic, not a date printed in the text or the gazette, so in_force_since is null. The database copy shows no amendment marker on arts. 32, 85-109 or 117. Authority: the law names no data-protection authority. Declarations go to the Ministry of Economy and Trade (art. 95), which also publishes the list of declared or licensed automated processing (art. 98); licences are issued by the Ministers of National Defence and of Interior and Municipalities jointly, the Minister of Justice or the Minister of Public Health depending on the data (art. 97), or by the Council of Ministers in the case of art. 104; rights are enforced before the courts (art. 102). Points in the text to be aware of: (1) art. 101 gives ten days to act on a correction request, while art. 107 punishes refusing to answer an access or correction request within ten working days; (2) art. 96 item 7, as retrieved, asks for the identity and address of the controller when the controller resides outside Lebanon, which repeats item 6, while art. 98 item 4 speaks of the controller's representative in that case; (3) in art. 94 the eighth exemption is printed after an unnumbered paragraph on exemptions by decree; (4) the law does not define a processor: art. 96 item 10 only mentions a subcontractor; (5) art. 109 refers to 'paragraph 3 of art. 106', but the saved copy prints the three cases of art. 106 without numbers, so which case needs a complaint should be confirmed in the printed gazette. Fines are given in Lebanese pounds as printed in the 2018 text.",
-  "notes_ar": "تغطي هذه الحزمة الباب الخامس من القانون رقم 81/2018 (المواد 85 إلى 109، حماية البيانات ذات الطابع الشخصي)، والتعريفات الخاصة بالبيانات الشخصية في المادة 1، وقاعدة رسائل التسويق غير المستدرجة في المادة 32 مع غرامتها في المادة 117، والمادة 132 عن القوانين الأخرى الواجب مراعاتها. قُرئ القانون كاملاً (136 مادة) بالعربية. المصدر: قُرئ النص من قاعدة التشريعات لدى مركز المعلوماتية القانونية في الجامعة اللبنانية. هو نسخة من قاعدة بيانات أُعيد إدخال نصها وفيها أخطاء طباعية ظاهرة، وليس صورة عن الجريدة الرسمية. لم يُقابَل أي رقم في هذه الحزمة (أرقام المواد والمهل والغرامات) بالجريدة الرسمية المطبوعة، لا من كاتب الحزمة ولا من القارئ الثاني الذي استعمل النسخة المحفوظة نفسها؛ فيجب التحقق من كل رقم هناك قبل الاعتماد عليه. القاعدة الخاصة بالمادتين 32 و117 كتبها القارئ الثاني ثم راجعها قارئ ثالث على النسخة المحفوظة نفسها. موقع الجريدة الرسمية (jo.pcm.gov.lb) متاح للمشتركين بمقابل فقط ولم يُستعمل؛ وصفحة بوابة الإسكوا كانت خلف فحص للدخول الآلي ولم تُقرأ. السريان: تنص مادة الإصدار والمادة 136 على أن يُعمل بالقانون بعد ثلاثة أشهر من نشره في الجريدة الرسمية؛ وتذكر قاعدة البيانات أن النشر كان في العدد 45 بتاريخ 18 تشرين الأول 2018 وتدرج القانون ضمن التشريعات النافذة؛ وعلى هذين الأمرين تستند حالة «نافذ» في هذه الحزمة. حساب ثلاثة أشهر من تاريخ النشر الوارد في قاعدة البيانات يعطي كانون الثاني 2019، لكنه حساب وليس تاريخاً مذكوراً في النص أو في الجريدة الرسمية، ولذلك تُرك حقل تاريخ السريان فارغاً. لا تُظهر نسخة قاعدة البيانات أي إشارة تعديل على المواد 32 و85 إلى 109 و117. الجهة المختصة: لا يسمّي القانون هيئة لحماية البيانات. تُقدَّم التصاريح إلى وزارة الاقتصاد والتجارة (المادة 95) وهي التي تنشر لائحة المعالجات الممكننة المصرح عنها أو المرخص بها (المادة 98)؛ أما التراخيص فتصدر بقرار مشترك عن وزيري الدفاع الوطني والداخلية والبلديات أو عن وزير العدل أو عن وزير الصحة العامة بحسب نوع البيانات (المادة 97)، أو عن مجلس الوزراء في حالة المادة 104؛ وتُحمى الحقوق أمام المحاكم (المادة 102). نقاط في النص ينبغي الانتباه لها: (1) تمنح المادة 101 مهلة عشرة أيام لتنفيذ طلب التصحيح، بينما تعاقب المادة 107 على رفض الإجابة عن طلب الاطلاع أو التصحيح خلال عشرة أيام عمل؛ (2) البند 7 من المادة 96 كما ورد في النص المسترجع يطلب هوية وعنوان المسؤول عن المعالجة إذا كان مقيماً خارج لبنان، وهو تكرار للبند 6، بينما يتحدث البند 4 من المادة 98 عن ممثل المسؤول في هذه الحالة؛ (3) في المادة 94 ورد الإعفاء الثامن بعد فقرة غير مرقمة تتعلق بالإعفاء بمرسوم؛ (4) لا يعرّف القانون «المعالج» لحساب الغير: البند 10 من المادة 96 يذكر فقط الملتزم من الباطن؛ (5) تحيل المادة 109 إلى «الفقرة 3 من المادة 106»، لكن النسخة المحفوظة تورد حالات المادة 106 الثلاث دون ترقيم، فينبغي التأكد من الجريدة الرسمية المطبوعة من الحالة التي تتوقف ملاحقتها على شكوى. الغرامات مذكورة بالليرة اللبنانية كما وردت في نص سنة 2018."
+  "notes_en": "This pack covers Part V of Law 81/2018 (arts. 85-109, protection of personal data), the personal-data definitions in art. 1, the rule on unsolicited marketing messages in art. 32 with its fine in art. 117 and its court enforcement in art. 40, and art. 132 on other laws to be respected. The whole law (136 articles) was read in Arabic. Source: the text was read from the legal database of the Lebanese University's legal informatics centre. It is a re-keyed database copy with visible typing slips, not a scan of the Official Gazette. No number in this pack (article numbers, time limits, fines) was checked against the printed gazette, neither by the author nor by the second reader, who used the same saved copy; check each one there before relying on it. The entry on art. 32 and art. 117 was written by the second reader and then checked against the same saved copy by a third. A further read (who is bound, what kind of rule, when it applies) used the same saved copy; it added the entries on art. 102 and art. 40 and the lawyer questions. The official gazette website (jo.pcm.gov.lb) is open to paying subscribers only and was not used; the UN ESCWA portal entry was behind an automated-access check and was not read. In force: the issuing article and art. 136 say the law applies three months after its publication in the Official Gazette; the database gives the publication as gazette no. 45 of 18 October 2018 and lists the law under legislation in force; the in_force status rests on those two things. Counting three months from the database's publication date gives January 2019, but that is arithmetic, not a date printed in the text or the gazette, so in_force_since is null. The database copy shows no amendment marker on arts. 32, 85-109 or 117. Authority: the law names no data-protection authority. Declarations go to the Ministry of Economy and Trade (art. 95), which also publishes the list of declared or licensed automated processing (art. 98); licences are issued by the Ministers of National Defence and of Interior and Municipalities jointly, the Minister of Justice or the Minister of Public Health depending on the data (art. 97), or by the Council of Ministers in the case of art. 104; rights are enforced before the courts (art. 102). Points in the text to be aware of: (1) art. 101 gives ten days to act on a correction request, while art. 107 punishes refusing to answer an access or correction request within ten working days; (2) art. 96 item 7, as retrieved, asks for the identity and address of the controller when the controller resides outside Lebanon, which repeats item 6, while art. 98 item 4 speaks of the controller's representative in that case; (3) in art. 94 the eighth exemption is printed after an unnumbered paragraph on exemptions by decree; (4) the law does not define a processor: art. 96 item 10 only mentions a subcontractor; (5) art. 109 refers to 'paragraph 3 of art. 106', but the saved copy prints the three cases of art. 106 without numbers, so which case needs a complaint should be confirmed in the printed gazette. Fines are given in Lebanese pounds as printed in the 2018 text.",
+  "notes_ar": "تغطي هذه الحزمة الباب الخامس من القانون رقم 81/2018 (المواد 85 إلى 109، حماية البيانات ذات الطابع الشخصي)، والتعريفات الخاصة بالبيانات الشخصية في المادة 1، وقاعدة رسائل التسويق غير المستدرجة في المادة 32 مع غرامتها في المادة 117 وإنفاذها القضائي في المادة 40، والمادة 132 عن القوانين الأخرى الواجب مراعاتها. قُرئ القانون كاملاً (136 مادة) بالعربية. المصدر: قُرئ النص من قاعدة التشريعات لدى مركز المعلوماتية القانونية في الجامعة اللبنانية. هو نسخة من قاعدة بيانات أُعيد إدخال نصها وفيها أخطاء طباعية ظاهرة، وليس صورة عن الجريدة الرسمية. لم يُقابَل أي رقم في هذه الحزمة (أرقام المواد والمهل والغرامات) بالجريدة الرسمية المطبوعة، لا من كاتب الحزمة ولا من القارئ الثاني الذي استعمل النسخة المحفوظة نفسها؛ فيجب التحقق من كل رقم هناك قبل الاعتماد عليه. القاعدة الخاصة بالمادتين 32 و117 كتبها القارئ الثاني ثم راجعها قارئ ثالث على النسخة المحفوظة نفسها. وأضافت قراءة لاحقة (مَن المُلزَم، وما نوع القاعدة، ومتى تسري)، على النسخة المحفوظة نفسها، البندين الخاصين بالمادتين 102 و40 وأسئلة المحامي. موقع الجريدة الرسمية (jo.pcm.gov.lb) متاح للمشتركين بمقابل فقط ولم يُستعمل؛ وصفحة بوابة الإسكوا كانت خلف فحص للدخول الآلي ولم تُقرأ. السريان: تنص مادة الإصدار والمادة 136 على أن يُعمل بالقانون بعد ثلاثة أشهر من نشره في الجريدة الرسمية؛ وتذكر قاعدة البيانات أن النشر كان في العدد 45 بتاريخ 18 تشرين الأول 2018 وتدرج القانون ضمن التشريعات النافذة؛ وعلى هذين الأمرين تستند حالة «نافذ» في هذه الحزمة. حساب ثلاثة أشهر من تاريخ النشر الوارد في قاعدة البيانات يعطي كانون الثاني 2019، لكنه حساب وليس تاريخاً مذكوراً في النص أو في الجريدة الرسمية، ولذلك تُرك حقل تاريخ السريان فارغاً. لا تُظهر نسخة قاعدة البيانات أي إشارة تعديل على المواد 32 و85 إلى 109 و117. الجهة المختصة: لا يسمّي القانون هيئة لحماية البيانات. تُقدَّم التصاريح إلى وزارة الاقتصاد والتجارة (المادة 95) وهي التي تنشر لائحة المعالجات الممكننة المصرح عنها أو المرخص بها (المادة 98)؛ أما التراخيص فتصدر بقرار مشترك عن وزيري الدفاع الوطني والداخلية والبلديات أو عن وزير العدل أو عن وزير الصحة العامة بحسب نوع البيانات (المادة 97)، أو عن مجلس الوزراء في حالة المادة 104؛ وتُحمى الحقوق أمام المحاكم (المادة 102). نقاط في النص ينبغي الانتباه لها: (1) تمنح المادة 101 مهلة عشرة أيام لتنفيذ طلب التصحيح، بينما تعاقب المادة 107 على رفض الإجابة عن طلب الاطلاع أو التصحيح خلال عشرة أيام عمل؛ (2) البند 7 من المادة 96 كما ورد في النص المسترجع يطلب هوية وعنوان المسؤول عن المعالجة إذا كان مقيماً خارج لبنان، وهو تكرار للبند 6، بينما يتحدث البند 4 من المادة 98 عن ممثل المسؤول في هذه الحالة؛ (3) في المادة 94 ورد الإعفاء الثامن بعد فقرة غير مرقمة تتعلق بالإعفاء بمرسوم؛ (4) لا يعرّف القانون «المعالج» لحساب الغير: البند 10 من المادة 96 يذكر فقط الملتزم من الباطن؛ (5) تحيل المادة 109 إلى «الفقرة 3 من المادة 106»، لكن النسخة المحفوظة تورد حالات المادة 106 الثلاث دون ترقيم، فينبغي التأكد من الجريدة الرسمية المطبوعة من الحالة التي تتوقف ملاحقتها على شكوى. الغرامات مذكورة بالليرة اللبنانية كما وردت في نص سنة 2018.",
+  "lawyer_questions": [
+    {
+      "question_en": "Where processing falls under an exemption in art. 94 (for example data on employees, members or customers, or prior consent) but concerns health, genetic identity, sexual life, or offences and court proceedings, is the art. 97 licence still required, and is the art. 91 ban lifted without it?",
+      "question_ar": "إذا كانت المعالجة مشمولة بأحد إعفاءات المادة 94 (كبيانات الأجراء أو الأعضاء أو الزبائن، أو الموافقة المسبقة) لكنها تتناول الحالة الصحية أو الهوية الوراثية أو الحياة الجنسية أو الجرائم والدعاوى القضائية، فهل يبقى ترخيص المادة 97 مطلوباً، وهل يرتفع منع المادة 91 بدونه؟",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "91"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "94"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "97"
+        }
+      ]
+    },
+    {
+      "question_en": "Must the declaration to the Ministry of Economy and Trade be filed before collection and processing start, given that art. 95 speaks of «من يرغب بجمع البيانات ذات الطابع الشخصي ومعالجتها» and art. 106 of «دون الاستحصال على ترخيص مسبق قبل المباشرة بعمله», and must it be filed again when the declared particulars change?",
+      "question_ar": "هل يجب تقديم التصريح إلى وزارة الاقتصاد والتجارة قبل البدء بالجمع والمعالجة، علماً أن المادة 95 تتحدث عن «من يرغب بجمع البيانات ذات الطابع الشخصي ومعالجتها» والمادة 106 عن «دون الاستحصال على ترخيص مسبق قبل المباشرة بعمله»، وهل يجب تقديمه من جديد إذا تغيّرت البيانات المصرَّح بها؟",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "95"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "96"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "106"
+        }
+      ]
+    },
+    {
+      "question_en": "What retention period is lawful for processing that art. 94 exempts from declaration and licence, when art. 90 makes keeping the data lawful only for the period stated in the declaration or in the licence decision?",
+      "question_ar": "ما مدة الحفظ المشروعة للمعالجات التي تعفيها المادة 94 من التصريح والترخيص، ما دامت المادة 90 لا تجيز الحفظ إلا خلال المدة المبينة في التصريح أو في قرار الترخيص؟",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "90"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "94"
+        }
+      ]
+    },
+    {
+      "question_en": "Does a controller have ten days (art. 101) or ten working days (art. 107) to act on a correction request, and does the ten-working-day period of art. 107 also govern access requests, for which art. 99 sets no period?",
+      "question_ar": "هل مهلة المسؤول عن المعالجة لتنفيذ طلب التصحيح عشرة أيام (المادة 101) أم عشرة أيام عمل (المادة 107)، وهل تسري مهلة عشرة أيام العمل الواردة في المادة 107 أيضاً على طلبات الوصول التي لا تحدد لها المادة 99 مهلة؟",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "99"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "101"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "107"
+        }
+      ]
+    },
+    {
+      "question_en": "Does Part V bind a controller resident outside Lebanon, and must such a controller appoint a representative, when the text has no rule on territorial reach, mentions a representative only in art. 88 and in art. 98 item 4, and art. 96 item 7 as saved asks only for the identity and address of the controller resident outside Lebanese territory?",
+      "question_ar": "هل يسري الباب الخامس على مسؤول عن المعالجة مقيم خارج لبنان، وهل عليه تعيين ممثل له، ما دام النص لا يتضمن قاعدة عن النطاق الإقليمي ولا يذكر الممثل إلا في المادة 88 وفي البند 4 من المادة 98، بينما يطلب البند 7 من المادة 96 كما ورد في النسخة المحفوظة هوية وعنوان المسؤول نفسه المقيم خارج الأراضي اللبنانية؟",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "85"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "88"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "96"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "98"
+        }
+      ]
+    },
+    {
+      "question_en": "Which of the three cases of art. 106 is the «الفقرة 3» that art. 109 makes prosecutable only on the injured person's complaint, given that the saved copy prints the three cases without numbers?",
+      "question_ar": "أي حالة من حالات المادة 106 الثلاث هي «الفقرة 3» التي تجعل المادة 109 ملاحقتها متوقفة على شكوى المتضرر، علماً أن النسخة المحفوظة تورد الحالات الثلاث دون ترقيم؟",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "106"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "109"
+        }
+      ]
+    },
+    {
+      "question_en": "What duties and liability does a subcontractor, or anyone else who carries out processing for the controller, have, when the Law defines only the controller, mentions «من ينجزها» in the definition of recipient (art. 1) and «الملتزم من الباطن او المقاول الثانوي» in art. 96 item 10, places the security duty of art. 93 on the controller, and punishes «كل من» in art. 106?",
+      "question_ar": "ما موجبات ومسؤولية الملتزم من الباطن أو أي شخص آخر ينفذ المعالجة لحساب المسؤول عنها، ما دام القانون لا يعرّف إلا المسؤول عن المعالجة، ويذكر «من ينجزها» في تعريف المرسل إليه (المادة 1) و«الملتزم من الباطن او المقاول الثانوي» في البند 10 من المادة 96، ويضع موجب الأمان في المادة 93 على المسؤول عن المعالجة، ويعاقب «كل من» في المادة 106؟",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "1"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "93"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "96"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "106"
+        }
+      ]
+    },
+    {
+      "question_en": "What form must consent take, how is it proved and can it be withdrawn, when art. 91 item 1 requires express consent, art. 94 item 7 prior consent and art. 92 item 2 simply consent, and the Law has no rule on form, proof or withdrawal?",
+      "question_ar": "ما الشكل الواجب للموافقة وكيف تُثبت وهل يجوز الرجوع عنها، ما دام البند 1 من المادة 91 يشترط موافقة صريحة والبند 7 من المادة 94 موافقة مسبقة والبند 2 من المادة 92 يكتفي بالموافقة، ولا يتضمن القانون قاعدة عن شكلها أو إثباتها أو الرجوع عنها؟",
+      "articles": [
+        {
+          "instrument": "law-81-2018",
+          "article": "91"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "92"
+        },
+        {
+          "instrument": "law-81-2018",
+          "article": "94"
+        }
+      ]
+    }
+  ]
 }
