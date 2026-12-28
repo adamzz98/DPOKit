@@ -69,42 +69,138 @@
     {
       "question_en": "Do the conditions of art. 22 (Tunisian nationality, residence in Tunisia, clean record) prevent a company whose legal representative or staff are foreign or live abroad, or a processor established outside Tunisia, from processing personal data, and who counts as their 'agents' (أعوان)?",
       "question_ar": "هل تمنع شروط الفصل 22 (الجنسية التونسية والإقامة بالبلاد التونسية ونقاوة السوابق) شركةً ممثلها القانوني أو أعوانها أجانب أو مقيمون بالخارج، أو مناولاً مقره خارج تونس، من معالجة المعطيات الشخصية، ومن هم «الأعوان» المقصودون؟",
-      "articles": [{ "instrument": "law-2004-63", "article": "22" }, { "instrument": "decree-2007-3004", "article": "8" }]
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "22"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "8"
+        }
+      ]
     },
     {
       "question_en": "Does the law apply to a controller established outside Tunisia that processes data about people in Tunisia, given that arts. 2 and 3 set its scope without any territorial rule?",
       "question_ar": "هل يسري القانون على مسؤول عن المعالجة مقره خارج تونس يعالج معطيات أشخاص موجودين بها، والفصلان 2 و3 يحددان نطاقه دون أي قاعدة إقليمية؟",
-      "articles": [{ "instrument": "law-2004-63", "article": "2" }, { "instrument": "law-2004-63", "article": "3" }]
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "2"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "3"
+        }
+      ]
     },
     {
       "question_en": "Does processing health data need a prior INPDP authorisation, given that art. 15 of the law excepts health data from the authorisation for art. 14 data while art. 11 of Decree 2007-3004 lists health among the processing that needs one?",
       "question_ar": "هل تستوجب معالجة المعطيات الصحية ترخيصاً مسبقاً من الهيئة، والفصل 15 من القانون يستثني المعطيات المتعلقة بالصحة من ترخيص معطيات الفصل 14 بينما يذكر الفصل 11 من الأمر عدد 3004 لسنة 2007 الصحة ضمن المعالجات التي تستوجب ترخيصاً؟",
-      "articles": [{ "instrument": "law-2004-63", "article": "14" }, { "instrument": "law-2004-63", "article": "15" }, { "instrument": "law-2004-63", "article": "62" }, { "instrument": "decree-2007-3004", "article": "11" }]
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "14"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "15"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "62"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "11"
+        }
+      ]
     },
     {
       "question_en": "May the INPDP authorise a communication to a third party whenever the data subject's written, explicit consent is missing (art. 47 para. 2 in Arabic; art. 11 of Decree 2007-3004), or only after the person has refused, which is the event from which art. 48 counts the month for the request and what the French edition of art. 47 says?",
       "question_ar": "هل للهيئة أن ترخّص في الإحالة إلى الغير كلما انعدمت موافقة المعني بالأمر الكتابية والصريحة (الفقرة الثانية من الفصل 47 بالعربية والفصل 11 من الأمر عدد 3004 لسنة 2007)، أم فقط بعد رفضه، والفصل 48 يحتسب أجل الشهر لتقديم الطلب من تاريخ الرفض وهو ما تقوله النسخة الفرنسية للفصل 47؟",
-      "articles": [{ "instrument": "law-2004-63", "article": "47" }, { "instrument": "law-2004-63", "article": "48" }, { "instrument": "decree-2007-3004", "article": "11" }]
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "47"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "48"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "11"
+        }
+      ]
     },
     {
       "question_en": "Is the fact that obtaining consent 'requires disproportionate effort' an exemption on its own under art. 29, or only where the processing is also plainly in the data subject's interest, the Arabic sentence allowing both readings?",
       "question_ar": "هل يُعدّ كون الحصول على الموافقة «يتطلب مجهودات مرهقة» إعفاءً مستقلاً في الفصل 29، أم لا يُعمل به إلا إذا كانت المعالجة أيضاً تعود جلياً بالمصلحة على المعني بالأمر، وصياغة الفصل بالعربية تحتمل القراءتين؟",
-      "articles": [{ "instrument": "law-2004-63", "article": "29" }]
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "29"
+        }
+      ]
     },
     {
       "question_en": "Where processing needs an INPDP authorisation, must a declaration under art. 7 also be filed, given that art. 7 covers every processing operation while art. 2 of Decree 2007-3004 speaks of a declaration or an authorisation, and that art. 31 ties the prior notice to data subjects to the art. 7 objection period only?",
       "question_ar": "إذا كانت المعالجة تستوجب ترخيصاً من الهيئة، فهل يجب كذلك تقديم التصريح المنصوص عليه بالفصل 7، والفصل 7 يشمل كل عملية معالجة بينما يتحدث الفصل 2 من الأمر عدد 3004 لسنة 2007 عن تصريح أو ترخيص، والفصل 31 يربط الإعلام المسبق للمعنيين بالأمر بأجل اعتراض الهيئة الوارد بالفصل 7 وحده؟",
-      "articles": [{ "instrument": "law-2004-63", "article": "7" }, { "instrument": "law-2004-63", "article": "8" }, { "instrument": "law-2004-63", "article": "31" }, { "instrument": "decree-2007-3004", "article": "2" }]
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "7"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "8"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "31"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "2"
+        }
+      ]
     },
     {
       "question_en": "Does the exemption in art. 16 for an employer's processing of data about an employee's professional situation also remove the authorisations of arts. 15 and 52, which art. 16 does not list although it lists art. 8 on authorisation requests?",
       "question_ar": "هل يشمل الإعفاء الوارد بالفصل 16 لمعالجة المؤجر معطيات الوضعية المهنية للأجير ترخيصَي الفصلين 15 و52 أيضاً، والفصل 16 لا يذكرهما وإن ذكر الفصل 8 المتعلق بطلب الترخيص؟",
-      "articles": [{ "instrument": "law-2004-63", "article": "16" }, { "instrument": "law-2004-63", "article": "8" }, { "instrument": "law-2004-63", "article": "15" }, { "instrument": "law-2004-63", "article": "52" }]
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "16"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "8"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "15"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "52"
+        }
+      ]
     },
     {
       "question_en": "Up to what age is a data subject a 'child' whose data may be processed only with the guardian's consent and the family judge's authorisation under art. 28, given that the law sets no age and art. 27 speaks separately of a 'minor' (قاصر)?",
       "question_ar": "إلى أي سن يُعدّ المعني بالأمر «طفلاً» لا تُعالَج معطياته إلا بموافقة وليه وإذن قاضي الأسرة وفق الفصل 28، والقانون لا يحدد سناً والفصل 27 يتحدث على حدة عن «قاصر»؟",
-      "articles": [{ "instrument": "law-2004-63", "article": "27" }, { "instrument": "law-2004-63", "article": "28" }]
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "27"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "28"
+        }
+      ]
     }
   ]
 }

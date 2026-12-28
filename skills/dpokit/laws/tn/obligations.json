@@ -89,8 +89,8 @@
     {
       "category": "scope",
       "status": "found",
-      "summary_ar": "للأشخاص العموميين نظام خاص. المعالجة التي تقوم بها السلطات العمومية والجماعات المحلية والمؤسسات العمومية ذات الصبغة الإدارية في إطار الأمن العام أو الدفاع الوطني أو التتبعات الجزائية أو لتنفيذ مهامها القانونية لا تخضع للفصول 7 و8 و13 و27 و28 و37 و44 و49، ولا للفصول 14 و15 و42 ولا لأحكام المراقبة البصرية. أما المؤسسات العمومية للصحة والمؤسسات العمومية الأخرى التي تمارس صلاحيات السلطة العمومية فتُعفى من القائمة الأولى فقط.",
-      "summary_en": "Public bodies have a special regime. Processing by public authorities, local authorities and administrative public establishments for public security, national defence, criminal prosecution or the performance of their legal missions is exempt from arts. 7, 8, 13, 27, 28, 37, 44 and 49, and also from arts. 14, 15 and 42 and the video-surveillance section. Public health establishments and other public establishments using public-authority powers are exempt from the first list only.",
+      "summary_ar": "للأشخاص العموميين نظام خاص. المعالجة التي تقوم بها السلطات العمومية والجماعات المحلية والمؤسسات العمومية ذات الصبغة الإدارية في إطار الأمن العام أو الدفاع الوطني أو التتبعات الجزائية أو كلما كانت المعالجة ضرورية لتنفيذ مهامها طبقاً للقوانين الجاري بها العمل لا تخضع للفصول 7 و8 و13 و27 و28 و37 و44 و49، ولا للفصول 14 و15 و42 ولا لأحكام المراقبة البصرية. أما المؤسسات العمومية للصحة والمؤسسات العمومية الأخرى التي تمارس صلاحيات السلطة العمومية فتُعفى من القائمة الأولى فقط.",
+      "summary_en": "Public bodies have a special regime. Processing by public authorities, local authorities and administrative public establishments for public security, national defence, criminal prosecution, or where the processing is necessary to perform their missions under the laws in force is exempt from arts. 7, 8, 13, 27, 28, 37, 44 and 49, and also from arts. 14, 15 and 42 and the video-surveillance section. Public health establishments and other public establishments using public-authority powers are exempt from the first list only.",
       "articles": [
         {
           "instrument": "law-2004-63",
@@ -107,7 +107,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "scope",
@@ -131,13 +131,13 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "مبادئ المعالجة: تتم المعالجة في إطار احترام كرامة الإنسان والحياة الخاصة والحريات العامة، ويُحجَّر استعمال المعطيات للإساءة إلى الأشخاص أو التشهير بهم. لا تُجمع المعطيات إلا لأغراض مشروعة ومحددة وواضحة، وتُعالَج بأمانة وفي حدود ما هو ضروري للغرض، وعلى المسؤول عن المعالجة الحرص على أن تكون صحيحة ودقيقة ومحيّنة. لا تجوز المعالجة لغير الأغراض التي جُمعت من أجلها إلا بموافقة المعني بالأمر أو لتحقيق مصلحة حيوية له أو لأغراض علمية ثابتة.",
-      "summary_en": "Processing principles: processing must respect human dignity, private life and public freedoms, and data may never be used to harm people or their reputation. Data may be collected only for lawful, specified and explicit purposes, must be processed fairly and only as far as the purpose requires, and the controller must make sure it is accurate, precise and up to date. Use for a purpose other than the one of collection is allowed only with the data subject's consent, to protect a vital interest of theirs, or for established scientific purposes.",
+      "summary_ar": "مبادئ المعالجة: تتم المعالجة في إطار احترام الذات البشرية والحياة الخاصة والحريات العامة، ويُحجَّر استعمال المعطيات للإساءة إلى الأشخاص أو التشهير بهم. لا تُجمع المعطيات إلا لأغراض مشروعة ومحددة وواضحة، وتُعالَج بأمانة وفي حدود ما هو ضروري للغرض، وعلى المسؤول عن المعالجة الحرص على أن تكون صحيحة ودقيقة ومحيّنة. لا تجوز المعالجة لغير الأغراض التي جُمعت من أجلها إلا بموافقة المعني بالأمر أو لتحقيق مصلحة حيوية له أو لأغراض علمية ثابتة.",
+      "summary_en": "Processing principles: processing must respect the human person (French edition: 'human dignity'), private life and public freedoms, and data may never be used to harm people or their reputation. Data may be collected only for lawful, specified and explicit purposes, must be processed fairly and only as far as the purpose requires, and the controller must make sure it is accurate, precise and up to date. Use for a purpose other than the one of collection is allowed only with the data subject's consent, to protect a vital interest of theirs, or for established scientific purposes.",
       "articles": [
         {
           "instrument": "law-2004-63",
@@ -200,7 +200,7 @@
       "category": "lawful_basis_consent",
       "status": "found",
       "summary_ar": "الإعلام المسبق: بعد انقضاء أجل اعتراض الهيئة على التصريح، يجب إعلام الأشخاص الذين ستُجمع معطياتهم مسبقاً وبوسيلة تترك أثراً كتابياً بـ: نوع المعطيات، أهداف المعالجة، الطابع الإلزامي أو الاختياري للأجوبة ونتائج عدم الجواب، المستفيد من المعطيات، هوية المسؤول عن المعالجة ومقره، حقهم في النفاذ وفي الرجوع في الموافقة وفي الاعتراض، مدة الحفظ، وصف موجز لاحتياطات الأمان، والبلد الذي يُعتزم نقل المعطيات إليه عند الاقتضاء.",
-      "summary_en": "Prior information: once the INPDP's period for objecting to the declaration has passed, the people whose data will be collected must be told in advance, by a means that leaves a written record: the kind of data, the purposes, whether answers are mandatory or optional and the effect of not answering, who receives the data, the controller's identity and address, their rights of access, withdrawal of consent and objection, the retention period, a short description of the security measures, and the country to which the data may be transferred.",
+      "summary_en": "Prior information: once the INPDP's period for objecting to the declaration has passed, the people whose data will be collected must be told in advance, by a means that leaves a written record: the kind of data, the purposes, whether answers are mandatory or optional and the effect of not answering, who receives the data, the controller's identity and address, their rights of access, withdrawal of consent and objection, the retention period, a short description of the security measures, and, where applicable, the country to which the controller intends to transfer the data.",
       "articles": [
         {
           "instrument": "law-2004-63",
@@ -213,7 +213,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
@@ -232,7 +232,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
@@ -556,7 +556,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -605,8 +605,8 @@
     {
       "category": "registration_licensing",
       "status": "found",
-      "summary_ar": "سحب الترخيص ومنع المعالجة: للهيئة، بعد سماع المسؤول عن المعالجة أو المناول، سحب الترخيص أو منع المعالجة إذا أخلّ بواجباته، ويمكنها قبل ذلك منحه أجلاً لتدارك الإخلالات. وفي حالة التأكد وإذا كان التمادي في المعالجة خرقاً واضحاً للقانون، يمكنها منع المعالجة مؤقتاً. قرارات الهيئة معللة وتُبلَّغ بواسطة عدل منفذ، ويمكن الطعن فيها أمام محكمة الاستئناف بتونس، وتُنفَّذ بقطع النظر عن الطعن.",
-      "summary_en": "Withdrawal and prohibition: after hearing the controller or processor, the INPDP may withdraw an authorisation or prohibit processing if they have breached their obligations; it may first give them time to fix the failings. In urgent cases where continuing would be a flagrant breach of the law, it may prohibit the processing provisionally. INPDP decisions state reasons, are notified by a bailiff, can be appealed to the Tunis Court of Appeal, and are enforced despite the appeal.",
+      "summary_ar": "سحب الترخيص ومنع المعالجة: للهيئة، بعد سماع المسؤول عن المعالجة أو المناول، سحب الترخيص أو منع المعالجة إذا أخلّ بواجباته، ويمكنها قبل ذلك منحه أجلاً لتدارك الإخلالات. وفي حالة التأكد وإذا كان التمادي في المعالجة خرقاً واضحاً للقانون، يمكنها منع المعالجة مؤقتاً. قرارات الهيئة معللة وتُبلَّغ بواسطة عدل منفذ، ويمكن الطعن فيها أمام محكمة الاستئناف بتونس، وتُنفَّذ بقطع النظر عن الطعن، ويجوز للرئيس الأول لمحكمة الاستئناف بتونس أن يأذن استعجالياً بتوقيف تنفيذها إذا كان من شأنه أن يسبب ضرراً لا يمكن تداركه.",
+      "summary_en": "Withdrawal and prohibition: after hearing the controller or processor, the INPDP may withdraw an authorisation or prohibit processing if they have breached their obligations; it may first give them time to fix the failings. In urgent cases where continuing would be a flagrant breach of the law, it may prohibit the processing provisionally. INPDP decisions state reasons, are notified by a bailiff, can be appealed to the Tunis Court of Appeal, and are enforced despite the appeal; the First President of the Tunis Court of Appeal may suspend enforcement where it could cause irreparable harm.",
       "articles": [
         {
           "instrument": "law-2004-63",
@@ -633,7 +633,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "breach_notification",
@@ -672,13 +672,13 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "retention",
       "status": "found",
-      "summary_ar": "مدة الحفظ والإعدام: لا يحدد القانون مدة رقمية. يجب إعدام المعطيات الشخصية بمجرد انتهاء الأجل المحدد لحفظها بالتصريح أو بالترخيص أو بالقوانين الخاصة، أو عند تحقق الغرض الذي جُمعت من أجله، أو إذا لم تعد ضرورية لنشاط المسؤول عن المعالجة. يُحرَّر في ذلك محضر بواسطة عدل منفذ وبحضور خبير تعيّنه الهيئة، والمصاريف على المسؤول عن المعالجة. المعطيات المحالة أو المعدّة للإحالة إلى الأشخاص العموميين لا تُعدم إلا بعد أخذ رأيهم وترخيص الهيئة. معالجة المعطيات الصحية لا تتجاوز المدة الضرورية لغرضها.",
-      "summary_en": "Retention and destruction: the law sets no period in figures. Personal data must be destroyed as soon as the storage period fixed in the declaration, the authorisation or specific laws ends, when the purpose of collection has been achieved, or when it is no longer needed for the controller's activity. A report is drawn up by a bailiff in the presence of an expert appointed by the INPDP, at the controller's cost. Data communicated, or due to be communicated, to public bodies may be destroyed only after their opinion and INPDP authorisation. Health data may not be processed for longer than its purpose requires.",
+      "summary_ar": "مدة الحفظ والإعدام: لا يحدد القانون مدة رقمية. يجب إعدام المعطيات الشخصية بمجرد انتهاء الأجل المحدد لحفظها بالتصريح أو بالترخيص أو بالقوانين الخاصة، أو عند تحقق الغرض الذي جُمعت من أجله، أو إذا لم تعد ضرورية لنشاط المسؤول عن المعالجة. يُحرَّر في ذلك محضر بواسطة عدل منفذ وبحضور خبير تعيّنه الهيئة، والمصاريف على المسؤول عن المعالجة. المعطيات المحالة أو المعدّة للإحالة إلى الأشخاص العموميين لا تُعدم إلا بعد أخذ رأيهم وموافقة الهيئة. معالجة المعطيات الصحية لا تتجاوز المدة الضرورية لغرضها.",
+      "summary_en": "Retention and destruction: the law sets no period in figures. Personal data must be destroyed as soon as the storage period fixed in the declaration, the authorisation or specific laws ends, when the purpose of collection has been achieved, or when it is no longer needed for the controller's activity. A report is drawn up by a bailiff in the presence of an expert appointed by the INPDP, at the controller's cost. Data communicated, or due to be communicated, to public bodies may be destroyed only after their opinion and INPDP approval (French edition: 'authorisation'). Health data may not be processed for longer than its purpose requires.",
       "articles": [
         {
           "instrument": "law-2004-63",
@@ -796,7 +796,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "sensitive_data",
@@ -1097,8 +1097,8 @@
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "غرامات دون سجن: عشرة آلاف دينار للمحال له المعطيات الذي لا يلتزم بالضمانات والإجراءات التي تحددها له الهيئة (الفقرة الثانية من الفصل 47 والفقرة الأولى من الفصل 65). خمسة آلاف دينار لمن يتعرض لأعمال الهيئة بمنعها من إنجاز الأعمال الميدانية أو برفض تسليم الوثائق المطلوبة، ولمن يتولى عن سوء نية الإدلاء إلى الهيئة أو إعلام المعني بالأمر ببيانات مخالفة للحقيقة (هذه صياغة النص العربي الأصلي؛ والنسخة الفرنسية تقول «investigations» بدل الأعمال الميدانية، وتشترط سوء النية في الإدلاء إلى الهيئة والتعمد في إعلام المعني بالأمر). ألف دينار للمسؤول عن المعالجة أو المناول أو أمين الفلسة أو المصفي الذي يخالف الفصل 24، وألف دينار لمن يخالف الفصل 39.",
-      "summary_en": "Fines without prison: 10,000 dinars for a recipient of data who does not respect the safeguards and measures the INPDP set for them (art. 47 paragraph 2 and art. 65 paragraph 1). 5,000 dinars for obstructing the INPDP's work by preventing its on-site work or refusing to hand over requested documents, and for giving untrue information, in bad faith, to the INPDP or to the data subject (this is the Arabic original; the French edition says 'investigations' instead of on-site work, and asks for bad faith towards the INPDP but intent towards the data subject). 1,000 dinars for a controller, processor, bankruptcy trustee or liquidator who breaches art. 24, and 1,000 dinars for breaching art. 39.",
+      "summary_ar": "غرامات دون سجن: عشرة آلاف دينار للمحال له المعطيات الذي لا يلتزم بالضمانات والإجراءات التي تحددها له الهيئة (الفقرة الثانية من الفصل 47 والفقرة الأولى من الفصل 65). خمسة آلاف دينار لمن يتعرض لأعمال الهيئة بمنعها من إنجاز الأعمال الميدانية أو برفض تسليم الوثائق المطلوبة، ولمن يتولى عن سوء نية الإدلاء إلى الهيئة أو إعلام المعني بالأمر ببيانات مخالفة للحقيقة (هذه صياغة النص العربي الأصلي؛ والنسخة الفرنسية تقول «investigations» بدل الأعمال الميدانية، وتشترط سوء النية في الإدلاء إلى الهيئة والتعمد في إعلام المعني بالأمر). ألف دينار للمسؤول عن المعالجة أو المناول أو أمين الفلسة أو المصفي الذي يخالف الفصل 24، وألف دينار للمسؤول عن المعالجة أو المناول الذي يخالف الفصل 39.",
+      "summary_en": "Fines without prison: 10,000 dinars for a recipient of data who does not respect the safeguards and measures the INPDP set for them (art. 47 paragraph 2 and art. 65 paragraph 1). 5,000 dinars for obstructing the INPDP's work by preventing its on-site work or refusing to hand over requested documents, and for giving untrue information, in bad faith, to the INPDP or to the data subject (this is the Arabic original; the French edition says 'investigations' instead of on-site work, and asks for bad faith towards the INPDP but intent towards the data subject). 1,000 dinars for a controller, processor, bankruptcy trustee or liquidator who breaches art. 24, and 1,000 dinars for a controller or processor who breaches art. 39.",
       "articles": [
         {
           "instrument": "law-2004-63",
@@ -1129,8 +1129,8 @@
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "أحكام مشتركة: يمكن للمحكمة في كل الحالات، علاوة على العقوبات، سحب الترخيص في المعالجة أو إيقاف المعالجة. إذا كان المخالف شخصاً معنوياً تُطبَّق العقوبات بصفة شخصية على مسيّره القانوني أو الفعلي الذي ثبتت مسؤوليته. يعاين الجرائم مأمورو الضابطة العدلية والأعوان المحلفون التابعون للوزارة المكلفة بتكنولوجيات الاتصال. ويمكن إجراء الصلح بالوساطة في الجرائم المقررة بالفقرة الثانية من الفصل 87 وبالفصلين 89 و91. وعلى الهيئة إعلام وكيل الجمهورية بالجرائم التي تبلغ إلى علمها.",
-      "summary_en": "Common rules: in every case the court may, on top of the penalties, withdraw the authorisation to process or suspend the processing. Where the offender is a legal person, the penalties apply personally to its legal or de facto manager whose responsibility is established. Offences are recorded by judicial police officers and sworn agents of the ministry in charge of communication technologies. Penal mediation is possible for the offences in art. 87 paragraph 2 and arts. 89 and 91. The INPDP must report offences it learns of to the public prosecutor.",
+      "summary_ar": "أحكام مشتركة: يمكن للمحكمة في كل الحالات، علاوة على العقوبات، سحب الترخيص في المعالجة أو إيقاف المعالجة. إذا كان المخالف شخصاً معنوياً تُطبَّق العقوبات بصفة شخصية على مسيّره القانوني أو الفعلي الذي ثبتت مسؤوليته. يعاين الجرائم مأمورو الضابطة العدلية المذكورون بالأعداد من 1 إلى 4 من الفصل 10 من مجلة الإجراءات الجزائية والأعوان المحلفون التابعون للوزارة المكلفة بتكنولوجيات الاتصال. ويمكن إجراء الصلح بالوساطة في الجرائم المقررة بالفقرة الثانية من الفصل 87 وبالفصلين 89 و91. وعلى الهيئة إعلام وكيل الجمهورية بالجرائم التي تبلغ إلى علمها.",
+      "summary_en": "Common rules: in every case the court may, on top of the penalties, withdraw the authorisation to process or suspend the processing. Where the offender is a legal person, the penalties apply personally to its legal or de facto manager whose responsibility is established. Offences are recorded by the judicial police officers listed in nos. 1 to 4 of art. 10 of the Code of Criminal Procedure and sworn agents of the ministry in charge of communication technologies. Penal mediation is possible for the offences in art. 87 paragraph 2 and arts. 89 and 91. The INPDP must report offences it learns of to the public prosecutor.",
       "articles": [
         {
           "instrument": "law-2004-63",
