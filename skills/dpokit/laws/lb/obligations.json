@@ -87,7 +87,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
@@ -133,8 +133,8 @@
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "التصحيح والمحو: لصاحب البيانات أو لأي من ورثته أن يطلب من المسؤول عن المعالجة تصحيح بياناته أو إكمالها أو تحديثها أو محوها إذا كانت غير صحيحة أو ناقصة أو ملتبسة أو منتهية الصلاحية أو غير متوافقة مع غايات المعالجة، أو كانت معالجتها أو جمعها أو استخدامها أو حفظها أو نقلها ممنوعاً. على المسؤول أن ينفذ العمليات المطلوبة مجاناً خلال عشرة أيام على الأكثر من تاريخ تقديم طلب التصحيح وأن يثبت قيامه بذلك. إذا كانت البيانات موضوع طلب التصحيح قد أُرسلت إلى شخص ثالث فعليه إبلاغه بالتعديلات. وعليه أن يصحح البيانات من تلقاء نفسه متى علم بسبب يلزمه بتعديلها أو إلغائها. تعاقب المادة 107 المسؤول الذي يرفض الإجابة عن طلب التصحيح خلال عشرة أيام عمل أو يجيب بصورة غير صحيحة أو ناقصة.",
-      "summary_en": "Correction and erasure. The data subject, or any of their heirs, may ask the controller to correct, complete, update or erase data that is inaccurate, incomplete, ambiguous, out of date or incompatible with the purposes of the processing, or whose processing, collection, use, keeping or transfer is prohibited. The controller must carry out what is asked free of charge within ten days at most from the date of the correction request, and must prove it did so. If the data covered by the correction request was sent to a third party, the controller must tell that party about the changes. The controller must also correct data on its own initiative once it learns of a reason that requires changing or deleting it. Art. 107 punishes a controller who refuses to answer a correction request within ten working days or answers incorrectly or incompletely.",
+      "summary_ar": "التصحيح والمحو: لصاحب البيانات أو لأي من ورثته أن يطلب من المسؤول عن المعالجة تصحيح بياناته وإكمالها وتحديثها ومحوها إذا كانت غير صحيحة أو ناقصة أو ملتبسة أو منتهية الصلاحية أو غير متوافقة مع غايات المعالجة، أو كانت معالجتها أو جمعها أو استخدامها أو حفظها أو نقلها ممنوعاً. على المسؤول أن ينفذ العمليات المطلوبة مجاناً خلال عشرة أيام على الأكثر من تاريخ تقديم طلب التصحيح وأن يثبت قيامه بذلك. إذا كانت البيانات موضوع طلب التصحيح قد أُرسلت إلى شخص ثالث فعليه إبلاغه بالتعديلات. وعليه أن يصحح البيانات من تلقاء نفسه متى علم بسبب يلزمه بتعديلها أو إلغائها. لا تطبق المادة 101 على المعالجة المنفذة فقط لغايات التعبير الأدبي والفني أو الممارسة المهنية لنشاط صحافي في حدود التقيد بالقوانين النافذة (المادة 105). تعاقب المادة 107 المسؤول الذي يرفض الإجابة عن طلب التصحيح خلال عشرة أيام عمل أو يجيب بصورة غير صحيحة أو ناقصة.",
+      "summary_en": "Correction and erasure. The data subject, or any of their heirs, may ask the controller to correct, complete, update and erase data that is inaccurate, incomplete, ambiguous, out of date or incompatible with the purposes of the processing, or whose processing, collection, use, keeping or transfer is prohibited. The controller must carry out what is asked free of charge within ten days at most from the date of the correction request, and must prove it did so. If the data covered by the correction request was sent to a third party, the controller must tell that party about the changes. The controller must also correct data on its own initiative once it learns of a reason that requires changing or deleting it. Art. 101 does not apply to processing done only for literary and artistic expression or professional journalism, within the limits of compliance with the laws in force (art. 105). Art. 107 punishes a controller who refuses to answer a correction request within ten working days or answers incorrectly or incompletely.",
       "articles": [
         {
           "instrument": "law-81-2018",
@@ -142,7 +142,8 @@
         },
         {
           "instrument": "law-81-2018",
-          "article": "102"
+          "article": "105",
+          "note": "exception for literary, artistic and journalistic processing"
         },
         {
           "instrument": "law-81-2018",
@@ -157,7 +158,7 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
@@ -269,7 +270,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "breach_notification",
@@ -379,7 +380,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "children_data",
@@ -519,7 +520,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
@@ -546,7 +547,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     }
   ]
 }
