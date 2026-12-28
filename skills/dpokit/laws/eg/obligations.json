@@ -118,13 +118,13 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "التزامات أخرى على المعالج في المادة 5 من القانون، غير ما ورد في البنود الأخرى: إجراء المعالجة وتنفيذها طبقاً للقواعد المنظمة لذلك بالقانون ولائحته التنفيذية، ووفقاً للحالات المشروعة والقانونية، وبناءً على التعليمات المكتوبة الواردة إليه من المركز أو المتحكم أو من أي ذي صفة بحسب الأحوال، وبصفة خاصة فيما يتعلق بنطاق عملية المعالجة وموضوعها وطبيعتها ونوع البيانات الشخصية واتفاقها وكفايتها مع الغرض المحدد (البند 1)؛ أن تكون أغراض المعالجة وممارستها مشروعة ولا تخالف النظام العام أو الآداب العامة (البند 2)؛ عدم تجاوز الغرض المحدد للمعالجة ومدتها، وإخطار المتحكم أو الشخص المعني أو كل ذي صفة، بحسب الأحوال، بالمدة اللازمة للمعالجة (البند 3)؛ ألا يتيح البيانات الشخصية أو نتائج المعالجة، بعمل أو بامتناع عن عمل، إلا في الأحوال المصرح بها قانوناً (البند 5)؛ عدم إجراء أي معالجة تتعارض مع غرض المتحكم فيها أو نشاطه، إلا إذا كان ذلك بغرض إحصائي أو تعليمي ولا يهدف للربح ودون الإخلال بحرمة الحياة الخاصة (البند 6)؛ عدم إلحاق أي ضرر بالشخص المعني بشكل مباشر أو غير مباشر (البند 8). وفي حال وجود أكثر من معالج يلتزم كل منهم بجميع الالتزامات المنصوص عليها في القانون، وذلك في حال عدم وجود عقد يحدد التزامات ومسؤوليات كل منهم بوضوح.",
-      "summary_en": "Other duties of the processor under article 5 of the Law, beyond those stated in the other entries: to carry out processing under the rules of the Law and its Regulations, in the lawful cases, and on the written instructions it receives from the Center, the controller or anyone with standing, as the case may be, in particular on the scope, subject and nature of the processing, the type of personal data, and its fit and sufficiency for the stated purpose (item 1); the purposes and practice of processing must be lawful and not contrary to public order or public morals (item 2); not to go beyond the stated purpose and duration of the processing, and to notify the controller, the data subject or anyone with standing, as the case may be, of the period needed for processing (item 3); not to make personal data or the results of processing available, by doing or not doing something, except in the cases permitted by law (item 5); not to carry out any processing that conflicts with the controller's purpose or activity, unless it is for a statistical or educational purpose, is not for profit and does not prejudice the sanctity of private life (item 6); and not to cause the data subject any harm, directly or indirectly (item 8). Where there is more than one processor, each is bound by all the obligations in the Law if there is no contract that clearly sets out the obligations and responsibilities of each.",
+      "summary_ar": "التزامات أخرى على المعالج في المادة 5 من القانون، غير ما ورد في البنود الأخرى: إجراء المعالجة وتنفيذها طبقاً للقواعد المنظمة لذلك بالقانون ولائحته التنفيذية، ووفقاً للحالات المشروعة والقانونية، وبناءً على التعليمات المكتوبة الواردة إليه من المركز أو المتحكم أو من أي ذي صفة بحسب الأحوال، وبصفة خاصة فيما يتعلق بنطاق عملية المعالجة وموضوعها وطبيعتها ونوع البيانات الشخصية واتفاقها وكفايتها مع الغرض المحدد (البند 1)؛ أن تكون أغراض المعالجة وممارستها مشروعة ولا تخالف النظام العام أو الآداب العامة (البند 2)؛ عدم تجاوز الغرض المحدد للمعالجة ومدتها، وإخطار المتحكم أو الشخص المعني أو كل ذي صفة، بحسب الأحوال، بالمدة اللازمة للمعالجة (البند 3)؛ ألا يتيح البيانات الشخصية أو نتائج المعالجة، بعمل أو بامتناع عن عمل، إلا في الأحوال المصرح بها قانوناً (البند 5، ونصه المطبوع: «القيام بعمل أو الامتناع عن عمل يكون من شأنه إتاحة البيانات الشخصية أو نتائج المعالجة إلا في الأحوال المصرح بها قانوناً»)؛ عدم إجراء أي معالجة تتعارض مع غرض المتحكم فيها أو نشاطه، إلا إذا كان ذلك بغرض إحصائي أو تعليمي ولا يهدف للربح ودون الإخلال بحرمة الحياة الخاصة (البند 6)؛ عدم إلحاق أي ضرر بالشخص المعني بشكل مباشر أو غير مباشر (البند 8). وفي حال وجود أكثر من معالج يلتزم كل منهم بجميع الالتزامات المنصوص عليها في القانون، وذلك في حال عدم وجود عقد يحدد التزامات ومسؤوليات كل منهم بوضوح.",
+      "summary_en": "Other duties of the processor under article 5 of the Law, beyond those stated in the other entries: to carry out processing under the rules of the Law and its Regulations, in the lawful cases, and on the written instructions it receives from the Center, the controller or anyone with standing, as the case may be, in particular on the scope, subject and nature of the processing, the type of personal data, and its fit and sufficiency for the stated purpose (item 1); the purposes and practice of processing must be lawful and not contrary to public order or public morals (item 2); not to go beyond the stated purpose and duration of the processing, and to notify the controller, the data subject or anyone with standing, as the case may be, of the period needed for processing (item 3); not to make personal data or the results of processing available, by doing or not doing something, except in the cases permitted by law (item 5, printed as 'القيام بعمل أو الامتناع عن عمل يكون من شأنه إتاحة البيانات الشخصية أو نتائج المعالجة إلا في الأحوال المصرح بها قانوناً'); not to carry out any processing that conflicts with the controller's purpose or activity, unless it is for a statistical or educational purpose, is not for profit and does not prejudice the sanctity of private life (item 6); and not to cause the data subject any harm, directly or indirectly (item 8). Where there is more than one processor, each is bound by all the obligations in the Law if there is no contract that clearly sets out the obligations and responsibilities of each.",
       "articles": [
         {
           "instrument": "law-151-2020",
@@ -138,7 +138,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
@@ -194,7 +194,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
@@ -219,8 +219,8 @@
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "توجب المادة 2 من اللائحة إعلام الشخص المعني بحقوقه وفق المادة 2 من القانون؛ وهي لا تسمي الملتزم إلا في بندها الأول الذي يذكر «القائم بجمع البيانات الشخصية ... بوصفه متحكماً أو معالجاً». وعلى المتحكم أن يضع آلية يعتمدها المركز تمكّن الشخص المعني من طلب العلم ببياناته والاطلاع عليها، والعدول عن موافقته، والتصحيح، وتخصيص المعالجة، والاعتراض. وعليه محو البيانات فور انتهاء الغرض من الاحتفاظ بها وإخطار الشخص المعني بالمحو. وعليه إمساك سجلات إلكترونية مؤمنة لطلبات الإضافة أو التعديل ولطلبات المحو والعدول عن الموافقة، مع بيان ما تم فيها.",
-      "summary_en": "Article 2 of the Regulations requires that the data subject be told of his rights under article 2 of the law; it names the person bound only in its first item, which speaks of whoever collects personal data 'as controller or processor'. The controller must set up a mechanism, approved by the Center, through which the data subject can ask to know of and see his data, withdraw consent, have data corrected, limit processing or object. The controller must erase data as soon as the purpose of keeping it ends and notify the data subject of the erasure. It must keep secured electronic records of requests to add to or amend data and of requests to erase data and withdrawals of consent, showing what was done with each.",
+      "summary_ar": "توجب المادة 2 من اللائحة إعلام الشخص المعني بحقوقه وفق المادة 2 من القانون؛ وهي لا تذكر المتحكم أو المعالج إلا في بندها الأول الذي يذكر «القائم بجمع البيانات الشخصية ... بوصفه متحكماً أو معالجاً». وعلى المتحكم أن يضع آلية يعتمدها المركز تمكّن الشخص المعني من طلب العلم ببياناته والاطلاع عليها، والعدول عن موافقته، والتصحيح، وتخصيص المعالجة، والاعتراض. وعليه محو البيانات فور انتهاء الغرض من الاحتفاظ بها وإخطار الشخص المعني بالمحو. وعليه إمساك سجلات إلكترونية مؤمنة لطلبات الإضافة أو التعديل ولطلبات المحو والعدول عن الموافقة، مع بيان ما تم فيها.",
+      "summary_en": "Article 2 of the Regulations requires that the data subject be told of his rights under article 2 of the law; it names a controller or processor only in its first item, which speaks of whoever collects personal data 'as controller or processor'. The controller must set up a mechanism, approved by the Center, through which the data subject can ask to know of and see his data, withdraw consent, have data corrected, limit processing or object. The controller must erase data as soon as the purpose of keeping it ends and notify the data subject of the erasure. It must keep secured electronic records of requests to add to or amend data and of requests to erase data and withdrawals of consent, showing what was done with each.",
       "articles": [
         {
           "instrument": "exec-reg-816-2025",
@@ -238,7 +238,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "dpo",
@@ -443,7 +443,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -464,7 +464,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -536,8 +536,8 @@
     {
       "category": "cross_border_transfer",
       "status": "found",
-      "summary_ar": "يُحظر نقل البيانات الشخصية التي جُمعت أو جُهزت للمعالجة إلى دولة أجنبية أو تخزينها أو مشاركتها فيها إلا بتوافر مستوى حماية لا يقل عن المستوى المنصوص عليه في القانون، وبترخيص أو تصريح من المركز. واستثناءً من ذلك يجوز، بموافقة صريحة من الشخص المعني بالبيانات أو من ينوب عنه، النقل أو المشاركة أو التداول أو المعالجة إلى دولة لا يتوافر فيها هذا المستوى في الحالات الآتية: المحافظة على حياة الشخص المعني وتوفير الرعاية الطبية أو العلاج أو إدارة الخدمات الصحية له؛ تنفيذ التزامات لإثبات حق أو ممارسته أو الدفاع عنه أمام القضاء؛ إبرام عقد أو تنفيذ عقد مبرم أو سيُبرم بين المسؤول عن المعالجة والغير لمصلحة الشخص المعني؛ تنفيذ إجراء خاص بتعاون قضائي دولي؛ وجود ضرورة أو إلزام قانوني لحماية المصلحة العامة؛ إجراء تحويلات نقدية إلى دولة أخرى وفق تشريعاتها النافذة؛ إذا كان النقل أو التداول تنفيذاً لاتفاق دولي ثنائي أو متعدد الأطراف تكون مصر طرفاً فيه. ويجوز للمتحكم أو المعالج إتاحة البيانات لمتحكم أو معالج آخر خارج مصر بترخيص من المركز إذا توافر: اتفاق طبيعة عمل كل منهما أو وحدة الغرض الذي يحصلان به على البيانات؛ توافر مصلحة مشروعة لكل منهما أو للشخص المعني؛ ألا يقل مستوى الحماية القانونية والتقنية لدى المتحكم أو المعالج في الخارج عن المستوى المتوافر في مصر.",
-      "summary_en": "Transferring personal data that was collected or prepared for processing to a foreign country, or storing or sharing it there, is prohibited unless the level of protection there is not lower than the level in the law and the Center has given a licence or permit. By way of exception, with the explicit consent of the data subject or his representative, data may be transferred, shared, circulated or processed to a country without that level of protection in these cases: to protect the data subject's life and give him medical care, treatment or health-service management; to perform obligations in order to establish, exercise or defend a right before the courts; to conclude a contract, or perform one already concluded or to be concluded, between the person responsible for processing and a third party in the data subject's interest; to carry out an act of international judicial cooperation; where there is a legal necessity or obligation to protect the public interest; to make money transfers to another country under its laws in force; or where the transfer or circulation carries out a bilateral or multilateral international agreement to which Egypt is a party. A controller or processor may also make data available to another controller or processor outside Egypt with a licence from the Center where: the nature of work of the two, or the purpose for which they obtain the data, is the same; each of them, or the data subject, has a legitimate interest in the data; and the level of legal and technical protection at the controller or processor abroad is not lower than the level in Egypt.",
+      "summary_ar": "يُحظر نقل البيانات الشخصية التي جُمعت أو جُهزت للمعالجة إلى دولة أجنبية أو تخزينها أو مشاركتها فيها إلا بتوافر مستوى حماية لا يقل عن المستوى المنصوص عليه في القانون، وبترخيص أو تصريح من المركز. واستثناءً من ذلك يجوز، بموافقة صريحة من الشخص المعني بالبيانات أو من ينوب عنه، النقل أو المشاركة أو التداول أو المعالجة إلى دولة لا يتوافر فيها هذا المستوى في الحالات الآتية: المحافظة على حياة الشخص المعني وتوفير الرعاية الطبية أو العلاج أو إدارة الخدمات الصحية له؛ تنفيذ التزامات لإثبات حق أو ممارسته أو الدفاع عنه أمام جهات العدالة؛ إبرام عقد أو تنفيذ عقد مبرم أو سيُبرم بين المسؤول عن المعالجة والغير لمصلحة الشخص المعني؛ تنفيذ إجراء خاص بتعاون قضائي دولي؛ وجود ضرورة أو إلزام قانوني لحماية المصلحة العامة؛ إجراء تحويلات نقدية إلى دولة أخرى وفق تشريعاتها النافذة؛ إذا كان النقل أو التداول تنفيذاً لاتفاق دولي ثنائي أو متعدد الأطراف تكون مصر طرفاً فيه. ويجوز للمتحكم أو المعالج إتاحة البيانات لمتحكم أو معالج آخر خارج مصر بترخيص من المركز إذا توافر: اتفاق طبيعة عمل كل منهما أو وحدة الغرض الذي يحصلان به على البيانات؛ توافر مصلحة مشروعة لكل منهما أو للشخص المعني؛ ألا يقل مستوى الحماية القانونية والتقنية لدى المتحكم أو المعالج في الخارج عن المستوى المتوافر في مصر.",
+      "summary_en": "Transferring personal data that was collected or prepared for processing to a foreign country, or storing or sharing it there, is prohibited unless the level of protection there is not lower than the level in the law and the Center has given a licence or permit. By way of exception, with the explicit consent of the data subject or his representative, data may be transferred, shared, circulated or processed to a country without that level of protection in these cases: to protect the data subject's life and give him medical care, treatment or health-service management; to perform obligations in order to establish, exercise or defend a right before the justice authorities; to conclude a contract, or perform one already concluded or to be concluded, between the person responsible for processing and a third party in the data subject's interest; to carry out an act of international judicial cooperation; where there is a legal necessity or obligation to protect the public interest; to make money transfers to another country under its laws in force; or where the transfer or circulation carries out a bilateral or multilateral international agreement to which Egypt is a party. A controller or processor may also make data available to another controller or processor outside Egypt with a licence from the Center where: the nature of work of the two, or the purpose for which they obtain the data, is the same; each of them, or the data subject, has a legitimate interest in the data; and the level of legal and technical protection at the controller or processor abroad is not lower than the level in Egypt.",
       "articles": [
         {
           "instrument": "law-151-2020",
@@ -560,7 +560,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "cross_border_transfer",
@@ -1060,7 +1060,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
@@ -1073,7 +1073,7 @@
           "article": "49"
         }
       ],
-      "deadline": "Conciliation or settlement at any stage of the criminal case and before the judgment becomes final (art. 49).",
+      "deadline": "Conciliation at any stage of the criminal case and before the judgment becomes final (art. 49); the sentence of art. 49 on settlement does not repeat those words.",
       "threshold": "Settlement payment: half the minimum fine for the offence before the criminal case is filed; after filing and before the judgment becomes final, half the maximum fine or the fine ordered, whichever is larger (art. 49).",
       "applies_to": [
         "controller",
@@ -1082,7 +1082,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
