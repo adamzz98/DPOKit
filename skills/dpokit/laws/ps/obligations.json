@@ -68,7 +68,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
@@ -132,8 +132,8 @@
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "المعالج. يعيّن المتحكم المعالج وفق الآليات والشروط والإجراءات التي تحددها الهيئة (البند 6 من المادة 16 والبند 6 من المادة 3؛ لم تُسترجع). على المعالج (المادة 17): إجراء المعالجة وفق القرار بقانون والتشريعات الصادرة بمقتضاه وبما لا يتعارض مع التشريعات النافذة في الدولة؛ إجراؤها وفق تعليمات المتحكم والاتفاق المبرم بينهما الذي يحدد نطاق المعالجة وغرضها، وعدم تجاوز الغرض المحدد للمعالجة ومدتها؛ تطبيق التدابير الأمنية والتقنية والتنظيمية اللازمة؛ حذف البيانات بعد انقضاء مدة المعالجة أو تسليمها للمتحكم بحسب الاتفاق؛ عدم القيام بأي عمل يتيح البيانات أو نتائج المعالجة أو يفصح عنها إلا في الأحوال المصرح بها قانوناً؛ وإعداد سجل بالبيانات التي يعالجها نيابة عن المتحكم يتضمن ما تحدده الهيئة. وعليه إبلاغ المتحكم فور علمه بأي اختراق (الفقرة 4 من المادة 18). المتحكم مسؤول مسؤولية كاملة تجاه صاحب البيانات عن أعمال المعالج فيما يخص معالجة البيانات؛ وإذا اشترك أكثر من معالج وجب توثيق التزامات كل منهم ومسؤولياته ودوره وإلا كانوا جميعاً مسؤولين بالتضامن؛ والمتحكم والمعالج مسؤولان عن تنفيذ الامتثال (الفقرات 2 إلى 4 من المادة 19). يعاقَب المعالج عند مخالفة المادة 17 بغرامة الفقرة 4 من المادة 28. يشير النص إلى اتفاق بين المتحكم والمعالج يحدد نطاق المعالجة وغرضها، ولا يذكر له محتوى واجباً غير ذلك.",
-      "summary_en": "Processors. The controller appoints the processor under the mechanisms, conditions and procedures the Authority sets (art. 16, item 6; art. 3, item 6; not retrieved). The processor must (art. 17): process in line with the decree-law and the legislation issued under it, without conflicting with the legislation in force in the State; process under the controller's instructions and the agreement between them, which defines the scope and purpose of the processing, and not go beyond the set purpose and duration; apply the necessary security, technical and organisational measures; delete the data when the processing period ends or hand it to the controller, as the agreement provides; do nothing that makes the data or the results of the processing available or discloses them, except where the law permits; and keep a record of the data it processes for the controller, holding what the Authority sets. It must tell the controller as soon as it learns of a breach (art. 18(4)). The controller is fully liable to the data subject for the processor's acts in processing the data; where more than one processor takes part, each one's obligations, responsibilities and role must be documented, otherwise they are all jointly liable; and controller and processor are both responsible for carrying out compliance (art. 19(2) to (4)). A processor that breaches art. 17 faces the fine in art. 28(4). The text refers to an agreement between controller and processor that defines the scope and purpose of the processing, and states no other required contents for it.",
+      "summary_ar": "المعالج. يعيّن المتحكم المعالج وفق الآليات والشروط والإجراءات التي تحددها الهيئة (البند 6 من المادة 16 والبند 6 من المادة 3؛ لم تُسترجع). على المعالج (المادة 17): إجراء المعالجة وفق القرار بقانون والتشريعات الصادرة بمقتضاه وبما لا يتعارض مع التشريعات النافذة في الدولة؛ إجراؤها وفق تعليمات المتحكم والاتفاق المبرم بينهما الذي يحدد نطاق المعالجة وغرضها، وعدم تجاوز الغرض المحدد للمعالجة ومدتها؛ تطبيق التدابير الأمنية والتقنية والتنظيمية اللازمة؛ حذف البيانات بعد انقضاء مدة المعالجة أو تسليمها للمتحكم بحسب الاتفاق؛ عدم القيام بأي عمل يتيح البيانات أو نتائج المعالجة أو يفصح عنها إلا في الأحوال المصرح بها قانوناً؛ وإعداد سجل بالبيانات التي يعالجها نيابة عن المتحكم يتضمن ما تحدده الهيئة. وعليه إبلاغ المتحكم فور علمه بأي اختراق (الفقرة 4 من المادة 18). المتحكم مسؤول مسؤولية كاملة تجاه صاحب البيانات عن أعمال المعالج فيما يخص معالجة البيانات؛ وإذا اشترك أكثر من معالج وجب توثيق التزامات كل منهم ومسؤولياته ودوره وإلا كانوا جميعاً مسؤولين بالتضامن؛ والمتحكم والمعالج مسؤولان عن تنفيذ الامتثال (الفقرات 2 إلى 4 من المادة 19). يعاقَب المعالج عند مخالفة المادة 17 بغرامة الفقرة 4 من المادة 28. يشير النص إلى اتفاق بين المتحكم والمعالج يحدد نطاق المعالجة وغرضها، ولا يذكر له محتوى واجباً غير ذلك، سوى أن حذف البيانات أو تسليمها يكون «حسب الاتفاق المبرم بينهما» (الفقرة 4 من المادة 17).",
+      "summary_en": "Processors. The controller appoints the processor under the mechanisms, conditions and procedures the Authority sets (art. 16, item 6; art. 3, item 6; not retrieved). The processor must (art. 17): process in line with the decree-law and the legislation issued under it, without conflicting with the legislation in force in the State; process under the controller's instructions and the agreement between them, which defines the scope and purpose of the processing, and not go beyond the set purpose and duration; apply the necessary security, technical and organisational measures; delete the data when the processing period ends or hand it to the controller, as the agreement provides; do nothing that makes the data or the results of the processing available or discloses them, except where the law permits; and keep a record of the data it processes for the controller, holding what the Authority sets. It must tell the controller as soon as it learns of a breach (art. 18(4)). The controller is fully liable to the data subject for the processor's acts in processing the data; where more than one processor takes part, each one's obligations, responsibilities and role must be documented, otherwise they are all jointly liable; and controller and processor are both responsible for carrying out compliance (art. 19(2) to (4)). A processor that breaches art. 17 faces the fine in art. 28(4). The text refers to an agreement between controller and processor that defines the scope and purpose of the processing, and, apart from saying that the data is deleted or handed back 'according to the agreement' (art. 17(4)), states no other required contents for it.",
       "articles": [
         {
           "instrument": "decree-law-24-2026",
@@ -170,7 +170,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
@@ -691,7 +691,7 @@
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "الغرامات المنصوص عليها في المادة 28 (وعنوانها «العقوبات»)، وكلها دون إخلال بأي عقوبة أشد في قانون آخر وتُضاعف عند التكرار: كل من يخالف المادة 6 (مشروعية المعالجة): من 20,000 إلى 40,000 دينار أردني؛ كل من يبيع البيانات دون موافقة صاحبها: من 10,000 إلى 20,000 دينار؛ مخالفة المتحكم للفقرة 2 من المادة 7 (وسائل ممارسة الحقوق) وللمادة 16 (التزامات المتحكم): من 10,000 إلى 20,000 دينار؛ مخالفة المعالج للمادة 17: من 10,000 إلى 20,000 دينار؛ المتحكم والمعالج عند إجراء المعالجة خلافاً للمادة 11 (شروط المعالجة): من 10,000 إلى 20,000 دينار. الفقرتان 1 و2 موجهتان إلى «كل من» دون تسمية صفة، بخلاف الفقرات 3 إلى 5. المبالغ بالدينار الأردني أو ما يعادلها بالعملة المتداولة قانوناً. لا يتضمن النص عقوبة حبس. وللمحكمة المختصة، في دعوى صدر فيها حكم قطعي بالإدانة، أن تقضي بإتلاف البيانات أو إلغاء قاعدة البيانات.",
+      "summary_ar": "الغرامات المنصوص عليها في المادة 28 (وعنوانها «العقوبات»)، وكلها دون إخلال بأي عقوبة أشد في قانون آخر وتُضاعف عند التكرار: كل من يخالف المادة 6 (مشروعية المعالجة): من 20,000 إلى 40,000 دينار أردني؛ كل من يبيع البيانات دون موافقة صاحبها: من 10,000 إلى 20,000 دينار؛ مخالفة المتحكم للفقرة 2 من المادة 7 (وسائل ممارسة الحقوق) وللمادة 16 (التزامات المتحكم): من 10,000 إلى 20,000 دينار؛ مخالفة المعالج للمادة 17: من 10,000 إلى 20,000 دينار؛ المتحكم والمعالج عند إجراء المعالجة خلافاً للمادة 11 (شروط المعالجة): من 10,000 إلى 20,000 دينار. الفقرتان 1 و2 موجهتان إلى «كل من» دون تسمية صفة، بخلاف الفقرات 3 إلى 5. المبالغ بالدينار الأردني أو ما يعادلها بالعملة المتداولة قانوناً. لا يتضمن النص عقوبة حبس. وللمحكمة المختصة، في دعوى صدر فيها قرار قطعي بالإدانة، أن تقضي بإتلاف البيانات أو إلغاء قاعدة البيانات.",
       "summary_en": "Fines under art. 28 (headed 'Penalties'), each without prejudice to any harsher penalty in another law and doubled for a repeat offence: anyone who breaches art. 6 (lawful processing): 20,000 to 40,000 Jordanian dinars; anyone who sells data without the owner's consent: 10,000 to 20,000 dinars; a controller breaching art. 7(2) (means to exercise rights) and art. 16 (controller obligations): 10,000 to 20,000 dinars; a processor breaching art. 17: 10,000 to 20,000 dinars; the controller and the processor, when processing contrary to art. 11 (processing conditions): 10,000 to 20,000 dinars. Paragraphs 1 and 2 are addressed to 'whoever' (كل من) and name no role, unlike paragraphs 3 to 5. Amounts are in Jordanian dinars or the equivalent in legal tender. The text provides no prison sentence. In a case that ended in a final conviction, the competent court may order the data destroyed or the database cancelled.",
       "articles": [
         {
@@ -710,7 +710,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
@@ -753,7 +753,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",

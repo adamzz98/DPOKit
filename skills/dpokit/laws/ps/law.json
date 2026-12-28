@@ -40,70 +40,141 @@
       "question_en": "During the 12 months that art. 32 gives everyone covered to bring themselves into line, counted from publication, can the art. 28 fines and the Authority's corrective measures under art. 27 be applied for non-compliance once the decree-law has taken effect under art. 35?",
       "question_ar": "هل يجوز، خلال مهلة الاثني عشر شهراً التي تمنحها المادة 32 للجهات الخاضعة لتصويب أوضاعها محسوبةً من تاريخ النشر، توقيع غرامات المادة 28 والإجراءات التصحيحية في المادة 27 على عدم الامتثال بعد بدء العمل بالقرار بقانون وفق المادة 35؟",
       "articles": [
-        { "instrument": "decree-law-24-2026", "article": "32" },
-        { "instrument": "decree-law-24-2026", "article": "35" },
-        { "instrument": "decree-law-24-2026", "article": "27" },
-        { "instrument": "decree-law-24-2026", "article": "28" }
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "32"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "35"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "27"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "28"
+        }
       ]
     },
     {
       "question_en": "Does art. 20(1), item (و), oblige every controller whose processing is done by a program or electronic system working automatically, which is how art. 1 defines automated processing, to appoint a data protection officer, or only a controller that takes decisions by automated processing?",
       "question_ar": "هل يُلزم البند (و) من الفقرة 1 من المادة 20 بتعيين مسؤول حماية بيانات كل متحكم تجري معالجته ببرنامج أو نظام إلكتروني يعمل آلياً، وهو تعريف المعالجة المؤتمتة في المادة 1، أم فقط المتحكم الذي يتخذ قرارات بالمعالجة المؤتمتة؟",
       "articles": [
-        { "instrument": "decree-law-24-2026", "article": "1", "note": "definition of automated processing" },
-        { "instrument": "decree-law-24-2026", "article": "20(1)", "note": "item (و)" }
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "1",
+          "note": "definition of automated processing"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "20(1)",
+          "note": "item (و)"
+        }
       ]
     },
     {
       "question_en": "Outside the cases listed in art. 25, does every exchange or transfer of data to another party need the data subject's documented consent or the Authority's written permission under art. 24(1), item (أ), even where the processing rests on another case in art. 6, such as a legitimate interest established beforehand?",
       "question_ar": "في غير الحالات الواردة في المادة 25، هل يلزم لكل تبادل أو نقل للبيانات إلى جهة أخرى موافقة موثقة من صاحب البيانات أو إذن مكتوب من الهيئة وفق البند (أ) من الفقرة 1 من المادة 24، حتى لو استندت المعالجة إلى حالة أخرى من حالات المادة 6 كالمصلحة المشروعة المثبتة مسبقاً؟",
       "articles": [
-        { "instrument": "decree-law-24-2026", "article": "6" },
-        { "instrument": "decree-law-24-2026", "article": "24(1)" },
-        { "instrument": "decree-law-24-2026", "article": "25" }
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "6"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "24(1)"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "25"
+        }
       ]
     },
     {
       "question_en": "Is a processor a 'data recipient' as art. 1 defines it (any person to whom the controller transfers, exchanges or copies data), so that handing data to a processor must meet the conditions of art. 24(1) and art. 26 puts the controller's obligations on the processor?",
       "question_ar": "هل يُعدّ المعالج «متلقي بيانات» بحسب تعريف المادة 1 (كل شخص ينقل إليه المتحكم البيانات أو يتبادلها معه أو ينسخها إليه)، فيخضع تسليم البيانات له لشروط الفقرة 1 من المادة 24 وتقع عليه التزامات المتحكم بموجب المادة 26؟",
       "articles": [
-        { "instrument": "decree-law-24-2026", "article": "1", "note": "definitions of processor and data recipient" },
-        { "instrument": "decree-law-24-2026", "article": "17" },
-        { "instrument": "decree-law-24-2026", "article": "24(1)" },
-        { "instrument": "decree-law-24-2026", "article": "26" }
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "1",
+          "note": "definitions of processor and data recipient"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "17"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "24(1)"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "26"
+        }
       ]
     },
     {
-      "question_en": "Until the Authority sets the conditions and procedures for transferring data outside the State under art. 3, item 8, is a transfer abroad governed only by arts. 24 and 25, which do not mention transfers abroad?",
-      "question_ar": "إلى أن تحدد الهيئة شروط وإجراءات نقل البيانات إلى خارج الدولة وفق البند 8 من المادة 3، هل يخضع النقل إلى الخارج للمادتين 24 و25 وحدهما، وهما لا تذكران النقل إلى الخارج؟",
+      "question_en": "Until the Authority sets the conditions and procedures for transferring data outside the State under art. 3, item 8, is a transfer abroad governed only by arts. 24 and 25, which do not print the words 'outside the State'?",
+      "question_ar": "إلى أن تحدد الهيئة شروط وإجراءات نقل البيانات إلى خارج الدولة وفق البند 8 من المادة 3، هل يخضع النقل إلى الخارج للمادتين 24 و25 وحدهما، وهما لا تذكران عبارة «خارج الدولة»؟",
       "articles": [
-        { "instrument": "decree-law-24-2026", "article": "3", "note": "item 8" },
-        { "instrument": "decree-law-24-2026", "article": "24" },
-        { "instrument": "decree-law-24-2026", "article": "25" }
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "3",
+          "note": "item 8"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "24"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "25"
+        }
       ]
     },
     {
       "question_en": "Until the Authority sets the procedures, conditions and periods that art. 18(1) and (2) refer to, within what time must a controller that learns of a breach report it to the Authority and tell the data subject?",
       "question_ar": "إلى أن تحدد الهيئة الإجراءات والشروط والمدد المشار إليها في الفقرتين 1 و2 من المادة 18، خلال أي مدة يجب على المتحكم الذي يعلم باختراق أن يبلغ الهيئة به وأن يبلغ صاحب البيانات؟",
       "articles": [
-        { "instrument": "decree-law-24-2026", "article": "18" }
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "18"
+        }
       ]
     },
     {
       "question_en": "Who imposes the art. 28 fines, a court or the Authority, given that art. 28 is headed 'العقوبات', art. 29 speaks of a final conviction, and art. 27(1) separately lets the Authority impose a financial fine whose amount the text does not state?",
       "question_ar": "من يوقّع غرامات المادة 28، المحكمة أم الهيئة، والمادة 28 عنوانها «العقوبات» والمادة 29 تتحدث عن قرار قطعي بالإدانة، بينما تجيز الفقرة 1 من المادة 27 للهيئة فرض غرامة مالية لا يذكر النص مقدارها؟",
       "articles": [
-        { "instrument": "decree-law-24-2026", "article": "27" },
-        { "instrument": "decree-law-24-2026", "article": "28" },
-        { "instrument": "decree-law-24-2026", "article": "29" }
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "27"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "28"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "29"
+        }
       ]
     },
     {
       "question_en": "Up to what age is a person a 'قاصر' whose legal representative must give consent under art. 9(1), given that the text states no age and art. 3, item 4, speaks separately of 'الأطفال'?",
       "question_ar": "حتى أي سن يُعدّ الشخص «قاصراً» تصدر الموافقة عمن ينوب عنه قانوناً وفق الفقرة 1 من المادة 9، والنص لا يذكر سناً ويتحدث في البند 4 من المادة 3 عن «الأطفال» على حدة؟",
       "articles": [
-        { "instrument": "decree-law-24-2026", "article": "9(1)" },
-        { "instrument": "decree-law-24-2026", "article": "3", "note": "item 4" }
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "9(1)"
+        },
+        {
+          "instrument": "decree-law-24-2026",
+          "article": "3",
+          "note": "item 4"
+        }
       ]
     }
   ]
