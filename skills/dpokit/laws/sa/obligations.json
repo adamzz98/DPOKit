@@ -4,8 +4,8 @@
     {
       "category": "scope",
       "status": "found",
-      "summary_ar": "يسري النظام على أي معالجة لبيانات شخصية تتعلق بأفراد تتم داخل المملكة بأي وسيلة، وعلى معالجة بيانات الأفراد المقيمين في المملكة التي تجريها أي جهة خارج المملكة. ويشمل بيانات المتوفى إذا كانت تؤدي إلى معرفته أو معرفة أحد أفراد أسرته تحديداً. يُستثنى الفرد الذي يعالج البيانات لأغراض لا تتجاوز الاستخدام الشخصي أو العائلي ما دام لم ينشرها أو يفصح عنها للغير؛ ولا يُعدّ استخداماً شخصياً النشرُ للجمهور ولا الاستخدام المهني أو التجاري أو غير الربحي. ولا يخلّ النظام بأي حماية أفضل يقررها نظام آخر أو اتفاقية دولية.",
-      "summary_en": "The law covers any processing of personal data about individuals that takes place in the Kingdom by any means, and processing of data about individuals residing in the Kingdom by any party outside it. It includes a deceased person's data if it would identify them or a family member. An individual processing data for purposes that do not go beyond personal or family use is exempt, as long as the data is not published or disclosed to others; publishing to the public and professional, commercial or non-profit use are not personal use. The law does not override better protection given by another law or a treaty.",
+      "summary_ar": "يسري النظام على أي معالجة لبيانات شخصية تتعلق بأفراد تتم داخل المملكة بأي وسيلة، بما في ذلك معالجة بيانات الأفراد المقيمين في المملكة التي تجريها أي جهة خارج المملكة. ويشمل بيانات المتوفى إذا كانت تؤدي إلى معرفته أو معرفة أحد أفراد أسرته تحديداً. يُستثنى الفرد الذي يعالج البيانات لأغراض لا تتجاوز الاستخدام الشخصي أو العائلي ما دام لم ينشرها أو يفصح عنها للغير؛ ولا يُعدّ استخداماً شخصياً النشرُ للجمهور ولا الإفصاح لأي شخص خارج الأسرة أو الدائرة الاجتماعية المحدودة ولا الاستخدام المهني أو التجاري أو غير الربحي. ولا يخلّ النظام بأي حكم يمنح صاحب البيانات حقاً أو يقرر حماية أفضل ينص عليه نظام آخر أو اتفاقية دولية تكون المملكة طرفاً فيها.",
+      "summary_en": "The law covers any processing of personal data about individuals that takes place in the Kingdom by any means, including processing of data about individuals residing in the Kingdom by any party outside it. It includes a deceased person's data if it would identify them or a family member. An individual processing data for purposes that do not go beyond personal or family use is exempt, as long as the data is not published or disclosed to others; publishing to the public, disclosing to anyone outside the family or limited social circle, and professional, commercial or non-profit use are not personal use. The law does not override any provision of another law, or of a treaty to which the Kingdom is a party, that gives the data subject a right or better protection.",
       "articles": [
         {
           "instrument": "pdpl-m19-1443",
@@ -442,13 +442,13 @@
         }
       ],
       "deadline": null,
-      "threshold": "Public entity with large-scale processing; or core activities requiring regular and systematic monitoring of data subjects; or core activities based on processing sensitive data",
+      "threshold": "Public entity providing services that involve large-scale processing; or core activities requiring regular and systematic monitoring of data subjects; or core activities based on processing sensitive data",
       "applies_to": [
         "controller",
         "dpo"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "dpo",
@@ -646,7 +646,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "cross_border_transfer",
@@ -756,8 +756,8 @@
     {
       "category": "sensitive_data",
       "status": "found",
-      "summary_ar": "البيانات الحساسة بحسب التعريف المعدَّل: كل بيان شخصي يتعلق بالأصل العرقي أو الإثني، أو المعتقد الديني أو الفكري أو السياسي، والبيانات الأمنية والجنائية، وبيانات السمات الحيوية التي تحدد الهوية، والبيانات الوراثية، والبيانات الصحية، والبيانات التي تدل على أن الفرد مجهول الأبوين أو أحدهما. الشروط الإضافية: لا يجوز الاستناد إلى المصلحة المشروعة لمعالجتها؛ وإذا كانت الموافقة هي الأساس وجب أن تكون صريحة؛ ولا يجوز معالجتها لأغراض تسويقية؛ ويجب إجراء تقويم أثر مكتوب عند معالجتها؛ ويلزم تعيين مسؤول حماية بيانات إذا قامت الأنشطة الأساسية لجهة التحكم على معالجتها. وللبيانات الصحية ضوابط خاصة، منها قصر الاطلاع والمعالجة على أقل عدد ممكن من العاملين وتوثيق مراحل المعالجة وتحديد المسؤول عن كل مرحلة. والبيانات الائتمانية ليست ضمن التعريف المعدَّل، لكن يلزمها موافقة صريحة ولها ضوابط خاصة.",
-      "summary_en": "Sensitive data, under the amended definition, is personal data about racial or ethnic origin; religious, intellectual or political belief; security and criminal data; biometric data that identifies the person; genetic data; health data; and data showing that a person's parents, or one of them, are unknown. Extra conditions: it cannot be processed on the legitimate-interest basis; where consent is the basis it must be explicit; it may not be processed for marketing; a written impact assessment is required when it is processed; and a DPO is required where the controller's core activities consist of processing it. Health data has its own controls, including limiting access and processing to the fewest staff possible, documenting each stage of processing and identifying who is responsible for it. Credit data is not in the amended definition, but it needs explicit consent and has its own controls.",
+      "summary_ar": "البيانات الحساسة بحسب التعريف المعدَّل: كل بيان شخصي يتعلق بالأصل العرقي أو الإثني، أو المعتقد الديني أو الفكري أو السياسي، والبيانات الأمنية والجنائية، وبيانات السمات الحيوية التي تحدد الهوية، والبيانات الوراثية، والبيانات الصحية، والبيانات التي تدل على أن الفرد مجهول الأبوين أو أحدهما. الشروط الإضافية: لا يجوز الاستناد إلى المصلحة المشروعة لمعالجتها؛ وإذا كانت الموافقة هي الأساس وجب أن تكون صريحة؛ وهي مستثناة من إجازة المعالجة لأغراض تسويقية (المادة 26)؛ ويجب إجراء تقويم أثر مكتوب عند معالجتها؛ ويلزم تعيين مسؤول حماية بيانات إذا قامت الأنشطة الأساسية لجهة التحكم على معالجتها. وللبيانات الصحية ضوابط خاصة، منها قصر الاطلاع والمعالجة على أقل عدد ممكن من العاملين وتوثيق مراحل المعالجة وتحديد المسؤول عن كل مرحلة. والبيانات الائتمانية ليست ضمن التعريف المعدَّل، لكن يلزمها موافقة صريحة ولها ضوابط خاصة.",
+      "summary_en": "Sensitive data, under the amended definition, is personal data about racial or ethnic origin; religious, intellectual or political belief; security and criminal data; biometric data that identifies the person; genetic data; health data; and data showing that a person's parents, or one of them, are unknown. Extra conditions: it cannot be processed on the legitimate-interest basis; where consent is the basis it must be explicit; the Law's permission to process data for marketing excludes it (Art. 26); a written impact assessment is required when it is processed; and a DPO is required where the controller's core activities consist of processing it. Health data has its own controls, including limiting access and processing to the fewest staff possible, documenting each stage of processing and identifying who is responsible for it. Credit data is not in the amended definition, but it needs explicit consent and has its own controls.",
       "articles": [
         {
           "instrument": "pdpl-m19-1443",
@@ -813,7 +813,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "children_data",
@@ -863,7 +863,7 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "direct_marketing",
@@ -903,8 +903,8 @@
     {
       "category": "records_of_processing",
       "status": "found",
-      "summary_ar": "على جهة التحكم الاحتفاظ بسجل مكتوب لأنشطة معالجة البيانات الشخصية طوال مدة استمرار المعالجة، وخمس سنوات إضافية تبدأ من تاريخ انتهاء نشاط المعالجة، وأن تضمن دقته وحداثته وتتيحه للجهة المختصة عند طلبها. الحد الأدنى لمحتواه: اسم جهة التحكم وتفاصيل الاتصال بها؛ بيانات مسؤول حماية البيانات متى كان تعيينه واجباً؛ أغراض المعالجة؛ وصف فئات البيانات وفئات أصحابها؛ مدد الاحتفاظ لكل فئة ما أمكن؛ فئات الجهات التي يُفصح لها عن البيانات؛ وصف عمليات النقل إلى خارج المملكة ومسوغاتها النظامية والجهات المنقول إليها؛ ووصف الإجراءات التنظيمية والإدارية والتقنية لحماية البيانات ما أمكن. وتُدرج في السجل كذلك عمليات الإفصاح مع تواريخها وطرقها وأغراضها.",
-      "summary_en": "The controller must keep a written record of its personal data processing activities for as long as the processing continues, plus five years from the date the processing activity ends, keep it accurate and up to date, and make it available to the competent authority on request. Minimum contents: the controller's name and contact details; the DPO's details where one is required; the purposes of processing; a description of the categories of data and of data subjects; retention periods for each category where possible; the categories of recipients; a description of transfers outside the Kingdom, with their legal basis and the recipients; and a description of the organisational, administrative and technical protection measures where possible. Disclosures must also be entered in the record, with their dates, methods and purposes.",
+      "summary_ar": "على جهة التحكم الاحتفاظ بسجل مكتوب لأنشطة معالجة البيانات الشخصية طوال مدة استمرار المعالجة، وخمس سنوات إضافية تبدأ من تاريخ انتهاء نشاط المعالجة، وأن تضمن دقته وحداثته وتتيحه للجهة المختصة عند طلبها. الحد الأدنى لمحتواه: اسم جهة التحكم وتفاصيل الاتصال بها؛ بيانات مسؤول حماية البيانات متى كان تعيينه واجباً؛ أغراض المعالجة؛ وصف فئات البيانات وفئات أصحابها؛ مدد الاحتفاظ لكل فئة ما أمكن؛ فئات الجهات التي يُفصح لها عن البيانات (ونص النظام، المادة 31/4: أي جهة جرى أو سيجرى الإفصاح لها)؛ وصف عمليات النقل إلى خارج المملكة ومسوغاتها النظامية والجهات المنقول إليها؛ ووصف الإجراءات التنظيمية والإدارية والتقنية لحماية البيانات ما أمكن. وتُدرج في السجل كذلك عمليات الإفصاح مع تواريخها وطرقها وأغراضها.",
+      "summary_en": "The controller must keep a written record of its personal data processing activities for as long as the processing continues, plus five years from the date the processing activity ends, keep it accurate and up to date, and make it available to the competent authority on request. Minimum contents: the controller's name and contact details; the DPO's details where one is required; the purposes of processing; a description of the categories of data and of data subjects; retention periods for each category where possible; the categories of recipients (the Law's own list, Art. 31(4), says any party the data has been or will be disclosed to); a description of transfers outside the Kingdom, with their legal basis and the recipients; and a description of the organisational, administrative and technical protection measures where possible. Disclosures must also be entered in the record, with their dates, methods and purposes.",
       "articles": [
         {
           "instrument": "pdpl-m19-1443",
@@ -953,8 +953,8 @@
     {
       "category": "security_measures",
       "status": "found",
-      "summary_ar": "على جهة التحكم اتخاذ ما يلزم من إجراءات ووسائل تنظيمية وإدارية وتقنية تضمن المحافظة على البيانات الشخصية، بما في ذلك عند نقلها. وتوجب اللائحة تطبيق التدابير الأمنية والتقنية الضرورية للحد من مخاطر تسرب البيانات، والالتزام بالضوابط والمعايير الصادرة عن الهيئة الوطنية للأمن السيبراني، أو بأفضل ممارسات ومعايير الأمن السيبراني المتعارف عليها إذا لم تكن الجهة ملزمة بضوابط الهيئة. ولا تسمّي هذه الأحكام تدابير تقنية بعينها، ولم ترد كلمة «التشفير» في النصوص التي قرأناها؛ غير أن اللائحة توجب «الترميز» في حالات محددة، كالمعالجة لأغراض بحثية متى لم يؤثر ذلك على تحقيق الغرض من المعالجة (المادة 30/3). ويلتزم كل من باشر عملاً من أعمال المعالجة بالمحافظة على أسرار البيانات حتى بعد انتهاء علاقته الوظيفية أو التعاقدية.",
-      "summary_en": "The controller must take the organisational, administrative and technical measures needed to safeguard personal data, including when it is transferred. The regulation requires the security and technical measures necessary to limit the risk of a breach, and compliance with the controls and standards of the National Cybersecurity Authority, or with recognised cybersecurity best practice and standards where the controller is not bound by that authority's controls. These provisions name no specific technical measure, and the word 'encryption' does not appear in the texts read; the regulation does separately call for pseudonymisation of identifiers in certain cases, such as research where this does not defeat the purpose of the processing (Art. 30(3)). Anyone who carries out processing work must keep the data confidential, even after their employment or contract ends.",
+      "summary_ar": "على جهة التحكم اتخاذ ما يلزم من إجراءات ووسائل تنظيمية وإدارية وتقنية تضمن المحافظة على البيانات الشخصية، بما في ذلك عند نقلها. وتوجب اللائحة تطبيق التدابير الأمنية والتقنية الضرورية للحد من مخاطر تسرب البيانات، والالتزام بالضوابط والمعايير الصادرة عن الهيئة الوطنية للأمن السيبراني، أو بأفضل ممارسات ومعايير الأمن السيبراني المتعارف عليها إذا لم تكن الجهة ملزمة بضوابط الهيئة. ولا تسمّي هذه الأحكام تدابير تقنية بعينها، ولم ترد كلمة «التشفير» في النصوص التي قرأناها؛ غير أن اللائحة توجب «الترميز» في حالات محددة، كالمعالجة لأغراض علمية أو بحثية أو إحصائية دون موافقة صاحب البيانات متى لم يؤثر ذلك على تحقيق الغرض من المعالجة (المادة 30/3). ويلتزم كل من باشر عملاً من أعمال المعالجة بالمحافظة على أسرار البيانات حتى بعد انتهاء علاقته الوظيفية أو التعاقدية.",
+      "summary_en": "The controller must take the organisational, administrative and technical measures needed to safeguard personal data, including when it is transferred. The regulation requires the security and technical measures necessary to limit the risk of a breach, and compliance with the controls and standards of the National Cybersecurity Authority, or with recognised cybersecurity best practice and standards where the controller is not bound by that authority's controls. These provisions name no specific technical measure, and the word 'encryption' does not appear in the texts read; the regulation does separately call for pseudonymisation of identifiers in certain cases, such as scientific, research or statistical processing without the data subject's consent, where this does not affect achieving the purpose of the processing (Art. 30(3)). Anyone who carries out processing work must keep the data confidential, even after their employment or contract ends.",
       "articles": [
         {
           "instrument": "pdpl-m19-1443",
@@ -984,8 +984,8 @@
     {
       "category": "security_measures",
       "status": "found",
-      "summary_ar": "جهات المعالجة: على جهة التحكم اختيار جهة معالجة توفر ضمانات كافية لحماية البيانات والتحقق دورياً من التزامها، وتبقى مسؤولة أمام صاحب البيانات والجهة المختصة. يجب أن يتضمن الاتفاق: غرض المعالجة، وفئات البيانات، ومدة المعالجة، والتزام جهة المعالجة بإشعار جهة التحكم بأي تسرب دون تأخر غير مبرر، وبيان ما إذا كانت تخضع لأنظمة دول أخرى وأثر ذلك، وعدم اشتراط موافقة جهة التحكم المسبقة على الإفصاح الوجوبي بموجب أنظمة المملكة مع إشعارها به، وتحديد جهات المعالجة الفرعية أو أي طرف آخر سيُفصح له عن البيانات. وعلى جهة المعالجة إشعار جهة التحكم كتابةً إذا خالفت تعليماتها الأنظمة، والحصول على موافقتها المسبقة قبل التعاقد مع جهة معالجة فرعية. وإذا خالفت جهة المعالجة تعليمات جهة التحكم أو الاتفاق عُدّت في حكم جهة التحكم وتحملت مسؤولية المخالفة.",
-      "summary_en": "Processors: the controller must choose a processor that gives sufficient guarantees for protecting the data, check its compliance periodically, and remains responsible to the data subject and the authority. The agreement must cover: the purpose of processing, the categories of data, the duration, the processor's duty to notify the controller of any breach without undue delay, whether the processor is subject to other countries' laws and the effect of that, that a disclosure required by Saudi law needs no prior approval from the controller but must be notified to it, and the sub-processors or any other party the data will be disclosed to. The processor must tell the controller in writing if its instructions conflict with the law, and must get the controller's prior approval before engaging a sub-processor. A processor that departs from the controller's instructions or the agreement is treated as a controller and is liable for the violation.",
+      "summary_ar": "جهات المعالجة: على جهة التحكم اختيار جهة معالجة توفر ضمانات كافية لحماية البيانات والتحقق دورياً من التزامها، وتبقى مسؤولة أمام صاحب البيانات والجهة المختصة. يجب أن يتضمن الاتفاق: غرض المعالجة، وفئات البيانات، ومدة المعالجة، والتزام جهة المعالجة بإشعار جهة التحكم بأي تسرب دون تأخر غير مبرر، وبيان ما إذا كانت تخضع لأنظمة دول أخرى وأثر ذلك، وعدم اشتراط موافقة جهة التحكم المسبقة على الإفصاح الوجوبي بموجب أنظمة المملكة مع إشعارها به، وتحديد جهات المعالجة الفرعية أو أي طرف آخر سيُفصح له عن البيانات. وعلى جهة المعالجة إشعار جهة التحكم كتابةً ودون تأخير إذا خالفت تعليماتها الأنظمة، والحصول على موافقتها المسبقة قبل التعاقد مع جهة معالجة فرعية. وإذا خالفت جهة المعالجة تعليمات جهة التحكم أو الاتفاق عُدّت في حكم جهة التحكم وتحملت مسؤولية المخالفة.",
+      "summary_en": "Processors: the controller must choose a processor that gives sufficient guarantees for protecting the data, check its compliance periodically, and remains responsible to the data subject and the authority. The agreement must cover: the purpose of processing, the categories of data, the duration, the processor's duty to notify the controller of any breach without undue delay, whether the processor is subject to other countries' laws and the effect of that, that a disclosure required by Saudi law needs no prior approval from the controller but must be notified to it, and the sub-processors or any other party the data will be disclosed to. The processor must tell the controller in writing and without delay if its instructions conflict with the law, and must get the controller's prior approval before engaging a sub-processor. A processor that departs from the controller's instructions or the agreement is treated as a controller and is liable for the violation.",
       "articles": [
         {
           "instrument": "pdpl-m19-1443",
@@ -1004,7 +1004,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
