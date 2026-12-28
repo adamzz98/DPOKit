@@ -4,18 +4,36 @@
     {
       "category": "scope",
       "status": "found",
-      "summary_ar": "يعدّد القانون مجال تطبيقه في بنود منفصلة (المادة 3): كل معالجة لبيانات ذات طابع شخصي يقوم بها شخص طبيعي أو الدولة أو المجموعات المحلية أو الأشخاص الاعتباريون من القانون العام أو الخاص؛ وكل معالجة آلية أو غير آلية لبيانات واردة أو مراد إدراجها في ملف، ما عدا المعالجات المذكورة في المادة 4؛ وكل معالجة ينفذها مسؤول معالجة على التراب الموريتاني أو في أي مكان يطبق فيه القانون الموريتاني؛ وكل معالجة ينفذها مسؤول، مقيم على التراب الموريتاني أو غير مقيم، يستعمل وسائل معالجة موجودة على التراب الوطني، ما عدا الوسائل المستعملة لأغراض العبور فقط؛ وكل معالجة للبيانات المتعلقة بالأمن العام أو الدفاع أو البحث عن الجرائم الجزائية ومتابعتها أو أمن الدولة، مع مراعاة الاستثناءات الواردة في القانون والأحكام الخاصة في قوانين أخرى. لا يسري على المعالجات التي يقوم بها شخص طبيعي في إطار أنشطته الشخصية أو المنزلية حصراً بشرط ألا تكون البيانات موجهة لتبليغ غير مرخص إلى الغير أو للنشر، ولا على النسخ المؤقتة المنجزة ضمن الأنشطة التقنية للإرسال وتوفير النفاذ إلى شبكة رقمية بغرض التخزين الآلي والوسيط والعابر للبيانات ولغاية وحيدة هي تمكين مستقبلين آخرين للخدمة من أفضل نفاذ ممكن إلى المعلومات المرسلة. المعالجة لأغراض الصحافة أو البحث أو التعبير الفني أو الأدبي مقبولة إذا تمت لهذه الأغراض وحدها ومع احترام قواعد هذه المهن، ولا يمنع القانون تطبيق قوانين الصحافة المكتوبة والسمعية البصرية والقانون الجنائي. المسؤول غير المقيم على التراب الوطني يذكر في ملفاته لدى السلطة هوية وعنوان ممثله المفوّض.",
-      "summary_en": "The law sets its scope as a list of separate items (art. 3): any processing of personal data by a natural person, the State, local authorities or public or private legal persons; any automated or non-automated processing of data held or meant to be held in a file, except the processing listed in art. 4; any processing carried out by a controller on Mauritanian territory or anywhere Mauritanian law applies; any processing by a controller, established on Mauritanian territory or not, that uses processing means located on national territory, except means used only for transit; and any processing of data on public security, defence, the investigation and prosecution of criminal offences or State security, subject to the derogations in the law and to specific rules in other laws. Outside the law: processing by a natural person purely for personal or household activities, provided the data is not meant for unauthorised communication to third parties or for dissemination; and temporary copies made in the technical activities of transmission and of providing access to a digital network, for the automatic, intermediate and transient storage of the data and solely to give other recipients of the service the best possible access to the information transmitted. Processing for journalism, research or artistic or literary expression is allowed when done solely for those purposes and within the rules of those professions, and the law does not block the press and audiovisual laws or the Penal Code. A controller not established on national territory gives the identity and address of its duly mandated representative in its filings with the authority.",
+      "summary_ar": "يعدّد القانون مجال تطبيقه في بنود منفصلة (المادة 3): كل معالجة لبيانات ذات طابع شخصي يقوم بها شخص طبيعي أو الدولة أو المجموعات المحلية أو الأشخاص الاعتباريون من القانون العام أو الخاص؛ وكل معالجة آلية أو غير آلية لبيانات واردة أو مراد إدراجها في ملف، ما عدا المعالجات المذكورة في المادة 4؛ وكل معالجة ينفذها مسؤول معالجة على التراب الموريتاني أو في أي مكان يطبق فيه القانون الموريتاني؛ وكل معالجة ينفذها مسؤول، مقيم على التراب الموريتاني أو غير مقيم، يستعمل وسائل معالجة موجودة على التراب الوطني، ما عدا الوسائل المستعملة لأغراض العبور فقط؛ وكل معالجة للبيانات المتعلقة بالأمن العام أو الدفاع أو البحث عن الجرائم الجزائية ومتابعتها أو أمن الدولة، مع مراعاة الاستثناءات الواردة في القانون والأحكام الخاصة في قوانين أخرى. لا يسري على المعالجات التي يقوم بها شخص طبيعي في إطار أنشطته الشخصية أو المنزلية حصراً بشرط ألا تكون البيانات موجهة لتبليغ غير مرخص إلى الغير أو للنشر، ولا على النسخ المؤقتة المنجزة ضمن الأنشطة التقنية للإرسال وتوفير النفاذ إلى شبكة رقمية بغرض التخزين الآلي والوسيط والعابر للبيانات ولغاية وحيدة هي تمكين مستقبلين آخرين للخدمة من أفضل نفاذ ممكن إلى المعلومات المرسلة. المعالجة لأغراض الصحافة أو البحث أو التعبير الفني أو الأدبي مقبولة إذا تمت لأغراض التعبير الأدبي والفني وحدها أو للممارسة المهنية («à titre professionnel») لنشاط الصحفي أو الباحث، مع احترام قواعد هذه المهن، ولا يمنع القانون تطبيق قوانين الصحافة المكتوبة والسمعية البصرية والقانون الجنائي. المسؤول غير المقيم على التراب الوطني يذكر في ملفاته لدى السلطة هوية وعنوان ممثله المفوّض.",
+      "summary_en": "The law sets its scope as a list of separate items (art. 3): any processing of personal data by a natural person, the State, local authorities or public or private legal persons; any automated or non-automated processing of data held or meant to be held in a file, except the processing listed in art. 4; any processing carried out by a controller on Mauritanian territory or anywhere Mauritanian law applies; any processing by a controller, established on Mauritanian territory or not, that uses processing means located on national territory, except means used only for transit; and any processing of data on public security, defence, the investigation and prosecution of criminal offences or State security, subject to the derogations in the law and to specific rules in other laws. Outside the law: processing by a natural person purely for personal or household activities, provided the data is not meant for unauthorised communication to third parties or for dissemination; and temporary copies made in the technical activities of transmission and of providing access to a digital network, for the automatic, intermediate and transient storage of the data and solely to give other recipients of the service the best possible access to the information transmitted. Processing for journalism, research or artistic or literary expression is allowed when done solely for literary and artistic expression or for the professional exercise ('à titre professionnel') of the activity of journalist or researcher, within the rules of those professions, and the law does not block the press and audiovisual laws or the Penal Code. A controller not established on national territory gives the identity and address of its duly mandated representative in its filings with the authority.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "1" },
-        { "instrument": "law-2017-020", "article": "3" },
-        { "instrument": "law-2017-020", "article": "4" },
-        { "instrument": "law-2017-020", "article": "17" },
-        { "instrument": "law-2017-020", "article": "43", "note": "item 1: representative of a controller not established on national territory" }
+        {
+          "instrument": "law-2017-020",
+          "article": "1"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "3"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "4"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "17"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "43",
+          "note": "item 1: representative of a controller not established on national territory"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -25,16 +43,38 @@
       "summary_ar": "تُمنع معالجة البيانات ذات الطابع الشخصي دون موافقة الشخص المعني. الموافقة معرّفة بأنها كل تعبير صريح وغير ملتبس وحر عن الإرادة يقبل به الشخص المعني أو ممثله الشرعي أن تكون بياناته موضوع معالجة يدوية أو إلكترونية. يجوز الاستغناء عن الموافقة إذا كانت المعالجة ضرورية: لاحترام التزام قانوني يخضع له مسؤول المعالجة، أو لتنفيذ مهمة ذات نفع عام أو تدخل في ممارسة السلطة العمومية التي يتولاها مسؤول المعالجة أو الغير الذي تُبلَّغ إليه البيانات، أو لتنفيذ عقد يكون الشخص المعني طرفاً فيه، أو لحماية مصلحة الشخص المعني أو حقوقه وحرياته الأساسية. لا تذكر المادة 5 غير هذه الحالات الأربع. يجب أن يتم جمع البيانات وتسجيلها ومعالجتها وتخزينها وإرسالها بطريقة مشروعة ونزيهة وغير احتيالية، وأن تُجمع لغايات محددة وصريحة ومشروعة وألا تُعالج لاحقاً بما يتنافى معها، وأن تكون ملائمة ووجيهة وغير مفرطة، وصحيحة ومحيّنة عند الاقتضاء. تخضع المعالجة لمبدأ الشفافية الذي يوجب على مسؤول المعالجة تقديم المعلومات.",
       "summary_en": "Processing personal data without the data subject's consent is prohibited. Consent is defined as any express, unambiguous and free indication of will by which the data subject or their legal representative accepts that their data be processed manually or electronically. Consent is not needed where processing is necessary: to comply with a legal obligation of the controller; to perform a task in the public interest or in the exercise of public authority vested in the controller or in the third party to whom the data is communicated; to perform a contract to which the data subject is party; or to safeguard the interest or the fundamental rights and freedoms of the data subject. Art. 5 lists only these four cases. Collection, recording, processing, storage and transmission must be lawful, fair and not fraudulent. Data must be collected for specified, explicit and legitimate purposes and not processed later in a way incompatible with them; it must be adequate, relevant and not excessive, accurate and, where necessary, kept up to date. Processing follows a transparency principle that requires the controller to give information.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "2", "note": "item 3: definition of consent" },
-        { "instrument": "law-2017-020", "article": "5" },
-        { "instrument": "law-2017-020", "article": "6" },
-        { "instrument": "law-2017-020", "article": "7" },
-        { "instrument": "law-2017-020", "article": "8" },
-        { "instrument": "law-2017-020", "article": "9" }
+        {
+          "instrument": "law-2017-020",
+          "article": "2",
+          "note": "item 3: definition of consent"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "5"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "6"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "7"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "8"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "9"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -44,14 +84,29 @@
       "summary_ar": "الحق في الإعلام. عند جمع البيانات مباشرة من الشخص المعني يقدّم له مسؤول المعالجة أو ممثله، في موعد أقصاه وقت الجمع: هوية مسؤول المعالجة أو ممثله، وغاية أو غايات المعالجة، وفئات البيانات، والمستقبلين المحتملين، وهل الجواب إلزامي أم اختياري وآثار عدم الجواب، ووجود حق النفاذ والتصحيح والاعتراض، ومدة الاحتفاظ بالبيانات، والتحويلات المزمعة إلى الخارج عند الاقتضاء، وإمكانية طلب عدم البقاء في الملف وإجراءاتها وآثارها. إذا لم تُجمع البيانات من الشخص المعني تُقدَّم المعلومات عند تسجيل البيانات، أو عند أول تبليغ على أبعد تقدير إذا كان التبليغ مقرراً. لا يسري هذا الواجب على البيانات المجمعة والمستعملة في معالجة لحساب الدولة تخص أمن الدولة أو الدفاع الوطني أو الأمن العام أو تنفيذ الأحكام الجزائية أو تدابير الأمن، ولا بقدر ما يكون هذا التقييد ضرورياً لغايات المعالجة أو للوقاية من الجرائم والبحث عنها ومعاينتها ومتابعتها، ولا عندما تكون المعالجة ضرورية لمصلحة اقتصادية أو مالية مهمة للدولة. يمكن تقديم المعلومات بأي وسيلة (بريد إلكتروني، ورق، إعلان معلّق أو استمارة إلكترونية، إعلان في وسيلة مناسبة، مقابلة فردية). يجب كذلك إعلام مستعمل تقنيات المعلومات والاتصال بوضوح وبشكل كامل بغاية أي عملية نفاذ إلكتروني إلى معلومات مخزنة في جهازه الطرفي أو تسجيل معلومات فيه وبوسائل الاعتراض عليها، ويُمنع ربط النفاذ إلى خدمة متاحة على شبكة اتصالات إلكترونية بقبول معالجة المعلومات المخزنة في الجهاز، إلا إذا كان النفاذ أو التسجيل غايته الوحيدة إتاحة أو تسهيل الاتصال الإلكتروني أو كان ضرورياً حصراً لتقديم خدمة اتصال على الخط طلبها المستعمل صراحة.",
       "summary_en": "Right to information. When data is collected directly from the data subject, the controller or its representative gives them, at the latest at the time of collection: the identity of the controller or its representative; the purpose or purposes; the categories of data; the possible recipients; whether answering is compulsory or optional and the consequences of not answering; the existence of the rights of access, rectification and objection; the retention period; any planned transfers abroad; and the possibility of asking to be removed from the file, with the procedure and consequences. Where the data is not collected from the data subject, the information is given when the data is recorded or, if communication is planned, at the latest at the first communication. The duty does not apply to data collected and used in processing for the State that concerns State security, national defence, public security or the enforcement of criminal sentences or security measures; to the extent such a limit is needed for the purposes of the processing or for preventing, investigating, establishing and prosecuting offences; or where the processing is needed for an important economic or financial interest of the State. The information may be given by any means (email, paper, posted notice or electronic form, announcement in a suitable medium, individual interview). Users of information and communication technologies must also be told clearly and fully the purpose of any action to access, by electronic transmission, information stored in their terminal equipment or to write information into it, and how to object; access to a service on an electronic communications network may not be made conditional on accepting the processing of information stored in the equipment, unless the access or writing serves only to enable or ease electronic communication or is strictly necessary to provide an online communication service the user expressly asked for.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "50" },
-        { "instrument": "law-2017-020", "article": "51" },
-        { "instrument": "law-2017-020", "article": "52" },
-        { "instrument": "decree-2022-13", "article": "47" }
+        {
+          "instrument": "law-2017-020",
+          "article": "50"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "51"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "52"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "47"
+        }
       ],
       "deadline": "At the latest at the time of collection; if the data was not collected from the person, when it is recorded or at the latest at the first communication",
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -61,20 +116,54 @@
       "summary_ar": "حق النفاذ. لكل شخص طبيعي يثبت هويته أن يطلب كتابياً من مسؤول المعالجة: المعلومات التي تمكّنه من معرفة المعالجة والاعتراض عليها، وتأكيد وجود معالجة لبياناته أو عدمه، وتبليغه بياناته في شكل مفهوم، ومعلومات عن غايات المعالجة وفئات البيانات والمستقبلين، وعند الاقتضاء معلومات عن التحويلات المزمعة إلى بلد آخر. وله أن يطلب نسخة من بياناته، ويجوز لمسؤول المعالجة أن يشترط أداء مبلغ لا يتجاوز كلفة النسخ. وفق المرسوم تُقدَّم الطلبات كتابياً (ورقياً أو إلكترونياً)، موقّعة ومرفقة بصورة من وثيقة هوية، مع تحديد موضوع الطلب بدقة، وعلى من يتسلم الطلب أن يُشعر باستلامه دون تأخير. تُلبّى طلبات النفاذ المنصوص عليها في المادة 53 من القانون في أجل 48 ساعة، وطلبات النسخة المنصوص عليها في المادة 54 في أجل 7 أيام، دون احتساب أيام العطل. إذا كان الطلب غير دقيق أو ناقصاً يدعو مسؤول المعالجة صاحبه إلى إكماله، وطلب الإكمال يوقف الآجال. يجوز لمسؤول المعالجة الاعتراض على الطلبات التعسفية بوضوح، ولا سيما بسبب عددها أو تكرارها أو طابعها المنهجي، وعليه عبء إثبات تعسفها عند النزاع. يمارس المريض حق النفاذ بنفسه أو بواسطة طبيب يعيّنه. إذا كان لدى الشخص أسباب جدية للاعتقاد بأن البيانات المبلّغة لا تطابق البيانات المعالجة فله أن يُعلم السلطة لتقوم بالتحقق. في المعالجات التي تخص أمن الدولة أو الدفاع الوطني أو الأمن العام يوجَّه طلب النفاذ إلى السلطة التي تعيّن أحد أعضائها لإجراء التحريات.",
       "summary_en": "Right of access. Any natural person who proves their identity may ask the controller in writing for: the information needed to know about and contest the processing; confirmation of whether their data is processed; their data in an intelligible form; information on the purposes, the categories of data and the recipients; and, where relevant, information on planned transfers to a third country. They may ask for a copy of their data, and the controller may charge no more than the cost of reproduction. Under the decree, requests are made in writing (paper or electronic), signed, with a copy of an identity document, and must state their object precisely; whoever receives the request must acknowledge receipt without delay. Access requests under art. 53 of the law are met within 48 hours, and copy requests under art. 54 within 7 days, public holidays and non-working days excluded. If a request is imprecise or incomplete, the controller asks for the missing elements, and that request suspends the time limits. The controller may oppose manifestly abusive requests, in particular because of their number or their repetitive or systematic nature, and bears the burden of proving the abuse if it is contested. A patient exercises access personally or through a doctor they choose. A person with serious reasons to believe the data communicated does not match the data processed may tell the authority, which carries out checks. For processing that concerns State security, national defence or public security, the access request goes to the authority, which appoints one of its members to investigate.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "53" },
-        { "instrument": "law-2017-020", "article": "54" },
-        { "instrument": "law-2017-020", "article": "55" },
-        { "instrument": "law-2017-020", "article": "56" },
-        { "instrument": "law-2017-020", "article": "57" },
-        { "instrument": "law-2017-020", "article": "58" },
-        { "instrument": "decree-2022-13", "article": "48" },
-        { "instrument": "decree-2022-13", "article": "49" },
-        { "instrument": "decree-2022-13", "article": "50" },
-        { "instrument": "decree-2022-13", "article": "51" }
+        {
+          "instrument": "law-2017-020",
+          "article": "53"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "54"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "55"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "56"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "57"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "58"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "48"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "49"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "50"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "51"
+        }
       ],
       "deadline": "48 hours for an access request (law art. 53) and 7 days for a copy (law art. 54), public holidays and non-working days excluded (decree art. 51)",
       "threshold": null,
-      "applies_to": ["controller", "data_subject", "regulator"],
+      "applies_to": [
+        "controller",
+        "data_subject",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -84,15 +173,33 @@
       "summary_ar": "حق الاعتراض. لكل شخص طبيعي أن يعترض مجاناً على معالجة بياناته، ما عدا المعالجة التي تستجيب لالتزام قانوني. وله أن يُعلَم قبل أن تُبلَّغ بياناته لأول مرة إلى الغير أو تُستعمل لحساب الغير لأغراض الترويج، وأن يُعرض عليه صراحة حق الاعتراض مجاناً على ذلك. وله أن يعترض، مع مراعاة الاستثناءات القانونية، على رفع السر المهني عن بياناته. وفق المرسوم: إذا جُمعت البيانات كتابياً وجب أن يبيّن مسؤول المعالجة حق الاعتراض في وثيقة الجمع بوضوح وبشكل منفصل عن أي معلومة أخرى؛ وإذا جُمعت بغير الكتابة يسأل الشخص، بوضوح وبشكل منفصل وقبل نهاية الجمع، هل يرغب في ممارسة حق الاعتراض، ويحتفظ بما يثبت أن الشخص أتيحت له هذه الإمكانية. على مسؤول المعالجة الذي مورس لديه حق الاعتراض أن يُعلم به دون تأخير كل مسؤول معالجة آخر أرسل إليه البيانات المعنية.",
       "summary_en": "Right to object. Any natural person may object, free of charge, to the processing of their data, except processing that meets a legal obligation. They have the right to be told before their data is first communicated to third parties or used on behalf of third parties for marketing, and to be expressly offered the right to object to that, free of charge. They may also object, subject to legal exceptions, to professional secrecy being lifted over their data. Under the decree: where data is collected in writing, the controller must show the right to object on the collection document, clearly and separately from any other information; where data is collected otherwise than in writing, the controller asks the person, clearly, separately and before the end of collection, whether they wish to object, and keeps proof that the person had that possibility. A controller that receives an objection informs without delay every other controller to which it sent the data concerned.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "59" },
-        { "instrument": "law-2017-020", "article": "60" },
-        { "instrument": "decree-2022-13", "article": "52" },
-        { "instrument": "decree-2022-13", "article": "53" },
-        { "instrument": "decree-2022-13", "article": "54" }
+        {
+          "instrument": "law-2017-020",
+          "article": "59"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "60"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "52"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "53"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "54"
+        }
       ],
       "deadline": "Without delay: telling other controllers that received the data about the objection (decree art. 54)",
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -102,19 +209,50 @@
       "summary_ar": "حق التصحيح والحذف. لكل شخص طبيعي يثبت هويته أن يطالب مسؤول المعالجة بتصحيح أو إكمال أو تحيين أو إغلاق أو حذف بياناته غير الصحيحة أو الناقصة أو الملتبسة أو المتقادمة، أو التي يُمنع جمعها أو استعمالها أو تبليغها أو الاحتفاظ بها. إذا قُدّم الطلب كتابياً وجب على مسؤول المعالجة أن يثبت، دون مصاريف على صاحب الطلب، أنه أنجز العمليات المطلوبة في أجل شهر واحد من تسجيل الطلب، وعليه عبء الإثبات عند النزاع. إذا كانت البيانات قد أُرسلت إلى الغير وجب عليه بذل العناية اللازمة لإبلاغه بالعمليات المنجزة. لورثة الشخص المتوفى الذين يثبتون هويتهم أن يطالبوا مسؤول المعالجة بأخذ الوفاة بعين الاعتبار وإجراء التحيينات المترتبة عليها، وعلى الوارث أن يثبت صفته بوثيقة رسمية. وفق المرسوم يُقدَّم الطلب كتابياً مع ما يثبت الهوية، وطلب استكمال المعلومات يوقف الأجل. وفق النظام الداخلي للسلطة، إذا لم يُحترم حق التصحيح تأمر السلطة مسؤول المعالجة بإجراء التصحيحات في أجل تحدده لا يتجاوز سبعة أيام من تاريخ إرسال القرار، وتُمارس أوامر الإغلاق أو المحو أو الإتلاف أو منع المعالجة بالطريقة نفسها.",
       "summary_en": "Right to rectification and deletion. Any natural person who proves their identity may require the controller to rectify, complete, update, block or delete data about them that is inaccurate, incomplete, ambiguous or out of date, or whose collection, use, communication or storage is prohibited. Where the request is made in writing, the controller must show, at no cost to the applicant, that it has carried out the operations within one month of the request being registered, and bears the burden of proof if this is contested. If the data was sent to a third party, the controller must take the steps needed to notify that party of the operations carried out. Heirs of a deceased person who prove their identity may require the controller to take the death into account and make the resulting updates; an heir proves that status with an official document. Under the decree the request is made in writing with proof of identity, and a request for more information suspends the time limit. Under the authority's internal rules, where the right of rectification is not respected the authority orders the controller to make the corrections within a period it sets, at most seven days from the date its decision is sent; orders to block, erase or destroy data or to ban a processing follow the same procedure.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "61" },
-        { "instrument": "law-2017-020", "article": "62" },
-        { "instrument": "law-2017-020", "article": "63" },
-        { "instrument": "decree-2022-13", "article": "49" },
-        { "instrument": "decree-2022-13", "article": "55" },
-        { "instrument": "decree-2022-13", "article": "56" },
-        { "instrument": "decree-2022-13", "article": "57" },
-        { "instrument": "apd-internal-rules-2023", "article": "44" },
-        { "instrument": "apd-internal-rules-2023", "article": "45" }
+        {
+          "instrument": "law-2017-020",
+          "article": "61"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "62"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "63"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "49"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "55"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "56"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "57"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "44"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "45"
+        }
       ],
       "deadline": "1 month from registration of the request (law art. 62); where the authority orders rectification, within the period it sets, at most 7 days from the date its decision is sent (internal rules art. 44)",
       "threshold": null,
-      "applies_to": ["controller", "data_subject", "regulator"],
+      "applies_to": [
+        "controller",
+        "data_subject",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -124,11 +262,17 @@
       "summary_ar": "القرارات المبنية على معالجة آلية. لا يجوز أن يستند أي حكم قضائي يتضمن تقييماً لسلوك شخص إلى معالجة آلية للبيانات ذات الطابع الشخصي غايتها تقييم بعض جوانب شخصيته. ولا يجوز اتخاذ أي قرار ينتج آثاراً قانونية تجاه شخص على أساس وحيد هو معالجة آلية للبيانات غايتها تحديد ملامح المعني أو تقييم بعض جوانب شخصيته.",
       "summary_en": "Decisions based on automated processing. No court decision that involves assessing a person's behaviour may be based on automated processing of personal data meant to evaluate aspects of their personality. No decision producing legal effects for a person may be taken solely on the basis of automated processing of personal data meant to define their profile or evaluate aspects of their personality.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "19" }
+        {
+          "instrument": "law-2017-020",
+          "article": "19"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -138,16 +282,71 @@
       "summary_ar": "الشكاوى لدى السلطة. تتلقى السلطة التظلمات والعرائض والشكاوى المتعلقة بتنفيذ معالجات البيانات ذات الطابع الشخصي وتُعلم أصحابها بمآلها، ويمكن لأي شخص أن يرفع الأمر إليها بنفسه أو بواسطة محاميه أو أي شخص آخر مفوّض. وفق النظام الداخلي تُوجَّه الشكوى بالبريد أو إلكترونياً أو تودع لدى الأمانة العامة، وتتضمن اسم صاحبها وعنوانه وتوقيعه وما يمكّن من تحديد الجهة المشتكى منها والوقائع المنسوبة إليها، ويُمنح لها رقم تسجيل ووصل. تُبلَّغ الشكاوى الداخلة في اختصاص السلطة إلى الجهة المشتكى منها مع إشعار بالاستلام لتقدّم ملاحظاتها في أجل أقصاه 15 يوماً. بعد انقضاء الأجل يمكن للسلطة حفظ الشكوى، أو البحث عن حل ودي، أو توجيه رسالة ملاحظات إلى مسؤول المعالجة، أو إجراء مهمة رقابة في عين المكان، أو تطبيق أحكام القانون، أو إحالة الملف إلى وكيل الجمهورية. ويمكن للسلطة، بمناسبة أي شكوى، أن تأمر مسؤول المعالجة بتبليغها أي وثيقة في أجل لا يتجاوز خمسة عشر يوماً من تاريخ إرسال الرسالة.",
       "summary_en": "Complaints to the authority. The authority receives claims, petitions and complaints about the carrying out of personal data processing and tells their authors what follow-up was given; anyone may bring a matter to it personally, through their lawyer or through any other mandated person. Under the internal rules, a complaint is sent by post or electronically or handed in at the general secretariat; it gives the author's name, address and signature and what is needed to identify the entity complained about and the facts; it gets a registration number and a receipt. Complaints within the authority's remit are notified, against acknowledgment of receipt, to the entity complained about, which has at most 15 days to send its observations. After that the authority may close the complaint, seek an amicable solution, send the controller a letter of observations, carry out an on-site inspection, apply the law, or pass the file to the public prosecutor. When handling any complaint the authority may also order the controller to hand over any document within at most fifteen days of the date its letter is sent.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "45" },
-        { "instrument": "law-2017-020", "article": "73", "note": "item 2(b)" },
-        { "instrument": "apd-internal-rules-2023", "article": "33" },
-        { "instrument": "apd-internal-rules-2023", "article": "43" }
+        {
+          "instrument": "law-2017-020",
+          "article": "45"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "73",
+          "note": "item 2(b)"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "33"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "43"
+        }
       ],
       "deadline": "At most 15 days for the entity complained about to send observations (internal rules art. 33); at most 15 days from the sending of the authority's letter to hand over requested documents (internal rules art. 43)",
       "threshold": null,
-      "applies_to": ["controller", "data_subject", "regulator"],
+      "applies_to": [
+        "controller",
+        "data_subject",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "قواعد مشتركة لممارسة الحقوق (المرسوم). تُقدَّم طلبات ممارسة حقوق النفاذ والاعتراض والتصحيح والحذف (المادة 53 وما يليها من القانون) إلى مسؤول المعالجة كتابياً، ورقياً أو إلكترونياً، مع تحديد موضوع الطلب بدقة، وتكون موقّعة ومرفقة بصورة أو نسخة ممسوحة من وثيقة هوية (المادة 48 من المرسوم)؛ ومدخلا حق النفاذ وحق التصحيح يذكران الكتابة وإثبات الهوية لهذين الحقين، والمادة 48 تنص عليه لحق الاعتراض كذلك. إذا كان صاحب الطلب لا يعرف مسؤول المعالجة جاز له توجيه طلبه إلى مقر الشخص الاعتباري أو السلطة العمومية أو الهيئة المعنية، ويُحال الطلب فوراً إلى مسؤول المعالجة؛ وعلى من يتسلم الطلب، أياً كان وأياً كانت دعامة الطلب، أن يُشعر باستلامه دون تأخير (المادة 48 من المرسوم). إذا كان عدة مسؤولي معالجة يسيّرون بصفة مشتركة ملفاً أو أكثر، جاز ممارسة حق النفاذ وحق التصحيح أو الحذف لدى كل واحد منهم، ما لم يُعتبر أحدهم مسؤولاً عن مجموع المعالجات (المادتان 50 و55 من المرسوم). وإذا كان الشخص الذي وُجّه إليه طلب النفاذ غير مرخص له بتبليغ المعلومات المطلوبة وجب عليه إحالة الطلب إلى الجهة المختصة في أقرب الآجال (المادة 50 من المرسوم). يحدد المرسوم أجلاً للنفاذ (المادة 51) وللتصحيح أو الحذف (المادة 56 التي تحيل إلى المادة 62 من القانون)، ولا يذكر القانون ولا المرسوم أجلاً يتصرف فيه مسؤول المعالجة بناء على الاعتراض نفسه. بعد الوفاة: إذا توفي المريض جاز لزوجه الذي كان يعيش معه ولأبنائه، أو لوالديه (الأب أو الأم) إذا كان قاصراً، ممارسة حق النفاذ بواسطة طبيب يعيّنونه (المادة 56 من القانون)؛ وللورثة أن يطالبوا بالتحيينات المترتبة على الوفاة إذا كانت عناصر بلغت إلى علمهم تجعلهم يفترضون أن البيانات المتعلقة بالمتوفى موضوع المعالجة لم تُحيَّن (بالفرنسية «si des éléments portés à leur connaissance leur laissent présumer que les données […] n'ont pas été actualisées»؛ المادة 63 من القانون، انظر مدخل حق التصحيح والحذف).",
+      "summary_en": "Rules common to exercising the rights (decree). Requests to exercise the rights of access, objection, rectification and deletion (law arts. 53 and following) are made to the controller in writing, on paper or electronically, state their object precisely, are signed and come with a photocopy or scan of an identity document (decree art. 48); the entries on access and on rectification state the writing and the proof of identity for those two rights, and art. 48 prints it for objection as well. Where the applicant does not know who the controller is, the request may be sent to the head office of the legal person, public authority or body concerned, and is passed on immediately to the controller; whoever receives a request, on whatever medium, must acknowledge receipt without delay (decree art. 48). Where several controllers manage one or more files in common, the right of access and the right of rectification or deletion may be exercised with each of them, unless one of them is regarded as responsible for all the processing (decree arts. 50 and 55). A person asked for access who is not authorised to communicate the information must pass the request on to whoever is entitled, as soon as possible ('dans les meilleurs délais', decree art. 50). The decree prints a period for access (art. 51) and for rectification or deletion (art. 56, which refers to law art. 62); neither the law nor the decree prints a period within which the controller must act on an objection itself. After a death: when a patient has died, the spouse who lived with the patient and the patient's children, or the parents (father or mother) where the patient was a minor, may exercise the right of access through a doctor they designate (law art. 56); heirs may require the updates that follow a death 'si des éléments portés à leur connaissance leur laissent présumer que les données à caractère personnel la concernant faisant l'objet d'un traitement n'ont pas été actualisées' (if information that has come to their knowledge leads them to presume the data has not been updated; law art. 63, see the entry on rectification and deletion).",
+      "articles": [
+        {
+          "instrument": "decree-2022-13",
+          "article": "48"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "50"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "55"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "56",
+          "note": "second paragraph: access after a patient's death"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "63",
+          "note": "condition on the heirs' request"
+        }
+      ],
+      "deadline": "Immediately: passing on to the controller a request sent to the head office; without delay: acknowledging receipt of a request (decree art. 48). As soon as possible: passing an access request on to whoever is entitled to answer it (decree art. 50)",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
     },
     {
       "category": "dpo",
@@ -162,25 +361,73 @@
       "summary_ar": "نظام التصريح. كل معالجة للبيانات، ما عدا المعالجات المعفاة (المادة 32) والمعالجات الخاضعة للترخيص (المادة 37)، يجب أن تكون موضوع تصريح لدى السلطة وفق نموذج تضعه السلطة، يتضمن التزاماً بأن المعالجة تستوفي متطلبات القانون. ينص القانون على أن السلطة تثبت بإشعار استلام أن التصريح قد تم وتسلّم «فوراً» وصلاً، وأن الوصل وحده يخوّل الشروع في المعالجة (المادة 33 من القانون). ويمنح المرسوم السلطة 24 ساعة، دون احتساب أيام العطل، لتسليم الوصل، تُحسب من تاريخ وصل التسليم باليد أو إشعار الاستلام البريدي أو الإشعار الإلكتروني الآلي بالاستلام (المادة 39 من المرسوم). إذا تبيّن للسلطة عند فحص التصريح أن المعالجة تخص بيانات حساسة بمفهوم المادة 37 من القانون أو تنطوي على مخاطر واضحة على الحياة الخاصة والحريات، تؤجل الوصل وتقرر إخضاع المعالجة لنظام الترخيص بقرار معلل. تذكر النصوص أجلين مختلفين لتبليغ هذا القرار ولا توفّق هذه الحزمة بينهما: المادة 40 من المرسوم تنص على تبليغ القرار المعلل إلى المصرّح خلال الأيام السبعة (7) الموالية ليوم إيداع التصريح؛ والمادة 39 من المرسوم تذكر أجل خمسة عشر (15) يوماً «المحددة في المادة أدناه» لتبليغ القرار نفسه، يُحسب من تاريخ الوصل أو إشعار الاستلام؛ والمادة 29 من النظام الداخلي تذكر كذلك خمسة عشر (15) يوماً وتنسبها إلى المادة 40 من المرسوم. تُعفى من كل الإجراءات المسبقة: المعالجات المذكورة في المادة 4، والمعالجات التي غايتها الوحيدة مسك سجل موجّه بحكم القانون لإعلام العموم ومفتوح للاطلاع، ومعالجات الجمعيات والهيئات غير الربحية ذات الطابع الديني أو الفلسفي أو السياسي أو النقابي إذا طابقت البيانات غرض الهيئة وخصت أعضاءها فقط ولم تُبلَّغ إلى الغير، والمعالجات المنجزة بموافقة كتابية من الشخص المعني. يمكن تقديم تصريح واحد لمعالجات تتبع الهيئة نفسها ولها غايات متطابقة أو مترابطة. تضع السلطة وتنشر معايير لتبسيط التصريح أو الإعفاء منه لأكثر فئات المعالجة شيوعاً التي ليس من شأن تنفيذها المساس بالحياة الخاصة أو بالحريات. يبيّن التصريح أو الطلب: هوية وعنوان مسؤول المعالجة أو ممثله، والغايات، والربط البيني المزمع، والبيانات ومصدرها وفئات الأشخاص المعنيين، ومدة الاحتفاظ، والمصالح المكلفة بالمعالجة وفئات الأشخاص الذين لهم نفاذ مباشر إلى البيانات، والمستقبلين، والجهة التي يُمارس لديها حق النفاذ، وتدابير الأمن، واللجوء إلى معالج وسيط، والتحويلات المزمعة إلى بلد آخر. أي تغيير في هذه المعلومات يستوجب تصريحاً جديداً أو طلب ترخيص جديداً. يمكن الإيداع إلكترونياً أو ورقياً أو بالبريد. وفق النظام الداخلي يُمنح كل تصريح أو طلب رقم تسجيل يجب ذكره في الإجراءات اللاحقة، وإذا كان الملف ناقصاً لا تسري آجال القرار النهائي إلا من تاريخ تقديم المعلومات أو الوثائق المطلوبة.",
       "summary_en": "Declaration regime. Every processing of data, other than exempt processing (art. 32) and processing that needs authorisation (art. 37), must be declared to the authority on the authority's model, with a commitment that the processing meets the law. The law says the authority confirms by an acknowledgment that the declaration was made and issues a receipt 'immediately', and that only the receipt gives the right to start the processing (law art. 33). The decree gives the authority 24 hours, public holidays and non-working days excluded, to issue the receipt, counted from the date of the hand-delivery receipt, the postal acknowledgment or the automatic electronic acknowledgment (decree art. 39). If, on examining a declaration, the authority finds that the processing concerns sensitive data within the meaning of art. 37 of the law or presents manifest dangers for privacy and freedoms, it holds back the receipt and decides, with reasons, to place the processing under the authorisation regime. The texts print two different periods for notifying this decision and the pack does not reconcile them: decree art. 40 says the reasoned decision is notified to the declarant within the seven (7) days following the day the declaration is filed; decree art. 39 lists a period of fifteen (15) days, 'provided for by the article below', for notifying the same decision, counted from the date of the receipt or acknowledgment; internal rules art. 29 also says fifteen (15) days and attributes them to art. 40 of the decree. Exempt from all prior formalities: the processing listed in art. 4; processing whose only purpose is keeping a register that the law intends for public information and opens to consultation; processing by associations and non-profit bodies of a religious, philosophical, political or trade-union nature where the data matches the body's object, concerns only its members and is not passed to third parties; and processing done with the data subject's written consent. One declaration may cover several processing operations of the same body with identical or linked purposes. The authority sets and publishes standards that simplify or waive declaration for the most common categories of processing that are unlikely to harm privacy or freedoms. A declaration or request states: the identity and address of the controller or its representative; the purposes; planned interconnections; the data, its origin and the categories of persons concerned; the retention period; the services in charge and the categories of persons with direct access; the recipients; where the right of access is exercised; the security measures; any use of a processor; and planned transfers to a third country. Any change to this information requires a new declaration or authorisation request. Filing may be electronic, on paper or by post. Under the internal rules each declaration or request gets a registration number that later formalities must quote, and where a file is incomplete the time limits for the final decision run only once the missing information or documents are supplied.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "32" },
-        { "instrument": "law-2017-020", "article": "33" },
-        { "instrument": "law-2017-020", "article": "34" },
-        { "instrument": "law-2017-020", "article": "35" },
-        { "instrument": "law-2017-020", "article": "36" },
-        { "instrument": "law-2017-020", "article": "43" },
-        { "instrument": "law-2017-020", "article": "44" },
-        { "instrument": "law-2017-020", "article": "45" },
-        { "instrument": "decree-2022-13", "article": "36" },
-        { "instrument": "decree-2022-13", "article": "37" },
-        { "instrument": "decree-2022-13", "article": "39" },
-        { "instrument": "decree-2022-13", "article": "40" },
-        { "instrument": "apd-internal-rules-2023", "article": "29" },
-        { "instrument": "apd-internal-rules-2023", "article": "30" },
-        { "instrument": "apd-internal-rules-2023", "article": "32" }
+        {
+          "instrument": "law-2017-020",
+          "article": "32"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "33"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "34"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "35"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "36"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "43"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "44"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "45"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "36"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "37"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "39"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "40"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "29"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "30"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "32"
+        }
       ],
       "deadline": "Before the processing starts. Receipt: 'immediately' (law art. 33); within 24 hours of the date of the receipt or acknowledgment of filing, public holidays and non-working days excluded (decree art. 39). Decision to move a declared processing to the authorisation regime: two periods are printed, 7 days following the day of filing (decree art. 40) and 15 days from the date of the receipt or acknowledgment (decree art. 39; internal rules art. 29)",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -190,19 +437,49 @@
       "summary_ar": "نظام الترخيص. لا يجوز الشروع في المعالجات التالية إلا بعد ترخيص من السلطة: معالجة البيانات الجينية والبحث في مجال الصحة؛ معالجة البيانات المتعلقة بالجرائم أو الإدانات أو تدابير الأمن؛ المعالجات التي موضوعها ربط بيني بين الملفات؛ المعالجات التي تتناول رقم تعريف وطني أو أي معرّف آخر ذي طابع عام؛ المعالجات التي تتضمن بيانات بيومترية؛ والمعالجات ذات دافع النفع العام، ولا سيما للأغراض التاريخية أو الإحصائية أو العلمية. تبتّ السلطة في أجل شهرين من تسلّم الطلب، ويمكن تجديد الأجل مرة واحدة بقرار معلل من رئيسها؛ وإذا لم تبتّ في هذه الآجال اعتُبر الطلب مرفوضاً. يخضع للترخيص كذلك الربط البيني بين ملفات تتبع شخصاً أو أشخاصاً اعتباريين يسيّرون مرفقاً عمومياً وتختلف غاياتها من حيث المصلحة العامة، ومعالجات الدولة الرامية إلى وضع خدمات عن بعد في إطار الإدارة الإلكترونية، والربط البيني بين ملفات أشخاص خواص تختلف غاياتها الرئيسية؛ ويتضمن طلب الربط طبيعة البيانات والغاية والمدة وكل معلومة مفيدة. يمكن الترخيص بقرار واحد لمعالجات لها الغاية نفسها وفئات البيانات نفسها والمستقبلون أنفسهم، ويرسل مسؤول كل معالجة إلى السلطة التزاماً بالمطابقة. يحدد المرسوم محتوى ملف طلب الترخيص للبيانات الجينية والبحث الصحي، ويوجب، عند تبليغ بيانات إلى الغير من أجل معالجة لاحقة لأغراض تاريخية أو إحصائية أو علمية، جعلها مجهولة أو مرمّزة قبل التبليغ، ويمنع نشر نتائج تلك المعالجة في شكل يمكّن من تحديد هوية الشخص إلا بموافقته الصريحة أو إذا اقتصر النشر على بيانات جعلها الشخص نفسه علنية بوضوح.",
       "summary_en": "Authorisation regime. The following may start only after authorisation by the authority: processing of genetic data and health research; processing of data on offences, convictions or security measures; processing whose object is an interconnection of files; processing involving a national identification number or any other identifier of general scope; processing that includes biometric data; and processing with a public-interest ground, in particular for historical, statistical or scientific purposes. The authority decides within two months of receiving the request; the period may be renewed once by reasoned decision of its president, and if the authority has not decided in that time the request is deemed rejected. Authorisation is also required for interconnecting files of one or more legal persons running a public service whose purposes serve different public interests, for State processing meant to offer remote services under e-administration, and for interconnecting files of private persons with different main purposes; an interconnection request states the nature of the data, the purpose, the duration and any other useful information. One decision may authorise processing operations that share the same purpose, the same categories of data and the same recipients, and each controller then sends the authority a compliance commitment. The decree sets the content of the file for genetic data and health research; where data is passed to a third party for later historical, statistical or scientific processing, it requires the data to be anonymised or coded first, and it bars publishing the results in a form that identifies the person unless they expressly consented or the publication is limited to data the person manifestly made public.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "27" },
-        { "instrument": "law-2017-020", "article": "28" },
-        { "instrument": "law-2017-020", "article": "30" },
-        { "instrument": "law-2017-020", "article": "37" },
-        { "instrument": "law-2017-020", "article": "38" },
-        { "instrument": "law-2017-020", "article": "39" },
-        { "instrument": "decree-2022-13", "article": "38" },
-        { "instrument": "decree-2022-13", "article": "45" },
-        { "instrument": "decree-2022-13", "article": "46" }
+        {
+          "instrument": "law-2017-020",
+          "article": "27"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "28"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "30"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "37"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "38"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "39"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "38"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "45"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "46"
+        }
       ],
       "deadline": "The authority decides within 2 months of receiving the request, renewable once; no decision in that time means the request is rejected (law art. 39)",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -212,15 +489,88 @@
       "summary_ar": "نظام الترخيص بناء على رأي السلطة (القطاع العام). ما عدا الحالات التي يجب أن يرخص فيها القانون، تُرخَّص بنص تنظيمي يُتخذ بعد رأي معلل من السلطة المعالجاتُ المنجزة لحساب الدولة أو مؤسسة عمومية أو مجموعة محلية أو شخص اعتباري خاص يسيّر مرفقاً عمومياً، والتي تتناول: أمن الدولة أو الدفاع أو الأمن العام؛ الوقاية من الجرائم والبحث عنها ومعاينتها ومتابعتها أو تنفيذ الإدانات الجزائية أو تدابير الأمن؛ إحصاء السكان؛ البيانات التي تُظهر بصفة مباشرة أو غير مباشرة الأصول العرقية أو الإثنية أو الجهوية، أو النسب، أو الآراء السياسية أو الفلسفية أو الدينية، أو الانتماء النقابي، أو التي تتعلق بالصحة أو بالحياة الجنسية؛ معالجة الأجور والمعاشات والضرائب والرسوم وغيرها من التصفيات؛ وتحصيل موارد الدولة. تبدي السلطة رأيها في أجل شهرين من تسلّم الطلب، قابل للتجديد مرة واحدة بقرار معلل من الرئيس؛ وإذا لم تُبدِ رأيها حتى انقضاء الأجل اعتُبر الرأي موافقاً. يحدد النص التنظيمي: تسمية المعالجة وغايتها، والمصلحة التي يُمارس لديها حق النفاذ، وفئات البيانات المسجلة، والمستقبلين أو فئاتهم، والاستثناءات من واجب الإعلام عند الاقتضاء.",
       "summary_en": "Authorisation on the authority's opinion (public sector). Except where a law must authorise them, processing operations carried out for the State, a public establishment, a local authority or a private legal person running a public service are authorised by a regulatory act taken after a reasoned opinion of the authority, where they concern: State security, defence or public security; the prevention, investigation, establishment or prosecution of criminal offences or the enforcement of criminal convictions or security measures; the population census; data that directly or indirectly reveals racial, ethnic or regional origin, filiation, political, philosophical or religious opinions or trade-union membership, or that relates to health or sex life; the processing of salaries, pensions, taxes, duties and other settlements; and the collection of State revenue. The authority gives its opinion within two months of receiving the request, renewable once by reasoned decision of the president; if it has not given an opinion when the period ends, the opinion is deemed favourable. The regulatory act states: the name and purpose of the processing; the service where the right of access is exercised; the categories of data recorded; the recipients or categories of recipients; and any derogations from the duty to inform.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "40" },
-        { "instrument": "law-2017-020", "article": "41" },
-        { "instrument": "law-2017-020", "article": "42" }
+        {
+          "instrument": "law-2017-020",
+          "article": "40"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "41"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "42"
+        }
       ],
       "deadline": "The authority gives its opinion within 2 months of receiving the request, renewable once; silence at the end of the period counts as a favourable opinion (law art. 41)",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "الربط البيني بين الملفات: الشروط. الربط البيني بين ملفات تتضمن بيانات ذات طابع شخصي يشكّل في حد ذاته معالجة بمفهوم القانون (المادة 26). يجب أن يمكّن كل ربط بيني من بلوغ أهداف قانونية أو نظامية تمثل مصلحة مشروعة لمسؤولي المعالجات وللمستفيدين أو المستعملين؛ ولا يجوز أن يؤدي إلى تمييز أو إلى انتقاص من حقوق الأشخاص المعنيين وحرياتهم وضماناتهم، ويجب أن يراعي مبدأ وجاهة البيانات موضوع الربط (المادة 29). يُقيَّد طلب الترخيص بالربط البيني وتراخيص الربط البيني في فهرس المعالجات (المادة 31) الذي تمسكه السلطة وتضعه رهن إشارة العموم (البند 4 من المادة 73). أما وجوب الترخيص نفسه فمذكور في مدخل نظام الترخيص.",
+      "summary_en": "Interconnection of files: conditions. Interconnecting files that hold personal data is itself processing within the meaning of the law (art. 26). Every interconnection must make it possible to reach legal or statutory objectives that are of legitimate interest to the controllers and to the beneficiaries or users; it may not lead to discrimination or to a reduction of the rights, freedoms and guarantees of the data subjects, and it must take account of the principle that the interconnected data be relevant (art. 29). Interconnection authorisation requests and the interconnection authorisations are entered in the register of processing operations (art. 31), which the authority keeps available to the public (art. 73 item 4). The authorisation requirement itself is stated in the entry on the authorisation regime.",
+      "articles": [
+        {
+          "instrument": "law-2017-020",
+          "article": "26"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "29"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "31"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "73",
+          "note": "item 4: register of processing operations kept by the authority"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "التصريح الواحد لمعالجات مترابطة: القانون والنظام الداخلي جنباً إلى جنب. المادة 34 من القانون: المعالجات التي تتبع الهيئة نفسها ولها غايات متطابقة أو مترابطة يمكن أن تكون موضوع تصريح واحد (بالفرنسية «peuvent faire l'objet d'une déclaration unique»)، وفي هذه الحالة لا تُقدَّم المعلومات المطلوبة بموجب المادة 43 عن كل معالجة إلا بقدر ما تخصها. المادة 31 من النظام الداخلي، تطبيقاً للمادة 34: في هذه الحالة يطبع النص الفرنسي «une déclaration unique devra être présentée suivant un modèle défini par l'APD»، ويطبع النص العربي «يكفي تصريح واحد يعد وفقا لنموذج استمارة تحدده السلطة»؛ ويتضمن التصريح البيانات اللازمة الخاصة بكل معالجة وبكل هيئة معنية. تورد هذه الحزمة الصيغ الثلاث كما طُبعت ولا تحدد هل التصريح الواحد اختياري أم واجب. ويمكن للسلطة كذلك، وفق المادة 36 من القانون، أن ترخص لمسؤولي بعض فئات المعالجة بتقديم تصريح واحد.",
+      "summary_en": "Single declaration for linked processing: law and internal rules side by side. Law art. 34: processing operations that belong to the same body and have identical or linked purposes 'peuvent faire l'objet d'une déclaration unique' (may be covered by one declaration), and the information required by art. 43 is then given for each operation only so far as it is specific to it. Internal rules art. 31, applying art. 34: in that case the French text prints 'une déclaration unique devra être présentée suivant un modèle défini par l'APD', while the Arabic text prints «يكفي تصريح واحد يعد وفقا لنموذج استمارة تحدده السلطة» (one declaration is enough, drawn up on a form model set by the authority); the declaration carries the necessary information specific to each processing operation and each entity concerned. The pack gives the three wordings as printed and does not say whether the single declaration is optional or required. Under law art. 36 the authority may also authorise the controllers of certain categories of processing to file a single declaration.",
+      "articles": [
+        {
+          "instrument": "law-2017-020",
+          "article": "34"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "36"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "31"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -228,12 +578,20 @@
       "summary_ar": "الأحكام الانتقالية. ابتداء من تاريخ سريان القانون والإنشاء الفعلي للسلطة، يجب أن تستجيب كل معالجات البيانات ذات الطابع الشخصي لمقتضيات القانون في أجل ثلاث سنوات للمعالجات المنجزة لحساب الدولة أو مؤسسة عمومية أو مجموعة محلية أو شخص اعتباري خاص يسيّر مرفقاً عمومياً، وسنتين للمعالجات المنجزة لحساب غيرهم. إذا لم تتم التسوية في هذه الآجال اعتُبرت المعالجات ممارَسة دون تصريح أو دون ترخيص. لا تذكر النصوص المقروءة تاريخ الإنشاء الفعلي للسلطة.",
       "summary_en": "Transitional rule. From the date the law enters into force and the authority is effectively set up, all processing of personal data must meet the law's requirements within three years for processing carried out for the State, a public establishment, a local authority or a private legal person running a public service, and within two years for processing carried out for anyone else. Processing not regularised within these periods is deemed to be carried on without a declaration or without an authorisation. The texts read do not print the date on which the authority was effectively set up.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "99" },
-        { "instrument": "law-2017-020", "article": "100" }
+        {
+          "instrument": "law-2017-020",
+          "article": "99"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "100"
+        }
       ],
       "deadline": "3 years (State, public establishments, local authorities, private bodies running a public service) or 2 years (others), counted from the entry into force of the law and the effective setting-up of the authority (law art. 99)",
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -250,28 +608,88 @@
       "summary_ar": "لا يجوز لمسؤول المعالجة تحويل بيانات ذات طابع شخصي إلى بلد آخر إلا إذا كانت تلك الدولة تضمن مستوى كافياً من حماية الحياة الخاصة والحريات والحقوق الأساسية. تنشر السلطة وتحيّن لائحة الدول التي تعتبرها كذلك؛ ووفق المرسوم تتوفر هذه الدول على الأقل على تشريع وتنظيم خاصين بحماية البيانات مطابقين للمعايير الدولية وعلى سلطة لحماية البيانات. نشرت السلطة هذه اللائحة في المداولة رقم 004/2025 (المادة 2، لائحة مرقمة من 1 إلى 105 في الصفحة المقروءة) وتحيّنها كلما لزم. يصوغ القانون والمداولة قواعد التحويل إلى بلد غير وارد في اللائحة بصيغ مختلفة؛ وتُذكر هنا كل قاعدة مع مادتها دون توفيق بينها. المادة 22 من القانون: قبل أي تحويل إلى بلد آخر لا يوجد على اللائحة يجب على مسؤول المعالجة أن يخبر السلطة مسبقاً، ولا يتم التحويل إلا طبقاً للشروط وقواعد الإجراءات المحددة من قبل السلطة. المادة 24 من القانون: يمكن لمسؤول المعالجة أن يحوّل البيانات إلى بلد لا يستوفي شروط المادة 21 إذا كان التحويل ظرفياً وغير كثيف وكان الشخص الذي تتعلق به البيانات قد وافق صراحة على تحويلها، أو إذا كان التحويل ضرورياً للحفاظ على حياة هذا الشخص، أو للحفاظ على المصلحة العامة، أو لاحترام التزامات تمكّن من إثبات حق أو ممارسته أو الدفاع عنه لدى العدالة، أو لتنفيذ عقد بين مسؤول المعالجة والمعني؛ ولا تذكر المادة 24 إشعاراً ولا ترخيصاً في هذه الحالات. المادة الأولى من المداولة 004/2025: يخضع أي نقل للبيانات ذات الطابع الشخصي إلى الخارج، مهما كان نوعه، للترخيص المسبق من السلطة إذا كانت الدولة المستضيفة ليست ضمن لائحة الدول المحددة في المادة 2 من المداولة. المادة 3 من المداولة 004/2025: يمكن لمسؤول المعالجة، «بصفة استثنائية بعد إشعار سلطة حماية البيانات»، أن يحوّل البيانات إلى بلد لا يوفر مستوى حماية كافياً، في الحالات نفسها المذكورة في المادة 24 من القانون. يمكن للسلطة، بناء على طلب معلل، أن ترخص تحويلاً أو مجموعة تحويلات إلى بلد لا يضمن مستوى حماية ملائماً إذا قدّم مسؤول المعالجة ضمانات كافية، قد تنتج عن بنود تعاقدية مناسبة. يذكر المرسوم أمثلة لأدوات التأطير: بنود تعاقدية نموذجية، قواعد داخلية للمؤسسات (BCR)، مدونة سلوك معتمدة، آلية اعتماد معتمدة، أو ترتيب إداري أو نص ملزم بين سلطات عمومية. يتضمن طلب الترخيص: اسم وعنوان مرسل البيانات ومستقبلها، واسم الملف ووصفه الكامل، وفئات البيانات المحوّلة، والأشخاص المعنيين وعددهم التقريبي، وغاية المعالجة لدى المستقبل، وطريقة التحويلات ووتيرتها، وتاريخ أول تحويل، والتدابير الضامنة لمستوى حماية كاف. تبتّ السلطة في هذه الطلبات وفق إجراءات طلبات ترخيص المعالجة. يجب ذكر التحويلات المزمعة في التصاريح والطلبات المقدمة إلى السلطة وفي المعلومات المقدمة للشخص المعني.",
       "summary_en": "A controller may transfer personal data to a third country only if that State ensures a sufficient level of protection of privacy and of fundamental rights and freedoms. The authority publishes and updates the list of States it regards as doing so; under the decree, such States have at least specific data protection legislation and regulation in line with international standards and a data protection authority. The authority published the list in Deliberation 004/2025 (art. 2, a list numbered 1 to 105 on the page read) and updates it whenever needed. The law and the deliberation word the rules for countries that are not on the list differently; each rule is given here with its own article and the pack does not reconcile them. Law art. 22: before any transfer to a country not on the list, the controller must first inform the authority, and the transfer may take place only under the conditions and procedural rules the authority sets. Law art. 24: the controller may transfer data to a country that does not meet the conditions of art. 21 if the transfer is occasional and not massive and the data subject has expressly consented to it, or if the transfer is necessary to safeguard that person's life, to safeguard the public interest, to meet obligations allowing a legal claim to be established, exercised or defended, or to perform a contract between the controller and the person; art. 24 prints no notice or authorisation step for these cases. Deliberation 004/2025 art. 1: any transfer of personal data abroad, of whatever kind, is subject to the authority's prior authorisation if the host State is not on the list in art. 2 of the deliberation. Deliberation 004/2025 art. 3: the controller may, 'exceptionally, after notifying the Data Protection Authority', transfer data to a country without a sufficient level of protection, in the same cases as law art. 24. On a reasoned request, the authority may authorise a transfer or a set of transfers to a country without an adequate level of protection where the controller offers sufficient guarantees, which may come from appropriate contractual clauses. The decree gives examples of framing tools: standard contractual clauses, binding corporate rules, an approved code of conduct, an approved certification mechanism, or an administrative arrangement or binding text between public authorities. An authorisation request states: the name and address of the sender and of the recipient; the name and full description of the file; the categories of data transferred; the persons concerned and their approximate number; the purpose of the recipient's processing; the method and frequency of the transfers; the date of the first transfer; and the measures that guarantee a sufficient level of protection. The authority handles these requests under the procedure for processing authorisations. Planned transfers must be stated in declarations and requests filed with the authority and in the information given to the data subject.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "20" },
-        { "instrument": "law-2017-020", "article": "21" },
-        { "instrument": "law-2017-020", "article": "22" },
-        { "instrument": "law-2017-020", "article": "23" },
-        { "instrument": "law-2017-020", "article": "24" },
-        { "instrument": "law-2017-020", "article": "25" },
-        { "instrument": "law-2017-020", "article": "39", "note": "time limit for authorisations, applied to transfers by decree arts. 38 and 44" },
-        { "instrument": "law-2017-020", "article": "43", "note": "item 11: planned transfers stated in filings" },
-        { "instrument": "law-2017-020", "article": "50", "note": "item 8: planned transfers in the information notice" },
-        { "instrument": "decree-2022-13", "article": "38" },
-        { "instrument": "decree-2022-13", "article": "41" },
-        { "instrument": "decree-2022-13", "article": "42" },
-        { "instrument": "decree-2022-13", "article": "43" },
-        { "instrument": "decree-2022-13", "article": "44" },
-        { "instrument": "apd-deliberation-004-2025", "article": "1" },
-        { "instrument": "apd-deliberation-004-2025", "article": "2" },
-        { "instrument": "apd-deliberation-004-2025", "article": "3" },
-        { "instrument": "apd-deliberation-004-2025", "article": "4" }
+        {
+          "instrument": "law-2017-020",
+          "article": "20"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "21"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "22"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "23"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "24"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "25"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "39",
+          "note": "time limit for authorisations, applied to transfers by decree arts. 38 and 44"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "43",
+          "note": "item 11: planned transfers stated in filings"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "50",
+          "note": "item 8: planned transfers in the information notice"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "38"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "41"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "42"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "43"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "44"
+        },
+        {
+          "instrument": "apd-deliberation-004-2025",
+          "article": "1"
+        },
+        {
+          "instrument": "apd-deliberation-004-2025",
+          "article": "2"
+        },
+        {
+          "instrument": "apd-deliberation-004-2025",
+          "article": "3"
+        },
+        {
+          "instrument": "apd-deliberation-004-2025",
+          "article": "4"
+        }
       ],
       "deadline": "Before the transfer. Transfer authorisation requests follow the procedure for processing authorisations (decree arts. 38 and 44); for those, law art. 39 gives the authority 2 months, renewable once",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -281,12 +699,20 @@
       "summary_ar": "الخدمات السحابية في الخارج. يجب على مسؤولي المعالجة في القطاعين العام والخاص الذين يستعينون بخدمات سحابية في الخارج لمعالجة بيانات ذات طابع شخصي أن يطلبوا الترخيص لدى السلطة وفق النظام المناسب من الإجراءات المسبقة المنصوص عليها في القانون رقم 2017-020، مصحوباً بطلب ترخيص التحويل إلى الخارج إذا لم تكن الدولة المستضيفة ضمن اللائحة المنشورة في المداولة رقم 004/2025. يجب اختيار البلدان المستضيفة للبيانات من بين البلدان التي توفر مستوى كافياً من الحماية كما تحدده تلك المداولة. يجب أن ينص العقد الموقّع مع مقدّم الخدمات السحابية على: احترام مقتضيات القانون رقم 2017-020، وبند خاص بنقل البيانات إلى الخارج، واستعادة البيانات بعد انقضاء العقد، والحذف الدائم للبيانات لدى مقدّم الخدمة بعد استعادتها.",
       "summary_en": "Cloud services abroad. Controllers in the public and private sectors that use cloud services abroad to process personal data must request authorisation from the authority under the appropriate prior-formality regime of Law 2017-020, together with a request to authorise the transfer abroad if the host State is not on the list published in Deliberation 004/2025. The countries hosting the data must be chosen among those that offer a sufficient level of protection as set by that deliberation. The contract signed with the cloud provider must provide for: compliance with Law 2017-020; a specific clause on the transfer of data abroad; return of the data when the contract ends; and permanent deletion of the data at the provider once it has been returned.",
       "articles": [
-        { "instrument": "apd-deliberation-005-2025", "article": "1" },
-        { "instrument": "apd-deliberation-005-2025", "article": "2" }
+        {
+          "instrument": "apd-deliberation-005-2025",
+          "article": "1"
+        },
+        {
+          "instrument": "apd-deliberation-005-2025",
+          "article": "2"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -296,15 +722,34 @@
       "summary_ar": "يجب ألا تُحفظ البيانات ذات الطابع الشخصي مدة تتجاوز الفترة اللازمة للغايات التي جُمعت أو عولجت من أجلها. بعد هذه المدة لا يجوز الاحتفاظ بها إلا لمعالجة لأغراض تاريخية أو إحصائية أو بحثية (علمية) وفق الأحكام القانونية. لا يحدد القانون مدة ثابتة بالأيام أو السنوات. يجب ذكر مدة الاحتفاظ في التصاريح والطلبات المقدمة إلى السلطة وفي المعلومات المقدمة للشخص المعني. الاحتفاظ بالبيانات و/أو معالجتها بعد المدة المحددة في القانون أو التنظيم أو في طلب الترخيص أو الرأي أو في التصريح المسبق تعاقب عليه المادة 92 بالحبس من خمسة عشر يوماً (15) إلى شهر (1) وبغرامة، أو بإحدى العقوبتين، إلا إذا تم الاحتفاظ وفق القانون لأغراض تاريخية أو إحصائية أو علمية. مبلغ الغرامة مطبوع بحروف وأرقام لا تتطابق: في الطبعة الفرنسية من الجريدة الرسمية «cent (100.000) à cinq cent mille (500.000) ouguiya»، فالحروف تقول مائة والرقم 100.000؛ وفي النسخة العربية «من مائة (100.000) إلى خمسمائة (500.000) أوقية»، فحروف الحدين معاً لا تطابق الأرقام. تورد هذه الحزمة الصيغتين كما طُبعتا ولا ترجّح إحداهما.",
       "summary_en": "Personal data must not be kept longer than the period needed for the purposes for which it was collected or processed. After that, it may be kept only for processing for historical, statistical or research (scientific) purposes under the legal provisions. The law sets no fixed period in days or years. The retention period must be stated in declarations and requests filed with the authority and in the information given to the data subject. Keeping and/or processing data beyond the period set by law or regulation, by the authorisation or opinion request, or by the prior declaration is punished under art. 92 by fifteen days (15) to one (1) month in prison and a fine, or one of the two, unless the data is kept, as the law allows, for historical, statistical or scientific purposes. The fine is printed with words and figures that disagree: the French gazette prints 'cent (100.000) à cinq cent mille (500.000) ouguiya' (the words say one hundred, the figure says 100.000); the Arabic copy prints 'مائة (100.000) إلى خمسمائة (500.000)' (the words of both bounds, one hundred and five hundred, disagree with the figures). The pack reports both as printed and does not choose.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "7" },
-        { "instrument": "law-2017-020", "article": "48" },
-        { "instrument": "law-2017-020", "article": "43", "note": "item 5: retention period stated in filings" },
-        { "instrument": "law-2017-020", "article": "50", "note": "item 7: retention period in the information notice" },
-        { "instrument": "law-2017-020", "article": "92" }
+        {
+          "instrument": "law-2017-020",
+          "article": "7"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "48"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "43",
+          "note": "item 5: retention period stated in filings"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "50",
+          "note": "item 7: retention period in the information notice"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "92"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
@@ -314,36 +759,100 @@
       "summary_ar": "يعرّف القانون البيانات الحساسة بأنها كل معلومة تتعلق بالآراء أو الأنشطة الدينية أو الفلسفية أو السياسية أو النقابية، أو بالحياة الجنسية، أو بالعرق، أو بالصحة، أو بالتدابير ذات الطابع الاجتماعي، أو بالمتابعات أو بالعقوبات الجزائية أو الإدارية. يُمنع جمع ومعالجة البيانات التي تكشف الأصل العرقي أو الإثني أو اللغوي أو الجهوي، أو النسب، أو الآراء السياسية، أو المعتقدات الدينية أو الفلسفية، أو الانتماء النقابي، أو الحياة الجنسية، أو البيانات الجينية، أو بصفة أعم البيانات المتعلقة بالحالة الصحية. لا يسري المنع عندما: يكون الشخص المعني قد جعل البيانات علنية بوضوح؛ أو يعطي موافقته كتابياً؛ أو تكون المعالجة ضرورية لحماية المصالح الحيوية له أو لشخص آخر إذا كان عاجزاً بدنياً أو عقلياً أو قانونياً عن الموافقة؛ أو تكون ضرورية لإثبات حق أو ممارسته أو الدفاع عنه أمام القضاء؛ أو تكون إجراءات قضائية أو تحقيق جزائي يخص المعني مفتوحة؛ أو تكون المعالجة ضرورية لدافع نفع عام ولا سيما لأغراض تاريخية أو إحصائية أو علمية؛ أو لتنفيذ عقد يكون المعني طرفاً فيه؛ أو لاحترام التزام قانوني أو تنظيمي يخضع له مسؤول المعالجة؛ أو لتنفيذ مهمة ذات نفع عام أو تقوم بها سلطة عمومية أو تسندها إلى مسؤول المعالجة أو إلى الغير؛ أو تتم في إطار الأنشطة المشروعة لمؤسسة أو جمعية أو هيئة غير ربحية ذات غاية سياسية أو فلسفية أو دينية أو تعاضدية أو نقابية، بشرط أن تخص أعضاءها أو من لهم معها اتصالات منتظمة وألا تُبلَّغ البيانات إلى الغير دون موافقة المعنيين. وضع أو حفظ بيانات في ذاكرة معلوماتية، خارج الحالات التي ينص عليها القانون ودون الموافقة الصريحة للمعني، تُظهر الأصول العرقية أو الإثنية أو الآراء السياسية أو الفلسفية أو الدينية أو الانتماءات النقابية أو تتعلق بالصحة أو بالهوية، تعاقب عليه المادة 90 بالحبس من خمسة عشر يوماً (15) إلى شهر (1) وبغرامة، أو بإحدى العقوبتين. الحد الأدنى للغرامة مطبوع بحروف ورقم لا يتطابقان: في الطبعة الفرنسية «cinquante (50.000 ) à cinq cent mille (500.000) ouguiya» وفي النسخة العربية «من خمسين (50.000) إلى خمسمائة ألف (500.000) أوقية»، فالحروف تقول خمسين والرقم 50.000. تورد هذه الحزمة الصيغة كما طُبعت ولا ترجّح.",
       "summary_en": "The law defines sensitive data as any information on religious, philosophical, political or trade-union opinions or activities, sex life, race, health, social measures, prosecutions, or criminal or administrative sanctions. It is prohibited to collect and process data revealing racial, ethnic, linguistic or regional origin, filiation, political opinions, religious or philosophical beliefs, trade-union membership, sex life, genetic data or, more generally, data on a person's state of health. The ban does not apply where: the data subject has manifestly made the data public; they gave written consent; processing is needed to protect their vital interests or those of another person when they are physically, mentally or legally unable to consent; it is needed to establish, exercise or defend a legal claim; court proceedings or a criminal investigation concerning the person are open; processing is needed on a public-interest ground, in particular for historical, statistical or scientific purposes; it is needed to perform a contract to which the person is party; it is needed to meet a legal or regulatory obligation of the controller; it is needed for a task in the public interest, or is done by a public authority or assigned by one to the controller or a third party; or it is done within the legitimate activities of a foundation, association or other non-profit body with a political, philosophical, religious, mutualist or trade-union aim, provided it relates only to members or persons in regular contact with the body and the data is not passed to third parties without consent. Storing in computer memory, outside the cases the law provides for and without the person's express consent, data that reveals racial or ethnic origin, political, philosophical or religious opinions or trade-union membership, or that relates to health or identity, is punished under art. 90 by fifteen days (15) to one (1) month in prison and a fine, or one of the two. The lower bound of the fine is printed with words and a figure that disagree: the French gazette prints 'cinquante (50.000 ) à cinq cent mille (500.000) ouguiya' and the Arabic copy 'خمسين (50.000) إلى خمسمائة ألف (500.000)' (the words say fifty, the figure says 50.000). The pack reports this as printed and does not choose.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "2", "note": "item 7: definition of sensitive data" },
-        { "instrument": "law-2017-020", "article": "12" },
-        { "instrument": "law-2017-020", "article": "13" },
-        { "instrument": "law-2017-020", "article": "90" }
+        {
+          "instrument": "law-2017-020",
+          "article": "2",
+          "note": "item 7: definition of sensitive data"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "12"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "13"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "90"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
     {
       "category": "sensitive_data",
       "status": "found",
-      "summary_ar": "بيانات الصحة والجرائم والبيانات الخاضعة لترخيص. معالجة البيانات لأغراض الصحة لا تكون مشروعة إلا: بموافقة الشخص المعني؛ أو إذا تناولت بيانات جعلها علنية بوضوح؛ أو لحماية المصالح الحيوية له أو لشخص آخر عند العجز عن الموافقة؛ أو لتحقيق غاية يحددها القانون؛ أو للنهوض بالصحة العمومية وحمايتها؛ أو للوقاية من خطر محقق أو قمع جريمة جزائية محددة؛ أو لإثبات حق أو ممارسته أو الدفاع عنه أمام القضاء؛ أو لأغراض الطب الوقائي أو التشخيص أو تقديم العلاج. تُجمع البيانات الصحية من الشخص المعني، ولا تُجمع من مصادر أخرى إلا إذا كان ذلك ضرورياً لغايات المعالجة أو تعذر على الشخص تقديمها بنفسه. معالجة البيانات المتعلقة بالجرائم والإدانات الجزائية وتدابير الأمن لا يقوم بها إلا: المحاكم والسلطات العمومية والأشخاص الاعتباريون المسيّرون لمرفق عمومي في إطار صلاحياتهم القانونية، ومساعدو القضاء في حدود حاجات مهامهم؛ ووضع أو حفظ هذه البيانات في ذاكرة معلوماتية خارج الحالات التي ينص عليها القانون تعاقب عليه المادة 91 بالعقوبات المنصوص عليها في المادة 90: الحبس من خمسة عشر يوماً (15) إلى شهر (1) وغرامة، أو إحدى العقوبتين؛ والحد الأدنى لغرامة المادة 90 مطبوع بحروف ورقم لا يتطابقان («cinquante (50.000 )» في الطبعة الفرنسية و«خمسين (50.000)» في النسخة العربية) والحد الأعلى «cinq cent mille (500.000)»، وتوردهما هذه الحزمة كما طُبعا دون ترجيح. تخضع لترخيص مسبق من السلطة معالجات البيانات الجينية والبحث الصحي، وبيانات الجرائم والإدانات وتدابير الأمن، والبيانات البيومترية، ورقم التعريف الوطني أو أي معرّف عام آخر. وإذا تبيّن للسلطة عند فحص تصريح أن المعالجة تخص بيانات حساسة بمفهوم المادة 37 من القانون، أخضعتها لنظام الترخيص.",
-      "summary_en": "Health data, offence data and data that needs authorisation. Processing for health purposes is legitimate only: with the data subject's consent; where it concerns data they manifestly made public; to protect their vital interests or those of another person who cannot consent; to achieve a purpose set by law; to promote and protect public health; to prevent a definite danger or punish a specific criminal offence; to establish, exercise or defend a legal claim; or for preventive medicine, diagnosis or the provision of care or treatment. Health data is collected from the data subject, and from other sources only if that is necessary for the processing or the person cannot supply the data. Data on offences, criminal convictions and security measures may be processed only by courts, public authorities and legal persons running a public service acting within their legal powers, and by auxiliaries of justice strictly for their tasks; storing such data in computer memory outside the cases the law provides for carries, under art. 91, the penalties of art. 90: fifteen days (15) to one (1) month in prison and a fine, or one of the two; the lower bound of that fine is printed with words and a figure that disagree ('cinquante (50.000 )' in the French gazette, 'خمسين (50.000)' in the Arabic copy) and the upper bound as 'cinq cent mille (500.000)'; the pack reports them as printed and does not choose. Prior authorisation by the authority is required for processing genetic data and health research, data on offences, convictions and security measures, biometric data, and a national identification number or other general identifier. Where the authority finds on examining a declaration that the processing concerns sensitive data within the meaning of art. 37 of the law, it places the processing under the authorisation regime.",
+      "summary_ar": "بيانات الصحة والجرائم والبيانات الخاضعة لترخيص. معالجة البيانات لأغراض الصحة لا تكون مشروعة إلا: بموافقة الشخص المعني؛ أو إذا تناولت بيانات جعلها علنية بوضوح؛ أو لحماية المصالح الحيوية له أو لشخص آخر عند العجز عن الموافقة؛ أو لتحقيق غاية يحددها القانون؛ أو للنهوض بالصحة العمومية وحمايتها؛ أو للوقاية من خطر محقق أو قمع جريمة جزائية محددة؛ أو لإثبات حق أو ممارسته أو الدفاع عنه أمام القضاء؛ أو لأغراض الطب الوقائي أو التشخيص أو تقديم العلاج، للشخص المعني أو لقريبه (son parent)، أو إذا تصرفت مصالح الصحة لمصلحة الشخص المعني. تُجمع البيانات الصحية من الشخص المعني، ولا تُجمع من مصادر أخرى إلا إذا كان ذلك ضرورياً لغايات المعالجة (في الطبعة الفرنسية: «nécessaire aux fins du traitement»؛ وتطبع النسخة العربية «ضروريا لأغراض العلاج») أو تعذر على الشخص تقديمها بنفسه. معالجة البيانات المتعلقة بالجرائم والإدانات الجزائية وتدابير الأمن لا يقوم بها إلا: المحاكم والسلطات العمومية والأشخاص الاعتباريون المسيّرون لمرفق عمومي في إطار صلاحياتهم القانونية، ومساعدو القضاء في حدود حاجات مهامهم؛ ووضع أو حفظ هذه البيانات في ذاكرة معلوماتية خارج الحالات التي ينص عليها القانون تعاقب عليه المادة 91 بالعقوبات المنصوص عليها في المادة 90: الحبس من خمسة عشر يوماً (15) إلى شهر (1) وغرامة، أو إحدى العقوبتين؛ والحد الأدنى لغرامة المادة 90 مطبوع بحروف ورقم لا يتطابقان («cinquante (50.000 )» في الطبعة الفرنسية و«خمسين (50.000)» في النسخة العربية) والحد الأعلى «cinq cent mille (500.000)»، وتوردهما هذه الحزمة كما طُبعا دون ترجيح. تخضع لترخيص مسبق من السلطة معالجات البيانات الجينية والبحث الصحي، وبيانات الجرائم والإدانات وتدابير الأمن، والبيانات البيومترية، ورقم التعريف الوطني أو أي معرّف عام آخر. وإذا تبيّن للسلطة عند فحص تصريح أن المعالجة تخص بيانات حساسة بمفهوم المادة 37 من القانون، أخضعتها لنظام الترخيص.",
+      "summary_en": "Health data, offence data and data that needs authorisation. Processing for health purposes is legitimate only: with the data subject's consent; where it concerns data they manifestly made public; to protect their vital interests or those of another person, where the person ('celle-ci'; the Arabic copy prints the data subject) cannot consent; to achieve a purpose set by law; to promote and protect public health; to prevent a definite danger or punish a specific criminal offence; to establish, exercise or defend a legal claim; or for preventive medicine, diagnosis or the provision of care or treatment, to the data subject or to their relative ('son parent'), or where the health services act in the data subject's interest. Health data is collected from the data subject, and from other sources only if that is necessary for the processing (French gazette: 'nécessaire aux fins du traitement'; the Arabic copy prints «ضروريا لأغراض العلاج», necessary for purposes of care) or the person cannot supply the data. Data on offences, criminal convictions and security measures may be processed only by courts, public authorities and legal persons running a public service acting within their legal powers, and by auxiliaries of justice strictly for their tasks; storing such data in computer memory outside the cases the law provides for carries, under art. 91, the penalties of art. 90: fifteen days (15) to one (1) month in prison and a fine, or one of the two; the lower bound of that fine is printed with words and a figure that disagree ('cinquante (50.000 )' in the French gazette, 'خمسين (50.000)' in the Arabic copy) and the upper bound as 'cinq cent mille (500.000)'; the pack reports them as printed and does not choose. Prior authorisation by the authority is required for processing genetic data and health research, data on offences, convictions and security measures, biometric data, and a national identification number or other general identifier. Where the authority finds on examining a declaration that the processing concerns sensitive data within the meaning of art. 37 of the law, it places the processing under the authorisation regime.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "14" },
-        { "instrument": "law-2017-020", "article": "15" },
-        { "instrument": "law-2017-020", "article": "16" },
-        { "instrument": "law-2017-020", "article": "37" },
-        { "instrument": "law-2017-020", "article": "91" },
-        { "instrument": "law-2017-020", "article": "90", "note": "penalties borrowed by art. 91; prints 'cinquante (50.000 )': the words and the figure of the lower fine disagree" },
-        { "instrument": "decree-2022-13", "article": "40" }
+        {
+          "instrument": "law-2017-020",
+          "article": "14"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "15"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "16"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "37"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "91"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "90",
+          "note": "penalties borrowed by art. 91; prints 'cinquante (50.000 )': the words and the figure of the lower fine disagree"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "40"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "البيانات الجينية والبحث في مجال الصحة: محتوى ملف طلب الترخيص (المادة 45 من المرسوم). تخضع معالجة البيانات الجينية والبحث في مجال الصحة لترخيص من السلطة (البند 1 من المادة 37 من القانون؛ المادة 45 من المرسوم). يجب أن يتضمن الملف الموجّه إلى السلطة: هوية وعنوان وألقاب وخبرات ووظائف وتصاريح المصالح المرتبطة بموضوع البحث لكل من مسؤول المعالجة والمسؤول عن البحث أو الدراسة أو التقييم، وعند الاقتضاء هوية وعنوان الجهة الآمرة بالبحث والشخص العمومي الذي طلبه؛ فئات الأشخاص الذين سينفذون المعالجة والذين سيكون لهم نفاذ إلى البيانات المجمعة؛ بروتوكول البحث أو عناصره المفيدة (الهدف، فئات الأشخاص المعنيين، طريقة الملاحظة أو الاستقصاء، مصدر البيانات وطبيعتها ومبرر اللجوء إليها، مدة البحث وطرق تنظيمه، طريقة تحليل البيانات)؛ الآراء التي سبق أن أبدتها هيئات علمية أو أخلاقية عند الاقتضاء؛ خصائص المعالجة المزمعة؛ التزام مسؤول المعالجة بترميز البيانات التي تمكّن من تحديد هوية الأشخاص المعنيين؛ وعند الاقتضاء المبرر العلمي والتقني لأي طلب استثناء من واجب الترميز ومبرر أي طلب استثناء من منع الاحتفاظ بتلك البيانات بعد المدة اللازمة للبحث. كل تعديل لهذه العناصر يُبلَّغ إلى السلطة.",
+      "summary_en": "Genetic data and health research: what the authorisation file must contain (decree art. 45). Processing of genetic data and health research needs the authority's authorisation (law art. 37 item 1; decree art. 45). The file sent to the authority must include: the identity, address, titles, experience, functions and declarations of interest, in connection with the object of the research, of the controller and of the person in charge of the research, study or evaluation, and where relevant the identity and address of its sponsor and of the public body that asked for it; the categories of persons who will carry out the processing and of those who will have access to the data collected; the research protocol or its useful elements (objective, categories of persons concerned, method of observation or investigation, origin and nature of the data and why it is needed, duration and organisation of the research, method of analysing the data); any opinions already given by scientific or ethics bodies; the characteristics of the planned processing; the controller's commitment to code the data that allows the persons concerned to be identified; and, where relevant, the scientific and technical justification for any request to derogate from that coding duty and the justification for any request to derogate from the ban on keeping that data beyond the time needed for the research. Any change to these elements is brought to the authority's attention.",
+      "articles": [
+        {
+          "instrument": "decree-2022-13",
+          "article": "45"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "37",
+          "note": "item 1: genetic data and health research need authorisation"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
     },
     {
       "category": "children_data",
@@ -358,15 +867,34 @@
       "summary_ar": "يُمنع الترويج المباشر (التسويق المباشر) بأي وسيلة اتصال تستعمل، بأي شكل، البيانات ذات الطابع الشخصي لشخص طبيعي لم يعبّر عن موافقته المسبقة على تلقي مثل هذه الرسائل. لا تُبلَّغ البيانات إلى الغير ولا تُستعمل لأغراض الترويج إلا إذا عبّر الشخص المعني صراحة عن موافقته (في الطبعة الفرنسية: «formellement»). للشخص المعني أن يُعلَم قبل أن تُبلَّغ بياناته لأول مرة إلى الغير أو تُستعمل لحساب الغير لأغراض الترويج، وأن يُعرض عليه صراحة حق الاعتراض على ذلك مجاناً. وفق المرسوم، إذا كان من المزمع معالجة البيانات لأغراض الترويج وجب أن يتمكن الشخص من التعبير عن اختياره قبل التأكيد النهائي لأجوبته، وإذا اعترض على المعالجة لأغراض الترويج لا تُعالج بياناته بعد ذلك لهذه الأغراض. معالجة بيانات شخص طبيعي رغم اعتراضه، إذا كانت المعالجة لأغراض الترويج ولا سيما التجاري، تعاقب عليها المادة 89 بالعقوبات المنصوص عليها في المادة 85: الحبس من شهر (1) إلى شهرين (2) وغرامة، أو إحدى العقوبتين. الحد الأدنى لغرامة المادة 85 مطبوع بحروف ورقم لا يتطابقان: «cinquante (50.000) à cinq cent mille (500.000) Ouguiya» في الطبعة الفرنسية و«من خمسين (50.000) إلى خمسمائة ألف (500.000) أوقية» في النسخة العربية؛ وتوردهما هذه الحزمة كما طُبعا دون ترجيح. تستعمل النسخة العربية من القانون كلمة «الترويج» مقابل «prospection»، أما النسخة العربية من المرسوم (المادة 52) فتستعمل كلمة «البحث».",
       "summary_en": "Direct marketing by any means of communication that uses, in any form, the personal data of a natural person who has not given prior consent to receive such marketing is prohibited. Data is passed to third parties or used for marketing only once the data subject has formally expressed their agreement (French 'formellement'; the Arabic copy says 'صراحة', expressly). The data subject has the right to be told before their data is first communicated to third parties or used on behalf of third parties for marketing, and to be expressly offered the right to object to that, free of charge. Under the decree, where data is to be processed for marketing the person must be able to make their choice before finally validating their answers, and once they object to processing for marketing the data is no longer processed for that purpose. Processing a natural person's data despite their objection, where the processing is for marketing, in particular commercial marketing, carries, under art. 89, the penalties of art. 85: one (1) to two (2) months in prison and a fine, or one of the two. The lower bound of the art. 85 fine is printed with words and a figure that disagree: 'cinquante (50.000) à cinq cent mille (500.000) Ouguiya' in the French gazette and 'خمسين (50.000) إلى خمسمائة ألف (500.000)' in the Arabic copy (the words say fifty, the figure says 50.000); the pack reports this as printed and does not choose. For 'prospection' the Arabic copy of the law uses 'الترويج', while the Arabic copy of the decree (art. 52) uses 'البحث'.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "18" },
-        { "instrument": "law-2017-020", "article": "59" },
-        { "instrument": "law-2017-020", "article": "89" },
-        { "instrument": "law-2017-020", "article": "85", "note": "penalties borrowed by art. 89; prints 'cinquante (50.000)': the words and the figure of the lower fine disagree" },
-        { "instrument": "decree-2022-13", "article": "52" }
+        {
+          "instrument": "law-2017-020",
+          "article": "18"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "59"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "89"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "85",
+          "note": "penalties borrowed by art. 89; prints 'cinquante (50.000)': the words and the figure of the lower fine disagree"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "52"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
@@ -383,79 +911,189 @@
       "summary_ar": "على مسؤول المعالجة اتخاذ كل الاحتياطات المفيدة بالنظر إلى طبيعة البيانات، ولا سيما لمنع تشويهها أو إتلافها أو نفاذ أشخاص غير مرخص لهم إليها. عليه بالخصوص اتخاذ تدابير من أجل: ضمان ألا ينفذ الأشخاص المرخص لهم إلا إلى البيانات الداخلة في اختصاصهم؛ ضمان إمكانية التحقق لاحقاً من هوية من نفذ إلى نظام المعلومات ومن البيانات التي قُرئت أو أُدخلت ومتى وممن؛ ضمان إمكانية التحقق من هوية الغير الذي يمكن أن تُرسل إليه البيانات؛ منع غير المرخص لهم من دخول المحلات والتجهيزات المستعملة للمعالجة؛ منع قراءة حوامل البيانات أو نسخها أو تعديلها أو محوها أو إتلافها أو نقلها من طرف شخص غير مرخص له؛ منع إدخال أي بيانات في النظام دون ترخيص ومنع الاطلاع على البيانات المسجلة أو تعديلها أو محوها دون ترخيص؛ منع استعمال أنظمة المعالجة من طرف غير المرخص لهم بواسطة منشآت إرسال البيانات؛ حفظ البيانات بإنشاء نسخ احتياطية؛ وتحديث البيانات وتحويلها عند الحاجة من أجل تخزين دائم. وعليه كذلك اتخاذ كل تدبير مفيد لضمان إمكانية استغلال البيانات المعالجة لاحقاً أياً كان الحامل التقني المستعمل. القيام بمعالجة دون تنفيذ تدابير الأمن المنصوص عليها في القانون تعاقب عليه المادة 88 بعقوبات المادة 85: الحبس من شهر (1) إلى شهرين (2) وغرامة، أو إحدى العقوبتين. الحد الأدنى لغرامة المادة 85 مطبوع بحروف ورقم لا يتطابقان: «cinquante (50.000) à cinq cent mille (500.000) Ouguiya» في الطبعة الفرنسية و«من خمسين (50.000) إلى خمسمائة ألف (500.000) أوقية» في النسخة العربية؛ وتوردهما هذه الحزمة كما طُبعا دون ترجيح.",
       "summary_en": "The controller must take every useful precaution in view of the nature of the data, in particular to prevent it being distorted or damaged or accessed by unauthorised third parties. In particular it takes measures to: ensure authorised persons can access only the data within their remit; make it possible to check afterwards who accessed the information system and which data was read or entered, when and by whom; make it possible to check the identity of third parties to whom data may be sent; keep unauthorised persons out of the premises and equipment used for processing; prevent data media being read, copied, altered, erased, destroyed or moved by an unauthorised person; prevent unauthorised entry of data into the system and unauthorised consultation, alteration or erasure of recorded data; prevent processing systems being used by unauthorised persons through data transmission facilities; safeguard the data with backup copies; and refresh and, if necessary, convert the data for lasting storage. The controller must also take every useful measure so that the data processed can still be used later, whatever technical medium is used. Carrying out processing without the security measures the law requires carries, under art. 88, the penalties of art. 85: one (1) to two (2) months in prison and a fine, or one of the two. The lower bound of the art. 85 fine is printed with words and a figure that disagree: 'cinquante (50.000) à cinq cent mille (500.000) Ouguiya' in the French gazette and 'خمسين (50.000) إلى خمسمائة ألف (500.000)' in the Arabic copy (the words say fifty, the figure says 50.000); the pack reports this as printed and does not choose.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "47" },
-        { "instrument": "law-2017-020", "article": "49" },
-        { "instrument": "law-2017-020", "article": "88" },
-        { "instrument": "law-2017-020", "article": "85", "note": "penalties borrowed by art. 88; prints 'cinquante (50.000)': the words and the figure of the lower fine disagree" }
+        {
+          "instrument": "law-2017-020",
+          "article": "47"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "49"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "88"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "85",
+          "note": "penalties borrowed by art. 88; prints 'cinquante (50.000)': the words and the figure of the lower fine disagree"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
     {
       "category": "security_measures",
       "status": "found",
-      "summary_ar": "السرية والتعاقد مع المعالج الوسيط. تُعالج البيانات ذات الطابع الشخصي بسرية، وتُحمى خاصة عندما تتضمن المعالجة إرسال بيانات عبر شبكة. تتم المعالجة حصراً من طرف أشخاص يعملون تحت سلطة مسؤول المعالجة وبناء على تعليماته فقط، وعليه أن يختار أشخاصاً يقدمون كل الضمانات من حيث المعارف التقنية والقانونية والنزاهة الشخصية، وأن يوقّع الأشخاص الذين يعالجون هذه البيانات التزاماً كتابياً باحترام سريتها وأمنها. كل معالجة تُنجز لحساب مسؤول المعالجة يجب أن يحكمها عقد مكتوب يربط المعالج الوسيط بمسؤول المعالجة، ينص خاصة على أن المعالج الوسيط لا يتصرف إلا بتعليمات من مسؤول المعالجة وأن الالتزامات المنصوص عليها في القانون تقع عليه أيضاً، ويبيّن التزامات المعالج الوسيط وأعوانه في مجال أمن البيانات وسريتها. كل من يشارك في تنفيذ مهمة المعالجة لحساب الغير يخضع لواجب السرية.",
-      "summary_en": "Confidentiality and the processor contract. Personal data is processed confidentially and is protected in particular where the processing involves sending data over a network. Processing is done only by persons acting under the controller's authority and only on its instructions; the controller must choose persons who offer every guarantee in terms of technical and legal knowledge and personal integrity, and the persons who process the data sign a written commitment to respect its confidentiality and security. Any processing carried out on the controller's behalf must be governed by a written legal act binding the processor to the controller, which provides in particular that the processor acts only on the controller's instructions and that the obligations of the law also fall on the processor, and which sets out the security and confidentiality duties of the processor and its staff. Everyone taking part in a processing task carried out as a processor is bound by confidentiality.",
+      "summary_ar": "السرية والتعاقد مع المعالج الوسيط. تُعالج البيانات ذات الطابع الشخصي بسرية، وتُحمى خاصة عندما تتضمن المعالجة إرسال بيانات عبر شبكة. تتم المعالجة حصراً من طرف أشخاص يعملون تحت سلطة مسؤول المعالجة وبناء على تعليماته فقط، وعليه أن يختار أشخاصاً يقدمون كل الضمانات من حيث المعارف التقنية والقانونية والنزاهة الشخصية، وأن يوقّع الأشخاص الذين يعالجون هذه البيانات التزاماً كتابياً باحترام سريتها وأمنها. كل معالجة تُنجز لحساب مسؤول المعالجة يجب أن يحكمها عقد مكتوب يربط المعالج الوسيط بمسؤول المعالجة، ينص خاصة على أن المعالج الوسيط لا يتصرف إلا بتعليمات من مسؤول المعالجة وأن الالتزامات المنصوص عليها في القانون تقع أيضاً على «هذا الأخير» (هكذا تطبع المادة 11، وبالفرنسية «celui-ci»، وآخر طرف مذكور قبلها هو مسؤول المعالجة، ودون تكرار عبارة المعالج الوسيط)، ويبيّن التزامات المعالج الوسيط وأعوانه في مجال أمن البيانات وسريتها. كل من يشارك في تنفيذ مهمة المعالجة لحساب الغير يخضع لواجب السرية.",
+      "summary_en": "Confidentiality and the processor contract. Personal data is processed confidentially and is protected in particular where the processing involves sending data over a network. Processing is done only by persons acting under the controller's authority and only on its instructions; the controller must choose persons who offer every guarantee in terms of technical and legal knowledge and personal integrity, and the persons who process the data sign a written commitment to respect its confidentiality and security. Any processing carried out on the controller's behalf must be governed by a written legal act binding the processor to the controller, which provides in particular that the processor acts only on the controller's instructions and that the obligations of the law also fall on 'celui-ci' (art. 11 prints this pronoun, «هذا الأخير» in the Arabic copy, the last party named before it is 'responsable du traitement', and it does not repeat 'sous-traitant'), and which sets out the security and confidentiality duties of the processor and its staff. Everyone taking part in a processing task carried out as a processor is bound by confidentiality.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "10" },
-        { "instrument": "law-2017-020", "article": "11" },
-        { "instrument": "law-2017-020", "article": "46" }
+        {
+          "instrument": "law-2017-020",
+          "article": "10"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "11"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "46"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
-      "review": "unreviewed",
-      "verification": "verified"
-    },
-    {
-      "category": "penalties",
-      "status": "found",
-      "summary_ar": "العقوبات الإدارية والمالية التي توقعها السلطة. يمكن للسلطة أن توجّه إنذاراً إلى مسؤول المعالجة الذي لا يحترم التزاماته، أو إعذاراً بوضع حد للمخالفات في أجل تحدده. إذا لم يمتثل للإعذار يمكنها، بعد إجراءات حضورية، أن تقرر: سحباً مؤقتاً للترخيص لمدة أقصاها ثلاثة أشهر، أو سحباً نهائياً للترخيص، أو غرامة مالية. في حالة الاستعجال، إذا ترتب على المعالجة أو استغلال البيانات انتهاك للحقوق والحريات، يمكنها بعد إجراءات حضورية أن تقرر: وقف المعالجة لمدة أقصاها ثلاثة أشهر، أو إغلاق بعض البيانات لمدة أقصاها ثلاثة أشهر، أو منع المعالجة مؤقتاً أو نهائياً. تنص المادة 79 من القانون على أن هذه التدابير الاستعجالية تُتخذ بعد إجراءات حضورية، بينما تبدأ المادة 32 من المرسوم بعبارة «باستثناء حالة الاستعجال المنصوص عليها في المادة 79» قبل اشتراط إشعار المعني بالمآخذ وتمكينه من الاطلاع على الملف وتقديم ملاحظاته المكتوبة أو الشفوية؛ وتورد هذه الحزمة النصين دون توفيق بينهما. يكون مبلغ الغرامة المالية متناسباً مع جسامة المخالفة: لا يتجاوز عند المخالفة الأولى عشرة ملايين (10.000.000) أوقية، وعند تكرار المخالفة خلال خمس سنوات من التاريخ الذي صارت فيه الغرامة السابقة نهائية لا يتجاوز خمسين مليون (50.000.000) أوقية أو، إذا تعلق الأمر بمؤسسة، 5% من رقم الأعمال خارج الرسوم لآخر سنة مالية مختتمة. تُتخذ العقوبات على أساس تقرير يعدّه أحد أعضاء السلطة ويُبلَّغ إلى مسؤول المعالجة الذي يمكنه تقديم ملاحظاته والاستعانة بمن يمثله أو يساعده؛ ووفق المادة 34 من النظام الداخلي لا تُعقد الجلسة التي يُدعى إليها المعني إلا بعد انقضاء أجل لا يقل عن خمسة عشر (15) يوماً، يحسبه النص الفرنسي من إرسال الرسالة المضمونة مع إشعار بالاستلام ويحسبه النص العربي «من تاريخ الإشعار المذكور آنفا». يمكن نشر العقوبات بقرار من رئيس السلطة، وله أن يأمر بإدراجها في منشورات على نفقة المعاقَب. قرارات العقوبة معللة وقابلة للطعن أمام المحكمة العليا (الغرفة الإدارية حسب المرسوم).",
-      "summary_en": "Administrative and financial sanctions imposed by the authority. The authority may issue a warning to a controller that does not meet its obligations, or a formal notice to end the breaches within a period it sets. If the controller does not comply with the notice, the authority may, after adversarial proceedings, order: provisional withdrawal of the authorisation for at most three months; final withdrawal of the authorisation; or a fine. In urgent cases, where carrying out a processing or using the data violates rights and freedoms, it may after adversarial proceedings order: interruption of the processing for at most three months; blocking of certain data for at most three months; or a temporary or permanent ban on the processing. Law art. 79 says these urgent measures are decided 'après procédure contradictoire' (after adversarial proceedings), while decree art. 32 opens with 'Sauf cas d'urgence prévu à l'article 79' (except in the urgent case of art. 79) before requiring that the person be notified of the grievances, be able to consult the file and be able to submit written or oral observations; the pack states both and does not reconcile them. The fine is proportionate to the seriousness of the breach: for a first breach it may not exceed ten million (10,000,000) ouguiya; for a repeated breach within five years of the date the previous fine became final it may not exceed fifty million (50,000,000) ouguiya or, for an undertaking, 5% of turnover excluding tax in the last closed financial year. Sanctions are based on a report by a member of the authority, notified to the controller, which may submit observations and be represented or assisted; under internal rules art. 34 the hearing to which the person is invited may be held only after at least fifteen (15) days, which the French text counts from the sending of the registered letter with acknowledgment of receipt and the Arabic text counts 'from the date of the notice mentioned above'. Sanctions may be made public by decision of the authority's president, who may also order them to be inserted in publications at the sanctioned person's expense. Sanction decisions state their reasons and can be appealed to the Supreme Court (its Administrative Chamber, according to the decree).",
-      "articles": [
-        { "instrument": "law-2017-020", "article": "77" },
-        { "instrument": "law-2017-020", "article": "78" },
-        { "instrument": "law-2017-020", "article": "79" },
-        { "instrument": "law-2017-020", "article": "80" },
-        { "instrument": "law-2017-020", "article": "81" },
-        { "instrument": "law-2017-020", "article": "82" },
-        { "instrument": "law-2017-020", "article": "83" },
-        { "instrument": "decree-2022-13", "article": "30" },
-        { "instrument": "decree-2022-13", "article": "31" },
-        { "instrument": "decree-2022-13", "article": "32" },
-        { "instrument": "apd-internal-rules-2023", "article": "34" }
+      "applies_to": [
+        "controller",
+        "processor"
       ],
-      "deadline": null,
-      "threshold": "First breach: fine of up to 10,000,000 ouguiya. Repeated breach within five years: up to 50,000,000 ouguiya or, for an undertaking, 5% of turnover excluding tax in the last closed financial year (law art. 80)",
-      "applies_to": ["controller", "regulator"],
       "review": "unreviewed",
       "verification": "unverified"
     },
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "العقوبات الجزائية على الأشخاص الطبيعيين (في كل حالة: الحبس والغرامة أو إحدى العقوبتين). المبالغ بالأوقية كما طُبعت؛ وحيث لا تتطابق الحروف والأرقام تورد هذه الحزمة الصيغتين كما طُبعتا دون ترجيح. المادة 84، عرقلة عمل السلطة عمداً ودون حق (الاعتراض على ممارسة المهام عندما يكون التفتيش مأذوناً به من القاضي، الامتناع عن تبليغ المعلومات والوثائق أو إخفاؤها أو إتلافها، إعطاء معلومات غير مطابقة لمحتوى التسجيلات): من شهر (1) إلى ثلاثة أشهر (3) ومن مائة ألف (100.000) إلى مليون (1.000.000). المادة 85، إجراء معالجة، ولو عن إهمال، دون احترام الإجراءات المسبقة: من شهر (1) إلى شهرين (2) وغرامة مطبوعة «من خمسين (50.000) إلى خمسمائة ألف (500.000)» في النسخة العربية و«cinquante (50.000) à cinq cent mille (500.000)» في الطبعة الفرنسية، فحروف الحد الأدنى (خمسين) لا تطابق الرقم (50.000). وتطبق عقوبات المادة 85 كذلك على: إجراء معالجة كانت موضوع أحد التدابير المنصوص عليها في المواد 77 و78 و79 (المادة 86)، وجمع البيانات بوسيلة احتيالية أو غير نزيهة أو غير مشروعة (المادة 87)، والمعالجة دون تدابير الأمن (المادة 88)، والمعالجة رغم اعتراض الشخص إذا كانت لأغراض الترويج أو كان الاعتراض مبنياً على أسباب مشروعة (المادة 89). المادة 90، وضع أو حفظ بيانات في ذاكرة معلوماتية، دون إذن صريح من المعني وخارج الحالات التي ينص عليها القانون، تُظهر الأصول العرقية أو الإثنية أو الآراء السياسية أو الفلسفية أو الدينية أو الانتماءات النقابية أو تتعلق بالصحة أو بالهوية: من خمسة عشر يوماً (15) إلى شهر (1) وغرامة مطبوعة «من خمسين (50.000) إلى خمسمائة ألف (500.000)» بالعربية و«cinquante (50.000 ) à cinq cent mille (500.000)» بالفرنسية، بعدم التطابق نفسه في الحد الأدنى؛ وتطبق المادة 91 عقوبات المادة 90 على وضع أو حفظ بيانات تخص الجرائم أو الإدانات أو تدابير الأمن خارج الحالات التي ينص عليها القانون. المادة 92، الاحتفاظ بالبيانات و/أو معالجتها بعد المدة المحددة: من خمسة عشر يوماً (15) إلى شهر (1) وغرامة مطبوعة «من مائة (100.000) إلى خمسمائة (500.000)» بالعربية (حروف الحدين معاً لا تطابق الأرقام) و«cent (100.000) à cinq cent mille (500.000)» بالفرنسية (حروف الحد الأدنى تقول مائة). المادة 93، تحويل البيانات عن غايتها: من شهر (1) إلى ثلاثة أشهر (3) ومن مائة ألف (100.000) إلى مليون (1.000.000). المادة 94، إطلاع من ليست له الصفة لتلقيها، دون إذن المعني، على بيانات يكون من شأن كشفها الإضرار باعتبار الشخص أو المساس بحياته الخاصة: من شهر (1) إلى ثلاثة (3) أشهر ومن مائة ألف (100.000) إلى مليون (1.000.000)؛ وإذا ارتُكب ذلك بسبب عدم الحيطة أو الإهمال: حبس مطبوع «من خمسة عشر يوما (15) إلى شهرين (2)» بالعربية و«quinze jours (15) à (2) mois» بالفرنسية (دون كلمة قبل الرقم 2)، وغرامة مطبوعة «من خمسين (50.000) إلى مائتي ألف (200.000)» بالعربية (حروف الحد الأدنى تقول خمسين) و«cinquante mille (50.000) à deux cents (200.000)» بالفرنسية (حروف الحد الأعلى تقول مائتين)؛ ولا تُحرَّك المتابعة في الحالتين إلا بشكوى من الضحية أو ممثلها الشرعي أو ذوي حقوقها. يمكن في كل هذه الحالات الأمر بمحو كل أو بعض البيانات موضوع المعالجة التي نتجت عنها الجريمة (المادة 95).",
-      "summary_en": "Criminal penalties for natural persons (in each case prison and a fine, or one of the two). Amounts are in ouguiya as printed; where the words and the figures of a fine disagree, both are given as printed and the pack does not choose. Art. 84, intentionally and unlawfully obstructing the authority (opposing a mission when the visit was authorised by the judge; refusing to hand over, hiding or destroying information and documents; giving information that does not match the content of the records): one (1) to three (3) months and 'cent mille (100.000) à un million (1.000.000)'. Art. 85, carrying out processing, even through negligence, without the prior formalities: one (1) to two (2) months and a fine printed 'cinquante (50.000) à cinq cent mille (500.000)' in the French gazette and 'خمسين (50.000) إلى خمسمائة ألف (500.000)' in the Arabic copy; the words of the lower bound (fifty) disagree with the figure (50.000). The art. 85 penalties also apply to carrying out processing that was the subject of a measure under arts. 77, 78 or 79 (art. 86), to collecting data by fraudulent, unfair or unlawful means (art. 87), to processing without the security measures (art. 88), and to processing despite the person's objection where the processing is for marketing or the objection rests on legitimate grounds (art. 89). Art. 90, storing in computer memory, without the person's express consent and outside the cases the law provides for, data revealing racial or ethnic origin, political, philosophical or religious opinions or trade-union membership, or relating to health or identity: fifteen days (15) to one (1) month and a fine printed 'cinquante (50.000 ) à cinq cent mille (500.000)' in French and 'خمسين (50.000) إلى خمسمائة ألف (500.000)' in Arabic, with the same disagreement on the lower bound; art. 91 applies the art. 90 penalties to storing data on offences, convictions or security measures outside the cases the law provides for. Art. 92, keeping and/or processing data beyond the set period: fifteen days (15) to one (1) month and a fine printed 'cent (100.000) à cinq cent mille (500.000)' in French (the lower-bound words say one hundred) and 'مائة (100.000) إلى خمسمائة (500.000)' in Arabic (the words of both bounds disagree with the figures). Art. 93, diverting data from its purpose: one (1) to three (3) months and 'cent mille (100.000) à un million (1.000.000)'. Art. 94, passing to a third party with no standing to receive it, without the person's permission, data whose disclosure would harm the person's reputation or private life: one (1) to three (3) months and 'cent mille (100.000) à un million (1.000.000)'; where done through recklessness or negligence, prison printed 'quinze jours (15) à (2) mois' in French (no word before the 2) and 'خمسة عشر يوما (15) إلى شهرين (2)' in Arabic, and a fine printed 'cinquante mille (50.000) à deux cents (200.000)' in French (the upper-bound words say two hundred) and 'خمسين (50.000) إلى مائتي ألف (200.000)' in Arabic (the lower-bound words say fifty); in both cases prosecution requires a complaint by the victim, their legal representative or their successors. In all these cases the erasure of all or part of the data in the processing that gave rise to the offence may be ordered (art. 95).",
+      "summary_ar": "العقوبات الإدارية والمالية التي توقعها السلطة. يمكن للسلطة أن توجّه إنذاراً إلى مسؤول المعالجة الذي لا يحترم التزاماته، أو إعذاراً بوضع حد للمخالفات في أجل تحدده. إذا لم يمتثل للإعذار يمكنها، بعد إجراءات حضورية، أن تقرر: سحباً مؤقتاً للترخيص لمدة أقصاها ثلاثة أشهر، أو سحباً نهائياً للترخيص، أو غرامة مالية. في حالة الاستعجال، إذا ترتب على المعالجة أو استغلال البيانات انتهاك للحقوق والحريات، يمكنها بعد إجراءات حضورية أن تقرر: وقف المعالجة لمدة أقصاها ثلاثة أشهر، أو إغلاق بعض البيانات لمدة أقصاها ثلاثة أشهر، أو منع المعالجة مؤقتاً أو نهائياً. تنص المادة 79 من القانون على أن هذه التدابير الاستعجالية تُتخذ بعد إجراءات حضورية، بينما تبدأ المادة 32 من المرسوم بعبارة «باستثناء حالة الاستعجال المنصوص عليها في المادة 79» قبل اشتراط إشعار المعني بالمآخذ وتمكينه من الاطلاع على الملف وتقديم ملاحظاته المكتوبة أو الشفوية؛ وتورد هذه الحزمة النصين دون توفيق بينهما. تذكر المادة 78 من القانون الغرامة ضمن العقوبات التي قد تعقب إعذاراً لم يمتثل له مسؤول المعالجة، «حسب الشروط المنصوص عليها في المادة 80»؛ أما المادة 80 نفسها فتنص على أنه في حالة خرق الأحكام القانونية والتنظيمية المتعلقة بالبيانات ذات الطابع الشخصي يمكن للسلطة، «بغض النظر عن العقوبات أعلاه» (بالفرنسية «hormis les sanctions ci-dessus»)، اتخاذ عقوبات مالية ضد «المخالفين» («contrevenants»)، وهي كلمة لا تقتصر على مسؤول المعالجة؛ وتورد هذه الحزمة المادتين كما طُبعتا. يكون مبلغ الغرامة المالية متناسباً مع جسامة المخالفة: لا يتجاوز عند المخالفة الأولى عشرة ملايين (10.000.000) أوقية، وعند تكرار المخالفة خلال خمس سنوات من التاريخ الذي صارت فيه الغرامة السابقة نهائية لا يتجاوز خمسين مليون (50.000.000) أوقية أو، إذا تعلق الأمر بمؤسسة، 5% من رقم الأعمال خارج الرسوم لآخر سنة مالية مختتمة. تُتخذ العقوبات على أساس تقرير يعدّه أحد أعضاء السلطة ويُبلَّغ إلى مسؤول المعالجة الذي يمكنه تقديم ملاحظاته والاستعانة بمن يمثله أو يساعده؛ ووفق المادة 34 من النظام الداخلي لا تُعقد الجلسة التي يُدعى إليها المعني إلا بعد انقضاء أجل لا يقل عن خمسة عشر (15) يوماً، يحسبه النص الفرنسي من إرسال الرسالة المضمونة مع إشعار بالاستلام ويحسبه النص العربي «من تاريخ الإشعار المذكور آنفا». وتضيف المادة 46 من النظام الداخلي واجباً على مسؤول المعالجة: قرار السلطة «بسحب التصريح أو الترخيص» المتخذ تطبيقاً للمادة 79 من القانون، في حالة انتهاك الحقوق والحريات، يُبلَّغ إلى مسؤول المعالجة دون تأخير، وعليه فور تبليغه القرار أن يوقف كل العمليات على البيانات ذات الصلة بالتصريح أو الترخيص المسحوب؛ أما المادة 79 من القانون نفسها فتذكر وقف المعالجة وإغلاق البيانات ومنع المعالجة، والمادة 78 من القانون تتحدث عن سحب الترخيص لا عن سحب التصريح. يمكن نشر العقوبات بقرار من رئيس السلطة، وله أن يأمر بإدراجها في منشورات على نفقة المعاقَب. قرارات العقوبة معللة وقابلة للطعن أمام المحكمة العليا (الغرفة الإدارية حسب المرسوم).",
+      "summary_en": "Administrative and financial sanctions imposed by the authority. The authority may issue a warning to a controller that does not meet its obligations, or a formal notice to end the breaches within a period it sets. If the controller does not comply with the notice, the authority may, after adversarial proceedings, order: provisional withdrawal of the authorisation for at most three months; final withdrawal of the authorisation; or a fine. In urgent cases, where carrying out a processing or using the data violates rights and freedoms, it may after adversarial proceedings order: interruption of the processing for at most three months; blocking of certain data for at most three months; or a temporary or permanent ban on the processing. Law art. 79 says these urgent measures are decided 'après procédure contradictoire' (after adversarial proceedings), while decree art. 32 opens with 'Sauf cas d'urgence prévu à l'article 79' (except in the urgent case of art. 79) before requiring that the person be notified of the grievances, be able to consult the file and be able to submit written or oral observations; the pack states both and does not reconcile them. Law art. 78 lists the fine among the sanctions that may follow a formal notice the controller has not complied with, 'dans les conditions prévues à l'article 80'; art. 80 itself says that, for breaches of the legal and regulatory provisions on personal data, 'hormis les sanctions ci-dessus' (apart from the sanctions above), the authority may impose financial sanctions on 'contrevenants' (those in breach), a word that is not limited to the controller; the pack states both articles as printed. The fine is proportionate to the seriousness of the breach: for a first breach it may not exceed ten million (10,000,000) ouguiya; for a repeated breach within five years of the date the previous fine became final it may not exceed fifty million (50,000,000) ouguiya or, for an undertaking, 5% of turnover excluding tax in the last closed financial year. Sanctions are based on a report by a member of the authority, notified to the controller, which may submit observations and be represented or assisted; under internal rules art. 34 the hearing to which the person is invited may be held only after at least fifteen (15) days, which the French text counts from the sending of the registered letter with acknowledgment of receipt and the Arabic text counts 'from the date of the notice mentioned above'. Internal rules art. 46 adds a duty for the controller: a decision of the authority 'de retrait de la déclaration ou de l'autorisation, prise en vertu de l'article 79' of the law, in case of a violation of rights and freedoms, is brought to the controller's attention without delay, and from the service of that decision the controller must stop all operations on the data linked to the withdrawn declaration or authorisation; law art. 79 itself lists interruption, blocking and a ban, and law art. 78 speaks of withdrawing an authorisation, not a declaration. Sanctions may be made public by decision of the authority's president, who may also order them to be inserted in publications at the sanctioned person's expense. Sanction decisions state their reasons and can be appealed to the Supreme Court (its Administrative Chamber, according to the decree).",
       "articles": [
-        { "instrument": "law-2017-020", "article": "84" },
-        { "instrument": "law-2017-020", "article": "85", "note": "prints 'cinquante (50.000)': the words and the figure of the lower fine disagree" },
-        { "instrument": "law-2017-020", "article": "86" },
-        { "instrument": "law-2017-020", "article": "87" },
-        { "instrument": "law-2017-020", "article": "88" },
-        { "instrument": "law-2017-020", "article": "89" },
-        { "instrument": "law-2017-020", "article": "90", "note": "prints 'cinquante (50.000 )': the words and the figure of the lower fine disagree" },
-        { "instrument": "law-2017-020", "article": "91" },
-        { "instrument": "law-2017-020", "article": "92", "note": "prints 'cent (100.000)': the words and the figure of the lower fine disagree" },
-        { "instrument": "law-2017-020", "article": "93" },
-        { "instrument": "law-2017-020", "article": "94", "note": "second paragraph prints 'quinze jours (15) à (2) mois' and 'cinquante mille (50.000) à deux cents (200.000)': the words and the figure of the upper fine disagree" },
-        { "instrument": "law-2017-020", "article": "95" }
+        {
+          "instrument": "law-2017-020",
+          "article": "77"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "78"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "79"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "80"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "81"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "82"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "83"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "30"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "31"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "32"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "34"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "46"
+        }
+      ],
+      "deadline": null,
+      "threshold": "First breach: fine of up to 10,000,000 ouguiya. Repeated breach within five years: up to 50,000,000 ouguiya or, for an undertaking, 5% of turnover excluding tax in the last closed financial year (law art. 80)",
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "العقوبات الجزائية على الأشخاص الطبيعيين (في كل حالة: الحبس والغرامة أو إحدى العقوبتين). المبالغ بالأوقية كما طُبعت؛ وحيث لا تتطابق الحروف والأرقام تورد هذه الحزمة الصيغتين كما طُبعتا دون ترجيح. صيغت الجرائم بحسب الفعل («le fait de…») أو بعبارة «toute personne» أي كل شخص (المادتان 93 و94)، ولا تسمّي أي مادة من المواد 84 إلى 94 مسؤول المعالجة أو المعالج الوسيط؛ وتشمل المواد 85 و86 و88 من يقوم بالمعالجة ومن يجعل غيره يقوم بها («de procéder ou de faire procéder»). المادة 84، عرقلة عمل السلطة عمداً ودون حق (الاعتراض على ممارسة المهام عندما يكون التفتيش مأذوناً به من القاضي، الامتناع عن تبليغ المعلومات والوثائق أو إخفاؤها أو إتلافها، إعطاء معلومات غير مطابقة لمحتوى التسجيلات): من شهر (1) إلى ثلاثة أشهر (3) ومن مائة ألف (100.000) إلى مليون (1.000.000). المادة 85، إجراء معالجة، ولو عن إهمال، دون احترام الإجراءات المسبقة: من شهر (1) إلى شهرين (2) وغرامة مطبوعة «من خمسين (50.000) إلى خمسمائة ألف (500.000)» في النسخة العربية و«cinquante (50.000) à cinq cent mille (500.000)» في الطبعة الفرنسية، فحروف الحد الأدنى (خمسين) لا تطابق الرقم (50.000). وتطبق عقوبات المادة 85 كذلك على: إجراء معالجة كانت موضوع أحد التدابير المنصوص عليها في المواد 77 و78 و79، ولو عن خطأ أو عدم حيطة أو إهمال («même par erreur, imprudence ou négligence») (المادة 86)، وجمع البيانات بوسيلة احتيالية أو غير نزيهة أو غير مشروعة (المادة 87)، والمعالجة دون تدابير الأمن (المادة 88)، والمعالجة رغم اعتراض الشخص إذا كانت لأغراض الترويج أو كان الاعتراض مبنياً على أسباب مشروعة (المادة 89). المادة 90، وضع أو حفظ بيانات في ذاكرة معلوماتية، دون إذن صريح من المعني وخارج الحالات التي ينص عليها القانون، تُظهر الأصول العرقية أو الإثنية أو الآراء السياسية أو الفلسفية أو الدينية أو الانتماءات النقابية أو تتعلق بالصحة أو بالهوية: من خمسة عشر يوماً (15) إلى شهر (1) وغرامة مطبوعة «من خمسين (50.000) إلى خمسمائة ألف (500.000)» بالعربية و«cinquante (50.000 ) à cinq cent mille (500.000)» بالفرنسية، بعدم التطابق نفسه في الحد الأدنى؛ وتطبق المادة 91 عقوبات المادة 90 على وضع أو حفظ بيانات تخص الجرائم أو الإدانات أو تدابير الأمن خارج الحالات التي ينص عليها القانون. المادة 92، الاحتفاظ بالبيانات و/أو معالجتها بعد المدة المحددة، ما لم يكن الاحتفاظ، وفق الشروط التي ينص عليها القانون، لأغراض تاريخية أو إحصائية أو علمية: من خمسة عشر يوماً (15) إلى شهر (1) وغرامة مطبوعة «من مائة (100.000) إلى خمسمائة (500.000)» بالعربية (حروف الحدين معاً لا تطابق الأرقام) و«cent (100.000) à cinq cent mille (500.000)» بالفرنسية (حروف الحد الأدنى تقول مائة). المادة 93، تحويل البيانات عن غايتها: من شهر (1) إلى ثلاثة أشهر (3) ومن مائة ألف (100.000) إلى مليون (1.000.000). المادة 94، ما لم ينص القانون على خلاف ذلك، إطلاع من ليست له الصفة لتلقيها، دون إذن المعني، على بيانات يكون من شأن كشفها الإضرار باعتبار الشخص أو المساس بحياته الخاصة: من شهر (1) إلى ثلاثة (3) أشهر ومن مائة ألف (100.000) إلى مليون (1.000.000)؛ وإذا ارتُكب ذلك بسبب عدم الحيطة أو الإهمال: حبس مطبوع «من خمسة عشر يوما (15) إلى شهرين (2)» بالعربية و«quinze jours (15) à (2) mois» بالفرنسية (دون كلمة قبل الرقم 2)، وغرامة مطبوعة «من خمسين (50.000) إلى مائتي ألف (200.000)» بالعربية (حروف الحد الأدنى تقول خمسين) و«cinquante mille (50.000) à deux cents (200.000)» بالفرنسية (حروف الحد الأعلى تقول مائتين)؛ ولا تُحرَّك المتابعة في الحالتين إلا بشكوى من الضحية أو ممثلها الشرعي أو ذوي حقوقها. يمكن في كل هذه الحالات الأمر بمحو كل أو بعض البيانات موضوع المعالجة التي نتجت عنها الجريمة (المادة 95).",
+      "summary_en": "Criminal penalties for natural persons (in each case prison and a fine, or one of the two). Amounts are in ouguiya as printed; where the words and the figures of a fine disagree, both are given as printed and the pack does not choose. The offences are worded by the act ('le fait de…') or for 'toute personne' (arts. 93 and 94); none of arts. 84 to 94 names the controller or the processor, and arts. 85, 86 and 88 cover both carrying out the processing and having it carried out ('de procéder ou de faire procéder'). Art. 84, intentionally and unlawfully obstructing the authority (opposing a mission when the visit was authorised by the judge; refusing to hand over, hiding or destroying information and documents; giving information that does not match the content of the records): one (1) to three (3) months and 'cent mille (100.000) à un million (1.000.000)'. Art. 85, carrying out processing, even through negligence, without the prior formalities: one (1) to two (2) months and a fine printed 'cinquante (50.000) à cinq cent mille (500.000)' in the French gazette and 'خمسين (50.000) إلى خمسمائة ألف (500.000)' in the Arabic copy; the words of the lower bound (fifty) disagree with the figure (50.000). The art. 85 penalties also apply to carrying out processing that was the subject of a measure under arts. 77, 78 or 79, 'même par erreur, imprudence ou négligence' (even by mistake, recklessness or negligence) (art. 86), to collecting data by fraudulent, unfair or unlawful means (art. 87), to processing without the security measures (art. 88), and to processing despite the person's objection where the processing is for marketing or the objection rests on legitimate grounds (art. 89). Art. 90, storing in computer memory, without the person's express consent and outside the cases the law provides for, data revealing racial or ethnic origin, political, philosophical or religious opinions or trade-union membership, or relating to health or identity: fifteen days (15) to one (1) month and a fine printed 'cinquante (50.000 ) à cinq cent mille (500.000)' in French and 'خمسين (50.000) إلى خمسمائة ألف (500.000)' in Arabic, with the same disagreement on the lower bound; art. 91 applies the art. 90 penalties to storing data on offences, convictions or security measures outside the cases the law provides for. Art. 92, keeping and/or processing data beyond the set period, unless the data is kept, under the conditions set by law, for historical, statistical or scientific purposes: fifteen days (15) to one (1) month and a fine printed 'cent (100.000) à cinq cent mille (500.000)' in French (the lower-bound words say one hundred) and 'مائة (100.000) إلى خمسمائة (500.000)' in Arabic (the words of both bounds disagree with the figures). Art. 93, diverting data from its purpose: one (1) to three (3) months and 'cent mille (100.000) à un million (1.000.000)'. Art. 94, unless a law provides otherwise, passing to a third party with no standing to receive it, without the person's permission, data whose disclosure would harm the person's reputation or private life: one (1) to three (3) months and 'cent mille (100.000) à un million (1.000.000)'; where done through recklessness or negligence, prison printed 'quinze jours (15) à (2) mois' in French (no word before the 2) and 'خمسة عشر يوما (15) إلى شهرين (2)' in Arabic, and a fine printed 'cinquante mille (50.000) à deux cents (200.000)' in French (the upper-bound words say two hundred) and 'خمسين (50.000) إلى مائتي ألف (200.000)' in Arabic (the lower-bound words say fifty); in both cases prosecution requires a complaint by the victim, their legal representative or their successors. In all these cases the erasure of all or part of the data in the processing that gave rise to the offence may be ordered (art. 95).",
+      "articles": [
+        {
+          "instrument": "law-2017-020",
+          "article": "84"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "85",
+          "note": "prints 'cinquante (50.000)': the words and the figure of the lower fine disagree"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "86"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "87"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "88"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "89"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "90",
+          "note": "prints 'cinquante (50.000 )': the words and the figure of the lower fine disagree"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "91"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "92",
+          "note": "prints 'cent (100.000)': the words and the figure of the lower fine disagree"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "93"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "94",
+          "note": "second paragraph prints 'quinze jours (15) à (2) mois' and 'cinquante mille (50.000) à deux cents (200.000)': the words and the figure of the upper fine disagree"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "95"
+        }
       ],
       "deadline": null,
       "threshold": "Prison terms printed from 15 days to 3 months and fine figures printed from 50.000 to 1.000.000 ouguiya depending on the offence (law arts. 84 to 94); in arts. 85, 90, 92 and 94 (second paragraph) the words and the figures of a fine bound disagree and both are given in the summary",
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
@@ -465,12 +1103,82 @@
       "summary_ar": "المسؤولية الجزائية للأشخاص الاعتباريين. الأشخاص الاعتباريون، ما عدا الدولة والمجموعات المحلية والمؤسسات العمومية، مسؤولون جزائياً عن الجرائم المنصوص عليها في القانون إذا ارتكبها لحسابهم شخص طبيعي يتصرف منفرداً أو بصفته عضواً في هيئة للشخص الاعتباري ويمارس فيه سلطة إدارة مبنية على سلطة تمثيل أو سلطة اتخاذ القرار أو سلطة رقابة؛ ويمكن مساءلة الشخص الاعتباري أيضاً إذا كان غياب الرقابة من ذلك الشخص الطبيعي قد أتاح ارتكاب الجريمة. لا تنفي مسؤولية الشخص الاعتباري مسؤولية الأشخاص الطبيعيين الفاعلين أو الشركاء. العقوبات: غرامة حدها الأقصى خمسة أضعاف الغرامة المقررة للأشخاص الطبيعيين (وبعض تلك الحدود القصوى مطبوع بحروف وأرقام لا تتطابق، انظر المدخل الخاص بالأشخاص الطبيعيين)؛ الحل، في بند (البند 2 من المادة 97) مضطرب الصياغة في الطبعة الفرنسية من الجريدة الرسمية وفي النسخة الموقعة وفي النسخة العربية معاً، ونصه العربي: «الحل، إذا تعلق الأمر بشخصية معنوية أو بعقوبة حبس تتجاوز خمسة (5) أشهر، إذا تعلق الأمر بجناية أو جنحة ارتكبها شخص طبيعي»، فلا يمكن استخلاص شروط الحل من النص ولا تعتمد هذه الحزمة على هذا البند؛ المنع نهائياً أو لمدة أقصاها خمس سنوات من ممارسة نشاط مهني أو اجتماعي أو أكثر له علاقة بالوقائع؛ الإغلاق النهائي أو لمدة أقصاها خمس سنوات لمؤسسة أو أكثر من مؤسسات المنشأة التي شاركت في ارتكاب الوقائع؛ الإقصاء من الصفقات العمومية نهائياً أو لمدة أقصاها خمس سنوات؛ حجز ومصادرة الشيء الذي استُعمل أو كان معداً لارتكاب الجريمة أو الناتج عنها؛ وتعليق الحكم أو نشره.",
       "summary_en": "Criminal liability of legal persons. Legal persons other than the State, local authorities and public establishments are criminally liable for the offences in the law when committed on their behalf by a natural person acting alone or as a member of a body of the legal person and exercising a management power within it based on a power of representation, an authority to take decisions or an authority to exercise control; the legal person may also be held liable where a lack of supervision or control by such a person made the offence possible. This does not exclude the liability of the natural persons who committed or took part in the acts. Penalties: a fine whose maximum is five times that set for natural persons (some of those maxima are themselves printed with words and figures that disagree, see the entry on natural persons); dissolution, in an item (art. 97 item 2) that is garbled in the French gazette, the signed scan and the Arabic copy alike: it reads, in translation, 'dissolution, where it is a legal person or a prison sentence of more than five (5) months, where it is a crime or an offence committed by a natural person', so the conditions for dissolution cannot be stated from the text and the pack does not rely on this item; a permanent ban, or a ban of up to five years, on one or more professional or social activities linked to the acts; permanent closure, or closure for up to five years, of one or more of the undertaking's establishments involved in the acts; permanent exclusion, or exclusion for up to five years, from public procurement; seizure and confiscation of the thing used or meant to be used to commit the offence or produced by it; and posting or publication of the court decision.",
       "articles": [
-        { "instrument": "law-2017-020", "article": "96" },
-        { "instrument": "law-2017-020", "article": "97", "note": "item 2 (dissolution) is garbled in the gazette, in the signed scan and in the Arabic copy" }
+        {
+          "instrument": "law-2017-020",
+          "article": "96"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "97",
+          "note": "item 2 (dissolution) is garbled in the gazette, in the signed scan and in the Arabic copy"
+        }
       ],
       "deadline": null,
       "threshold": "Fine of up to five times the maximum set for natural persons (law art. 97); some of those maxima are printed with words and figures that disagree (see the natural-persons entry)",
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "التعاون مع السلطة والرقابة في عين المكان. على الوزراء والسلطات العمومية ومسيّري المؤسسات العمومية أو الخاصة ومسؤولي مختلف التجمعات، وبصفة أعم حائزي أو مستعملي معالجات أو ملفات البيانات ذات الطابع الشخصي، اتخاذ كل التدابير لتسهيل مهمة السلطة؛ وما لم ينص القانون على خلاف ذلك، ومع مراعاة حق الاعتراض على الزيارة الذي تنسبه المادة 72 إلى المادة 74 (واعتراض مسؤول الأماكن مذكور في المادة 75)، لا يمكنهم الاعتراض على عمل السلطة لأي سبب كان (المادة 72 من القانون). لأعوان السلطة وللأعوان المحلّفين، لممارسة مهامهم، وحسب الشروط المنصوص عليها في المواد 46 وما يليها من مدونة الإجراءات الجنائية المتعلقة بمعاقبة جرائم التلبس، حق النفاذ إلى الأماكن والمحلات والمنشآت أو المؤسسات المستعملة لتنفيذ معالجة بيانات ذات طابع شخصي والمخصصة لاستعمال مهني، ما عدا الأجزاء المخصصة للسكن الخاص؛ ويُخبَر وكيل الجمهورية المختص ترابياً مسبقاً (المادة 74 من القانون)، في موعد أقصاه أربع وعشرون (24) ساعة قبل الرقابة في عين المكان (المادة 26 من المرسوم). إذا اعترض مسؤول الأماكن فلا تتم الزيارة إلا بإذن السلطة القضائية المختصة (المادة 75 من القانون؛ المادة 26 من المرسوم). للأعوان أن يطلبوا الاطلاع على كل الوثائق اللازمة لمهمتهم أياً كانت دعامتها وأن يأخذوا نسخة منها، وأن يجمعوا، في عين المكان أو بناء على استدعاء، كل معلومة وكل إثبات مفيد، وأن ينفذوا إلى البرامج المعلوماتية وإلى البيانات وأن يطلبوا نسخ أي معالجة في وثائق مناسبة قابلة للاستعمال مباشرة لأغراض الرقابة (المادة 76 من القانون). تكون عملية الرقابة موضوع قرار من السلطة يحدد اسم وعنوان مسؤول المعالجة المعني، واسم العون أو الأعوان المكلفين، وموضوع العملية ومدتها (المادة 25 من المرسوم)، وعلى الأعوان تقديم أمر المهمة (المادة 26 من المرسوم). يُحرَّر عن كل رقابة محضر، حضورياً («contradictoirement»، المادة 76 من القانون)، يوقّعه المكلفون بالرقابة ومسؤول الأماكن أو مسؤول المعالجات أو أي شخص يعيّنه، ويُرفق به جرد الوثائق التي أُخذت نسخ منها (المادة 27 من المرسوم). للأعوان أن يستدعوا ويسمعوا كل شخص يمكن أن يقدّم لهم معلومة أو إثباتاً مفيداً؛ ويجب أن يصل الاستدعاء، الموجّه برسالة مضمونة أو المسلّم باليد مقابل وصل، ثلاثة (3) أيام عمل على الأقل قبل تاريخ الاستماع، وأن يذكّر المستدعى بحقه في الاستعانة بمستشار من اختياره؛ ويُذكر في المحضر رفض الاستجابة للاستدعاء (المادة 28 من المرسوم). وفق النظام الداخلي، إذا رأت السلطة أن تُشعر مسبقاً بمهمة رقابة في عين المكان، جاز أن يُرفق بالإشعار طلب للحصول، في أجل محدد، على معلومات عن البنية المعلوماتية القائمة، ولوضع المستخدمين المؤهلين للنفاذ إلى التطبيقات رهن الإشارة وقت الرقابة، وعند الاقتضاء لنفاذ مباشر إلى الأنظمة (المادة 40 من النظام الداخلي)؛ وتكرر المادتان 36 و37 من النظام الداخلي قواعد المرسوم المذكورة أعلاه. واجب المادة 72 وصلاحيات المواد 74 إلى 76 لا تقتصر على مسؤول المعالجة: تشمل كل من يحوز أو يستعمل معالجات أو ملفات، ومسؤول الأماكن. عرقلة عمل السلطة عمداً ودون حق جريمة تعاقب عليها المادة 84 من القانون (انظر مدخل العقوبات الجزائية على الأشخاص الطبيعيين).",
+      "summary_en": "Co-operating with the authority and on-site inspections. Ministers, public authorities, heads of public or private undertakings, heads of groupings of any kind and, more generally, holders or users of processing operations or files of personal data must take every measure to ease the authority's task; unless a law says otherwise, and subject to the right to oppose a visit, which art. 72 attributes to art. 74 (the objection of the person in charge of the premises is in art. 75), they may not oppose the authority's action on any ground (law art. 72). For their missions, the authority's agents and sworn agents have access, under the conditions of arts. 46 and following of the Code of Criminal Procedure on flagrant offences ('dans les conditions prévues par les dispositions des article 46 et suivants du Code de Procédure Pénale, relatifs à la répression des infractions flagrantes'), to places, premises, installations or establishments used for processing personal data that are for professional use, except the parts used as a private home; the territorially competent public prosecutor is informed beforehand (law art. 74), at the latest twenty-four (24) hours before the on-site inspection (decree art. 26). If the person in charge of the premises objects, the visit may take place only with the authorisation of the competent judicial authority (law art. 75; decree art. 26). The agents may ask for any document needed for their mission, whatever its medium, and copy it; collect, on site or on summons, any useful information and justification; and access computer programs and data and ask for any processing to be transcribed into documents directly usable for the inspection (law art. 76). An inspection is ordered by a decision of the authority that names the controller concerned and its address, the agent or agents in charge, and the object and duration of the operation (decree art. 25); the agents must show their mission order (decree art. 26). A report (procès-verbal) is drawn up for each inspection, in the presence of both sides ('contradictoirement', law art. 76); it is signed by the inspectors and by the person in charge of the premises or of the processing, or a person that person designates, with an inventory of the documents copied annexed (decree art. 27). The agents may summon and hear any person able to give them useful information or justification; the summons, sent by registered letter or handed over against a receipt, must arrive at least three (3) working days before the hearing and reminds the person of the right to be assisted by counsel of their choice; a refusal to answer a summons is noted in the report (decree art. 28). Under the internal rules, when the authority chooses to give notice of an on-site inspection beforehand, the notice may come with a request for information on the IT architecture in place, to be supplied within a set time, for staff authorised to access the applications to be available at the time of the inspection and, where relevant, for direct access to the systems (internal rules art. 40); internal rules arts. 36 and 37 repeat the decree's rules above. The duty in art. 72 and the powers in arts. 74 to 76 are not limited to the controller: they reach anyone who holds or uses processing operations or files, and the person in charge of the premises. Intentionally and unlawfully obstructing the authority is an offence under law art. 84 (see the entry on criminal penalties for natural persons).",
+      "articles": [
+        {
+          "instrument": "law-2017-020",
+          "article": "72"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "74"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "75"
+        },
+        {
+          "instrument": "law-2017-020",
+          "article": "76"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "25"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "26"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "27"
+        },
+        {
+          "instrument": "decree-2022-13",
+          "article": "28"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "36"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "37"
+        },
+        {
+          "instrument": "apd-internal-rules-2023",
+          "article": "40"
+        }
+      ],
+      "deadline": "A summons to be heard by the inspectors must arrive at least 3 working days before the hearing (decree art. 28); the public prosecutor is informed at the latest 24 hours before an on-site inspection (decree art. 26)",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     }
