@@ -52,7 +52,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
@@ -316,8 +316,8 @@
     {
       "category": "registration_licensing",
       "status": "found",
-      "summary_ar": "من إرشادات الجهة الرقابية وليس من القانون؛ والقانون نفسه لا يحدد إجراءات للتصريح ويتركها لقرار من الوزير (المادة 16). تذكر المبادئ التوجيهية لمعالجة البيانات ذات الطبيعة الخاصة أنه ينبغي للمراقب، قبل معالجة بيانات ذات طبيعة خاصة، أن يحدد سبباً مسموحاً للمعالجة وشرطاً إضافياً لها ويوثقهما في سجل المعالجة، ثم يقدم «نموذج طلب معالجة البيانات ذات الطبيعة الخاصة» إلى شؤون الحوكمة والضمان السيبراني مرفقاً به تقييم الأثر الموقّع الخاص بالنشاط (وللتقييم نفسه بند مستقل ضمن سجلات المعالجة) وما يفيد تنفيذ إجراءات تخفيف المخاطر وأي معلومات أخرى تُطلب. المراقب الذي يعالج هذه البيانات من قبل يطلب التصريح للمعالجة الجارية بالطريقة نفسها، وقد يؤمر بوقف المعالجة إلى حين الحصول عليه. بعد منح التصريح تقتصر المعالجة على ما ورد في الطلب، وأي تغيير يتطلب تصريحاً محدَّثاً. عند الرفض تُبلّغ الجهة الرقابية المراقب بالسبب وبالإجراءات الموصى بها، وله أن يتقدم من جديد بعد تنفيذها.",
-      "summary_en": "From the regulator's guideline, not from the Law; the Law itself states no procedure for the permit and leaves it to a decision of the Minister (art. 16). The Special Nature Processing guideline says that, before processing special-nature data, a controller should identify a permitted reason and an additional condition for the processing, record both in its record of processing, and then submit the Special Nature Processing Request Form to the National Cyber Governance and Assurance Affairs, attaching the signed-off impact assessment for the activity (the assessment itself has its own entry under records of processing), confirmation that the risk-mitigation actions are in place, and anything else requested. A controller already processing such data should request permission for the ongoing processing the same way and may be told to stop until it is obtained. Once permission is granted, processing is limited to what the application described, and any change needs an updated permission. If a request is rejected, the regulator gives the reason and recommended actions, and the controller may apply again after implementing them.",
+      "summary_ar": "من إرشادات الجهة الرقابية وليس من القانون؛ والقانون نفسه لا يحدد إجراءات للتصريح ويتركها لقرار من الوزير (المادة 16). تذكر المبادئ التوجيهية لمعالجة البيانات ذات الطبيعة الخاصة أنه ينبغي للمراقب، قبل معالجة بيانات ذات طبيعة خاصة، أن يحدد سبباً مسموحاً للمعالجة وشرطاً إضافياً لها ويوثقهما في سجل المعالجة، ثم يقدم «نموذج طلب معالجة البيانات ذات الطبيعة الخاصة» إلى شؤون الحوكمة والضمان السيبراني مرفقاً به تقييم الأثر الموقّع الخاص بالنشاط (وللتقييم نفسه بند مستقل ضمن سجلات المعالجة) وما يفيد تنفيذ إجراءات تخفيف المخاطر وأي معلومات أخرى تُطلب. ينبغي للمراقب الذي يعالج هذه البيانات من قبل أن يطلب التصريح للمعالجة الجارية بالطريقة نفسها، وإذا لم يُمنح التصريح فقد يؤمر بوقف المعالجة إلى حين الحصول عليه. بعد منح التصريح تقتصر المعالجة على ما ورد في الطلب، وأي تغيير يتطلب تصريحاً محدَّثاً. عند الرفض تُبلّغ الجهة الرقابية المراقب بالسبب وبالإجراءات الموصى بها، وله أن يتقدم من جديد بعد تنفيذها.",
+      "summary_en": "From the regulator's guideline, not from the Law; the Law itself states no procedure for the permit and leaves it to a decision of the Minister (art. 16). The Special Nature Processing guideline says that, before processing special-nature data, a controller should identify a permitted reason and an additional condition for the processing, record both in its record of processing, and then submit the Special Nature Processing Request Form to the National Cyber Governance and Assurance Affairs, attaching the signed-off impact assessment for the activity (the assessment itself has its own entry under records of processing), confirmation that the risk-mitigation actions are in place, and anything else requested. A controller already processing such data should request permission for the ongoing processing the same way and, if permission is not provided, may be told to stop until it is obtained. Once permission is granted, processing is limited to what the application described, and any change needs an updated permission. If a request is rejected, the regulator gives the reason and recommended actions, and the controller may apply again after implementing them.",
       "articles": [
         {
           "instrument": "ncsa-gl-special-nature-v2",
@@ -344,7 +344,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -357,7 +357,7 @@
       "category": "breach_notification",
       "status": "found",
       "summary_ar": "على المعالج أن يخطر المراقب بوجود أي إخلال بالاحتياطات اللازمة لحماية البيانات الشخصية، أو بحدوث أي خطر يهدد بيانات الأفراد بأي وجه، فور علمه بذلك. وعلى المراقب أن يُعلم الفرد والإدارة المختصة بحدوث أي إخلال بتلك الاحتياطات إذا كان من شأنه إحداث ضرر جسيم بالبيانات الشخصية أو بخصوصية الفرد. لا يحدد القانون مهلة زمنية لإعلام المراقب للفرد وللإدارة المختصة، ولا محتوى الإخطار. على المراقب أيضاً وضع نظم داخلية للإبلاغ عن أي تجاوز للإجراءات التي تهدف إلى حماية البيانات. مخالفة المراقب لواجب الإعلام يعاقب عليها بغرامة لا تزيد على مليون ريال، ومخالفة المادة 13 بغرامة لا تزيد على خمسة ملايين ريال.",
-      "summary_en": "The processor must notify the controller of any breach of the precautions that protect personal data, or of any risk threatening individuals' data in any way, as soon as it becomes aware of it. The controller must inform the individual and the competent department of any breach of those precautions if it is likely to cause serious harm to the personal data or to the individual's privacy. The law sets no time limit for the controller's notice to the individual and the competent department and does not say what the notice must contain. The controller must also have internal systems for reporting any overstepping of the measures meant to protect the data. A controller that breaches the duty to inform faces a fine of up to one million riyals; breach of art. 13 carries a fine of up to five million riyals.",
+      "summary_en": "The processor must notify the controller of any breach of the precautions that protect personal data, or of any risk threatening individuals' data in any way, as soon as it becomes aware of it. The controller must inform the individual and the competent department of any breach of those precautions if it would cause serious harm to the personal data or to the individual's privacy. The law sets no time limit for the controller's notice to the individual and the competent department and does not say what the notice must contain. The controller must also have internal systems for reporting any overstepping of the measures meant to protect the data. A controller that breaches the duty to inform faces a fine of up to one million riyals; breach of art. 13 carries a fine of up to five million riyals.",
       "articles": [
         {
           "instrument": "law-13-2016",
@@ -383,13 +383,13 @@
         }
       ],
       "deadline": "Processor to controller: as soon as it becomes aware (art. 13). Controller to the individual and the competent department: no time limit stated in the law (art. 14)",
-      "threshold": "Controller's duty applies where the breach is likely to cause serious harm to the personal data or to the individual's privacy (art. 14); the processor's duty has no threshold (art. 13)",
+      "threshold": "Controller's duty applies where the breach would cause serious harm to the personal data or to the individual's privacy (art. 14); the processor's duty has no threshold (art. 13)",
       "applies_to": [
         "controller",
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "breach_notification",
@@ -466,13 +466,13 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "retention",
       "status": "found",
-      "summary_ar": "على المراقب ألا يحتفظ بالبيانات الشخصية لمدة تزيد على المدة الضرورية لتحقيق الأغراض المشروعة التي جُمعت من أجلها. لا يحدد القانون مدداً بعينها. للفرد أن يطلب حذف بياناته أو محوها عند انتهاء الغرض الذي عولجت من أجله أو إذا لم يبقَ مبرر لاحتفاظ المراقب بها (ولا يسري هذا الحق في حالات الإعفاء الواردة في المادة 19). مخالفة المادة 10 يعاقب عليها بغرامة لا تزيد على مليون ريال.",
-      "summary_en": "The controller must not keep personal data longer than is necessary to achieve the lawful purposes it was collected for. The law sets no specific periods. The individual may ask for deletion or erasure when the purpose of the processing ends or when there is no longer a reason for the controller to keep the data (this right does not apply in the art. 19 exemption cases). Breach of art. 10 carries a fine of up to one million riyals.",
+      "summary_ar": "على المراقب ألا يحتفظ بالبيانات الشخصية لمدة تزيد على المدة الضرورية لتحقيق الأغراض المشروعة. لا يحدد القانون مدداً بعينها. للفرد أن يطلب حذف بياناته أو محوها عند انتهاء الغرض الذي عولجت من أجله أو إذا لم يبقَ مبرر لاحتفاظ المراقب بها (ولا يسري هذا الحق في حالات الإعفاء الواردة في المادة 19). مخالفة المادة 10 يعاقب عليها بغرامة لا تزيد على مليون ريال.",
+      "summary_en": "The controller must not keep personal data longer than is necessary to achieve the lawful purposes. The law sets no specific periods. The individual may ask for deletion or erasure when the purpose of the processing ends or when there is no longer a reason for the controller to keep the data (this right does not apply in the art. 19 exemption cases). Breach of art. 10 carries a fine of up to one million riyals.",
       "articles": [
         {
           "instrument": "law-13-2016",
@@ -559,8 +559,8 @@
     {
       "category": "children_data",
       "status": "found",
-      "summary_ar": "بيانات الأطفال من البيانات الشخصية ذات الطبيعة الخاصة، فتخضع لشرط التصريح المسبق من الإدارة المختصة (المادة 16). تخاطب المادة 17 مالك أو مشغل أي موقع إلكتروني موجه للأطفال، ولا تخاطب «المراقب» باسمه؛ وتعرّف المادة 1 مشغل الموقع الإلكتروني بأنه الشخص الذي يشغّل موقعاً على شبكة الإنترنت، أو يعرض منتجات أو خدمات من خلاله، ويجمع أو يعالج البيانات الشخصية لمستخدمي ذلك الموقع أو زواره. مع مراعاة الالتزامات الأخرى الواردة في القانون، على هذا المالك أو المشغل: وضع إخطار على الموقع حول ماهية بيانات الأطفال وكيفية استخدامها والسياسات التي يتبعها في الإفصاح عنها؛ الحصول على موافقة صريحة من ولي أمر الطفل الذي تُعالج بيانات شخصية عنه، باتصال إلكتروني أو أي وسيلة مناسبة أخرى؛ تزويد ولي الأمر، بناءً على طلبه وبعد التحقق من هويته، بوصف لنوع البيانات الشخصية المعالجة وغرض المعالجة ونسخة من البيانات التي عولجت أو جُمعت عن الطفل؛ حذف أو محو أو وقف معالجة أي بيانات شخصية جُمعت من الطفل أو عنه إذا طلب ولي الأمر ذلك؛ وألا تكون مشاركة الطفل في لعبة أو عرض جائزة أو أي نشاط آخر مشروطة بتقديم الطفل بيانات شخصية تزيد على ما هو ضروري للمشاركة في ذلك النشاط. لا يذكر القانون سناً ولا يعرّف «الطفل». مخالفة المادة 17 يعاقب عليها بغرامة لا تزيد على خمسة ملايين ريال (المادة 24). يجوز للجهة المختصة ألا تتقيد بالمادة 17 للأغراض الواردة في المادة 18.",
-      "summary_en": "Children's data is personal data of a special nature, so it falls under the prior-permit rule (art. 16). Art. 17 is addressed to the owner or operator of any website directed at children, not to 'the controller' by name; art. 1 defines a website operator as the person who runs a website, or offers products or services through it, and collects or processes the personal data of its users or visitors. Subject to the other obligations in the Law, that owner or operator must: post a notice on the site about what the children's data is, how it is used and the policies it follows in disclosing it; obtain the explicit consent of the guardian of the child whose personal data is processed, by electronic communication or any other suitable means; give the guardian, on request and after verifying the guardian's identity, a description of the type of personal data processed, the purpose of the processing, and a copy of the data processed or collected about the child; delete, erase or stop processing any personal data collected from or about the child if the guardian asks; and not make a child's participation in a game, prize offer or any other activity conditional on the child giving more personal data than is necessary to take part. The Law prints no age and does not define 'child'. Breach of art. 17 carries a fine of up to five million riyals (art. 24). A competent authority may set art. 17 aside for the purposes listed in art. 18.",
+      "summary_ar": "بيانات الأطفال من البيانات الشخصية ذات الطبيعة الخاصة، فتخضع لشرط التصريح المسبق من الإدارة المختصة (المادة 16). تخاطب المادة 17 مالك أو مشغل أي موقع إلكتروني موجه للأطفال، ولا تخاطب «المراقب» باسمه؛ وتعرّف المادة 1 مشغل الموقع الإلكتروني بأنه الشخص الذي يشغّل موقعاً على شبكة الإنترنت، أو يعرض منتجات أو خدمات من خلاله، ويجمع أو يعالج البيانات الشخصية لمستخدمي ذلك الموقع أو زواره. مع مراعاة الالتزامات الواردة في القانون، على هذا المالك أو المشغل: وضع إخطار على الموقع حول ماهية بيانات الأطفال وكيفية استخدامها والسياسات التي يتبعها في الإفصاح عنها؛ الحصول على موافقة صريحة من ولي أمر الطفل الذي تُعالج بيانات شخصية عنه، باتصال إلكتروني أو أي وسيلة مناسبة أخرى؛ تزويد ولي الأمر، بناءً على طلبه وبعد التحقق من هويته، بوصف لنوع البيانات الشخصية المعالجة وغرض المعالجة ونسخة من البيانات التي عولجت أو جُمعت عن الطفل؛ حذف أو محو أو وقف معالجة أي بيانات شخصية جُمعت من الطفل أو عنه إذا طلب ولي الأمر ذلك؛ وألا تكون مشاركة الطفل في لعبة أو عرض جائزة أو أي نشاط آخر مشروطة بتقديم الطفل بيانات شخصية تزيد على ما هو ضروري للمشاركة في ذلك النشاط. لا يذكر القانون سناً ولا يعرّف «الطفل». مخالفة المادة 17 يعاقب عليها بغرامة لا تزيد على خمسة ملايين ريال (المادة 24). يجوز للجهة المختصة ألا تتقيد بالمادة 17 للأغراض الواردة في المادة 18.",
+      "summary_en": "Children's data is personal data of a special nature, so it falls under the prior-permit rule (art. 16). Art. 17 is addressed to the owner or operator of any website directed at children, not to 'the controller' by name; art. 1 defines a website operator as the person who runs a website, or offers products or services through it, and collects or processes the personal data of its users or visitors. Subject to the obligations in the Law, that owner or operator must: post a notice on the site about what the children's data is, how it is used and the policies it follows in disclosing it; obtain the explicit consent of the guardian of the child whose personal data is processed, by electronic communication or any other suitable means; give the guardian, on request and after verifying the guardian's identity, a description of the type of personal data processed, the purpose of the processing, and a copy of the data processed or collected about the child; delete, erase or stop processing any personal data collected from or about the child if the guardian asks; and not make a child's participation in a game, prize offer or any other activity conditional on the child giving more personal data than is necessary to take part. The Law prints no age and does not define 'child'. Breach of art. 17 carries a fine of up to five million riyals (art. 24). A competent authority may set art. 17 aside for the purposes listed in art. 18.",
       "articles": [
         {
           "instrument": "law-13-2016",
@@ -590,7 +590,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "direct_marketing",
@@ -618,13 +618,13 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "records_of_processing",
       "status": "found",
-      "summary_ar": "لا يسمّي القانون سجلاً لأنشطة المعالجة يحتفظ به المراقب، ولا يحدد محتوى لسجل كهذا. ما ينص عليه هو أن يضع المراقب نظماً داخلية للإدارة الفعالة للبيانات الشخصية، وأن تحتفظ الجهة المختصة (لا المراقب) بسجل خاص تقيّد فيه البيانات التي تُعالج لأغراض المادة 18، وفق شروط وضوابط يصدر بها قرار من الوزير.",
-      "summary_en": "The law does not name a record of processing activities to be kept by the controller and sets no content for one. What it does say is that the controller must set up internal systems for the effective management of personal data, and that the competent authority (not the controller) keeps a special register of the data processed for the art. 18 purposes, under conditions and controls set by a decision of the Minister.",
+      "summary_ar": "لا يسمّي القانون سجلاً لأنشطة المعالجة يحتفظ به المراقب، ولا يحدد محتوى لسجل كهذا. ما ينص عليه هو أن يضع المراقب نظماً داخلية للإدارة الفعالة للبيانات الشخصية، وأن تحتفظ الجهة المختصة (لا المراقب) بسجل خاص تقيّد فيه البيانات التي تُعالج لأغراض المادة 18، ويصدر بتحديد شروط وضوابط وأحوال القيد فيه قرار من الوزير.",
+      "summary_en": "The law does not name a record of processing activities to be kept by the controller and sets no content for one. What it does say is that the controller must set up internal systems for the effective management of personal data, and that the competent authority (not the controller) keeps a special register of the data processed for the art. 18 purposes, with the conditions, controls and cases of entry set by a decision of the Minister.",
       "articles": [
         {
           "instrument": "law-13-2016",
@@ -643,7 +643,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "records_of_processing",
