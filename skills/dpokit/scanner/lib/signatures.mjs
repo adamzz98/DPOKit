@@ -67,6 +67,16 @@ export const SIGNATURES = [
   s('zoho', 'Zoho', 'crm', { patterns: [/\.zoho\.(com|eu|sa)/, /salesiq\.zoho/], env: [/ZOHO/] }),
   s('google-sheets', 'Google Sheets / Workspace APIs', 'crm', { patterns: [/sheets\.googleapis\.com/, /script\.google\.com\/macros/], packages: ['googleapis', 'google-spreadsheet'], env: [/GOOGLE_SHEETS?|SPREADSHEET_ID/] }),
 
+  // Hosted form and survey services: what a visitor types goes to them.
+  s('formspree', 'Formspree', 'form_services', { patterns: [/formspree\.io\/f\//], packages: ['@formspree/*'] }),
+  s('getform', 'Getform', 'form_services', { patterns: [/getform\.io\/f\//] }),
+  s('web3forms', 'Web3Forms', 'form_services', { patterns: [/api\.web3forms\.com/] }),
+  s('formsubmit', 'FormSubmit', 'form_services', { patterns: [/formsubmit\.co\//] }),
+  s('google-forms', 'Google Forms', 'form_services', { patterns: [/docs\.google\.com\/forms\//, /forms\.gle\//] }),
+  s('typeform', 'Typeform', 'form_services', { patterns: [/\.typeform\.com\/to\//, /embed\.typeform\.com/], packages: ['@typeform/*'] }),
+  s('tally', 'Tally', 'form_services', { patterns: [/tally\.so\/(r|embed|widgets)\//] }),
+  s('jotform', 'Jotform', 'form_services', { patterns: [/form\.jotform\.com/, /\.jotform\.com\/jsform/] }),
+
   // Payments
   s('stripe', 'Stripe', 'payments', { patterns: [/js\.stripe\.com/, /api\.stripe\.com/], packages: ['stripe', '@stripe/*'], env: [/STRIPE/] }),
   s('paypal', 'PayPal', 'payments', { patterns: [/paypal\.com\/sdk/, /api-m\.(sandbox\.)?paypal\.com/], packages: ['@paypal/*'], env: [/PAYPAL/] }),
@@ -133,6 +143,7 @@ export const CATEGORY_LABELS = {
   error_monitoring: { ar: 'مراقبة الأخطاء', en: 'Error monitoring' },
   support_chat: { ar: 'دعم ومحادثة', en: 'Support and chat' },
   crm: { ar: 'إدارة عملاء وجداول', en: 'CRM and spreadsheets' },
+  form_services: { ar: 'نماذج واستبيانات مستضافة', en: 'Hosted forms and surveys' },
   payments: { ar: 'مدفوعات', en: 'Payments' },
   email_sms: { ar: 'بريد ورسائل', en: 'Email and messaging' },
   database_hosting: { ar: 'قاعدة بيانات واستضافة', en: 'Database and hosting' },

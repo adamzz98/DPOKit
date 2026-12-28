@@ -136,3 +136,13 @@ test('classify ignores flags, counters and non-personal contexts', () => {
   assert.equal(classify('blood_type', 'patients').kind, 'health');
   assert.equal(classify('photo_urls', 'property_progress_photos'), null);
 });
+
+test('a single HTML page: finds the form, the pixel, the tag manager and the form service', () => {
+  const landing = scan(join(HERE, 'fixtures', 'landing'));
+  const found = landing.third_parties.map((t) => t.id);
+  for (const id of ['meta-pixel', 'google-tag-manager', 'formspree']) assert.ok(found.includes(id), `expected ${id}`);
+  assert.equal(landing.forms.length, 1);
+  assert.deepEqual(landing.forms[0].fields.map((f) => f.kind).sort(), ['email', 'name', 'phone']);
+  assert.equal(landing.consent_mechanism.seen, false);
+  assert.ok(landing.needs_review.some((n) => /consent/.test(n.code)), 'tracking without a consent mechanism is raised for review');
+});
