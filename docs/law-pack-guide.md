@@ -99,6 +99,7 @@ Every category in `skills/dpokit/schema/categories.json` needs at least one entr
 - `applies_to`: any of `controller`, `processor`, `dpo`, `data_subject`, `regulator`.
 - `review`: always `"unreviewed"` unless a lawyer admitted in that country reviewed it.
 - `verification`: always `"unverified"` when first written. A second pass that re-reads the cited article sets it to `"verified"`.
+- `unverified_reason` (optional, only on an `unverified` rule): `"text_unclear"` when the rule's wording was matched to the text by an independent check and the rule stays unverified only because the printed text does not settle who must act, a condition, a period or an amount, or its language versions differ on one of those. Leave it out in every other case. The report then tells the reader to read the article itself instead of saying the rule was not confirmed.
 
 Summaries should be short and concrete, written for a DPO, and should not say whether anyone is compliant.
 

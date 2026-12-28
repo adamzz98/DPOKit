@@ -27,15 +27,15 @@ export function coverageMarkdown(lang) {
   out.push(`**${t('مغطاة', 'Covered')} (${covered.length})**`, '');
   if (covered.length) {
     out.push(
-      `| ${t('الدولة', 'Country')} | ${t('النصوص', 'Instruments')} | ${t('الحالة', 'Status')} | ${t('قواعد', 'Rules')} | ${t('روجعت مرتين', 'Double-checked')} | ${t('لا يتناولها النص', 'Not addressed')} | ${t('غير معروف', 'Unknown')} | ${t('قُرئ في', 'Read on')} |`,
-      '|---|---|---|---|---|---|---|---|',
+      `| ${t('الدولة', 'Country')} | ${t('النصوص', 'Instruments')} | ${t('الحالة', 'Status')} | ${t('قواعد', 'Rules')} | ${t('روجعت مرتين', 'Double-checked')} | ${t('مطابقة والنص غير حاسم', 'Matched, text unclear')} | ${t('لا يتناولها النص', 'Not addressed')} | ${t('غير معروف', 'Unknown')} | ${t('قُرئ في', 'Read on')} |`,
+      '|---|---|---|---|---|---|---|---|---|',
     );
     for (const r of covered) {
       const law = JSON.parse(readFileSync(join(LAWS, r.code.toLowerCase(), 'law.json'), 'utf8'));
       const titles = law.instruments.map((i) => t(i.title_ar, i.title_en)).join('<br>');
       const statuses = [...new Set(law.instruments.map((i) => STATUS[i.status]?.[lang] ?? i.status))].join('<br>');
       const read = law.instruments.map((i) => i.source.retrieved).sort().at(-1);
-      out.push(`| ${name(r)} | ${titles} | ${statuses} | ${r.found} | ${r.verified} | ${r.not_addressed} | ${r.unknown} | ${read} |`);
+      out.push(`| ${name(r)} | ${titles} | ${statuses} | ${r.found} | ${r.verified} | ${r.text_unclear} | ${r.not_addressed} | ${r.unknown} | ${read} |`);
     }
     out.push('');
     const scoped = covered.filter((r) => r.scope_note_en);

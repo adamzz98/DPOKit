@@ -8,6 +8,13 @@ A developer runs it on the code. The DPO reads the report.
 
 > DPOKit is a technical tool, not legal advice. Its rules are written from official legal texts and have **not yet been reviewed by lawyers**. It never says a project is compliant or non-compliant.
 
+## Who it is for
+
+- **Data protection officers and privacy teams.** A first inventory of a product's personal data and a per-law checklist with article numbers, without reading the code or interviewing every developer. It gives you the questions to ask and a draft record of processing activities to start from.
+- **Developers and solo builders,** including people who built a site or an app with an AI coding tool and have no privacy background. Before you launch, see what personal data your project collects, which outside services receive it, and what the law in your users' countries asks for.
+
+It is a strong starting point, not the final answer. The decisions stay with the DPO and, where needed, a lawyer.
+
 ## What it does
 
 1. **Understands the project.** Your coding agent reads the code and asks a few questions: what the business does, who it serves, in which countries.
@@ -88,7 +95,7 @@ As an agent skill, the same steps run inside your coding agent, which also does 
 - Only the official text: from the official gazette, the regulator, or the responsible ministry. Where the official text was read in an official translation, or as a gazette copy hosted by a third party such as a university legal database, the pack and the report say so. Law-firm articles and trackers are used to find a text, never as a source.
 - Every rule carries its article number, the official link, and the date the text was read.
 - Rules are written in our own words. Law texts are not redistributed.
-- A second, independent pass re-reads each cited article against the saved text. Rules that passed are marked `verified`; the table above shows how many did in each country. A rule stays unconfirmed after that pass when the printed text is unclear, contradicts itself, or says different things in its two language versions. Since the third read, a rule is also left unconfirmed when the printed text does not settle who must act, a condition, a period or an amount, even where the rule's wording matches the text.
+- A second, independent pass re-reads each cited article against the saved text. Rules that passed are marked `verified`; the table above shows how many did in each country. A rule stays unconfirmed after that pass when the printed text is unclear, contradicts itself, or says different things in its two language versions. Since the third read, a rule is also left unconfirmed when the printed text does not settle who must act, a condition, a period or an amount, even where the rule's wording matches the text. Rules of that last kind are counted in the table under "Matched, text unclear", and the report tells the reader to read the article itself.
 - A third read then went through each law whole, from the text toward the pack, looking for duties the pack had left out and for rules stated more widely or more narrowly than the text prints. A rule it added or changed is marked `verified` only if a further check against the text confirmed it. It also left, for each country, a short list of questions that only a lawyer there can settle; the report prints them. This is a careful reading, not a review by a lawyer. See [docs/law-pack-third-read.md](docs/law-pack-third-read.md).
 - Every rule stays marked `unreviewed` until a lawyer admitted in that country reviews it.
 - Where the text does not settle something, the pack says `unknown` and why.

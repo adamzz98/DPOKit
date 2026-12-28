@@ -28,6 +28,8 @@ const SOURCE_KINDS = [
 ];
 const OBLIGATION_STATUSES = ['found', 'not_addressed', 'unknown'];
 const VERIFICATION = ['unverified', 'verified'];
+// Why a rule whose wording was matched to the text is still unverified.
+const UNVERIFIED_REASONS = ['text_unclear'];
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 function readJson(path, errors) {
@@ -50,7 +52,7 @@ export function validatePack(code, errors) {
   const dir = join(LAWS, code.toLowerCase());
   const lawPath = join(dir, 'law.json');
   const oblPath = join(dir, 'obligations.json');
-  const stats = { found: 0, not_addressed: 0, unknown: 0, verified: 0 };
+  const stats = { found: 0, not_addressed: 0, unknown: 0, verified: 0, text_unclear: 0 };
 
   if (!existsSync(lawPath)) errors.push(`${code}: missing ${rel(lawPath)}`);
   if (!existsSync(oblPath)) errors.push(`${code}: missing ${rel(oblPath)}`);
@@ -150,9 +152,15 @@ export function validatePack(code, errors) {
       }
       if (!VERIFICATION.includes(o.verification)) errors.push(`${at}: verification must be one of ${VERIFICATION.join(', ')}`);
       if (o.verification === 'verified') stats.verified += 1;
+      if (o.unverified_reason !== undefined) {
+        if (!UNVERIFIED_REASONS.includes(o.unverified_reason)) errors.push(`${at}: unverified_reason must be one of ${UNVERIFIED_REASONS.join(', ')}`);
+        if (o.verification !== 'unverified') errors.push(`${at}: unverified_reason is only for an unverified rule`);
+        else if (o.unverified_reason === 'text_unclear') stats.text_unclear += 1;
+      }
     } else {
       for (const f of ['reason_ar', 'reason_en']) if (!isText(o[f])) errors.push(`${at}: ${f} is required when status is ${o.status}`);
       if (o.articles?.length) errors.push(`${at}: only a found obligation may cite articles`);
+      if (o.unverified_reason !== undefined) errors.push(`${at}: unverified_reason is only for a found rule`);
     }
   });
   for (const c of categories) if (!seen.has(c)) errors.push(`${owhere}: category "${c}" has no entry`);
@@ -207,10 +215,10 @@ export function validateAll({ only } = {}) {
 function printCoverage(rows) {
   const covered = rows.filter((r) => r.status === 'covered');
   console.log('\nCoverage');
-  console.log('code  country                 found  not-addressed  unknown  verified');
+  console.log('code  country                 found  not-addressed  unknown  verified  text-unclear');
   for (const r of covered) {
     console.log(
-      `${r.code.padEnd(5)} ${r.name_en.padEnd(23)} ${String(r.found).padStart(5)}  ${String(r.not_addressed).padStart(13)}  ${String(r.unknown).padStart(7)}  ${String(r.verified).padStart(8)}`,
+      `${r.code.padEnd(5)} ${r.name_en.padEnd(23)} ${String(r.found).padStart(5)}  ${String(r.not_addressed).padStart(13)}  ${String(r.unknown).padStart(7)}  ${String(r.verified).padStart(8)}  ${String(r.text_unclear).padStart(12)}`,
     );
   }
   const list = (s) => rows.filter((r) => r.status === s).map((r) => r.code).join(', ') || '-';
