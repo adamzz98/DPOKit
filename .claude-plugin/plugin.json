@@ -1,5 +1,6 @@
 {
   "name": "dpokit",
+  "version": "0.1.0",
   "description": "Data-protection review of a software project for Arab-country laws: scans the code and writes a DPO report tied to articles of the law.",
   "author": { "name": "DPOKit contributors" },
   "license": "MIT",

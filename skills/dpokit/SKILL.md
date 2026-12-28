@@ -97,14 +97,13 @@ If the user answered one of the report's questions, store it under `answers` usi
 
 ## Step 5: Build the report
 
+One line, so it runs the same in every shell:
+
 ```
-node <skill-dir>/report/build-report.mjs \
-  --findings <project>/.dpokit/findings.json \
-  --profile <project>/.dpokit/profile.json \
-  --countries EG,SA \
-  --lang ar \
-  --out <project>/.dpokit/report.ar.md
+node <skill-dir>/report/build-report.mjs --findings <project>/.dpokit/findings.json --profile <project>/.dpokit/profile.json --countries EG,SA --lang ar --out <project>/.dpokit/report.ar.md
 ```
+
+`--countries` takes two-letter codes from `<skill-dir>/laws/_index.json`. If the command prints a warning about `profile.json` (a wrong key under `answers`, a value of the wrong shape), fix the file and build again: what it warns about was left out of the report.
 
 Add `--previous <project>/.dpokit/findings.previous.json` when it exists.
 

@@ -16,6 +16,10 @@ const b = (alts) => new RegExp(`(^|_)(${alts})(_|$)`);
 const NOT_A_VALUE =
   /_(enabled|disabled|sent|sent_at|count|verified|verified_at|confirmed_at|template|status|required|optional|label|placeholder|opt_in|notifications?|provider|settings|config|panel|content|section|wrapper|container|icon|error|hint|help)$/;
 
+// Technical names that contain a personal-sounding word and are not about a person.
+const NOT_PERSONAL =
+  /health_?check|(^|_)(minor|major)_(version|release|update)(_|$)|retina_(image|img|logo|icon|url|src|display)|headphone|earphone|microphone|(^|_)age_(rating|limit|restriction)(_|$)/;
+
 // Ordered: first match wins. `sensitive` marks categories many laws treat as sensitive;
 // the country pack decides what is actually sensitive under that law.
 const RULES = [
@@ -59,7 +63,7 @@ const CONTEXT_RULES = [
 export function classify(name, context = '') {
   const n = snake(name);
   // Flags, counters and settings about a field are not the field's value (email_enabled, photo_count).
-  if (NOT_A_VALUE.test(n)) return null;
+  if (NOT_A_VALUE.test(n) || NOT_PERSONAL.test(n)) return null;
   const personal = context === 'form' || PERSON_CONTEXT.test(snake(context));
   for (const rule of RULES) {
     if (!rule.re.test(n)) continue;

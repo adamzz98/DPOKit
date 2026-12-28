@@ -27,10 +27,11 @@ export function newAccumulator() {
 function addThird(acc, sig, evidence) {
   let entry = acc.third.get(sig.id);
   if (!entry) {
-    entry = { id: sig.id, name: sig.name, category: sig.category, evidence_count: 0, csp_only_count: 0, evidence: [] };
+    entry = { id: sig.id, name: sig.name, category: sig.category, evidence_count: 0, csp_only_count: 0, env_only_count: 0, evidence: [] };
     acc.third.set(sig.id, entry);
   }
   entry.evidence_count += 1;
+  if (evidence.via === 'env_key') entry.env_only_count += 1;
   if (evidence.via === 'csp_allowlist') {
     entry.csp_only_count += 1;
     // Weak evidence goes last so real usage is what a reader sees first.
@@ -50,7 +51,8 @@ const CSP_LINE = /Content-Security-Policy|\b(script|connect|img|frame|font|style
 export function detectThirdParties(file, lines, acc) {
   for (let i = 0; i < lines.length; i += 1) {
     const line = lines[i];
-    if (line.length > 4000 || !PREFILTER.test(line)) continue;
+    // Long lines are kept: a minified page is still the page that ships.
+    if (!PREFILTER.test(line)) continue;
     const via = CSP_LINE.test(line) ? 'csp_allowlist' : 'code';
     for (const sig of SIGNATURES) {
       if (sig.patterns.some((p) => p.test(line))) addThird(acc, sig, { file: file.rel, line: i + 1, via });
@@ -80,6 +82,68 @@ export function detectPackageJson(file, text, acc) {
     for (const sig of SIGNATURES) {
       if (matchPackage(sig, dep)) addThird(acc, sig, { file: file.rel, via: 'package', package: dep });
     }
+  }
+}
+
+// Dependencies declared outside package.json (Python, PHP, Ruby). Names are matched exactly.
+const OTHER_PACKAGES = {
+  stripe: 'stripe', 'dj-stripe': 'stripe', 'stripe/stripe-php': 'stripe', 'laravel/cashier': 'stripe',
+  sendgrid: 'sendgrid', 'sendgrid/sendgrid': 'sendgrid', 'sendgrid-ruby': 'sendgrid',
+  twilio: 'twilio', 'twilio/sdk': 'twilio', 'twilio-ruby': 'twilio',
+  openai: 'openai', 'openai-php/client': 'openai', 'openai-php/laravel': 'openai', 'ruby-openai': 'openai',
+  anthropic: 'anthropic', 'google-generativeai': 'google-ai',
+  'sentry-sdk': 'sentry', 'sentry/sentry': 'sentry', 'sentry/sentry-laravel': 'sentry', 'sentry-ruby': 'sentry', 'sentry-rails': 'sentry',
+  boto3: 'aws', 'aws/aws-sdk-php': 'aws', 'aws-sdk-s3': 'aws',
+  'firebase-admin': 'firebase', 'kreait/firebase-php': 'firebase', 'kreait/laravel-firebase': 'firebase',
+  supabase: 'supabase',
+  'mailgun/mailgun-php': 'mailgun', 'symfony/mailgun-mailer': 'mailgun', 'mailgun-ruby': 'mailgun',
+  'mailchimp-marketing': 'mailchimp', 'mailchimp/marketing': 'mailchimp',
+  'hubspot-api-client': 'hubspot', 'hubspot/api-client': 'hubspot',
+  resend: 'resend', 'resend/resend-php': 'resend', 'resend/resend-laravel': 'resend',
+  algoliasearch: 'algolia', 'algolia/algoliasearch-client-php': 'algolia',
+  cloudinary: 'cloudinary', 'cloudinary/cloudinary_php': 'cloudinary',
+  mixpanel: 'mixpanel', posthog: 'posthog', 'posthog/posthog-php': 'posthog',
+  paypalrestsdk: 'paypal', 'paypal/paypal-server-sdk': 'paypal', 'srmklive/paypal': 'paypal',
+};
+const OTHER_FRAMEWORKS = {
+  django: 'Django', djangorestframework: 'Django', flask: 'Flask', fastapi: 'FastAPI',
+  'laravel/framework': 'Laravel', 'symfony/framework-bundle': 'Symfony', rails: 'Ruby on Rails',
+};
+const SIG_BY_ID = new Map(SIGNATURES.map((sig) => [sig.id, sig]));
+
+/** 'composer', 'python' or 'ruby' for a dependency list this scanner reads, null otherwise. */
+export function manifestKind(file) {
+  if (file.name === 'composer.json') return 'composer';
+  if (/^requirements[\w.-]*\.txt$/i.test(file.name) || file.name === 'Pipfile' || file.name === 'pyproject.toml') return 'python';
+  if (file.name === 'Gemfile') return 'ruby';
+  return null;
+}
+
+export function detectOtherManifest(file, text, kind, acc) {
+  const deps = new Set();
+  if (kind === 'composer') {
+    let json;
+    try {
+      json = JSON.parse(text);
+    } catch {
+      return;
+    }
+    for (const dep of Object.keys({ ...json.require, ...json['require-dev'] })) deps.add(dep.toLowerCase());
+  } else if (kind === 'python') {
+    for (const line of text.split('\n')) {
+      const m = /^\s*["']?([A-Za-z0-9][A-Za-z0-9._-]*)/.exec(line);
+      if (m) deps.add(m[1].toLowerCase().replaceAll('_', '-'));
+    }
+  } else {
+    for (const line of text.split('\n')) {
+      const m = /^\s*gem\s+["']([\w-]+)["']/.exec(line);
+      if (m) deps.add(m[1].toLowerCase());
+    }
+  }
+  for (const dep of deps) {
+    if (OTHER_FRAMEWORKS[dep]) acc.frameworks.add(OTHER_FRAMEWORKS[dep]);
+    const sig = SIG_BY_ID.get(OTHER_PACKAGES[dep]);
+    if (sig) addThird(acc, sig, { file: file.rel, via: 'package', package: dep });
   }
 }
 
@@ -176,7 +240,8 @@ export function detectSql(file, rawText, acc) {
 
 export function detectPrisma(file, text, acc) {
   const lineOf = lineIndex(text);
-  const modelRe = /^\s*model\s+(\w+)\s*\{([^}]*)\}/gm;
+  // A model ends at a line holding only the closing brace; a brace inside a default value or a comment does not end it.
+  const modelRe = /^[ \t]*model\s+(\w+)\s*\{([\s\S]*?)^[ \t]*\}/gm;
   for (let m = modelRe.exec(text); m; m = modelRe.exec(text)) {
     acc.schemaFiles.add(file.rel);
     const bodyStart = m.index + m[0].indexOf('{') + 1;
@@ -283,7 +348,12 @@ export function detectForms(file, text, acc) {
     // Weaker signals: only used for a kind of data not already found by name.
     each(/\btype=["'](email|tel|password)["']/g, (m) => add(TYPE_TO_NAME[m[1]], m.index, 'input_type', { onlyNewKind: true }));
     each(/\bautocomplete=["']([\w-]+)["']/gi, (m) => add(m[1], m.index, 'autocomplete', { onlyNewKind: true }));
-    each(/\bid=["']([\w-]+)["']/g, (m) => add(m[1], m.index, 'input_id', { onlyNewKind: true }));
+    each(/\bid=["']([\w-]+)["']/g, (m) => {
+      // An id says what a field holds only when it sits on a field, not on a section or a footer.
+      const before = text.slice(Math.max(0, m.index - 300), m.index);
+      const tag = /<([A-Za-z][\w.-]*)[^<>]*$/.exec(before)?.[1] ?? '';
+      if (/input|textarea|select|field|picker|combobox/i.test(tag)) add(m[1], m.index, 'input_id', { onlyNewKind: true });
+    });
   }
 
   const list = [...fields.values()];
@@ -333,8 +403,9 @@ export function detectHosting(file, text, acc) {
 
 const CONSENT_CODE = /cookiebot\.com|cdn\.cookielaw\.org|osano\.com|cookieyes\.com|cookie-script\.com|app\.termly\.io|iubenda\.com|usercentrics\.eu|klaro/i;
 const CONSENT_FILE = /cookie[-_ ]?(consent|banner|notice)|consent[-_ ]?(banner|manager|modal|provider)/i;
-const POLICY_FILE = /(^|\/)[\w-]*(privacy|terms|cookie[-_]?policy|data[-_]?protection)[\w-]*\.(tsx|jsx|vue|svelte|astro|html|htm|php|erb)$/i;
-const POLICY_ROUTE = /path\s*[:=]\s*\{?["'`]\/?((?:privacy|terms|cookies?|data-protection)[\w-]*)["'`]/gi;
+// A terms-of-use page is not a privacy policy, so it is not counted.
+const POLICY_FILE = /(^|\/)[\w-]*(privacy|cookie[-_]?policy|data[-_]?protection)[\w-]*\.(tsx|jsx|vue|svelte|astro|html|htm|php|erb)$/i;
+const POLICY_ROUTE = /path\s*[:=]\s*\{?["'`]\/?((?:privacy|cookies?[-_]policy|data-protection)[\w-]*)["'`]/gi;
 
 const MANAGED_AUTH = /\.auth\.(signUp|signInWithPassword|signInWithOtp|signInWithOAuth|admin\.createUser)\b|createUserWithEmailAndPassword|signInWithEmailAndPassword/;
 
@@ -345,7 +416,6 @@ export function detectMisc(file, text, lines, acc) {
 
   for (let i = 0; i < lines.length; i += 1) {
     const line = lines[i];
-    if (line.length > 4000) continue;
     if (CONSENT_CODE.test(line) && acc.consent.length < 20) acc.consent.push({ file: file.rel, line: i + 1, via: 'code', what: CONSENT_CODE.exec(line)[0] });
     if (/createElement\(\s*["'`]script["'`]\s*\)/.test(line) && acc.dynamicScripts.length < 20) {
       acc.dynamicScripts.push({ file: file.rel, line: i + 1 });

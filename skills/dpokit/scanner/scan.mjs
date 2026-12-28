@@ -2,37 +2,66 @@
 // DPOKit scanner: a deterministic, read-only inventory of where a project handles personal data.
 // No AI, no network, no secrets read. It reports what it sees and what it cannot see.
 //
-// Usage: node scanner/scan.mjs <project-folder> [--out findings.json]
+// Usage: node <skill-dir>/scanner/scan.mjs <project-folder> [--out findings.json]
 import { readFileSync, writeFileSync, existsSync, statSync, mkdirSync } from 'node:fs';
-import { resolve, basename, dirname, join, relative, isAbsolute } from 'node:path';
+import { resolve, basename, dirname, join, relative, isAbsolute, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { listFiles } from './lib/walk.mjs';
+import { parseArgs } from './lib/cli.mjs';
 import {
   newAccumulator, detectThirdParties, detectPackageJson, detectEnvTemplate, detectSql, detectPrisma,
   detectLaravel, detectDjango, detectGeneratedTypes, detectForms, detectHosting, detectMisc,
+  manifestKind, detectOtherManifest,
 } from './lib/detectors.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const config = JSON.parse(readFileSync(join(HERE, '..', 'dpokit.config.json'), 'utf8'));
 
 const TRACKING = new Set(['analytics', 'advertising', 'session_recording', 'tag_manager']);
+
+/**
+ * Folders that hold this tool itself: the skill folder and, when the skill sits inside a copy
+ * of the DPOKit repository, that repository. A copy placed inside the scanned project is not
+ * part of the project, so it is left out.
+ */
+function ownFolders() {
+  const skill = resolve(HERE, '..');
+  const repo = resolve(skill, '..', '..');
+  const own = [skill];
+  try {
+    const plugin = JSON.parse(readFileSync(join(repo, '.claude-plugin', 'plugin.json'), 'utf8'));
+    if (plugin.name === config.slug && resolve(repo, 'skills', config.slug) === skill) own.push(repo);
+  } catch {
+    /* the skill is installed on its own */
+  }
+  return own;
+}
 const isTestFile = (rel) => /(^|\/)(__tests__|__mocks__|tests?|e2e|spec|fixtures|cypress)\//.test(rel) || /\.(test|spec)\.[cm]?[jt]sx?$/.test(rel);
 
 export function scan(rootInput) {
   const root = resolve(rootInput);
   if (!existsSync(root) || !statSync(root).isDirectory()) throw new Error(`Not a folder: ${root}`);
 
-  const stats = { files_scanned: 0, files_too_large: 0, unreadable_dirs: 0, env_files_not_read: [], file_list: '' };
+  const stats = { files_scanned: 0, files_too_large: 0, unreadable_dirs: 0, env_files_not_read: [], skipped_files: [], file_list: '' };
   const acc = newAccumulator();
+  // Only copies of the tool that sit inside the scanned folder are left out; scanning the tool itself still works.
+  const own = ownFolders().filter((dir) => dir !== root && dir.startsWith(root + sep));
+  const isOwn = (path) => own.some((dir) => path === dir || path.startsWith(dir + sep));
 
   for (const file of listFiles(root, stats)) {
+    if (isOwn(resolve(file.path))) continue;
     let text;
     try {
       text = readFileSync(file.path, 'utf8');
     } catch {
       continue;
     }
-    if (text.includes('\u0000')) continue;
+    // Not UTF-8 text (UTF-16 exports, binary files with a text extension): say so instead of guessing.
+    if (text.includes('\u0000')) {
+      stats.skipped_files.push({ file: file.rel, why: 'not_utf8_text' });
+      continue;
+    }
+    if (text.charCodeAt(0) === 0xfeff) text = text.slice(1);
     stats.files_scanned += 1;
     if (file.ext) acc.languages.set(file.ext, (acc.languages.get(file.ext) ?? 0) + 1);
     const lines = text.split('\n');
@@ -44,6 +73,11 @@ export function scan(rootInput) {
     if (file.name === 'package.json') {
       detectPackageJson(file, text, acc);
       continue;
+    }
+    const manifest = manifestKind(file);
+    if (manifest) {
+      detectOtherManifest(file, text, manifest, acc);
+      if (manifest !== 'python' || file.ext !== '.toml') continue;
     }
     detectHosting(file, text, acc);
     if (file.ext === '.sql') {
@@ -65,8 +99,16 @@ export function scan(rootInput) {
 
   for (const t of acc.third.values()) {
     // Only named in a Content-Security-Policy allow-list: permitted to load, not proof it is loaded.
-    if (t.evidence_count === t.csp_only_count) t.weak_evidence = 'Only appears in a Content-Security-Policy allow-list.';
+    if (t.evidence_count === t.csp_only_count) {
+      t.weak_evidence = 'Only appears in a Content-Security-Policy allow-list.';
+      t.weak_reason = 'csp_allowlist';
+    } else if (t.evidence_count === t.env_only_count) {
+      // A variable name in a template shows the project is prepared for the service, not that it calls it.
+      t.weak_evidence = 'Only a variable name in an environment template.';
+      t.weak_reason = 'env_template';
+    }
     delete t.csp_only_count;
+    delete t.env_only_count;
   }
   const third = [...acc.third.values()].sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
   const fields = [...acc.fields.values()].sort((a, b) => a.table.localeCompare(b.table) || a.column.localeCompare(b.column));
@@ -96,6 +138,14 @@ export function scan(rootInput) {
       'Environment files were found and deliberately not read. Services configured only there are not listed.',
       'توجد ملفات إعدادات بيئة ولم تُقرأ عمداً. الخدمات المضبوطة فيها فقط غير مدرجة.',
       stats.env_files_not_read.slice(0, 5).map((file) => ({ file })),
+    );
+  }
+  if (stats.skipped_files.length) {
+    flag(
+      'files_skipped',
+      'Some files were not read: they are larger than 1.5 MB or are not UTF-8 text. Anything declared only in them (a database dump, a schema export) is missing from this report.',
+      'بعض الملفات لم تُقرأ: حجمها أكبر من 1.5 ميغابايت أو ليست نصاً بترميز UTF-8. ما يرد فيها وحدها (نسخة من قاعدة البيانات أو ملف بنية) غير موجود في هذا التقرير.',
+      stats.skipped_files.slice(0, 5).map(({ file }) => ({ file })),
     );
   }
   if (!acc.schemaFiles.size) {
@@ -151,6 +201,7 @@ export function scan(rootInput) {
       file_list: stats.file_list,
       files_scanned: stats.files_scanned,
       files_too_large: stats.files_too_large,
+      files_skipped: stats.skipped_files.length,
       env_files_not_read: stats.env_files_not_read.length,
     },
     stack: {
@@ -193,30 +244,49 @@ function dedupeHosting(list) {
   return [...byPlatform.values()];
 }
 
+const USAGE = 'Usage: node <skill-dir>/scanner/scan.mjs <project-folder> [--out findings.json]';
+
 function main() {
-  const args = process.argv.slice(2);
-  const outAt = args.indexOf('--out');
-  const out = outAt >= 0 ? args[outAt + 1] : null;
-  const target = args.find((a, i) => !a.startsWith('--') && (outAt < 0 || i !== outAt + 1));
-  if (!target || args.includes('--help')) {
-    console.error('Usage: node scanner/scan.mjs <project-folder> [--out findings.json]');
-    process.exit(target ? 0 : 2);
+  let parsed;
+  try {
+    parsed = parseArgs(process.argv.slice(2), ['out']);
+  } catch (e) {
+    console.error(`${config.name}: ${e.message}\n${USAGE}`);
+    process.exit(2);
   }
-  const result = scan(target);
-  const json = JSON.stringify(result, null, 2);
-  if (!out) {
-    process.stdout.write(`${json}\n`);
+  const { opts, rest } = parsed;
+  if (opts.help) {
+    console.log(USAGE);
     return;
   }
-  const outPath = resolve(out);
-  mkdirSync(dirname(outPath), { recursive: true });
-  writeFileSync(outPath, `${json}\n`);
-  const inside = relative(resolve(target), outPath);
-  const where = inside && !inside.startsWith('..') && !isAbsolute(inside) ? 'inside the scanned project' : 'outside the scanned project';
-  console.error(
-    `${config.name}: ${result.stats.files_scanned} files scanned, ${result.third_parties.length} third parties, ` +
-      `${result.personal_data_fields.length} personal-data fields, ${result.forms.length} forms. Written to ${outPath} (${where}).`,
-  );
+  if (rest.length !== 1) {
+    console.error(`${config.name}: ${rest.length ? 'give one project folder' : 'no project folder given'}.\n${USAGE}`);
+    process.exit(2);
+  }
+  const target = rest[0];
+  const out = opts.out ?? null;
+  try {
+    const result = scan(target);
+    const json = JSON.stringify(result, null, 2);
+    if (!out) {
+      process.stdout.write(`${json}\n`);
+      return;
+    }
+    const outPath = resolve(out);
+    if (existsSync(outPath) && statSync(outPath).isDirectory()) throw new Error(`--out must be a file, and this is a folder: ${outPath}`);
+    mkdirSync(dirname(outPath), { recursive: true });
+    writeFileSync(outPath, `${json}\n`);
+    const inside = relative(resolve(target), outPath);
+    const where = inside && !inside.startsWith('..') && !isAbsolute(inside) ? 'inside the scanned project' : 'outside the scanned project';
+    const n = (count, word) => `${count} ${word}${count === 1 ? '' : 's'}`;
+    console.error(
+      `${config.name}: ${n(result.stats.files_scanned, 'file')} scanned, ${result.third_parties.length} third ${result.third_parties.length === 1 ? 'party' : 'parties'}, ` +
+        `${n(result.personal_data_fields.length, 'personal-data field')}, ${n(result.forms.length, 'form')}. Written to ${outPath} (${where}).`,
+    );
+  } catch (e) {
+    console.error(`${config.name}: ${e.message}`);
+    process.exit(1);
+  }
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

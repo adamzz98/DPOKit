@@ -38,6 +38,12 @@ export function coverageMarkdown(lang) {
       out.push(`| ${name(r)} | ${titles} | ${statuses} | ${r.found} | ${r.verified} | ${r.text_unclear} | ${r.not_addressed} | ${r.unknown} | ${read} |`);
     }
     out.push('');
+    const sum = (key) => covered.reduce((n, r) => n + r[key], 0);
+    const instruments = covered.reduce((n, r) => n + JSON.parse(readFileSync(join(LAWS, r.code.toLowerCase(), 'law.json'), 'utf8')).instruments.length, 0);
+    out.push(t(
+      `**الإجمالي:** ${covered.length} دولة، ${instruments} نصاً رسمياً، ${sum('found')} قاعدة. منها ${sum('verified')} روجعت مرتين على النص، و${sum('text_unclear')} صياغتها مطابقة للنص لكن النص نفسه لا يحسم نقطة فيها، و${sum('found') - sum('verified') - sum('text_unclear')} لم تُؤكَّد بعد. لم يراجع محامٍ أياً منها.`,
+      `**Totals:** ${covered.length} countries, ${instruments} official texts, ${sum('found')} rules. Of these, ${sum('verified')} were double-checked against the text, ${sum('text_unclear')} match the text but the text itself leaves a point open, and ${sum('found') - sum('verified') - sum('text_unclear')} are not yet confirmed. None has been reviewed by a lawyer.`,
+    ), '');
     const scoped = covered.filter((r) => r.scope_note_en);
     for (const r of scoped) out.push(`- ${name(r)}: ${t(r.scope_note_ar ?? r.scope_note_en, r.scope_note_en)}`);
     if (scoped.length) out.push('');
@@ -56,6 +62,14 @@ function apply(file, lang) {
   const b = text.indexOf(END);
   if (a < 0 || b < a) throw new Error(`${file}: coverage markers not found`);
   return { path, text, next: `${text.slice(0, a + START.length)}\n${coverageMarkdown(lang)}\n${text.slice(b)}` };
+}
+
+/** The README files whose coverage table no longer matches the packs. */
+export function staleCoverage() {
+  return [['README.md', 'en'], ['README.ar.md', 'ar']].filter(([file, lang]) => {
+    const { text, next } = apply(file, lang);
+    return next !== text;
+  }).map(([file]) => file);
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {

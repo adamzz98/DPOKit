@@ -1,5 +1,6 @@
 {
   "name": "dpokit",
+  "description": "DPOKit: a data-protection review of a software project against Arab-country laws, for DPOs and developers.",
   "owner": { "name": "DPOKit contributors" },
   "plugins": [
     {

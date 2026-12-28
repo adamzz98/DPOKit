@@ -45,10 +45,10 @@ _Countries are chosen from where the business operates and where data subjects a
 | Service | Category | Evidence |
 |---|---|---|
 | Meta (Facebook) Pixel | Advertising and tracking | `src/index.html:7` |
-| OpenAI | AI services | `.env.example:3` |
+| OpenAI | AI services | `.env.example:3` (weak: only a variable name in an env template) |
 | Google Analytics | Analytics | `package.json` `src/index.html:5` |
 | Supabase | Database and hosting | `package.json` |
-| SendGrid | Email and messaging | `.env.example:2` |
+| SendGrid | Email and messaging | `.env.example:2` (weak: only a variable name in an env template) |
 | Stripe | Payments | `package.json` |
 
 ### Hosting and storage
@@ -98,7 +98,7 @@ _The rules below are written from the official text and have not been reviewed b
 
 - Under the Regulations, data is collected only with the data subject's consent and after clear notice of the purpose. A natural person who gives his data to obtain lawful services or transactions is treated as consenting to the collection and processing of that data for that purpose; it may not be used for other purposes without prior consent. The Center's approval must be obtained for the mechanisms used to collect data and to obtain the consent of the data subject, or of the guardian for children's data, and a secured electronic record of the consent, its date and its form must be kept; these items of the Regulations do not name who must act.
   - Reference: Art. 2 — Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 - Other duties of the controller under article 4 of the Law, beyond those stated in the other entries: to make sure personal data is correct, and that it fits and is sufficient for the stated purpose of its collection (item 2); to set the method, manner and standards of processing according to the stated purpose, unless it decides to delegate this to the processor by a written contract (item 3); to make sure the stated purpose of collection matches the purposes of processing (item 4); not to make personal data available, by doing or not doing something, except in the cases permitted by law (item 5, printed as 'القيام بعمل أو الامتناع عن عمل يكون من شأنه إتاحة البيانات الشخصية إلا في الأحوال المصرح بها قانوناً'); and to correct any error in personal data as soon as it is told of it or learns of it (item 8). Where there is more than one controller, each is bound by all the obligations in the Law, and the data subject may exercise his rights against each controller separately.
   - Reference: Art. 4 (items 2, 3, 4, 5 and 8, and the paragraph on more than one controller) — Law No. 151 of 2020 promulgating the Personal Data Protection Law
@@ -131,7 +131,7 @@ _The rules below are written from the official text and have not been reviewed b
 - This entry is about requests to have personal data made available (article 10); it is separate from the rights requests of article 32. Who may request, as printed: a written request 'submitted by a person with standing (ذي صفة) or under a legal basis (سند قانوني)'; the article does not name the data subject and does not define 'a person with standing'. When asked to make personal data available, the controller, the processor and the holder must make sure the request is in writing and comes from a person with standing or under a legal basis, check that the documents needed to make the data available exist and keep them, and decide on the request within six working days of its submission. A refusal must give reasons; if the period passes with no reply, the request counts as refused.
   - Reference: Art. 10 — Law No. 151 of 2020 promulgating the Personal Data Protection Law
   - Deadline: Decide within six working days from the date the request is submitted; no reply in that period counts as refusal.
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 - Article 2 of the Regulations requires that the data subject be told of his rights under article 2 of the law; it names a controller or processor only in its first item, which speaks of whoever collects personal data 'as controller or processor'. The controller must set up a mechanism, approved by the Center, through which the data subject can ask to know of and see his data, withdraw consent, have data corrected, limit processing or object. The controller must erase data as soon as the purpose of keeping it ends and notify the data subject of the erasure. It must keep secured electronic records of requests to add to or amend data and of requests to erase data and withdrawals of consent, showing what was done with each.
   - Reference: Arts. 2, 3 — Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020
@@ -182,7 +182,7 @@ _The rules below are written from the official text and have not been reviewed b
 - The controller and the processor, as the case may be, must report a breach of personal data they hold to the Center within seventy-two hours of becoming aware of it; the report must be immediate if the breach relates to national security considerations. Within seventy-two hours of the date of becoming aware they must also give the Center: a description of the nature, form and causes of the breach and the approximate number of personal data and records; the details of their data protection officer; the likely effects; the measures taken and proposed; documentation of the breach and the corrective measures; and any documents or information the Center asks for. In all cases they must notify the data subject within three working days from the date of the report, with the measures taken.
   - Reference: Art. 7 — Law No. 151 of 2020 promulgating the Personal Data Protection Law
   - Deadline: Report to the Center within seventy-two hours of becoming aware (immediately if national security is concerned); notify the data subject within three working days from the date of the report.
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 - The Regulations add that the report is made through the electronic portal or hotline the Center sets up for this purpose, within seventy-two hours from the date of becoming aware of the breach, and is entered in a secured electronic record that holds: the hour and date of becoming aware and the time of reporting; a description of the nature of the breach and when it happened; the likely effects and expected damage; the urgent and corrective measures; the details of the data protection officer; and any further documents or data the Center asks for. If the breach relates to national security considerations or to the bodies in charge of national security, the report is immediate and also states that link, the volume of data affected and the estimated damage. The data subject is notified within three working days from the date the Center was told, with the security measures taken, by the agreed channel (text message, email or phone call) that he chose when consenting to collection of his data.
   - Reference: Art. 5 — Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020
@@ -203,10 +203,10 @@ _The rules below are written from the official text and have not been reviewed b
 **In your project:**
 
 - Meta (Facebook) Pixel (Advertising and tracking)
-- OpenAI (AI services)
+- OpenAI (AI services) — weak evidence
 - Google Analytics (Analytics)
 - Supabase (Database and hosting)
-- SendGrid (Email and messaging)
+- SendGrid (Email and messaging) — weak evidence
 - Stripe (Payments)
 - Fly.io — region: fra
 
@@ -220,7 +220,7 @@ _The rules below are written from the official text and have not been reviewed b
 
 - The Regulations require that the retention period be set according to the purpose, and that the retention period for each category of data and its link to the purpose be entered in the secured electronic record. The controller must erase data as soon as the purpose of keeping it ends and notify the data subject. Data kept for legal reasons or national security considerations must be in unreadable form, must not stay in a form that allows the data subject to be identified, and must be erased when the legal reason or the purpose ends. The processor must record the date and time data was erased after processing, or proof that it was handed to the controller. In direct electronic marketing the data must be erased when the data subject withdraws consent, or when the set retention period ends or the marketing purpose ceases, whichever comes first. The requirements for issuing the licence, permit and accreditation forms include a statement of the retention periods and the commitment of the licence or permit holder to erase the data as soon as its stated purpose ends.
   - Reference: Arts. 2, 3, 4, 18, 41 (item 2: licence, permit and accreditation forms) — Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 **In your project:**
 
@@ -232,7 +232,7 @@ _The rules below are written from the official text and have not been reviewed b
 
 - Sensitive personal data is data that reveals psychological, mental, physical or genetic health, biometric data, financial data, religious beliefs, political opinions or security status; children's data is sensitive data in all cases. A controller or processor, whether a natural or a legal person, may not collect, transfer, store, keep, process or make available sensitive data without a licence from the Center. Outside the cases permitted by law, the written and explicit consent of the data subject is required. The data protection officer and his staff must follow the security policies and procedures needed to prevent a breach of this data. As printed: article 12 says 'licence' only and addresses natural and legal persons, article 1 defines a licence as issued to a legal person, and article 26 (item 6) speaks of 'licences or permits' for sensitive data.
   - Reference: Arts. 1 (definitions of sensitive personal data and of licence), 12, 13, 26 (item 6: licences or permits for sensitive data) — Law No. 151 of 2020 promulgating the Personal Data Protection Law
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 - Under the Regulations, a controller or processor, whether a natural or a legal person, that handles sensitive personal data must: hold a licence or permit from the Center that fits its activity (article 14 of the Regulations says 'licence or permit'; article 12 of the law says 'licence' only); obtain explicit written consent, on paper or electronically, from the data subject, or from the guardian for children's data, outside the cases permitted by law; make sure the data is essential and necessary for the purpose of its work and that its use does not harm the data subject; follow the Center's security standards for sensitive data; and keep secured electronic records of the consents of the data subject or the child's guardian and of requests to delete, erase, amend or stop processing, with proof of what was done.
   - Reference: Art. 14 — Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020
@@ -269,11 +269,11 @@ _The rules below are written from the official text and have not been reviewed b
 
 - Under the Regulations, the sender of any electronic direct-marketing communication, whether controller or processor, must hold a licence from the Center to carry on direct electronic marketing and must have the data subject's explicit consent to receive marketing communication. The data must be erased when the data subject withdraws consent, or when the set retention period ends or the marketing purpose ceases, whichever comes first. Data collected for marketing may not be used for another purpose without explicit consent. The communication must begin by stating who is calling and that the purpose is marketing, so that the person can refuse it or withdraw consent through the channels the Center approves. A sender acting as a marketing intermediary must check that the controller or processor obtained the data subject's consent and must keep the source of the data; otherwise it must stop using the data at once. Electronic records must be kept and made available to the Center on request, showing how and when consent was obtained and for what purpose, requests to erase or amend and the action taken, and the security mechanisms. Direct electronic marketing licences and permits come in two categories, marketing for others and marketing for oneself; the fee is 25% of the controller's or processor's licence or permit fee for marketing for others and 10% for marketing for oneself, and the applicant must hold a controller or processor licence or permit.
   - Reference: Arts. 18, 28, 29, 30 — Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 **In your project:**
 
-- SendGrid (Email and messaging)
+- SendGrid (Email and messaging) — weak evidence
 - Meta (Facebook) Pixel (Advertising and tracking)
 
 **Question for the DPO:** Are marketing messages sent (email, SMS, WhatsApp)? Does the recipient agree first, and can they opt out?
@@ -285,16 +285,16 @@ _The rules below are written from the official text and have not been reviewed b
 
 - The Regulations spell out the secured electronic records that must be kept. On collection: a record holding the data subject's consent, its date and form; a description of the categories of data collected and the scope of their use; the retention period for each category and its link to the purpose; and the organisational and technical security measures. The controller must in addition keep records of requests to add to or amend data, of requests to erase data and withdrawals of consent, and of data kept for legal reasons or national security considerations. The processor must keep a record holding: the processing operations, categories of data and scope of use; the processor's details; a copy of the processing contract with the controller; the details of the controller's data protection officer and legal representative; for cross-border transfers, the countries the data is sent to; the processing periods for each category; the security measures; and the date and time of erasure after processing or proof of hand-over to the controller. Every breach is entered in a secured electronic record. Separate records are kept of consents and requests for sensitive data, and of consents for direct electronic marketing. The Center's inspectors must be allowed to see the electronic records.
   - Reference: Arts. 2, 3, 4, 5 (breach record), 14 (item 7: sensitive data records), 18 (marketing records) — Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 **In your project:**
 
 - 9 fields that look like personal data across 2 tables: `Patient`, `users`
 - Meta (Facebook) Pixel (Advertising and tracking)
-- OpenAI (AI services)
+- OpenAI (AI services) — weak evidence
 - Google Analytics (Analytics)
 - Supabase (Database and hosting)
-- SendGrid (Email and messaging)
+- SendGrid (Email and messaging) — weak evidence
 - Stripe (Payments)
 
 **Question for the DPO:** Is there a written record of processing activities? The draft at the end of this report is a starting point.
@@ -306,7 +306,7 @@ _The rules below are written from the official text and have not been reviewed b
 
 - The Regulations require the security procedures and programmes issued by the Center to be applied. The controller must take steps to bind those who collect personal data for it to keep that data confidential, take technical measures to keep data confidential and prevent hacking, take technical and organisational measures that let it restore, reach and take stock of data in good time after a physical or technical incident, and test and assess the accuracy and integrity of data periodically under the Center's mechanisms. The processor must take measures to secure the processing operation, devices and media, and be able to restore and reach data in good time after any incident. When processing data to train artificial intelligence and emerging technologies, the processor must follow principles recognised locally, regionally and internationally so that no harm comes to the data subject. The Center's security standards for sensitive personal data must be followed.
   - Reference: Arts. 2, 3, 4, 14 (item 4) — Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 **In your project:**
 
@@ -329,11 +329,11 @@ _The rules below are written from the official text and have not been reviewed b
 
 - Administrative sanctions: without prejudice to civil and criminal liability, the Center's chief executive warns the violator to stop the violation and remove its causes or effects within a period he sets. If that period passes without compliance, the Center's board may issue a reasoned decision on the following (the article does not say whether one or several): warn that the licence, permit or accreditation will be suspended, in part or in whole, for a set period; suspend it in part or in whole; withdraw or cancel it in part or in whole; publish a statement of the proven violations in one or more widely circulated media at the violator's expense; place the controller or processor under the Center's technical supervision at its own expense.
   - Reference: Art. 30 — Law No. 151 of 2020 promulgating the Personal Data Protection Law
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 - The Regulations set no fines or sanction amounts of their own. They do require a legal person applying for a licence or permit to declare that it accepts the financial sanctions the Center sets for breach of the licence or permit conditions, and the requirements for the licence, permit and accreditation forms include a declaration to pay the financial sanctions and compensation the Center sets. The text does not state the amounts of these sanctions.
   - Reference: Arts. 21 (item 6), 41 (item 8) — Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 ### Questions for a lawyer in this country
 
@@ -462,7 +462,7 @@ _The rules below are written from the official text and have not been reviewed b
   - Reference: Art. 30(2) (as replaced by item 20 of the amendments, Royal Decree M/148) — Personal Data Protection Law (Royal Decree M/19 of 9/2/1443 AH) - text as first published
   - Reference: Art. 32 — Implementing Regulation of the Personal Data Protection Law (SDAIA President's Decision 1516 of 19/2/1445 AH)
   - Threshold: Public entity providing services that involve large-scale processing; or core activities requiring regular and systematic monitoring of data subjects; or core activities based on processing sensitive data
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 - Status not confirmed: this entry rests only on SDAIA's 'Rules for Appointing Personal Data Protection Officer' (marked Version 1.0, August 2024), read in English from an archive capture and compared in the third read with the Arabic PDF, read as page images. The file name on SDAIA's portal contains the word 'draft', and we could not confirm that the rules were finally issued (see notes). According to that document: the DPO must have suitable academic qualifications and experience in personal data protection, sufficient knowledge of risk management and of the legal requirements, and honesty and integrity, with no conviction for any offence against honour and trustworthiness (Art. 4; this follows the Arabic, where SDAIA's English copy says 'dishonesty or breach of trust'); Art. 5 repeats the three appointment cases of the Implementing Regulation and adds criteria for 'large scale', 'regular and systematic monitoring' and 'core activities'; the appointment must be in writing, documented where the DPO is an employee or made by agreement with an external contractor, and the appointment and the means of contacting the DPO must be announced immediately inside the controller (Art. 6; SDAIA's English copy says 'promptly'); the controller must give data subjects a clear and accessible way to contact the DPO, and must give the competent authority the DPO's contact details immediately upon appointment through the National Data Governance Platform and update them when the DPO changes (Art. 7). Separately, the National Register rules (Arts. 7 and 8, read in English from an archive capture and then in Arabic as page images) require the representative of a registered controller to enter the DPO's details on the same platform when a DPO is appointed.
   - Reference: Arts. 4 (document status not confirmed; read in Arabic as page images and in SDAIA's English version, both from archive captures), 5 (document status not confirmed; read in Arabic as page images and in SDAIA's English version, both from archive captures), 6 (document status not confirmed; read in Arabic as page images and in SDAIA's English version, both from archive captures), 7 (document status not confirmed; read in Arabic as page images and in SDAIA's English version, both from archive captures) — Rules for Appointing Personal Data Protection Officer (SDAIA, Version 1.0, August 2024)
@@ -504,7 +504,7 @@ _The rules below are written from the official text and have not been reviewed b
 - Personal data may be transferred outside the Kingdom, or disclosed to a party outside it, for one of these purposes: performing an obligation under an agreement to which the Kingdom is a party; serving the Kingdom's interests; performing an obligation to which the data subject is a party; or other purposes set by the regulations, which the transfer regulation lists as operations necessary for centralised processing, providing a service or benefit to the data subject, and scientific research and studies. Conditions: the transfer must not prejudice national security or the Kingdom's vital interests; there must be an adequate level of protection outside the Kingdom, not lower than under the law and regulations, according to an assessment by the competent authority; and the transfer must be limited to the minimum data needed. These conditions do not apply in cases of extreme necessity to preserve the data subject's life or vital interests or to prevent, examine or treat an infectious disease. The authority publishes on its website a list of countries and international organisations with an adequate level of protection and reviews it every four years or when needed.
   - Reference: Art. 29 (as replaced by item 19 of the amendments, Royal Decree M/148) — Personal Data Protection Law (Royal Decree M/19 of 9/2/1443 AH) - text as first published
   - Reference: Arts. 2, 3 — Regulation on Personal Data Transfer outside the Kingdom (SDAIA President's Decision 1840 of 27/2/1446 AH)
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 - Transfers without an adequate level of protection: the transfer regulation exempts the controller from the adequacy condition, the minimum-data condition, or both, in listed cases, provided it uses appropriate safeguards: the standard contractual clauses issued by the authority, binding common rules within a multinational group, or an accreditation certificate from a licensed body. There are five cases, and the text names the safeguard for each: (a) transfers between public entities to perform an agreement to which the Kingdom is a party or to serve the Kingdom's interests, with standard data-protection clauses written into the agreements or memoranda of understanding; (b) transfers that are non-recurring or for a limited period and concern a limited number of data subjects, under the standard contractual clauses or to a recipient holding an accreditation certificate, and the data must not be sensitive; (c) transfers necessary for centralised operations where the controller is part of a multinational group, under binding common rules, the standard contractual clauses, or a recipient holding an accreditation certificate; (d) providing a service or benefit directly to the data subject in a way that does not go against their expectations or interests, to a recipient holding an accreditation certificate (the text names no other safeguard for this case), and the data must not be sensitive; (e) transfers necessary for scientific research and studies, with the transfer still limited to the minimum data needed, under the standard contractual clauses or to a recipient holding an accreditation certificate, and the data must not be sensitive. The controller must carry out a risk assessment before transferring under these exemptions, and also before transferring sensitive data on a continuous basis or a large scale. Transfers must stop, and the recipients be notified, if the controller breaches the safeguards or the authority finds them insufficient. The law and regulations also apply to onward transfers.
   - Reference: Arts. 1, 4, 5, 6, 7 — Regulation on Personal Data Transfer outside the Kingdom (SDAIA President's Decision 1840 of 27/2/1446 AH)
@@ -514,10 +514,10 @@ _The rules below are written from the official text and have not been reviewed b
 **In your project:**
 
 - Meta (Facebook) Pixel (Advertising and tracking)
-- OpenAI (AI services)
+- OpenAI (AI services) — weak evidence
 - Google Analytics (Analytics)
 - Supabase (Database and hosting)
-- SendGrid (Email and messaging)
+- SendGrid (Email and messaging) — weak evidence
 - Stripe (Payments)
 - Fly.io — region: fra
 
@@ -545,7 +545,7 @@ _The rules below are written from the official text and have not been reviewed b
 - Sensitive data, under the amended definition, is personal data about racial or ethnic origin; religious, intellectual or political belief; security and criminal data; biometric data that identifies the person; genetic data; health data; and data showing that a person's parents, or one of them, are unknown. Extra conditions: it cannot be processed on the legitimate-interest basis; where consent is the basis it must be explicit; the Law's permission to process data for marketing excludes it (Art. 26); a written impact assessment is required when it is processed; and a DPO is required where the controller's core activities consist of processing it. Health data has its own controls, including limiting access and processing to the fewest staff possible, documenting each stage of processing and identifying who is responsible for it. Credit data is not in the amended definition, but it needs explicit consent and has its own controls.
   - Reference: Arts. 1(11) (as replaced by item 3 of the amendments, Royal Decree M/148), 6(4) (added by item 7 of the amendments, Royal Decree M/148), 23, 24 (in paragraph 1 the word 'explicit' replaced 'written' by item 18 of the amendments, Royal Decree M/148), 26 — Personal Data Protection Law (Royal Decree M/19 of 9/2/1443 AH) - text as first published
   - Reference: Arts. 11(2), 16(1)(c), 25(1)(a), 26, 27, 32(1)(c) — Implementing Regulation of the Personal Data Protection Law (SDAIA President's Decision 1516 of 19/2/1445 AH)
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 **In your project:**
 
@@ -559,7 +559,7 @@ _The rules below are written from the official text and have not been reviewed b
 - The text does not use the word 'child' and sets no age. Its rules concern a person who 'fully or partially lacks legal capacity' and the 'legal guardian'. Consent must come from a person with full legal capacity; where the data subject lacks capacity, the legal guardian consents and exercises the rights, and must act in the data subject's interest. The controller must: take suitable steps to verify the guardianship; make sure the guardian's consent does not harm the data subject's interests; let a person with partial capacity exercise their rights once they reach full capacity; and give information in suitable language when it knows the data subject has partial capacity. A controller whose activities include processing the data of people lacking capacity on a large scale or repeatedly must carry out an impact assessment and give extra information in its notice. Disclosure based on consent, a public source, later non-identifying processing or legitimate interest is not allowed where it conflicts with the interest of a person lacking capacity.
   - Reference: Arts. 5(1) (the word 'explicit' replaced 'written' by item 6 of the amendments, Royal Decree M/148), 16(6) (opening words of Art. 16 amended by item 15 of the amendments, Royal Decree M/148; the disclosure cases it refers to are in Art. 15 as replaced by item 14) — Personal Data Protection Law (Royal Decree M/19 of 9/2/1443 AH) - text as first published
   - Reference: Arts. 3(3), 4(5), 4(7), 11(1)(c), 13, 25(1)(c) — Implementing Regulation of the Personal Data Protection Law (SDAIA President's Decision 1516 of 19/2/1445 AH)
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 **In your project:**
 
@@ -578,7 +578,7 @@ _The rules below are written from the official text and have not been reviewed b
 
 **In your project:**
 
-- SendGrid (Email and messaging)
+- SendGrid (Email and messaging) — weak evidence
 - Meta (Facebook) Pixel (Advertising and tracking)
 
 **Question for the DPO:** Are marketing messages sent (email, SMS, WhatsApp)? Does the recipient agree first, and can they opt out?
@@ -599,10 +599,10 @@ _The rules below are written from the official text and have not been reviewed b
 
 - 9 fields that look like personal data across 2 tables: `Patient`, `users`
 - Meta (Facebook) Pixel (Advertising and tracking)
-- OpenAI (AI services)
+- OpenAI (AI services) — weak evidence
 - Google Analytics (Analytics)
 - Supabase (Database and hosting)
-- SendGrid (Email and messaging)
+- SendGrid (Email and messaging) — weak evidence
 - Stripe (Payments)
 
 **Question for the DPO:** Is there a written record of processing activities? The draft at the end of this report is a starting point.
@@ -616,7 +616,7 @@ _The rules below are written from the official text and have not been reviewed b
 - Processors: the controller must choose a processor that gives sufficient guarantees for protecting the data, check its compliance periodically, and remains responsible to the data subject and the authority. The agreement must cover: the purpose of processing, the categories of data, the duration, the processor's duty to notify the controller of any breach without undue delay, whether the processor is subject to other countries' laws and the effect of that, that a disclosure required by Saudi law needs no prior approval from the controller but must be notified to it, and the sub-processors or any other party the data will be disclosed to. The processor must tell the controller in writing and without delay if its instructions conflict with the law, and must get the controller's prior approval before engaging a sub-processor. A processor that departs from the controller's instructions or the agreement is treated as a controller and is liable for the violation.
   - Reference: Art. 8 (as replaced by item 8 of the amendments, Royal Decree M/148) — Personal Data Protection Law (Royal Decree M/19 of 9/2/1443 AH) - text as first published
   - Reference: Art. 17 — Implementing Regulation of the Personal Data Protection Law (SDAIA President's Decision 1516 of 19/2/1445 AH)
-  - not confirmed: the rule was not matched to the text, or the text itself is unclear (who must act, a condition, a period or an amount) or its versions differ
+  - wording matched to the text, but the text itself leaves a point open (who must act, a condition, a period or an amount) or its versions differ: read the article itself
 
 **In your project:**
 

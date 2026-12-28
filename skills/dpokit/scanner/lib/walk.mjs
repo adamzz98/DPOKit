@@ -8,6 +8,8 @@ export const SKIP_DIRS = new Set([
   'node_modules', '.git', 'dist', 'build', 'out', '.next', '.nuxt', '.output', '.svelte-kit',
   'coverage', 'vendor', '.venv', 'venv', '__pycache__', '.cache', '.turbo', 'target', '.idea',
   '.vscode', 'playwright-report', 'test-results', '.dpokit', '.vercel', '.netlify', 'bower_components',
+  // Coding-agent configuration and installed skills (this tool included) are not the product's code.
+  '.claude', '.agents', '.cursor', '.codex',
 ]);
 
 const TEXT_EXT = new Set([
@@ -15,7 +17,10 @@ const TEXT_EXT = new Set([
   '.php', '.py', '.rb', '.erb', '.go', '.java', '.kt', '.cs', '.dart', '.swift',
   '.sql', '.prisma', '.json', '.toml', '.yaml', '.yml', '.tf', '.ini', '.conf',
 ]);
-const NAMED_FILES = new Set(['Dockerfile', 'Procfile', '.htaccess']);
+const NAMED_FILES = new Set(['Dockerfile', 'Procfile', '.htaccess', 'Pipfile', 'Gemfile']);
+// Dependency lists that are plain text files.
+const NAMED_PATTERN = /^requirements[\w.-]*\.txt$/i;
+const wanted = (name, ext, env) => Boolean(env) || TEXT_EXT.has(ext) || NAMED_FILES.has(name) || NAMED_PATTERN.test(name);
 const SKIP_FILES = /^(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|bun\.lockb?|composer\.lock|Cargo\.lock|poetry\.lock)$|\.min\.(js|css)$|\.map$|\.d\.ts$/;
 export const MAX_BYTES = 1_500_000;
 
@@ -29,13 +34,18 @@ export function envKind(name) {
  * Files git knows about (tracked, plus untracked files that are not ignored).
  * `git ls-files` only reads; it does not touch the index or the working tree.
  * Returns null when the folder is not a git repository or git is unavailable.
+ *
+ * The scanned repository is not trusted: its own git config could name a program for git to
+ * run (core.fsmonitor). That setting is switched off on the command line, which outranks the
+ * repository's config, and git is told not to take locks or write anything.
  */
 function gitListedFiles(root) {
   try {
-    const out = execFileSync('git', ['-C', root, 'ls-files', '-co', '--exclude-standard', '-z'], {
+    const out = execFileSync('git', ['-c', 'core.fsmonitor=false', '-c', 'core.untrackedCache=false', '-C', root, 'ls-files', '-co', '--exclude-standard', '-z'], {
       encoding: 'utf8',
       maxBuffer: 256 * 1024 * 1024,
       stdio: ['ignore', 'pipe', 'ignore'],
+      env: { ...process.env, GIT_OPTIONAL_LOCKS: '0' },
     });
     const files = out.split('\0').filter(Boolean);
     return files.length ? files : null;
@@ -53,7 +63,7 @@ function fileEntry(root, rel, stats) {
     return null;
   }
   const ext = extname(name).toLowerCase();
-  if (!env && !TEXT_EXT.has(ext) && !NAMED_FILES.has(name)) return null;
+  if (!wanted(name, ext, env)) return null;
   if (SKIP_FILES.test(name)) return null;
   let info;
   try {
@@ -64,6 +74,7 @@ function fileEntry(root, rel, stats) {
   if (!info.isFile()) return null;
   if (info.size > MAX_BYTES) {
     stats.files_too_large += 1;
+    stats.skipped_files.push({ file: rel, why: 'too_large' });
     return null;
   }
   return { path, rel, name, ext, env, size: info.size };
@@ -78,14 +89,26 @@ export function* listFiles(root, stats) {
     return;
   }
   stats.file_list = 'git (tracked and unignored files)';
-  // Real .env files are normally ignored by git; note the ones at the top level without reading them.
-  try {
-    for (const entry of readdirSync(root, { withFileTypes: true })) {
-      if (entry.isFile() && envKind(entry.name) === 'real') stats.env_files_not_read.push(entry.name);
+  // Real .env files are normally ignored by git, so git does not list them. Note them (names only,
+  // a few folders deep) without reading them.
+  const lookForEnv = (dir, depth) => {
+    let entries;
+    try {
+      entries = readdirSync(dir, { withFileTypes: true });
+    } catch {
+      return;
     }
-  } catch {
-    /* ignore */
-  }
+    for (const entry of entries) {
+      if (entry.isSymbolicLink()) continue;
+      if (entry.isDirectory()) {
+        if (depth < 3 && !SKIP_DIRS.has(entry.name)) lookForEnv(join(dir, entry.name), depth + 1);
+      } else if (entry.isFile() && envKind(entry.name) === 'real') {
+        const rel = relative(root, join(dir, entry.name)).replaceAll('\\', '/');
+        if (!stats.env_files_not_read.includes(rel)) stats.env_files_not_read.push(rel);
+      }
+    }
+  };
+  lookForEnv(root, 0);
   for (const rel of listed) {
     if (rel.split('/').some((part) => SKIP_DIRS.has(part))) continue;
     const entry = fileEntry(root, rel, stats);
@@ -119,7 +142,7 @@ export function* walk(root, stats) {
         continue;
       }
       const ext = extname(entry.name).toLowerCase();
-      if (!env && !TEXT_EXT.has(ext) && !NAMED_FILES.has(entry.name)) continue;
+      if (!wanted(entry.name, ext, env)) continue;
       if (SKIP_FILES.test(entry.name)) continue;
       let size = 0;
       try {
@@ -129,6 +152,7 @@ export function* walk(root, stats) {
       }
       if (size > MAX_BYTES) {
         stats.files_too_large += 1;
+        stats.skipped_files.push({ file: rel, why: 'too_large' });
         continue;
       }
       yield { path, rel, name: entry.name, ext, env, size };
