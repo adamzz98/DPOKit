@@ -40,7 +40,7 @@
   },
   "not_covered": [
     "Free-zone data-protection regimes. Art. 2(2)(g) leaves out companies and establishments in free zones that have their own personal-data-protection legislation; the text does not name the zones. The u.ae government portal page mentions the Data Protection Law, DIFC Law No. 5 of 2020; no free-zone text was read for this pack. The financial free zones DIFC and ADGM are reported by secondary sources to have their own data-protection regimes; neither is covered here.",
-    "The Executive Regulations of Decree-Law 45/2021 (art. 28). No official text was retrieved. The Decree-Law leaves to them, among other things: the breach-notification period and procedure (art. 9), further cases of processing without consent (art. 4(11)), further processing controls (art. 5(8)), the small-volume exemption standards (art. 3), the technologies and data-volume standards that trigger a data protection officer (art. 10(4)), further limits on erasure (art. 15(3)), the conditions for transfers under art. 23, and the grievance procedure (art. 25).",
+    "The Executive Regulations of Decree-Law 45/2021 (art. 28). No official text was retrieved. The Decree-Law leaves to them, among other things: the breach-notification period and procedure (art. 9), further cases of processing without consent (art. 4(11)), further processing controls (art. 5(8)), the small-volume exemption standards (art. 3), the technologies and data-volume standards that trigger a data protection officer (art. 10(4)), further limits on erasure (art. 15(3)), the conditions for transfers under art. 23, the grievance procedure (art. 25), further obligations of the controller (art. 7(7)), the technical standards for the processor's obligations (art. 8(11)), and further tasks of the data protection officer (art. 11(1)(e)).",
     "The Cabinet decision that is to define violations and administrative penalties (art. 26): not retrieved.",
     "Guides, instructions, complaint procedures and lists issued by the UAE Data Office (for example the list of processing that needs no impact assessment, art. 21(6), and any decision on which countries are approved for transfers, art. 22): none retrieved.",
     "Government data, government entities that control or process personal data, and personal data held by security and judicial authorities, which art. 2(2) puts outside the Decree-Law.",
@@ -50,6 +50,120 @@
     "The federal decree-law reported in 2026 to create a federal Artificial Intelligence and Data Authority and to replace the UAE Data Office: no official text retrieved (see notes).",
     "Any amendment or new text published after the October 2025 edition of the Ministry of Justice book."
   ],
-  "notes_en": "Source and reading method. The official legislation platform uaelegislation.gov.ae refused every request with a Cloudflare block page (HTTP 403), and the Arabic PDF linked from the government portal sits on a host with a broken TLS certificate, so neither was read. Both instruments were read in full, in Arabic, in a book published by the UAE Ministry of Justice (Judicial Training Institute), 16th edition, October 2025, downloaded from moj.gov.ae. The PDF has a text layer, but it is corrupted (letters replaced by symbols), so every article was read from page images; page-by-page notes are kept in .sources/ae/notes.md. No English text was read: title_en and all English summaries are our own translation. Type: both texts are federal decree-laws (مرسوم بقانون اتحادي), recorded here with type 'law'. In force: art. 31 of Decree-Law 45/2021 says it applies from 2 January 2022; the u.ae government portal page (updated 4 December 2025) says the same. Decree-Law 44/2021 applies from the day after publication (art. 11); the gazette is dated 26 September 2021, which would make it 27 September 2021, but that date is derived, not printed, so in_force_since is left empty for it. Currency: the pack reflects the text as printed in the October 2025 edition, which shows no amendment to Decree-Law 45/2021. Any amendment or new text published after that edition is not reflected here. The book's second footnote under Decree-Law 44/2021 records that art. 1 of Federal Law No. 3 of 2023 replaced the name 'Ministry of Foreign Affairs and International Cooperation' with 'Ministry of Foreign Affairs' in all legislation; arts. 3(9) and 3(10) of Decree-Law 44/2021 are printed with the old name, and this does not affect the obligations in this pack. Executive Regulations: art. 28 says the Cabinet issues them within six months of the Decree-Law's issue. No official text of them was found; the Ministry of Justice book prints executive regulations for other laws but none for Decree-Law 45/2021. We could not confirm from an official source whether they have been issued. This matters for two reasons. First, the art. 29 compliance period runs from the issue of the Executive Regulations, not from 2 January 2022: controllers and processors have up to six months from that issue to bring themselves into line, and the Cabinet may extend this for another similar period; since the issue date is unconfirmed, this pack cannot say whether that period has started or ended. Second, the Decree-Law leaves many duties to the Regulations, so this pack has no detail on them: the breach-notification period and procedure (art. 9), the small-volume exemption standards (art. 3), the technologies and data volumes that trigger a data protection officer (art. 10(4)), the transfer conditions (art. 23(2)), the grievance procedure (art. 25), and any further cases, controls and obligations under arts. 4(11), 5(8), 7(7), 8(11) and 15(3). Penalties: the Decree-Law sets no fines or prison terms; art. 26 leaves violations and administrative penalties to a Cabinet decision that was not retrieved, so this pack states no penalty and no amount. Regulator: art. 1 of Decree-Law 45/2021 names the UAE Data Office, created by Decree-Law 44/2021 and attached to the Cabinet. Possible change of regulator, reported and NOT verified: press and law-firm reports say a federal Artificial Intelligence and Data Authority was approved in June 2026, under a text they cite as Federal Decree-Law No. 10 of 2026, said to take effect on 1 January 2027 and to replace the UAE Data Office. No official text was retrieved, so the number, the date and the handover are all unconfirmed and the pack keeps the name used in Decree-Law 45/2021; check this before relying on the regulator entry. No regulator website is given because none could be confirmed. Scope wording: art. 2(1)(a) lists, among those the Decree-Law applies to, 'every data subject who lives in the State or has a place of work in it'; the scope summary keeps that wording. Things the categories do not capture: the impact assessment (art. 21) is filed as its own entry under records_of_processing; processor duties (art. 8) are spread across records, retention and security entries; the Office's power to exempt small-volume establishments (art. 3) is in the scope entry.",
-  "notes_ar": "المصدر وطريقة القراءة. منصة التشريعات الرسمية uaelegislation.gov.ae رفضت كل الطلبات بصفحة حجب (HTTP 403)، وملف PDF العربي المشار إليه في البوابة الحكومية موجود على خادم شهادته الأمنية غير صالحة، فلم يُقرأ أي منهما. قُرئ الصكان كاملين بالعربية في كتاب صادر عن وزارة العدل الإماراتية (معهد التدريب القضائي)، الطبعة السادسة عشرة، أكتوبر 2025، ونُزّل من موقع moj.gov.ae. يحتوي الملف على طبقة نصية لكنها تالفة (حروف مستبدلة برموز)، لذلك قُرئت كل مادة من صور الصفحات، والملاحظات صفحة بصفحة محفوظة في ‎.sources/ae/notes.md. لم يُقرأ نص إنجليزي: العنوان الإنجليزي وكل الملخصات الإنجليزية ترجمتنا. النوع: النصان مرسومان بقانون اتحادي، وسُجّلا هنا بالنوع law. السريان: تنص المادة 31 من المرسوم بقانون 45 لسنة 2021 على العمل به اعتباراً من 2 يناير 2022، وصفحة البوابة الحكومية u.ae (المحدّثة في 4 ديسمبر 2025) تذكر التاريخ نفسه. يُعمل بالمرسوم بقانون 44 لسنة 2021 من اليوم التالي لتاريخ نشره (المادة 11)، وتاريخ الجريدة الرسمية 26 سبتمبر 2021، أي أن التاريخ يكون 27 سبتمبر 2021، لكنه مستنتج وليس مطبوعاً، فتُرك حقل تاريخ السريان فارغاً لهذا الصك. حداثة النص: تعكس الحزمة النص كما طُبع في طبعة أكتوبر 2025، ولا تُظهر الطبعة أي تعديل على المرسوم بقانون 45 لسنة 2021. أي تعديل أو نص جديد نُشر بعد هذه الطبعة غير منعكس هنا. وتذكر الحاشية الثانية تحت المرسوم بقانون 44 لسنة 2021 أن المادة الأولى من القانون الاتحادي رقم 3 لسنة 2023 استبدلت بعبارة «وزارة الخارجية والتعاون الدولي» عبارة «وزارة الخارجية» في كل التشريعات؛ والمادتان 3(9) و3(10) من المرسوم بقانون 44 لسنة 2021 مطبوعتان بالاسم القديم، ولا أثر لذلك على الالتزامات الواردة في هذه الحزمة. اللائحة التنفيذية: تنص المادة 28 على أن يصدرها مجلس الوزراء خلال ستة أشهر من تاريخ صدور المرسوم بقانون. لم نعثر على نص رسمي لها؛ وكتاب وزارة العدل يطبع لوائح تنفيذية لقوانين أخرى ولا يطبع لائحة لهذا المرسوم بقانون. لم نتمكن من التأكد من مصدر رسمي هل صدرت أم لا. ولهذا أهمية لسببين. الأول: مهلة توفيق الأوضاع في المادة 29 تبدأ من تاريخ صدور اللائحة التنفيذية لا من 2 يناير 2022؛ فللمتحكم والمعالج مدة لا تزيد على ستة أشهر من ذلك التاريخ لتوفيق أوضاعهما، ويجوز لمجلس الوزراء تمديدها لمدة أخرى مماثلة؛ وبما أن تاريخ الصدور غير مؤكد، لا تستطيع هذه الحزمة أن تقول هل بدأت المهلة أو انتهت. الثاني: يترك المرسوم بقانون التزامات كثيرة للائحة، فلا تتضمن هذه الحزمة تفاصيلها: مدة وإجراءات الإبلاغ عن الانتهاك (المادة 9)، معايير إعفاء المنشآت التي لا تعالج حجماً كبيراً من البيانات (المادة 3)، التقنيات وأحجام البيانات التي توجب تعيين مسؤول حماية البيانات (المادة 10(4))، شروط النقل (المادة 23(2))، إجراءات التظلم (المادة 25)، وأي حالات وضوابط والتزامات أخرى بموجب المواد 4(11) و5(8) و7(7) و8(11) و15(3). العقوبات: لا يحدد المرسوم بقانون غرامات ولا عقوبات سالبة للحرية؛ المادة 26 تترك المخالفات والجزاءات الإدارية لقرار من مجلس الوزراء لم نحصل عليه، فلا تذكر هذه الحزمة أي جزاء ولا أي مبلغ. الجهة: تسمّي المادة 1 من المرسوم بقانون 45 لسنة 2021 مكتب الإمارات للبيانات، المنشأ بالمرسوم بقانون 44 لسنة 2021 والتابع لمجلس الوزراء. تغيير محتمل في الجهة، منقول عن مصادر ثانوية وغير متحقق منه: تذكر تقارير صحفية وتقارير مكاتب محاماة أن هيئة اتحادية للذكاء الاصطناعي والبيانات اعتُمدت في يونيو 2026 بنص تشير إليه باسم المرسوم بقانون اتحادي رقم 10 لسنة 2026، وأنه يُعمل به من 1 يناير 2027 وأن الهيئة تحل محل مكتب الإمارات للبيانات. لم نحصل على نص رسمي، فالرقم والتاريخ وانتقال الاختصاص كلها غير مؤكدة، وتبقي الحزمة على الاسم الوارد في المرسوم بقانون 45 لسنة 2021؛ يجب التحقق من ذلك قبل الاعتماد على بيان الجهة. لم يُذكر موقع إلكتروني للجهة لتعذر التأكد منه. صياغة النطاق: تذكر المادة 2(1)(أ) ضمن من يسري عليهم المرسوم بقانون «كل صاحب بيانات يقيم في الدولة أو له مقر عمل فيها»، وملخص النطاق يحافظ على هذه الصياغة. أمور لا تغطيها الفئات: تقييم الأثر (المادة 21) مدرج كبند مستقل تحت سجل المعالجة وتقييم الأثر؛ التزامات المعالج (المادة 8) موزعة على بنود السجل والاحتفاظ والأمان؛ سلطة المكتب في إعفاء المنشآت التي لا تعالج حجماً كبيراً من البيانات (المادة 3) مذكورة في بند النطاق."
+  "notes_en": "Source and reading method. The official legislation platform uaelegislation.gov.ae refused every request with a Cloudflare block page (HTTP 403), and the Arabic PDF linked from the government portal sits on a host with a broken TLS certificate, so neither was read. Both instruments were read in full, in Arabic, in a book published by the UAE Ministry of Justice (Judicial Training Institute), 16th edition, October 2025, downloaded from moj.gov.ae. The PDF has a text layer, but it is corrupted (letters replaced by symbols), so every article was read from page images; page-by-page notes are kept in .sources/ae/notes.md. No English text was read: title_en and all English summaries are our own translation. Type: both texts are federal decree-laws (مرسوم بقانون اتحادي), recorded here with type 'law'. In force: art. 31 of Decree-Law 45/2021 says it applies from 2 January 2022; the u.ae government portal page (updated 4 December 2025) says the same. Decree-Law 44/2021 applies from the day after publication (art. 11); the gazette is dated 26 September 2021, which would make it 27 September 2021, but that date is derived, not printed, so in_force_since is left empty for it. Currency: the pack reflects the text as printed in the October 2025 edition, which shows no amendment to Decree-Law 45/2021. Any amendment or new text published after that edition is not reflected here. The book's second footnote under Decree-Law 44/2021 records that art. 1 of Federal Law No. 3 of 2023 replaced the name 'Ministry of Foreign Affairs and International Cooperation' with 'Ministry of Foreign Affairs' in all legislation; arts. 3(9) and 3(10) of Decree-Law 44/2021 are printed with the old name, and this does not affect the obligations in this pack. Executive Regulations: art. 28 says the Cabinet issues them within six months of the Decree-Law's issue. No official text of them was found; the Ministry of Justice book prints executive regulations for other laws but none for Decree-Law 45/2021. We could not confirm from an official source whether they have been issued. This matters for two reasons. First, the art. 29 compliance period runs from the issue of the Executive Regulations, not from 2 January 2022: controllers and processors have up to six months from that issue to bring themselves into line, and the Cabinet may extend this for another similar period; since the issue date is unconfirmed, this pack cannot say whether that period has started or ended. Second, the Decree-Law leaves many duties to the Regulations, so this pack has no detail on them: the breach-notification period and procedure (art. 9), the small-volume exemption standards (art. 3), the technologies and data volumes that trigger a data protection officer (art. 10(4)), the transfer conditions (art. 23(2)), the grievance procedure (art. 25), and any further cases, controls and obligations under arts. 4(11), 5(8), 7(7), 8(11) and 15(3). Penalties: the Decree-Law sets no fines or prison terms; art. 26 leaves violations and administrative penalties to a Cabinet decision that was not retrieved, so this pack states no penalty and no amount. Regulator: art. 1 of Decree-Law 45/2021 names the UAE Data Office, created by Decree-Law 44/2021 and attached to the Cabinet. Possible change of regulator, reported and NOT verified: press and law-firm reports say a federal Artificial Intelligence and Data Authority was approved in June 2026, under a text they cite as Federal Decree-Law No. 10 of 2026, said to take effect on 1 January 2027 and to replace the UAE Data Office. No official text was retrieved, so the number, the date and the handover are all unconfirmed and the pack keeps the name used in Decree-Law 45/2021; check this before relying on the regulator entry. No regulator website is given because none could be confirmed. Scope wording: art. 2(1)(a) lists, among those the Decree-Law applies to, 'every data subject who lives in the State or has a place of work in it'; the scope summary keeps that wording. Things the categories do not capture: the impact assessment (art. 21) is filed as its own entry under records_of_processing; processor duties (art. 8) are spread across records, retention and security entries, and the remaining ones (instructions and contract, non-disclosure, proof of compliance, several processors) are in a separate processor entry under security_measures; the art. 29 compliance period and the art. 1 definitions of controller, processor and establishment are separate entries under scope; information the Office may ask for (arts. 7(6) and 8(8)) is an entry under records_of_processing; the Office's power to exempt small-volume establishments (art. 3) is in the scope entry.",
+  "notes_ar": "المصدر وطريقة القراءة. منصة التشريعات الرسمية uaelegislation.gov.ae رفضت كل الطلبات بصفحة حجب (HTTP 403)، وملف PDF العربي المشار إليه في البوابة الحكومية موجود على خادم شهادته الأمنية غير صالحة، فلم يُقرأ أي منهما. قُرئ الصكان كاملين بالعربية في كتاب صادر عن وزارة العدل الإماراتية (معهد التدريب القضائي)، الطبعة السادسة عشرة، أكتوبر 2025، ونُزّل من موقع moj.gov.ae. يحتوي الملف على طبقة نصية لكنها تالفة (حروف مستبدلة برموز)، لذلك قُرئت كل مادة من صور الصفحات، والملاحظات صفحة بصفحة محفوظة في ‎.sources/ae/notes.md. لم يُقرأ نص إنجليزي: العنوان الإنجليزي وكل الملخصات الإنجليزية ترجمتنا. النوع: النصان مرسومان بقانون اتحادي، وسُجّلا هنا بالنوع law. السريان: تنص المادة 31 من المرسوم بقانون 45 لسنة 2021 على العمل به اعتباراً من 2 يناير 2022، وصفحة البوابة الحكومية u.ae (المحدّثة في 4 ديسمبر 2025) تذكر التاريخ نفسه. يُعمل بالمرسوم بقانون 44 لسنة 2021 من اليوم التالي لتاريخ نشره (المادة 11)، وتاريخ الجريدة الرسمية 26 سبتمبر 2021، أي أن التاريخ يكون 27 سبتمبر 2021، لكنه مستنتج وليس مطبوعاً، فتُرك حقل تاريخ السريان فارغاً لهذا الصك. حداثة النص: تعكس الحزمة النص كما طُبع في طبعة أكتوبر 2025، ولا تُظهر الطبعة أي تعديل على المرسوم بقانون 45 لسنة 2021. أي تعديل أو نص جديد نُشر بعد هذه الطبعة غير منعكس هنا. وتذكر الحاشية الثانية تحت المرسوم بقانون 44 لسنة 2021 أن المادة الأولى من القانون الاتحادي رقم 3 لسنة 2023 استبدلت بعبارة «وزارة الخارجية والتعاون الدولي» عبارة «وزارة الخارجية» في كل التشريعات؛ والمادتان 3(9) و3(10) من المرسوم بقانون 44 لسنة 2021 مطبوعتان بالاسم القديم، ولا أثر لذلك على الالتزامات الواردة في هذه الحزمة. اللائحة التنفيذية: تنص المادة 28 على أن يصدرها مجلس الوزراء خلال ستة أشهر من تاريخ صدور المرسوم بقانون. لم نعثر على نص رسمي لها؛ وكتاب وزارة العدل يطبع لوائح تنفيذية لقوانين أخرى ولا يطبع لائحة لهذا المرسوم بقانون. لم نتمكن من التأكد من مصدر رسمي هل صدرت أم لا. ولهذا أهمية لسببين. الأول: مهلة توفيق الأوضاع في المادة 29 تبدأ من تاريخ صدور اللائحة التنفيذية لا من 2 يناير 2022؛ فللمتحكم والمعالج مدة لا تزيد على ستة أشهر من ذلك التاريخ لتوفيق أوضاعهما، ويجوز لمجلس الوزراء تمديدها لمدة أخرى مماثلة؛ وبما أن تاريخ الصدور غير مؤكد، لا تستطيع هذه الحزمة أن تقول هل بدأت المهلة أو انتهت. الثاني: يترك المرسوم بقانون التزامات كثيرة للائحة، فلا تتضمن هذه الحزمة تفاصيلها: مدة وإجراءات الإبلاغ عن الانتهاك (المادة 9)، معايير إعفاء المنشآت التي لا تعالج حجماً كبيراً من البيانات (المادة 3)، التقنيات وأحجام البيانات التي توجب تعيين مسؤول حماية البيانات (المادة 10(4))، شروط النقل (المادة 23(2))، إجراءات التظلم (المادة 25)، وأي حالات وضوابط والتزامات أخرى بموجب المواد 4(11) و5(8) و7(7) و8(11) و15(3). العقوبات: لا يحدد المرسوم بقانون غرامات ولا عقوبات سالبة للحرية؛ المادة 26 تترك المخالفات والجزاءات الإدارية لقرار من مجلس الوزراء لم نحصل عليه، فلا تذكر هذه الحزمة أي جزاء ولا أي مبلغ. الجهة: تسمّي المادة 1 من المرسوم بقانون 45 لسنة 2021 مكتب الإمارات للبيانات، المنشأ بالمرسوم بقانون 44 لسنة 2021 والتابع لمجلس الوزراء. تغيير محتمل في الجهة، منقول عن مصادر ثانوية وغير متحقق منه: تذكر تقارير صحفية وتقارير مكاتب محاماة أن هيئة اتحادية للذكاء الاصطناعي والبيانات اعتُمدت في يونيو 2026 بنص تشير إليه باسم المرسوم بقانون اتحادي رقم 10 لسنة 2026، وأنه يُعمل به من 1 يناير 2027 وأن الهيئة تحل محل مكتب الإمارات للبيانات. لم نحصل على نص رسمي، فالرقم والتاريخ وانتقال الاختصاص كلها غير مؤكدة، وتبقي الحزمة على الاسم الوارد في المرسوم بقانون 45 لسنة 2021؛ يجب التحقق من ذلك قبل الاعتماد على بيان الجهة. لم يُذكر موقع إلكتروني للجهة لتعذر التأكد منه. صياغة النطاق: تذكر المادة 2(1)(أ) ضمن من يسري عليهم المرسوم بقانون «كل صاحب بيانات يقيم في الدولة أو له مقر عمل فيها»، وملخص النطاق يحافظ على هذه الصياغة. أمور لا تغطيها الفئات: تقييم الأثر (المادة 21) مدرج كبند مستقل تحت سجل المعالجة وتقييم الأثر؛ التزامات المعالج (المادة 8) موزعة على بنود السجل والاحتفاظ والأمان، وباقيها (التعليمات والعقد، عدم الإفصاح، إثبات الالتزام، تعدد المعالجين) في بند مستقل للمعالج تحت إجراءات الأمان؛ مهلة توفيق الأوضاع (المادة 29) وتعاريف المتحكم والمعالج والمنشأة (المادة 1) بندان مستقلان تحت النطاق؛ المعلومات التي قد يطلبها المكتب (المادتان 7(6) و8(8)) بند تحت سجل المعالجة وتقييم الأثر؛ سلطة المكتب في إعفاء المنشآت التي لا تعالج حجماً كبيراً من البيانات (المادة 3) مذكورة في بند النطاق.",
+  "lawyer_questions": [
+    {
+      "question_en": "Are controllers and processors bound by the Decree-Law from 2 January 2022 (art. 31), or only once the compliance period that art. 29 counts from the issue of the Executive Regulations has run, when art. 28 required those Regulations within six months of the Decree-Law's issue?",
+      "question_ar": "هل يلتزم المتحكم والمعالج بأحكام المرسوم بقانون اعتباراً من 2 يناير 2022 (المادة 31)، أم لا يلتزمان إلا بعد انقضاء مهلة توفيق الأوضاع التي تحسبها المادة 29 من تاريخ صدور اللائحة التنفيذية، وقد أوجبت المادة 28 صدورها خلال ستة أشهر من صدور المرسوم بقانون؟",
+      "articles": [
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "29"
+        },
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "28"
+        },
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "31"
+        }
+      ]
+    },
+    {
+      "question_en": "By when must the controller report a breach to the Office and notify the data subject, when art. 9(1) requires the report 'as soon as it knows' (بمجرد علمه) but also 'within the period' set by the Executive Regulations and with the results of the investigation, and art. 9(2) names no starting point for the notice to the data subject?",
+      "question_ar": "متى يجب على المتحكم إبلاغ المكتب وإخطار صاحب البيانات، والمادة 9(1) توجب الإبلاغ «بمجرد علمه» وفي الوقت نفسه «خلال المدة» التي تحددها اللائحة التنفيذية ومع نتائج التحقيق، والمادة 9(2) لا تذكر نقطة بداية لإخطار صاحب البيانات؟",
+      "articles": [
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "9(1)"
+        },
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "9(2)"
+        }
+      ]
+    },
+    {
+      "question_en": "Does 'the following cases approved by the Office' (الأحوال الآتية المعتمدة من المكتب) in art. 22 mean that the Office must first approve the destination country or the agreement before a transfer may rely on art. 22, and do the excepted cases in art. 23(1) need any such approval?",
+      "question_ar": "هل تعني عبارة «الأحوال الآتية المعتمدة من المكتب» في المادة 22 أن على المكتب اعتماد الدولة المنقول إليها أو الاتفاقية قبل أي نقل يستند إلى المادة 22، وهل تحتاج الحالات المستثناة في المادة 23(1) إلى اعتماد مماثل؟",
+      "articles": [
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "22"
+        },
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "23(1)"
+        }
+      ]
+    },
+    {
+      "question_en": "Which health, banking and credit personal data stays under the Decree-Law, when art. 2(2)(e) and (f) exclude such data where it has legislation regulating its protection and processing, while art. 4(4) and (5) still list health-related cases of processing without consent?",
+      "question_ar": "أي البيانات الشخصية الصحية والمصرفية والائتمانية يبقى خاضعاً للمرسوم بقانون، والمادة 2(2)(هـ) و(و) تستثني هذه البيانات إذا كان لديها تشريع ينظم حمايتها ومعالجتها، بينما تذكر المادة 4(4) و(5) حالات صحية للمعالجة دون موافقة؟",
+      "articles": [
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "2(2)"
+        },
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "4"
+        }
+      ]
+    },
+    {
+      "question_en": "Is a company wholly or partly owned by the federal or a local government, which art. 1 includes in the definition of 'establishment', a controller bound by the Decree-Law, or a 'government entity' excluded by art. 2(2)(b)?",
+      "question_ar": "هل الشركة المملوكة كلياً أو جزئياً للحكومة الاتحادية أو المحلية، التي تدخلها المادة 1 في تعريف «المنشأة»، متحكم يخضع للمرسوم بقانون أم «جهة حكومية» مستثناة بالمادة 2(2)(ب)؟",
+      "articles": [
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "1"
+        },
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "2(2)"
+        }
+      ]
+    },
+    {
+      "question_en": "Does the duty in art. 13(2) to give the data subject the purposes, the recipients and the cross-border safeguards 'in all cases' before processing starts also apply where the data was not collected directly from the data subject, or where the processing rests on a case in art. 4 without consent?",
+      "question_ar": "هل يسري واجب المادة 13(2) بتزويد صاحب البيانات «في جميع الأحوال» وقبل البدء بالمعالجة بأغراضها والجهات التي ستُشارك البيانات معها وتدابير الحماية عبر الحدود، حتى إذا لم تُجمع البيانات من صاحبها مباشرة أو استندت المعالجة إلى إحدى حالات المادة 4 دون موافقة؟",
+      "articles": [
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "13(2)"
+        },
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "4"
+        }
+      ]
+    },
+    {
+      "question_en": "Are the two cases in art. 21(2) instances of the high-risk use of modern technologies in art. 21(1), or separate cases in which an impact assessment is necessary whatever technology is used?",
+      "question_ar": "هل الحالتان في المادة 21(2) صورتان من استخدام التقنيات الحديثة عالية الخطورة المذكور في المادة 21(1)، أم حالتان مستقلتان يكون فيهما تقييم الأثر ضرورياً أياً كانت التقنية المستخدمة؟",
+      "articles": [
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "21(1)"
+        },
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "21(2)"
+        }
+      ]
+    },
+    {
+      "question_en": "What does art. 2(1)(a), which applies the Decree-Law to processing 'by' (من قبل) every data subject who resides in the State or has a place of work in it, add to (b) and (c) on controllers and processors, and does it bring in a controller outside the State that processes the data of a person who has a place of work in the State but does not live there?",
+      "question_ar": "ماذا تضيف المادة 2(1)(أ)، التي تجعل المرسوم بقانون سارياً على المعالجة «من قبل» كل صاحب بيانات يقيم في الدولة أو له مقر عمل فيها، إلى الفقرتين (ب) و(ج) الخاصتين بالمتحكم والمعالج، وهل يخضع بسببها متحكم خارج الدولة يعالج بيانات شخص له مقر عمل في الدولة ولا يقيم فيها؟",
+      "articles": [
+        {
+          "instrument": "decree-law-45-2021",
+          "article": "2(1)"
+        }
+      ]
+    }
+  ]
 }
