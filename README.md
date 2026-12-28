@@ -55,7 +55,7 @@ An excerpt from the [sample report](docs/sample/report.en.md), built from a made
 |-----------------------|--------------------------|-----------------------------------------------|
 | Meta (Facebook) Pixel | Advertising and tracking | `src/index.html:7`                            |
 | Stripe                | Payments                 | `package.json`                                |
-| SendGrid              | Email and messaging      | `.env.example:2` (weak: only a variable name) |
+| SendGrid              | Email and messaging      | `.env.example:2` (weak: only a variable name in an env template) |
 
 ## 5. What the law asks for: Egypt
 
@@ -137,7 +137,7 @@ The 14 headings are the same for every country: scope, lawful basis and consent,
 
 Design rules, each checked by the test suite where a test can check it:
 
-- **It does not change your project.** Tests hash a project before and after a scan.
+- **It does not change your project.** A test hashes every file of a project before and after a scan and a report; the only new files are the ones you name with `--out`.
 - **It does not read secrets.** Real `.env` files are counted and never opened. Only variable names are read from env templates.
 - **It does not read stored data.** It has no database client: it works from code, schema and config.
 - **It does not use the network.** No telemetry, no account. A test fails if network code is ever added to the skill.

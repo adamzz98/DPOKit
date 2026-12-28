@@ -1,7 +1,8 @@
 // Faults found by running the tool the way a new user would. Each test pins one of them.
 import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
-import { cpSync, mkdtempSync, mkdirSync, writeFileSync, rmSync, existsSync, readFileSync, symlinkSync } from 'node:fs';
+import { cpSync, mkdtempSync, mkdirSync, writeFileSync, rmSync, existsSync, readFileSync, readdirSync, statSync, symlinkSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -564,4 +565,42 @@ test('a number is not a list of countries', () => {
 
 test('the coverage tables in both READMEs match the law packs', () => {
   assert.deepEqual(staleCoverage(), [], 'run: npm run coverage:write');
+});
+
+// Every file of a folder with a hash of its content and its modification time.
+const snapshot = (dir) => {
+  const out = {};
+  for (const name of readdirSync(dir, { recursive: true }).map(String).sort()) {
+    const info = statSync(join(dir, name));
+    if (!info.isFile()) continue;
+    out[name.replaceAll('\\', '/')] = `${createHash('sha256').update(readFileSync(join(dir, name))).digest('hex')} ${info.mtimeMs}`;
+  }
+  return out;
+};
+
+test('a scan and a report leave the project exactly as it was, apart from the file asked for', () => {
+  const dir = project({});
+  cpSync(join(HERE, 'fixtures', 'shop'), dir, { recursive: true });
+  writeFileSync(join(dir, '.env'), 'STRIPE_SECRET_KEY=THIS_MUST_NOT_APPEAR\n');
+  execFileSync('git', ['init', '-q'], { cwd: dir });
+  const before = snapshot(dir);
+  assert.ok(Object.keys(before).length > 8 && before['.env'] && Object.keys(before).some((name) => name.startsWith('.git/')));
+
+  // Written outside the project: nothing in the project changes at all.
+  const outside = join(project({}), 'findings.json');
+  assert.equal(run(SCAN, [dir, '--out', outside]).status, 0);
+  assert.deepEqual(snapshot(dir), before);
+  assert.doesNotMatch(readFileSync(outside, 'utf8'), /THIS_MUST_NOT_APPEAR/);
+
+  // Written inside the project, as the README shows: only the named files are new.
+  const findings = join(dir, '.dpokit', 'findings.json');
+  const report = join(dir, '.dpokit', 'report.ar.md');
+  assert.equal(run(SCAN, [dir, '--out', findings]).status, 0);
+  assert.equal(run(REPORT, ['--findings', findings, '--countries', 'EG,SA', '--lang', 'ar', '--out', report]).status, 0);
+  const after = snapshot(dir);
+  assert.ok(after['.dpokit/findings.json'] && after['.dpokit/report.ar.md']);
+  delete after['.dpokit/findings.json'];
+  delete after['.dpokit/report.ar.md'];
+  assert.deepEqual(after, before);
+  assert.doesNotMatch(readFileSync(report, 'utf8'), /THIS_MUST_NOT_APPEAR/);
 });
