@@ -56,68 +56,128 @@
       "question_en": "Was the 2014 law promulgated and published, and if so from what date do the one-year and six-month compliance periods of art. 67 run?",
       "question_ar": "هل صدر قانون 2014 ونُشر، وإن كان كذلك فمن أي تاريخ تبدأ مهلتا السنة والستة أشهر للامتثال المنصوص عليهما في المادة 67؟",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "67" },
-        { "instrument": "law-14-029-au", "article": "68" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "67"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "68"
+        }
       ]
     },
     {
       "question_en": "If the Commission stays silent for two months on an authorisation request under art. 43, may the processing start, given that art. 44 says only that an 'opinion' ('avis') not given in time is deemed favourable?",
       "question_ar": "إذا سكتت اللجنة شهرين عن طلب ترخيص مقدَّم وفق المادة 43، فهل يجوز الشروع في المعالجة، والمادة 44 تقول فقط إن «الرأي» («avis») الذي لا يصدر في الأجل يُعدّ موافقاً؟",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "43" },
-        { "instrument": "law-14-029-au", "article": "44" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "43"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "44"
+        }
       ]
     },
     {
       "question_en": "When may a controller enter a processing operation in the register kept by the person it designates instead of declaring it to the Commission, and what must that register contain?",
       "question_ar": "متى يجوز للمسؤول عن المعالجة أن يقيّد المعالجة في السجل الذي يمسكه الشخص الذي يعيّنه بدلاً من التصريح بها لدى اللجنة، وماذا يجب أن يتضمن هذا السجل؟",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "41" },
-        { "instrument": "law-14-029-au", "article": "45" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "41"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "45"
+        }
       ]
     },
     {
       "question_en": "Can the Commission's authorisation under art. 43(h), based on contractual clauses or internal rules, permit a transfer to a State that does not ensure a sufficient level of protection, or does art. 9 forbid such a transfer in every case?",
       "question_ar": "هل يسمح ترخيص اللجنة وفق البند (h) من المادة 43، المستند إلى بنود تعاقدية أو قواعد داخلية، بنقل البيانات إلى دولة لا تضمن مستوى كافياً من الحماية، أم أن المادة 9 تمنع هذا النقل في كل الأحوال؟",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "9" },
-        { "instrument": "law-14-029-au", "article": "43" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "9"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "43"
+        }
       ]
     },
     {
       "question_en": "Must every data subject be informed individually before any processing, without exception, as art. 93 of the 2021 law is worded, or do the exceptions of art. 48 of the 2014 law and the 'legitimate grounds' condition of its art. 10 still apply?",
       "question_ar": "هل يجب إعلام كل شخص معني بصفة فردية قبل أي معالجة ودون استثناء، كما جاءت صياغة المادة 93 من قانون 2021، أم تبقى استثناءات المادة 48 من قانون 2014 وشرط «الأسباب المشروعة» في مادته 10 سارية؟",
       "articles": [
-        { "instrument": "law-21-012-au", "article": "93" },
-        { "instrument": "law-14-029-au", "article": "10" },
-        { "instrument": "law-14-029-au", "article": "12" },
-        { "instrument": "law-14-029-au", "article": "48" }
+        {
+          "instrument": "law-21-012-au",
+          "article": "93"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "10"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "12"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "48"
+        }
       ]
     },
     {
       "question_en": "Which penalties does art. 93 of the 2021 law borrow from 'the law on the protection of personal data', which it does not identify, and does the doubling of fines for legal persons under art. 133 apply to them?",
       "question_ar": "ما العقوبات التي تحيل إليها المادة 93 من قانون 2021 في «القانون المتعلق بحماية البيانات ذات الطابع الشخصي» الذي لا تحدده، وهل تسري عليها مضاعفة الغرامة للأشخاص المعنوية وفق المادة 133؟",
       "articles": [
-        { "instrument": "law-21-012-au", "article": "93" },
-        { "instrument": "law-21-012-au", "article": "133" },
-        { "instrument": "law-14-029-au", "article": "65" }
+        {
+          "instrument": "law-21-012-au",
+          "article": "93"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "133"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "65"
+        }
       ]
     },
     {
       "question_en": "Does the 48-hour reporting duty of art. 60 of the 2021 law bind only operators of vital and critical digital infrastructure, and must a personal data breach be reported to ANADEN under art. 46 or art. 60?",
       "question_ar": "هل يقتصر واجب الإبلاغ خلال 48 ساعة في المادة 60 من قانون 2021 على مشغّلي البنى التحتية الرقمية الحيوية والحرجة، وهل يجب إبلاغ الوكالة الوطنية للتنمية الرقمية (ANADEN) بخرق البيانات الشخصية وفق المادة 46 أو المادة 60؟",
       "articles": [
-        { "instrument": "law-21-012-au", "article": "5" },
-        { "instrument": "law-21-012-au", "article": "46" },
-        { "instrument": "law-21-012-au", "article": "60" }
+        {
+          "instrument": "law-21-012-au",
+          "article": "5"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "46"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "60"
+        }
       ]
     },
     {
       "question_en": "Does the fine of art. 90 of the 2021 law attach only to an unsolicited electronic message that lacks an unsubscribe link, or to sending any unsolicited message on the basis of collected personal data?",
       "question_ar": "هل ترتبط غرامة المادة 90 من قانون 2021 بالرسالة الإلكترونية غير المطلوبة التي تخلو من رابط إلغاء الاشتراك فقط، أم بإرسال أي رسالة غير مطلوبة استناداً إلى بيانات شخصية مجموعة؟",
       "articles": [
-        { "instrument": "law-21-012-au", "article": "90" },
-        { "instrument": "law-14-029-au", "article": "11" }
+        {
+          "instrument": "law-21-012-au",
+          "article": "90"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "11"
+        }
       ]
     }
   ]
