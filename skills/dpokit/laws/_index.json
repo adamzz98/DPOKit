@@ -8,8 +8,8 @@
       "name_en": "Algeria",
       "status": "covered",
       "note_en": "Law 18-07 as amended by Law 25-11, read whole in the official gazette in Arabic (the original) and in its French edition.",
-      "scope_note_en": "The Arabic and French editions differ in arts. 3, 4, 12, 19, 34, 36, 37, 43 and 55; the pack states both wordings. The 2025 rules on the impact study, five-day breach notice, prior consultation and automated decisions sit in a Title on criminal-justice processing, and the text does not say whether they bind other controllers. Law 25-11 has no entry-into-force or transition clause. Implementing regulations and the authority's decisions were not retrieved.",
-      "scope_note_ar": "تختلف الطبعتان العربية والفرنسية في المواد 3 و4 و12 و19 و34 و36 و37 و43 و55، والحزمة تذكر الصياغتين. قواعد 2025 الخاصة بدراسة الأثر والإخطار بالخرق خلال خمسة أيام والاستشارة المسبقة والقرارات الآلية وردت في باب خاص بالمعالجة لأغراض جزائية، ولا يذكر النص هل تُلزم غير ذلك من المسؤولين عن المعالجة. القانون 25-11 لا يتضمن حكماً لبدء السريان ولا حكماً انتقالياً. النصوص التنظيمية وقرارات السلطة الوطنية لم تُسترجع."
+      "scope_note_en": "The Arabic and French editions differ in places, among them arts. 3, 4, 6, 7, 12, 19, 34, 36, 37, 43, 55 and 66; the pack states both wordings for most of them, not all. The 2025 rules on the impact study, five-day breach notice, prior consultation and automated decisions sit in a Title on criminal-justice processing, and the text does not say whether they bind other controllers. Law 25-11 has no entry-into-force or transition clause. Implementing regulations and the authority's decisions were not retrieved.",
+      "scope_note_ar": "تختلف الطبعتان العربية والفرنسية في مواضع، منها المواد 3 و4 و6 و7 و12 و19 و34 و36 و37 و43 و55 و66، والحزمة تذكر الصياغتين في أغلبها لا كلها. قواعد 2025 الخاصة بدراسة الأثر والإخطار بالخرق خلال خمسة أيام والاستشارة المسبقة والقرارات الآلية وردت في باب خاص بالمعالجة لأغراض جزائية، ولا يذكر النص هل تُلزم غير ذلك من المسؤولين عن المعالجة. القانون 25-11 لا يتضمن حكماً لبدء السريان ولا حكماً انتقالياً. النصوص التنظيمية وقرارات السلطة الوطنية لم تُسترجع."
     },
     {
       "code": "BH",
@@ -34,7 +34,9 @@
       "name_ar": "جيبوتي",
       "name_en": "Djibouti",
       "status": "covered",
-      "note_en": "Digital Code 2025, Book One (personal data), plus the operator, direct-marketing and personal-data offence articles of Books Five and Six, read in French from the official gazette site. The code text is a PDF attached to the adopting law; its status is given as unclear and no entry-into-force date is printed."
+      "note_en": "Digital Code 2025, Book One (personal data), plus the operator, direct-marketing and personal-data offence articles of Books Five and Six, read in French from the official gazette site. The code text is a PDF attached to the adopting law; its status is given as unclear and no entry-into-force date is printed.",
+      "scope_note_en": "The Digital Code is a PDF attached to the law that adopts it; no entry-into-force date is printed in it, and its status is given as unclear. Only Book One (personal data) and the operator, direct-marketing and personal-data offence articles of Books Five and Six are covered.",
+      "scope_note_ar": "المدونة الرقمية ملف PDF مرفق بالقانون الذي أقرّها؛ لا يرد فيها تاريخ لبدء السريان، ووضعها مذكور على أنه غير واضح. تغطي الحزمة الكتاب الأول (البيانات الشخصية) ومواد المتعهدين والتسويق المباشر وجرائم البيانات الشخصية من الكتابين الخامس والسادس فقط."
     },
     {
       "code": "EG",
@@ -169,8 +171,8 @@
       "name_en": "Tunisia",
       "status": "covered",
       "note_en": "Organic Law 2004-63 and Decrees 2007-3003 and 2007-3004, read in the Official Journal in Arabic and in its French information translation; where the two differ the Arabic is followed. No replacement law had been published by 25 December 2026.",
-      "scope_note_en": "Written from the Arabic original of the Official Journal; the French edition is an information translation and differs in places (arts. 29, 42, 47, 71, 96), where the pack follows the Arabic. The INPDP's decisions of 2017-2019 on countries with adequate protection, health data and video-surveillance were not read and are not covered. The law and Decree 2007-3004 differ on whether health data needs an authorisation; both are stated. Sanctions are criminal (prison and fines).",
-      "scope_note_ar": "كُتب الملف من الأصل العربي للرائد الرسمي؛ والنسخة الفرنسية ترجمة للإعلام تختلف عنه في مواضع (الفصول 29 و42 و47 و71 و96) اتُّبع فيها النص العربي. قرارات الهيئة للسنوات 2017-2019 (الدول ذات الحماية الملائمة، المعطيات الصحية، المراقبة البصرية) لم تُقرأ وغير مشمولة. القانون والأمر عدد 3004 لسنة 2007 يختلفان في استوجاب الترخيص لمعالجة المعطيات الصحية، ويعرض الملف النصين. العقوبات جزائية (سجن وغرامات)."
+      "scope_note_en": "Written from the Arabic original of the Official Journal; the French edition is an information translation and differs in places (arts. 22, 29, 30, 34, 42, 47, 60, 62, 71 and 96), where the pack follows the Arabic. The INPDP's decisions of 2017-2019 on countries with adequate protection, health data and video-surveillance were not read and are not covered. The law and Decree 2007-3004 differ on whether health data needs an authorisation; both are stated. Sanctions are criminal (prison and fines).",
+      "scope_note_ar": "كُتب الملف من الأصل العربي للرائد الرسمي؛ والنسخة الفرنسية ترجمة للإعلام تختلف عنه في مواضع (الفصول 22 و29 و30 و34 و42 و47 و60 و62 و71 و96) اتُّبع فيها النص العربي. قرارات الهيئة للسنوات 2017-2019 (الدول ذات الحماية الملائمة، المعطيات الصحية، المراقبة البصرية) لم تُقرأ وغير مشمولة. القانون والأمر عدد 3004 لسنة 2007 يختلفان في استوجاب الترخيص لمعالجة المعطيات الصحية، ويعرض الملف النصين. العقوبات جزائية (سجن وغرامات)."
     },
     {
       "code": "AE",
