@@ -75,6 +75,7 @@ export function detectPackageJson(file, text, acc) {
   } catch {
     return;
   }
+  if (!pkg || typeof pkg !== 'object') return;
   const deps = { ...pkg.dependencies, ...pkg.devDependencies, ...pkg.optionalDependencies };
   for (const dep of Object.keys(deps)) {
     if (FRAMEWORKS[dep]) acc.frameworks.add(FRAMEWORKS[dep]);
@@ -114,9 +115,69 @@ const SIG_BY_ID = new Map(SIGNATURES.map((sig) => [sig.id, sig]));
 /** 'composer', 'python' or 'ruby' for a dependency list this scanner reads, null otherwise. */
 export function manifestKind(file) {
   if (file.name === 'composer.json') return 'composer';
-  if (/^requirements[\w.-]*\.txt$/i.test(file.name) || file.name === 'Pipfile' || file.name === 'pyproject.toml') return 'python';
+  if (/^requirements[\w.-]*\.txt$/i.test(file.name) || /(^|\/)requirements\/[\w.-]+\.txt$/i.test(file.rel ?? '')) return 'python';
+  if (file.name === 'Pipfile' || file.name === 'pyproject.toml') return 'python';
   if (file.name === 'Gemfile') return 'ruby';
   return null;
+}
+
+const PY_NAME = /^([A-Za-z0-9][A-Za-z0-9._-]*)/;
+const pyName = (spec) => PY_NAME.exec(spec.trim())?.[1].toLowerCase().replaceAll('_', '-');
+
+/**
+ * Names of the packages a Python project declares. Only the places that list dependencies are read:
+ * a keyword, a script name or a sentence that happens to start with a package name is not one.
+ */
+export function pythonDependencies(fileName, text) {
+  const deps = new Set();
+  const lines = text.split(/\r?\n/);
+  if (fileName === 'Pipfile') {
+    let section = '';
+    for (const line of lines) {
+      const head = /^\s*\[([^\]]+)\]\s*$/.exec(line);
+      if (head) section = head[1].trim();
+      else if (section === 'packages' || section === 'dev-packages') {
+        const m = /^\s*["']?([A-Za-z0-9][A-Za-z0-9._-]*)["']?\s*=/.exec(line);
+        if (m) deps.add(pyName(m[1]));
+      }
+    }
+  } else if (fileName === 'pyproject.toml') {
+    let section = '';
+    let inList = false;
+    for (const line of lines) {
+      const head = /^\s*\[+([^\]]+)\]+\s*(#.*)?$/.exec(line);
+      if (head && !inList) {
+        section = head[1].trim();
+        continue;
+      }
+      let rest = null;
+      if (inList) rest = line;
+      else if (/^tool\.poetry\.(.+\.)?(dev-)?dependencies$/.test(section)) {
+        const m = /^\s*["']?([A-Za-z0-9][A-Za-z0-9._-]*)["']?\s*=/.exec(line);
+        if (m) deps.add(pyName(m[1]));
+      } else {
+        const start =
+          section === 'project' ? /^\s*dependencies\s*=\s*\[(.*)$/.exec(line)
+            : section === 'project.optional-dependencies' || section === 'dependency-groups' ? /^\s*[\w.-]+\s*=\s*\[(.*)$/.exec(line)
+              : null;
+        if (start) rest = start[1];
+      }
+      if (rest === null) continue;
+      for (const q of rest.matchAll(/["']([^"']+)["']/g)) {
+        const name = pyName(q[1]);
+        if (name) deps.add(name);
+      }
+      inList = !/\]\s*(#.*)?$/.test(rest);
+    }
+  } else {
+    // requirements files: a name, then nothing, a version rule, extras, a marker or a comment.
+    for (const line of lines) {
+      const m = /^\s*([A-Za-z0-9][A-Za-z0-9._-]*)\s*(\[[^\]]*\])?\s*($|[=<>!~;@]|#)/.exec(line);
+      if (m) deps.add(pyName(m[1]));
+    }
+  }
+  deps.delete(undefined);
+  return deps;
 }
 
 export function detectOtherManifest(file, text, kind, acc) {
@@ -128,12 +189,10 @@ export function detectOtherManifest(file, text, kind, acc) {
     } catch {
       return;
     }
+    if (!json || typeof json !== 'object') return;
     for (const dep of Object.keys({ ...json.require, ...json['require-dev'] })) deps.add(dep.toLowerCase());
   } else if (kind === 'python') {
-    for (const line of text.split('\n')) {
-      const m = /^\s*["']?([A-Za-z0-9][A-Za-z0-9._-]*)/.exec(line);
-      if (m) deps.add(m[1].toLowerCase().replaceAll('_', '-'));
-    }
+    for (const dep of pythonDependencies(file.name, text)) deps.add(dep);
   } else {
     for (const line of text.split('\n')) {
       const m = /^\s*gem\s+["']([\w-]+)["']/.exec(line);
@@ -240,16 +299,22 @@ export function detectSql(file, rawText, acc) {
 
 export function detectPrisma(file, text, acc) {
   const lineOf = lineIndex(text);
-  // A model ends at a line holding only the closing brace; a brace inside a default value or a comment does not end it.
-  const modelRe = /^[ \t]*model\s+(\w+)\s*\{([\s\S]*?)^[ \t]*\}/gm;
-  for (let m = modelRe.exec(text); m; m = modelRe.exec(text)) {
+  // A block runs from its opening brace to the next block (or the end of the file), less its closing
+  // brace. Braces inside a default value or a comment therefore do not end it, and a block that was
+  // never closed does not take the next one's fields.
+  const blocks = [...text.matchAll(/^[ \t]*(model|type|view|enum|generator|datasource)\s+(\w+)\s*\{/gm)];
+  blocks.forEach((m, i) => {
+    if (m[1] === 'enum' || m[1] === 'generator' || m[1] === 'datasource') return;
     acc.schemaFiles.add(file.rel);
-    const bodyStart = m.index + m[0].indexOf('{') + 1;
-    const fieldRe = /^\s*(\w+)\s+\w/gm;
-    for (let f = fieldRe.exec(m[2]); f; f = fieldRe.exec(m[2])) {
-      addField(acc, 'prisma', m[1], f[1], file, lineOf(bodyStart + f.index));
+    const bodyStart = m.index + m[0].length;
+    let body = text.slice(bodyStart, i + 1 < blocks.length ? blocks[i + 1].index : text.length);
+    const close = body.lastIndexOf('}');
+    if (close >= 0) body = body.slice(0, close);
+    const fieldRe = /^[ \t]*(\w+)[ \t]+\w/gm;
+    for (let f = fieldRe.exec(body); f; f = fieldRe.exec(body)) {
+      addField(acc, 'prisma', m[2], f[1], file, lineOf(bodyStart + f.index + f[0].indexOf(f[1])));
     }
-  }
+  });
 }
 
 export function detectLaravel(file, text, acc) {
@@ -350,9 +415,13 @@ export function detectForms(file, text, acc) {
     each(/\bautocomplete=["']([\w-]+)["']/gi, (m) => add(m[1], m.index, 'autocomplete', { onlyNewKind: true }));
     each(/\bid=["']([\w-]+)["']/g, (m) => {
       // An id says what a field holds only when it sits on a field, not on a section or a footer.
-      const before = text.slice(Math.max(0, m.index - 300), m.index);
-      const tag = /<([A-Za-z][\w.-]*)[^<>]*$/.exec(before)?.[1] ?? '';
-      if (/input|textarea|select|field|picker|combobox/i.test(tag)) add(m[1], m.index, 'input_id', { onlyNewKind: true });
+      // The tag is the nearest one opened before the id and not yet closed; an arrow function or a
+      // comparison inside an attribute does not close it.
+      const before = text.slice(Math.max(0, m.index - 2000), m.index);
+      const opens = [...before.matchAll(/<([A-Za-z][\w.-]*)/g)];
+      const last = opens[opens.length - 1];
+      if (!last || /\/>|<\//.test(before.slice(last.index))) return;
+      if (/input|textarea|select|field(?!set)|picker|combobox/i.test(last[1])) add(m[1], m.index, 'input_id', { onlyNewKind: true });
     });
   }
 

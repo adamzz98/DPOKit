@@ -20,7 +20,9 @@ const TEXT_EXT = new Set([
 const NAMED_FILES = new Set(['Dockerfile', 'Procfile', '.htaccess', 'Pipfile', 'Gemfile']);
 // Dependency lists that are plain text files.
 const NAMED_PATTERN = /^requirements[\w.-]*\.txt$/i;
-const wanted = (name, ext, env) => Boolean(env) || TEXT_EXT.has(ext) || NAMED_FILES.has(name) || NAMED_PATTERN.test(name);
+const IN_REQUIREMENTS_DIR = /(^|\/)requirements\/[\w.-]+\.txt$/i;
+const wanted = (name, ext, env, rel = '') =>
+  Boolean(env) || TEXT_EXT.has(ext) || NAMED_FILES.has(name) || NAMED_PATTERN.test(name) || IN_REQUIREMENTS_DIR.test(rel);
 const SKIP_FILES = /^(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|bun\.lockb?|composer\.lock|Cargo\.lock|poetry\.lock)$|\.min\.(js|css)$|\.map$|\.d\.ts$/;
 export const MAX_BYTES = 1_500_000;
 
@@ -63,7 +65,7 @@ function fileEntry(root, rel, stats) {
     return null;
   }
   const ext = extname(name).toLowerCase();
-  if (!wanted(name, ext, env)) return null;
+  if (!wanted(name, ext, env, rel)) return null;
   if (SKIP_FILES.test(name)) return null;
   let info;
   try {
@@ -101,7 +103,7 @@ export function* listFiles(root, stats) {
     for (const entry of entries) {
       if (entry.isSymbolicLink()) continue;
       if (entry.isDirectory()) {
-        if (depth < 3 && !SKIP_DIRS.has(entry.name)) lookForEnv(join(dir, entry.name), depth + 1);
+        if (depth < 6 && !SKIP_DIRS.has(entry.name)) lookForEnv(join(dir, entry.name), depth + 1);
       } else if (entry.isFile() && envKind(entry.name) === 'real') {
         const rel = relative(root, join(dir, entry.name)).replaceAll('\\', '/');
         if (!stats.env_files_not_read.includes(rel)) stats.env_files_not_read.push(rel);
@@ -111,13 +113,28 @@ export function* listFiles(root, stats) {
   lookForEnv(root, 0);
   for (const rel of listed) {
     if (rel.split('/').some((part) => SKIP_DIRS.has(part))) continue;
+    // A repository nested inside this one (a submodule, or a separate clone) is listed by git as one
+    // entry, not file by file. It is part of what ships, so its folder is walked.
+    if (rel.endsWith('/') || (!basename(rel).includes('.') && isDirectory(join(root, rel)))) {
+      yield* walk(join(root, rel), stats, root);
+      continue;
+    }
     const entry = fileEntry(root, rel, stats);
     if (entry) yield entry;
   }
 }
 
-export function* walk(root, stats) {
-  const stack = [root];
+function isDirectory(path) {
+  try {
+    return lstatSync(path).isDirectory();
+  } catch {
+    return false;
+  }
+}
+
+/** Walks `start` and yields its files; paths are reported relative to `root`. */
+export function* walk(start, stats, root = start) {
+  const stack = [start];
   while (stack.length) {
     const dir = stack.pop();
     let entries;
@@ -138,11 +155,11 @@ export function* walk(root, stats) {
       const rel = relative(root, path).replaceAll('\\', '/');
       const env = envKind(entry.name);
       if (env === 'real') {
-        stats.env_files_not_read.push(rel);
+        if (!stats.env_files_not_read.includes(rel)) stats.env_files_not_read.push(rel);
         continue;
       }
       const ext = extname(entry.name).toLowerCase();
-      if (!wanted(entry.name, ext, env)) continue;
+      if (!wanted(entry.name, ext, env, rel)) continue;
       if (SKIP_FILES.test(entry.name)) continue;
       let size = 0;
       try {

@@ -10,7 +10,7 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { KIND_LABELS } from '../scanner/lib/pii.mjs';
 import { CATEGORY_LABELS } from '../scanner/lib/signatures.mjs';
-import { parseArgs, readJsonFile } from '../scanner/lib/cli.mjs';
+import { parseArgs, readJsonFile, isMain } from '../scanner/lib/cli.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (path) => JSON.parse(readFileSync(path, 'utf8'));
@@ -53,6 +53,10 @@ export function checkProfile(input) {
   if (input === undefined || input === null) return { profile: {}, warnings };
   if (typeof input !== 'object' || Array.isArray(input)) return { profile: {}, warnings: ['profile: expected a JSON object; it was ignored'] };
   const profile = {};
+  const known = ['business', 'sector', 'audience', 'hosting_location', 'countries_served', 'observations', 'answers'];
+  for (const key of Object.keys(input)) {
+    if (!known.includes(key)) warnings.push(`profile.${key}: not a key this tool reads, so it is not shown. Keys: ${known.join(', ')}`);
+  }
   for (const key of ['business', 'sector', 'audience', 'hosting_location']) {
     if (input[key] === undefined) continue;
     const value = text(input[key]);
@@ -60,6 +64,8 @@ export function checkProfile(input) {
     else warnings.push(`profile.${key}: expected text; it was ignored`);
   }
   profile.countries_served = texts(input.countries_served);
+  const given = input.countries_served === undefined || input.countries_served === null ? 0 : Array.isArray(input.countries_served) ? input.countries_served.length : 1;
+  if (profile.countries_served.length !== given) warnings.push('profile.countries_served: expected a list of country codes or names; entries that are not text were ignored');
   if (input.observations !== undefined) {
     const list = Array.isArray(input.observations) ? input.observations : [input.observations];
     profile.observations = [];
@@ -86,9 +92,15 @@ export function checkProfile(input) {
   return { profile, warnings };
 }
 
+const isScanResult = (x) =>
+  Boolean(x) && typeof x === 'object' && /-scanner$/.test(String(x.tool ?? '')) && typeof x.project === 'string' && typeof x.scanned_at === 'string' &&
+  Boolean(x.stats) && typeof x.stats === 'object' &&
+  ['third_parties', 'personal_data_fields', 'forms'].every((key) => Array.isArray(x[key]) && x[key].every((item) => item && typeof item === 'object'));
+
 export function buildReport({ findings, countries = [], lang = 'ar', profile: rawProfile = {}, previous = null, packs: givenPacks = null }) {
-  if (!findings || typeof findings !== 'object' || !/-scanner$/.test(String(findings.tool ?? '')) || !Array.isArray(findings.third_parties)) {
-    throw new Error('The findings are not a DPOKit scan result. Create them with the scanner first.');
+  if (!isScanResult(findings)) throw new Error('The findings are not a DPOKit scan result. Create them with the scanner first.');
+  if (previous !== null && previous !== undefined && !isScanResult(previous)) {
+    throw new Error('The previous findings are not a DPOKit scan result, so there is nothing to compare with.');
   }
   const { profile } = checkProfile(rawProfile);
   const ar = lang === 'ar';
@@ -184,7 +196,7 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile: ra
 
   // ---------- 2. applicable laws ----------
   const seen = new Set();
-  const packs = givenPacks ?? countries.map((c) => loadPack(c)).filter((pack) => !seen.has(pack.code) && seen.add(pack.code));
+  const packs = givenPacks ?? countries.map((c) => loadPack(c)).filter((pack) => !seen.has(pack.code.toUpperCase()) && seen.add(pack.code.toUpperCase()));
   p(`## ${t('٢. القوانين المعروضة في هذا التقرير', '2. Laws shown in this report')}`);
   for (const pack of packs) {
     const name = t(pack.name_ar, pack.name_en) ?? pack.code;
@@ -237,7 +249,8 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile: ra
         const ev = s.evidence.slice(0, 2).map((e) => code(where(e))).join(' ');
         const weak = !s.weak_evidence ? ''
           : s.weak_reason === 'env_template' ? t(' (دليل ضعيف: اسم متغير في قالب إعدادات فقط)', ' (weak: only a variable name in an env template)')
-            : t(' (دليل ضعيف: مسموح بتحميلها فقط)', ' (weak: only allow-listed)');
+            : s.weak_reason === 'allowlist_and_env_template' ? t(' (دليل ضعيف: مسموح بتحميلها واسم متغير في قالب إعدادات فقط)', ' (weak: only allow-listed and a variable name in an env template)')
+              : t(' (دليل ضعيف: مسموح بتحميلها فقط)', ' (weak: only allow-listed)');
         return `| ${cell(s.name)} | ${cat(s.category)} | ${ev}${weak} |`;
       }),
     );
@@ -263,7 +276,11 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile: ra
   // ---------- 4. needs review ----------
   p(`## ${t('٤. نقاط لا يحسمها الكود', '4. Points the code cannot settle')}`);
   const review = findings.needs_review ?? [];
-  p(...(review.length ? review.map((n) => `- ${t(n.message_ar, n.message_en)}${n.evidence?.length ? ` ${n.evidence.slice(0, 3).map((e) => code(where(e))).join(' ')}` : ''}`) : [t('لا شيء.', 'None.')]));
+  const more = (n) => {
+    const extra = (n.evidence_total ?? n.evidence.length) - Math.min(3, n.evidence.length);
+    return extra > 0 ? t(` (و${extra} غيرها)`, ` (and ${extra} more)`) : '';
+  };
+  p(...(review.length ? review.map((n) => `- ${t(n.message_ar, n.message_en)}${n.evidence?.length ? ` ${n.evidence.slice(0, 3).map((e) => code(where(e))).join(' ')}${more(n)}` : ''}`) : [t('لا شيء.', 'None.')]));
 
   // ---------- 5. per-country obligations ----------
   let section = 5;
@@ -420,7 +437,11 @@ function main() {
   }
   try {
     const countries = opts.countries.split(',').map((c) => c.trim()).filter(Boolean);
-    const unknown = countries.filter((c) => !resolveCountry(c));
+    if (!countries.length) {
+      console.error(`${config.name}: --countries names no country. Use two-letter codes such as EG,SA.`);
+      process.exit(2);
+    }
+    const unknown = [...new Set(countries.filter((c) => !resolveCountry(c)).map((c) => c.toUpperCase()))];
     if (unknown.length) console.error(`${config.name}: not a known country, so no section was written for: ${unknown.join(', ')}. Use two-letter codes such as EG,SA.`);
     const rawProfile = opts.profile ? readJsonFile(resolve(opts.profile), 'profile') : {};
     for (const warning of checkProfile(rawProfile).warnings) console.error(`${config.name}: ${warning}`);
@@ -437,8 +458,12 @@ function main() {
     }
     const outPath = resolve(opts.out);
     if (existsSync(outPath) && statSync(outPath).isDirectory()) throw new Error(`--out must be a file, and this is a folder: ${outPath}`);
-    mkdirSync(dirname(outPath), { recursive: true });
-    writeFileSync(outPath, report);
+    try {
+      mkdirSync(dirname(outPath), { recursive: true });
+      writeFileSync(outPath, report);
+    } catch (e) {
+      throw new Error(`Cannot write ${outPath} (${e.code ?? e.message})`);
+    }
     console.error(`${config.name}: report written to ${outPath}`);
   } catch (e) {
     console.error(`${config.name}: ${e.message}`);
@@ -446,4 +471,4 @@ function main() {
   }
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
+if (isMain(import.meta.url)) main();

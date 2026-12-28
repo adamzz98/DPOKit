@@ -104,7 +104,7 @@ export const SIGNATURES = [
   s('onesignal', 'OneSignal', 'email_sms', { patterns: [/cdn\.onesignal\.com/, /onesignal\.com\/api/], packages: ['react-onesignal', 'onesignal-node'], env: [/ONESIGNAL/] }),
 
   // Backend, database, storage, hosting
-  s('supabase', 'Supabase', 'database_hosting', { patterns: [/[a-z0-9]{15,}\.supabase\.(co|in)/], packages: ['@supabase/*'], env: [/SUPABASE/] }),
+  s('supabase', 'Supabase', 'database_hosting', { patterns: [/(?<![a-z0-9])[a-z0-9]{15,}\.supabase\.(co|in)/], packages: ['@supabase/*'], env: [/SUPABASE/] }),
   s('firebase', 'Firebase / Google Cloud', 'database_hosting', { patterns: [/firebaseio\.com/, /firebaseapp\.com/, /firebasestorage\.googleapis\.com/], packages: ['firebase', 'firebase-admin', '@firebase/*'], env: [/FIREBASE/] }),
   s('aws', 'Amazon Web Services', 'database_hosting', { patterns: [/s3[.-][a-z0-9-]*\.?amazonaws\.com/, /\.rds\.amazonaws\.com/], packages: ['aws-sdk', '@aws-sdk/*'], env: [/^AWS_/] }),
   s('mongodb-atlas', 'MongoDB Atlas', 'database_hosting', { patterns: [/mongodb\+srv:\/\//, /\.mongodb\.net/], env: [/MONGO(DB)?_URI|MONGO_URL/] }),

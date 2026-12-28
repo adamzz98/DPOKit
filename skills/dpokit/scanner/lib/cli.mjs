@@ -1,5 +1,23 @@
 // Small helpers shared by the two command-line entry points.
-import { readFileSync, existsSync, statSync } from 'node:fs';
+import { readFileSync, existsSync, statSync, realpathSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+/** The real path of a file or folder, with links followed and, on Windows, the letter case the disk uses. */
+export function realPath(path) {
+  try {
+    return realpathSync.native(path);
+  } catch {
+    return path;
+  }
+}
+
+/** True when the module at `metaUrl` is the script node was started with, also through a link or a junction. */
+export function isMain(metaUrl) {
+  if (!process.argv[1]) return false;
+  const a = realPath(process.argv[1]);
+  const b = realPath(fileURLToPath(metaUrl));
+  return process.platform === 'win32' ? a.toLowerCase() === b.toLowerCase() : a === b;
+}
 
 /** Reads `--name value` and `--name=value`; anything else that starts with a dash is refused. */
 export function parseArgs(args, known) {
@@ -13,8 +31,9 @@ export function parseArgs(args, known) {
       const eq = arg.indexOf('=');
       const name = eq > 0 ? arg.slice(2, eq) : arg.slice(2);
       if (!known.includes(name)) throw new Error(`Unknown option --${name}`);
+      if (name in opts) throw new Error(`Option --${name} was given twice`);
       const value = eq > 0 ? arg.slice(eq + 1) : args[(i += 1)];
-      if (value === undefined || value === '') throw new Error(`Option --${name} needs a value`);
+      if (value === undefined || value === '' || (eq < 0 && value.startsWith('--'))) throw new Error(`Option --${name} needs a value`);
       opts[name] = value;
     } else if (arg.startsWith('-') && arg.length > 1) {
       throw new Error(`Unknown option ${arg}`);
@@ -36,7 +55,7 @@ export function readJsonFile(path, what = 'file') {
   const bytes = readFileSync(path);
   let text;
   if (bytes[0] === 0xff && bytes[1] === 0xfe) text = bytes.subarray(2).toString('utf16le');
-  else if (bytes[0] === 0xfe && bytes[1] === 0xff) text = Buffer.from(bytes.subarray(2)).swap16().toString('utf16le');
+  else if (bytes[0] === 0xfe && bytes[1] === 0xff) text = Buffer.from(bytes.subarray(2, bytes.length - (bytes.length % 2))).swap16().toString('utf16le');
   else text = bytes.toString('utf8');
   if (text.charCodeAt(0) === 0xfeff) text = text.slice(1);
   try {

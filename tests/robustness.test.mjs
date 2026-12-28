@@ -1,7 +1,7 @@
 // Faults found by running the tool the way a new user would. Each test pins one of them.
 import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
-import { cpSync, mkdtempSync, mkdirSync, writeFileSync, rmSync, existsSync, readFileSync } from 'node:fs';
+import { cpSync, mkdtempSync, mkdirSync, writeFileSync, rmSync, existsSync, readFileSync, symlinkSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +9,8 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { scan } from '../skills/dpokit/scanner/scan.mjs';
 import { classify } from '../skills/dpokit/scanner/lib/pii.mjs';
 import { buildReport, checkProfile, resolveCountry } from '../skills/dpokit/report/build-report.mjs';
-import { readJsonFile } from '../skills/dpokit/scanner/lib/cli.mjs';
+import { readJsonFile, parseArgs } from '../skills/dpokit/scanner/lib/cli.mjs';
+import { pythonDependencies } from '../skills/dpokit/scanner/lib/detectors.mjs';
 import { staleCoverage } from '../scripts/update-coverage.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -245,6 +246,199 @@ test('command line: clear messages and exit codes, no stack traces', () => {
   assert.equal(unknown.status, 0);
   assert.match(unknown.stderr, /not a known country[^\n]*XX/);
   assert.doesNotMatch(unknown.stderr, /Egypt/);
+});
+
+// ---------- second round: faults found when the fixes above were re-tested ----------
+
+const copyTool = (dir, at) => {
+  const copy = join(dir, ...at.split('/'));
+  cpSync(join(ROOT, 'skills'), join(copy, 'skills'), { recursive: true });
+  cpSync(join(ROOT, '.claude-plugin'), join(copy, '.claude-plugin'), { recursive: true });
+  cpSync(join(ROOT, 'tests', 'fixtures'), join(copy, 'tests', 'fixtures'), { recursive: true });
+  return join(copy, 'skills', 'dpokit', 'scanner', 'scan.mjs');
+};
+const scanTo = (script, target, dir) => {
+  const out = join(dir, `out-${Math.random().toString(36).slice(2)}.json`);
+  const res = run(script, [target, '--out', out]);
+  assert.equal(res.status, 0, res.stderr);
+  return JSON.parse(readFileSync(out, 'utf8'));
+};
+
+test('the tool\'s own copy is left out whatever letter case the paths are typed in', { skip: process.platform !== 'win32' }, () => {
+  const dir = project({ 'app/index.html': '<h1>Hello</h1>' });
+  const app = join(dir, 'app');
+  const script = copyTool(app, 'tools/dpokit');
+  const flip = (path) => path[0] === path[0].toUpperCase() ? path[0].toLowerCase() + path.slice(1) : path[0].toUpperCase() + path.slice(1);
+  for (const [tool, target] of [[script, flip(app)], [flip(script), app], [script, app.toUpperCase()]]) {
+    const result = scanTo(tool, target, dir);
+    assert.equal(result.stats.files_scanned, 1, `${tool} on ${target}`);
+    assert.deepEqual(result.third_parties, []);
+  }
+});
+
+test('scanning the tool itself leaves nothing out', () => {
+  const whole = scan(ROOT).stats.files_scanned;
+  const skill = scan(join(ROOT, 'skills', 'dpokit')).stats.files_scanned;
+  assert.ok(skill > 10);
+  assert.ok(whole >= skill + 10, `repository: ${whole} files, skill folder alone: ${skill}`);
+});
+
+test('both commands run when started through a linked folder', () => {
+  const dir = project({ 'p/index.html': '<form><input name="email"></form>' });
+  const link = join(dir, 'link');
+  try {
+    symlinkSync(join(ROOT, 'skills'), link, 'junction');
+  } catch {
+    return; // links are not allowed on this machine
+  }
+  const out = join(dir, 'f.json');
+  const scanRes = run(join(link, 'dpokit', 'scanner', 'scan.mjs'), [join(dir, 'p'), '--out', out]);
+  assert.equal(scanRes.status, 0, scanRes.stderr);
+  assert.ok(existsSync(out), 'the scan wrote nothing');
+  const rep = run(join(link, 'dpokit', 'report', 'build-report.mjs'), ['--findings', out, '--countries', 'EG', '--lang', 'en']);
+  assert.match(rep.stdout, /^# Data protection report/);
+});
+
+test('an id on a field is read past an arrow function, a comparison or a long class list', () => {
+  const fieldsOf = (markup) => scan(project({ 'Form.tsx': markup })).forms[0]?.fields.map((f) => f.name) ?? [];
+  assert.deepEqual(fieldsOf('<form><Input onChange={(e) => setPhone(e.target.value)} id="phone" /></form>'), ['phone']);
+  assert.deepEqual(fieldsOf('<form><input value={a > b ? a : b} id="email" /></form>'), ['email']);
+  assert.deepEqual(fieldsOf(`<form><input className="${'px-4 py-2 rounded '.repeat(30)}" id="email" /></form>`), ['email']);
+  assert.deepEqual(fieldsOf('<form><input name="q"><fieldset id="billing-address"></fieldset><footer id="office-address"></footer></form>'), []);
+});
+
+test('Python dependency lists: only real dependencies are read, in the common layouts', () => {
+  const names = (file, text) => [...pythonDependencies(file, text)].sort();
+  assert.deepEqual(names('pyproject.toml', [
+    '[project]', 'name = "shop"', 'keywords = [', '  "stripe",', '  "openai",', ']', 'dependencies = ["django>=5", "stripe>=7", "sendgrid"]',
+    '[project.scripts]', 'resend = "shop.cli:resend"', 'mixpanel = "shop.cli:mp"',
+    '[project.optional-dependencies]', 'dev = [', '  "sentry-sdk[django]>=2",', ']',
+    '[tool.ruff]', 'exclude = [ "twilio" ]',
+  ].join('\n')), ['django', 'sendgrid', 'sentry-sdk', 'stripe']);
+  assert.deepEqual(names('pyproject.toml', '[tool.poetry.dependencies]\npython = "^3.12"\nboto3 = "^1.34"\n[tool.poetry.scripts]\nstripe = "x:y"\n'), ['boto3', 'python']);
+  assert.deepEqual(names('Pipfile', '[packages]\ndjango = "*"\nstripe = "*"\n[scripts]\nresend = "python manage.py resend"\n'), ['django', 'stripe']);
+  assert.deepEqual(names('requirements.txt', 'Stripe was considered for payments.\nOpenAI integration is out of scope.\nDjango==5.0\nsendgrid\nsentry-sdk[django]>=2 ; python_version > "3.8"\n-r base.txt\ntwilio # sms\n'),
+    ['django', 'sendgrid', 'sentry-sdk', 'twilio']);
+
+  const split = scan(project({ 'requirements/base.txt': 'Django==5.0\nstripe\n', 'requirements/prod.txt': 'sendgrid\n', 'notes/readme.txt': 'stripe\n' }));
+  assert.deepEqual(ids(split).sort(), ['sendgrid', 'stripe']);
+  assert.ok(split.stack.frameworks.includes('Django'));
+});
+
+test('a manifest that holds null does not stop the scan', () => {
+  const result = scan(project({ 'package.json': 'null', 'api/composer.json': 'null', 'index.html': '<h1>x</h1>' }));
+  assert.equal(result.stats.files_scanned, 3);
+});
+
+test('health and biometric names are kept on tables about people', () => {
+  assert.equal(classify('retina_image_url', 'patients').kind, 'biometric');
+  assert.equal(classify('health_check_date', 'users').kind, 'health');
+  assert.equal(classify('last_health_checkup', 'visits').kind, 'health');
+  assert.equal(classify('retina_image_url', 'products'), null);
+  assert.equal(classify('health_check_url', 'services'), null);
+});
+
+test('a very long line of letters and digits does not slow the scan down', () => {
+  const dir = project({ 'src/blob.js': `var blob="${'0123456789abcdef'.repeat(20000)}";\n` });
+  const start = Date.now();
+  scan(dir);
+  assert.ok(Date.now() - start < 5000, `took ${Date.now() - start} ms`);
+  const real = scan(project({ 'a.js': `const url = "https://${'abcdefghij0123456789'}.supabase.co";\n` }));
+  assert.deepEqual(ids(real), ['supabase']);
+});
+
+test('findings printed to the screen are plain ASCII, so a console cannot damage the Arabic', () => {
+  const res = spawnSync(process.execPath, [SCAN, join(HERE, 'fixtures', 'shop')]);
+  assert.equal(res.status, 0);
+  assert.ok(res.stdout.every((byte) => byte < 0x80), 'non-ASCII bytes on stdout');
+  const printed = JSON.parse(res.stdout.toString('ascii'));
+  assert.match(printed.needs_review[0].message_ar, /[\u0600-\u06ff]/);
+});
+
+test('when more files were skipped than are named, the report says how many more', () => {
+  const files = { 'index.html': '<h1>x</h1>' };
+  for (let i = 1; i <= 7; i += 1) files[`exports/part${i}.sql`] = Buffer.concat([Buffer.from([0xff, 0xfe]), Buffer.from('create table t (a int);', 'utf16le')]);
+  const result = scan(project(files));
+  assert.equal(result.needs_review.find((n) => n.code === 'files_skipped').evidence_total, 7);
+  assert.match(buildReport({ findings: result, countries: ['EG'], lang: 'en' }), /Some files were not read[^\n]*`exports\/part3\.sql` \(and 4 more\)/);
+});
+
+test('an allow-list entry plus an env-template name is still weak evidence', () => {
+  const result = scan(project({
+    '.env.example': 'HOTJAR_ID=\n',
+    'public/_headers.conf': "Content-Security-Policy: script-src 'self' static.hotjar.com\n",
+  }));
+  assert.equal(result.third_parties.find((t) => t.id === 'hotjar').weak_reason, 'allowlist_and_env_template');
+  assert.match(buildReport({ findings: result, countries: ['EG'], lang: 'en' }), /Hotjar[^\n]*weak: only allow-listed and a variable name/);
+});
+
+test('a repository nested inside the scanned repository is scanned too', { skip: !git }, () => {
+  const dir = project({
+    'repo/index.html': '<h1>x</h1>',
+    'repo/backend/package.json': JSON.stringify({ dependencies: { stripe: '1.0.0' } }),
+    'repo/backend/db/schema.sql': 'create table users (email text, phone text);',
+    'repo/backend/.env': 'SECRET=THIS_MUST_NOT_APPEAR\n',
+  });
+  execFileSync('git', ['init', '-q', join(dir, 'repo')]);
+  execFileSync('git', ['init', '-q', join(dir, 'repo', 'backend')]);
+  const result = scan(join(dir, 'repo'));
+  assert.ok(ids(result).includes('stripe'));
+  assert.deepEqual(columns(result), ['users.email', 'users.phone']);
+  assert.ok(result.personal_data_fields.every((f) => f.file === 'backend/db/schema.sql'));
+  assert.equal(result.stats.env_files_not_read, 1);
+  assert.ok(!JSON.stringify(result).includes('THIS_MUST_NOT_APPEAR'));
+});
+
+test('Prisma: one-line closings, unclosed blocks, type and view blocks, and line numbers', () => {
+  const schema = [
+    'model Customer { id Int @id',      // 1
+    '  phone String }',                  // 2
+    'model Lead {',                      // 3
+    '',                                  // 4
+    '  email String',                    // 5
+    '',                                  // 6
+    'type Address {',                    // 7
+    '  street String',                   // 8
+    '}',                                 // 9
+    'view UserInfo {',                   // 10
+    '  fullName String',                 // 11
+    '}',                                 // 12
+  ];
+  for (const eol of ['\n', '\r\n']) {
+    const result = scan(project({ 'schema.prisma': schema.join(eol) }));
+    const at = Object.fromEntries(result.personal_data_fields.map((f) => [`${f.table}.${f.column}`, f.line]));
+    assert.deepEqual(at, { 'Address.street': 8, 'Customer.phone': 2, 'Lead.email': 5, 'UserInfo.fullName': 11 }, JSON.stringify(eol));
+  }
+});
+
+test('the earlier scan given for comparison must be a scan result too', () => {
+  assert.throws(() => buildReport({ findings: shop, countries: ['EG'], previous: { business: 'Shop' } }), /previous findings are not a DPOKit scan result/);
+  assert.throws(() => buildReport({ findings: { tool: 'dpokit-scanner', third_parties: [] }, countries: ['EG'] }), /not a DPOKit scan result/);
+  assert.throws(() => buildReport({ findings: { ...shop, third_parties: [null] }, countries: ['EG'] }), /not a DPOKit scan result/);
+});
+
+test('profile: keys the tool does not read and wrong country lists are warned about', () => {
+  const { profile, warnings } = checkProfile({ buisness: 'Shop', countries_served: ['EG', null, { x: 1 }, 'SA'] });
+  assert.deepEqual(profile.countries_served, ['EG', 'SA']);
+  assert.ok(warnings.some((w) => /profile\.buisness: not a key this tool reads/.test(w)));
+  assert.ok(warnings.some((w) => /profile\.countries_served/.test(w)));
+  assert.ok(checkProfile({ countries_served: { EG: true } }).warnings.some((w) => /profile\.countries_served/.test(w)));
+  assert.deepEqual(checkProfile({ business: 'Shop', countries_served: 'EG', observations: 'One note.' }).warnings, []);
+});
+
+test('command line: an option cannot swallow the next option, be repeated, or name nothing', () => {
+  assert.throws(() => parseArgs(['--countries', '--lang', 'en'], ['countries', 'lang']), /--countries needs a value/);
+  assert.throws(() => parseArgs(['--countries', 'EG', '--countries', 'SA'], ['countries']), /--countries was given twice/);
+  assert.deepEqual(parseArgs(['--out=--odd', 'folder'], ['out']), { opts: { out: '--odd' }, rest: ['folder'] });
+  const dir = project({ 'p/index.html': '<h1>x</h1>' });
+  const findings = join(dir, 'f.json');
+  assert.equal(run(SCAN, [join(dir, 'p'), '--out', findings]).status, 0);
+  const none = run(REPORT, ['--findings', findings, '--countries', ',']);
+  assert.equal(none.status, 2);
+  assert.match(none.stderr, /--countries names no country/);
+  const twice = run(REPORT, ['--findings', findings, '--countries', 'XX,xx,Xx', '--lang', 'en']);
+  assert.match(twice.stderr, /for: XX\. /);
+  assert.equal(twice.stdout.match(/Not a country this tool knows/g).length, 1);
 });
 
 // ---------- repository ----------

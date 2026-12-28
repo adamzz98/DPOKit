@@ -7,7 +7,7 @@ import { readFileSync, writeFileSync, existsSync, statSync, mkdirSync } from 'no
 import { resolve, basename, dirname, join, relative, isAbsolute, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { listFiles } from './lib/walk.mjs';
-import { parseArgs } from './lib/cli.mjs';
+import { parseArgs, isMain, realPath } from './lib/cli.mjs';
 import {
   newAccumulator, detectThirdParties, detectPackageJson, detectEnvTemplate, detectSql, detectPrisma,
   detectLaravel, detectDjango, detectGeneratedTypes, detectForms, detectHosting, detectMisc,
@@ -44,12 +44,23 @@ export function scan(rootInput) {
 
   const stats = { files_scanned: 0, files_too_large: 0, unreadable_dirs: 0, env_files_not_read: [], skipped_files: [], file_list: '' };
   const acc = newAccumulator();
-  // Only copies of the tool that sit inside the scanned folder are left out; scanning the tool itself still works.
-  const own = ownFolders().filter((dir) => dir !== root && dir.startsWith(root + sep));
-  const isOwn = (path) => own.some((dir) => path === dir || path.startsWith(dir + sep));
+  // A copy of the tool that sits inside the scanned folder is left out. Nothing is left out when the
+  // scanned folder is the tool itself or a part of it. Paths are compared as the disk spells them,
+  // so a different letter case or a link in a typed path makes no difference.
+  const fold = (path) => (process.platform === 'win32' ? path.toLowerCase() : path);
+  const rootReal = realPath(root);
+  const inside = (parent, child) => {
+    const rel = relative(parent, child);
+    return rel === '' || (!rel.startsWith('..') && !isAbsolute(rel));
+  };
+  const ownDirs = ownFolders().map(realPath);
+  const own = ownDirs.some((dir) => inside(dir, rootReal))
+    ? []
+    : ownDirs.filter((dir) => inside(rootReal, dir)).map((dir) => fold(relative(rootReal, dir).split(sep).join('/')));
+  const isOwn = (rel) => own.some((dir) => rel === dir || rel.startsWith(`${dir}/`));
 
   for (const file of listFiles(root, stats)) {
-    if (isOwn(resolve(file.path))) continue;
+    if (own.length && isOwn(fold(file.rel))) continue;
     let text;
     try {
       text = readFileSync(file.path, 'utf8');
@@ -99,13 +110,18 @@ export function scan(rootInput) {
 
   for (const t of acc.third.values()) {
     // Only named in a Content-Security-Policy allow-list: permitted to load, not proof it is loaded.
-    if (t.evidence_count === t.csp_only_count) {
+    const csp = t.csp_only_count ?? 0;
+    const env = t.env_only_count ?? 0;
+    if (t.evidence_count === csp) {
       t.weak_evidence = 'Only appears in a Content-Security-Policy allow-list.';
       t.weak_reason = 'csp_allowlist';
-    } else if (t.evidence_count === t.env_only_count) {
+    } else if (t.evidence_count === env) {
       // A variable name in a template shows the project is prepared for the service, not that it calls it.
       t.weak_evidence = 'Only a variable name in an environment template.';
       t.weak_reason = 'env_template';
+    } else if (t.evidence_count === csp + env) {
+      t.weak_evidence = 'Only an allow-list entry and a variable name in an environment template.';
+      t.weak_reason = 'allowlist_and_env_template';
     }
     delete t.csp_only_count;
     delete t.env_only_count;
@@ -115,7 +131,8 @@ export function scan(rootInput) {
   const sortedSet = (set, cap = 15) => [...set].sort().slice(0, cap);
 
   const needs_review = [];
-  const flag = (code, en, ar, evidence) => needs_review.push({ code, message_en: en, message_ar: ar, ...(evidence ? { evidence } : {}) });
+  const flag = (code, en, ar, evidence, total) =>
+    needs_review.push({ code, message_en: en, message_ar: ar, ...(evidence ? { evidence } : {}), ...(total ? { evidence_total: total } : {}) });
 
   if (acc.dynamicScripts.length) {
     flag(
@@ -138,6 +155,7 @@ export function scan(rootInput) {
       'Environment files were found and deliberately not read. Services configured only there are not listed.',
       'توجد ملفات إعدادات بيئة ولم تُقرأ عمداً. الخدمات المضبوطة فيها فقط غير مدرجة.',
       stats.env_files_not_read.slice(0, 5).map((file) => ({ file })),
+      stats.env_files_not_read.length,
     );
   }
   if (stats.skipped_files.length) {
@@ -146,6 +164,7 @@ export function scan(rootInput) {
       'Some files were not read: they are larger than 1.5 MB or are not UTF-8 text. Anything declared only in them (a database dump, a schema export) is missing from this report.',
       'بعض الملفات لم تُقرأ: حجمها أكبر من 1.5 ميغابايت أو ليست نصاً بترميز UTF-8. ما يرد فيها وحدها (نسخة من قاعدة البيانات أو ملف بنية) غير موجود في هذا التقرير.',
       stats.skipped_files.slice(0, 5).map(({ file }) => ({ file })),
+      stats.skipped_files.length,
     );
   }
   if (!acc.schemaFiles.size) {
@@ -269,13 +288,19 @@ function main() {
     const result = scan(target);
     const json = JSON.stringify(result, null, 2);
     if (!out) {
-      process.stdout.write(`${json}\n`);
+      // Printed as plain ASCII: a console that re-encodes the output (Windows PowerShell with `>`)
+      // then cannot damage the Arabic text.
+      process.stdout.write(`${json.replace(/[\u0080-\uffff]/g, (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, '0')}`)}\n`);
       return;
     }
     const outPath = resolve(out);
     if (existsSync(outPath) && statSync(outPath).isDirectory()) throw new Error(`--out must be a file, and this is a folder: ${outPath}`);
-    mkdirSync(dirname(outPath), { recursive: true });
-    writeFileSync(outPath, `${json}\n`);
+    try {
+      mkdirSync(dirname(outPath), { recursive: true });
+      writeFileSync(outPath, `${json}\n`);
+    } catch (e) {
+      throw new Error(`Cannot write ${outPath} (${e.code ?? e.message})`);
+    }
     const inside = relative(resolve(target), outPath);
     const where = inside && !inside.startsWith('..') && !isAbsolute(inside) ? 'inside the scanned project' : 'outside the scanned project';
     const n = (count, word) => `${count} ${word}${count === 1 ? '' : 's'}`;
@@ -289,4 +314,4 @@ function main() {
   }
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
+if (isMain(import.meta.url)) main();
