@@ -90,15 +90,26 @@
 <div dir="ltr">
 
 ```
-git clone <this repository>
-cd dpokit
+git clone https://github.com/adamzz98/DPOKit.git
+cd DPOKit
 npm run scan -- /path/to/your/project --out /path/to/your/project/.dpokit/findings.json
 npm run report -- --findings /path/to/your/project/.dpokit/findings.json --countries EG,SA --lang ar --out /path/to/your/project/.dpokit/report.ar.md
 ```
 
 </div>
 
-وكـ skill تعمل الخطوات نفسها داخل مساعد البرمجة، وهو الذي يقوم بالقراءة في الخطوة 3. الـ skill موجودة في [`skills/dpokit`](skills/dpokit/SKILL.md) بصيغة Agent Skills، والمستودع مهيّأ أيضاً كإضافة لـ Claude Code.
+وكـ skill تعمل الخطوات نفسها داخل مساعد البرمجة، وهو الذي يقوم بالقراءة في الخطوة 3. الـ skill موجودة في [`skills/dpokit`](skills/dpokit/SKILL.md) بصيغة Agent Skills، والمستودع مهيّأ أيضاً كإضافة لـ Claude Code:
+
+<div dir="ltr">
+
+```
+/plugin marketplace add adamzz98/DPOKit
+/plugin install dpokit@dpokit
+```
+
+</div>
+
+ولأي مساعد آخر يقرأ صيغة Agent Skills: انسخ مجلد `skills/dpokit` إلى مجلد الـ skills عنده، ثم اطلب منه بكلام عادي: «اعمل مراجعة حماية بيانات لهذا المشروع لمصر والسعودية».
 
 الفاحص ومُعِدّ التقرير لا يرسلان شيئاً إلى أي مكان. وعند استخدام الـ skill، يقرأ مساعد البرمجة الكود كما يفعل في أي مهمة أخرى، وفق طريقة ذلك المساعد في التعامل مع البيانات.
 

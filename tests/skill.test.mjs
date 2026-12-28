@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { cpSync, mkdtempSync, readFileSync, rmSync, existsSync } from 'node:fs';
+import { cpSync, mkdtempSync, readFileSync, rmSync, existsSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -49,4 +49,13 @@ test('the profile the skill instructions show is one the report accepts without 
   const answer = /`"(\w+)": "([^"]+)"`/.exec(text);
   const { warnings } = checkProfile({ ...profile, observations, answers: { [answer[1]]: answer[2] } });
   assert.deepEqual(warnings, []);
+});
+
+test('the skill holds no network code', () => {
+  const files = readdirSync(SKILL, { recursive: true }).filter((name) => String(name).endsWith('.mjs'));
+  assert.ok(files.length >= 6);
+  for (const name of files) {
+    const text = readFileSync(join(SKILL, String(name)), 'utf8');
+    assert.doesNotMatch(text, /node:(http2?|https|net|tls|dgram|dns)\b|\bfetch\s*\(|XMLHttpRequest|WebSocket/, `${name} has network code`);
+  }
 });

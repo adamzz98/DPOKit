@@ -1,30 +1,150 @@
 # DPOKit
 
-[العربية](README.ar.md)
+**See what personal data your software holds, who receives it, and what the data-protection law in each Arab country asks for, with the article number next to every rule.**
 
-An open-source toolkit that shows a data protection officer (DPO) what personal data a software project holds, who receives it, and what the data-protection laws of the covered Arab countries ask for, with the article number next to every rule.
+[![tests](https://github.com/adamzz98/DPOKit/actions/workflows/test.yml/badge.svg)](https://github.com/adamzz98/DPOKit/actions/workflows/test.yml)
+![license: MIT](https://img.shields.io/badge/license-MIT-blue)
+![node: 22+](https://img.shields.io/badge/node-22%2B-brightgreen)
+![dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen)
+![countries: 18](https://img.shields.io/badge/countries-18-informational)
 
-A developer runs it on the code. The DPO reads the report.
+[العربية](README.ar.md) · [Sample report (English)](docs/sample/report.en.md) · [Sample report (Arabic)](docs/sample/report.ar.md)
 
-> DPOKit is a technical tool, not legal advice. Its rules are written from official legal texts and have **not yet been reviewed by lawyers**. It never says a project is compliant or non-compliant.
+DPOKit is a free, open-source kit for data protection officers (DPOs) and the developers who work with them. A developer runs it on the code. The DPO reads the report.
+
+> **A technical tool, not legal advice.** The rules are written from official legal texts and have **not yet been reviewed by lawyers**. DPOKit never says a project is compliant or non-compliant. It shows what exists, what is missing from the code, and what a person has to decide.
+
+## The problem
+
+Most Arab countries now have a personal data protection law. Every company ends up with the same three questions:
+
+1. What personal data do we actually collect?
+2. Who receives it?
+3. What does the law ask of us?
+
+The answers sit in two places that rarely meet. The code is understood by the developer. The legal text is understood by the DPO and the lawyer. With AI coding tools the gap is wider: anyone can ship a site in two days with a form that collects names and phone numbers, an ad pixel and a handful of outside services, without noticing that all of it falls under a law.
+
+DPOKit puts the two side by side in one report.
+
+## What you get
+
+A single Markdown report, in Arabic or English, with:
+
+- **An inventory from the code:** stored personal-data fields, forms that collect data, third-party services that receive it, hosting, storage, consent mechanisms and privacy pages, each with the file and line it was seen in.
+- **What code cannot settle:** for example trackers configured in a database or a tag manager, or environment files that were deliberately not read.
+- **What each law asks for,** under the same 14 headings for every country, each rule with its article number, its official source and the date the text was read.
+- **Questions for the DPO** that no scanner can answer (is a DPO appointed? is there a breach procedure?).
+- **Questions for a lawyer** in each country, where the text itself leaves a point open.
+- **A draft record of processing activities** to start from.
+- **What changed** since the previous scan, when you run it again.
+
+An excerpt from the [sample report](docs/sample/report.en.md), built from a made-up test project:
+
+```
+### Stored personal data
+
+| Table     | Field         | Kind                 | Note               | Where                    |
+|-----------|---------------|----------------------|--------------------|--------------------------|
+| `Patient` | `bloodType`   | Health data          | possibly sensitive | `prisma/schema.prisma:3` |
+| `users`   | `national_id` | Government ID number |                    | `db/001_init.sql:20`     |
+| `users`   | `phone`       | Phone number         |                    | `db/001_init.sql:6`      |
+
+### Third parties that receive data
+
+| Service               | Category                 | Evidence                                      |
+|-----------------------|--------------------------|-----------------------------------------------|
+| Meta (Facebook) Pixel | Advertising and tracking | `src/index.html:7`                            |
+| Stripe                | Payments                 | `package.json`                                |
+| SendGrid              | Email and messaging      | `.env.example:2` (weak: only a variable name) |
+
+## 5. What the law asks for: Egypt
+
+### Breach notification
+
+- The controller and the processor, as the case may be, must report a breach of personal
+  data they hold to the Center within seventy-two hours of becoming aware of it; [...]
+  - Reference: Art. 7 — Law No. 151 of 2020 promulgating the Personal Data Protection Law
+  - Deadline: Report to the Center within seventy-two hours of becoming aware [...]
+
+**Question for the DPO:** Is there a written procedure for a data breach? Who notifies
+the regulator and the people affected?
+```
 
 ## Who it is for
 
-- **Data protection officers and privacy teams.** A first inventory of a product's personal data and a per-law checklist with article numbers, without reading the code or interviewing every developer. It gives you the questions to ask and a draft record of processing activities to start from.
-- **Developers and solo builders,** including people who built a site or an app with an AI coding tool and have no privacy background. Before you launch, see what personal data your project collects, which outside services receive it, and what the law in your users' countries asks for.
+- **Data protection officers and privacy teams.** A first inventory of a product's personal data and a per-law checklist with article numbers, without reading the code or interviewing every developer. You start from questions tied to articles, not from a blank page.
+- **Developers and solo builders,** including people who built a site or an app with an AI coding tool and have no privacy background. Before you launch, see what your project collects, which outside services receive it, and what the law in your users' countries asks for.
 
 It is a strong starting point, not the final answer. The decisions stay with the DPO and, where needed, a lawyer.
 
-## What it does
+## Quick start
 
-1. **Understands the project.** Your coding agent reads the code and asks a few questions: what the business does, who it serves, in which countries.
-2. **Scans the code.** A deterministic, offline scanner lists database fields that look like personal data, forms that collect it, third-party services that receive it, storage, hosting, consent mechanisms and privacy pages. It reads no secrets and no stored data, and it changes nothing in your project.
-3. **Reads what a scanner cannot.** The agent follows the scanner's open points, for example trackers configured in a database instead of in code.
-4. **Writes the report.** For each country you operate in: what the law asks for under 14 headings, each rule tied to its article and official source, next to what was found in your project and the questions only the DPO can answer. It ends with a draft record of processing activities.
+Requires Node.js 22 or later. No dependencies, no network, no account. Tested on Windows and Linux.
 
-Run it again later and the report shows what changed since the last scan.
+```
+git clone https://github.com/adamzz98/DPOKit.git
+cd DPOKit
+npm run scan -- /path/to/your/project --out /path/to/your/project/.dpokit/findings.json
+npm run report -- --findings /path/to/your/project/.dpokit/findings.json --countries EG,SA --lang ar --out /path/to/your/project/.dpokit/report.ar.md
+```
 
-To see the output before installing anything, read the sample report built from a made-up test project: [English](docs/sample/report.en.md), [Arabic](docs/sample/report.ar.md).
+| Option | Meaning |
+|---|---|
+| `--countries` | Two-letter codes from the coverage table, comma-separated: `EG,SA,AE` |
+| `--lang` | `ar` (default) or `en` |
+| `--profile` | Optional JSON file describing the business and the DPO's answers (see [the skill instructions](skills/dpokit/SKILL.md)) |
+| `--previous` | Optional earlier `findings.json`, to list what changed |
+
+The scan writes only the file you name with `--out`. It changes nothing else in your project.
+
+## Use it inside a coding agent
+
+DPOKit is also an [Agent Skill](skills/dpokit/SKILL.md). Inside a coding agent the same steps run in a conversation, and the agent does two things the scanner cannot: it asks what the business does and where it operates, and it follows the scanner's open points through the code.
+
+**Claude Code, as a plugin:**
+
+```
+/plugin marketplace add adamzz98/DPOKit
+/plugin install dpokit@dpokit
+```
+
+On recent versions of Claude Code the same in one step: `/plugin install dpokit --marketplace adamzz98/DPOKit`
+
+**Any agent that reads Agent Skills:** copy the [`skills/dpokit`](skills/dpokit) folder into your agent's skills folder (for Claude Code, `.claude/skills/dpokit` inside the project or in your home folder). The folder is self-contained: it holds the instructions, the scanner, the report builder and the law packs.
+
+Then ask in plain words, for example: *"Run a data-protection review of this project for Egypt and Saudi Arabia."*
+
+The scanner and the report builder send nothing anywhere. When you use the skill, your coding agent reads the code as it does for any other task, under that agent's own data handling.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Your project] --> B[Scanner<br/>deterministic, offline]
+    B --> C[findings.json]
+    P[Business profile<br/>and DPO answers] --> D
+    C --> D[Report builder]
+    L[Law packs<br/>18 countries] --> D
+    D --> E[Report for the DPO<br/>Arabic or English]
+```
+
+1. **Understand the project.** What the business does, who it serves, in which countries.
+2. **Scan the code.** A deterministic, offline scanner reads schemas (SQL, Prisma, Laravel, Django, Supabase-style generated types), forms, dependency lists (Node, Python, PHP, Ruby), known service addresses, env templates and hosting config.
+3. **Read what a scanner cannot.** The agent follows the open points, for example trackers loaded at run time.
+4. **Write the report.** For each country: what the law asks for under 14 headings, next to what was found, with the questions only a person can answer.
+
+The 14 headings are the same for every country: scope, lawful basis and consent, data subject rights, data protection officer, registration or licensing, breach notification, cross-border transfer, retention, sensitive data, children's data, direct marketing, records of processing and impact assessments, security measures, and penalties.
+
+## What it will not do
+
+Design rules, each checked by the test suite where a test can check it:
+
+- **It does not change your project.** Tests hash a project before and after a scan.
+- **It does not read secrets.** Real `.env` files are counted and never opened. Only variable names are read from env templates.
+- **It does not read stored data.** It has no database client: it works from code, schema and config.
+- **It does not use the network.** No telemetry, no account. A test fails if network code is ever added to the skill.
+- **It does not run code from the project it scans,** including programs named in that project's git config.
+- **It does not give a verdict.** No "compliant" or "non-compliant", anywhere.
 
 ## Coverage
 
@@ -81,31 +201,17 @@ A country is included only when its official legal text was retrieved and read. 
 
 Free-zone regimes (DIFC, ADGM, QFC) are not covered.
 
-## Use it
-
-Requires Node.js 22 or later. No dependencies, no network, no account. Tested on Windows and Linux.
-
-```
-git clone <this repository>
-cd dpokit
-npm run scan -- /path/to/your/project --out /path/to/your/project/.dpokit/findings.json
-npm run report -- --findings /path/to/your/project/.dpokit/findings.json --countries EG,SA --lang ar --out /path/to/your/project/.dpokit/report.ar.md
-```
-
-As an agent skill, the same steps run inside your coding agent, which also does the reading in step 3. The skill is in [`skills/dpokit`](skills/dpokit/SKILL.md) and follows the Agent Skills format; the repository is also laid out as a Claude Code plugin.
-
-The scanner and the report builder send nothing anywhere. When you use the skill, your coding agent reads the code as it does for any other task, under that agent's own data handling.
-
 ## How the rules are sourced
 
-- Only the official text: from the official gazette, the regulator, or the responsible ministry. Where the official text was read in an official translation, or as a gazette copy hosted by a third party such as a university legal database, the pack and the report say so. Law-firm articles and trackers are used to find a text, never as a source.
-- Every rule carries its article number, the official link, and the date the text was read.
-- Rules are written in our own words. Law texts are not redistributed.
-- A second, independent pass re-reads each cited article against the saved text. Rules that passed are marked `verified`; the table above shows how many did in each country. A rule stays unconfirmed after that pass when the printed text is unclear, contradicts itself, or says different things in its two language versions. Since the third read, a rule is also left unconfirmed when the printed text does not settle who must act, a condition, a period or an amount, even where the rule's wording matches the text. Rules of that last kind are counted in the table under "Matched, text unclear", and the report tells the reader to read the article itself.
-- A third read then went through each law whole, from the text toward the pack, looking for duties the pack had left out and for rules stated more widely or more narrowly than the text prints. A rule it added or changed is marked `verified` only if a further check against the text confirmed it. It also left, for each country, a short list of questions that only a lawyer there can settle; the report prints them. This is a careful reading, not a review by a lawyer. See [docs/law-pack-third-read.md](docs/law-pack-third-read.md).
-- A further independent check then compared, sentence by sentence, every rule the third read had left unchanged with the saved text, in all 18 countries. It found no wrong figure, period or amount. It restored conditions and exceptions that summaries had dropped, fixed places where the Arabic and English summaries said different things, and moved the rules whose printed text is itself unclear to "Matched, text unclear".
-- Every rule stays marked `unreviewed` until a lawyer admitted in that country reviews it.
-- Where the text does not settle something, the pack says `unknown` and why.
+- **Only the official text:** from the official gazette, the regulator, or the responsible ministry. Where the official text was read in an official translation, or as a gazette copy hosted by a third party such as a university legal database, the pack and the report say so. Law-firm articles and trackers are used to find a text, never as a source.
+- **Every rule carries** its article number, the official link, and the date the text was read.
+- **Rules are written in our own words.** Law texts are not redistributed.
+- **A second, independent pass** re-read each cited article against the saved text. Rules that passed are marked `verified`; the table above shows how many did in each country.
+- **A third read** went through each law whole, from the text toward the pack, looking for duties the pack had left out and for rules stated more widely or more narrowly than the text prints. See [docs/law-pack-third-read.md](docs/law-pack-third-read.md).
+- **A further independent check** compared, sentence by sentence, every rule the third read had left unchanged with the saved text, in all 18 countries. It found no wrong figure, period or amount. It restored conditions and exceptions that summaries had dropped, and fixed places where the Arabic and English summaries said different things.
+- **Where the printed text is itself unclear** (who must act, a condition, a period or an amount, or its language versions differ), the rule is counted under "Matched, text unclear" and the report tells the reader to read the article itself.
+- **Where the text does not settle something,** the pack says `unknown` and why.
+- **Every rule stays marked `unreviewed`** until a lawyer admitted in that country reviews it. The reads above are careful readings, not a review by a lawyer.
 
 See [docs/law-pack-guide.md](docs/law-pack-guide.md).
 
@@ -122,8 +228,17 @@ See [docs/law-pack-guide.md](docs/law-pack-guide.md).
 
 ## Contributing
 
-Corrections to a law pack are the most valuable contribution, especially from lawyers and working DPOs: cite the article and the official source. To add or fix a pack, follow [docs/law-pack-guide.md](docs/law-pack-guide.md) and run `npm run validate` and `npm test`.
+Corrections to a law pack are the most valuable contribution, especially from lawyers and working DPOs: cite the article and the official source. Open an issue with the [law correction template](https://github.com/adamzz98/DPOKit/issues/new?template=law-correction.md), or send a pull request.
+
+To add or fix a pack, follow [docs/law-pack-guide.md](docs/law-pack-guide.md), then run:
+
+```
+npm run validate
+npm test
+```
+
+New scanner signatures (a service, a framework, a schema format) are welcome too, each with a test.
 
 ## License
 
-MIT
+[MIT](LICENSE)
