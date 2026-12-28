@@ -96,6 +96,189 @@
     "The Penal Law and sector laws (telecommunications, electronic transactions, cybercrime, banking, health), including the heavier penalties that art. 24 of the Law preserves.",
     "Any text published after Official Gazette issue 1664 of 6 September 2026. The publisher's list of MTCIT ministerial decisions, checked on 27 December 2026, showed no later decision on personal data."
   ],
-  "notes_en": "This pack describes the Personal Data Protection Law (Royal Decree 6/2022) as amended by Royal Decree 68/2026, with the 2024 Executive Regulations. All five texts were read in Arabic from Official Gazette pages. The PDF text layer cannot be extracted (legacy Arabic fonts), so every page was read as an image; .sources/om/notes.md lists each cited article with its gazette page. The ministry's copies of the Law, the 2026 decree and the Regulations were compared with the gazette issues and are the same pages. In force: Royal Decree 6/2022 (Fourth Article) takes effect one year after publication, and the gazette is dated 13 February 2022, so by computation the Law has applied since mid-February 2023; in_force_since is null because the exact day is not printed and depends on how the year is counted. The in_force_since dates of Royal Decree 68/2026 (7 September 2026), Decision 34/2024 (5 February 2024) and Decision 6/2025 (20 January 2025) are computed, not printed: each text says it applies from the day after its publication, and the date given is the day after the gazette cover date. Decision 448/2025 prints its own date, 1 January 2026. Transitional period: Decision 34/2024 gave those covered one year from the Regulations' entry into force to comply; Decision 6/2025 replaced that clause, and only that clause, with two years. No text prints the end of that period; computed from the computed start date of 5 February 2024, it ended on or about 5 February 2026. Royal Decree 68/2026 replaced arts. 2, 3, 7, 10, 14, 15, 22, 25 and 27 of the Law, changed the definitions of health data and controller, defined automated processing, and added arts. 5 bis and 10 bis. Arts. 14 and 15 now deal with other subjects than in 2022 (automated processing and erasure); the old duty to give written notice before processing is gone, and the Ministry's register of controllers and processors is no longer listed in art. 7. The controller is now defined as a legal person. The 2024 Regulations were not updated after the 2026 decree: art. 22 of the Regulations still says written consent for marketing where the Law now says express consent, art. 23 still speaks of auditors accredited and licensed by the Ministry where art. 7(f) of the Law now speaks only of accrediting them, art. 18 still says the controller may refuse erasure in two cases where art. 15 of the Law now says the data must be kept, and the Regulations have no rules on automated decisions. The decree repeals whatever conflicts with it, but no text restates the Regulations, so the summaries show both wordings where they differ. Citation convention: every article is cited under the instrument whose numbering it carries; articles of the Law replaced or added in 2026 are cited under law-6-2022 with a note. Each instrument also has a short issuing part whose articles are numbered in words (First, Second and so on); those are cited with a note that says so. The texts do not use or define the term 'sensitive data' (art. 39(1) of the Regulations only mentions the data's 'degree of sensitivity' as a factor in the transfer assessment), give no age for a child, set no retention period in years and provide no prison sentence. Two passages are reported as printed and flagged in the summaries: art. 30 of the Law (an ambiguous pronoun) and art. 26(1) of the Regulations (a word seems to be missing).",
-  "notes_ar": "تصف هذه الحزمة قانون حماية البيانات الشخصية (المرسوم السلطاني رقم 6/2022) بصيغته المعدلة بالمرسوم السلطاني رقم 68/2026، مع اللائحة التنفيذية الصادرة عام 2024. قُرئت النصوص الخمسة بالعربية من صفحات الجريدة الرسمية. الطبقة النصية في ملفات PDF غير قابلة للاستخراج (خطوط عربية قديمة)، ولذلك قُرئت كل صفحة كصورة، ويذكر الملف .sources/om/notes.md كل مادة مستشهد بها مع رقم صفحتها في الجريدة. قورنت نسخ الوزارة من القانون ومرسوم 2026 واللائحة بأعداد الجريدة الرسمية فتبيّن أنها الصفحات نفسها. السريان: المرسوم السلطاني 6/2022 (المادة الرابعة) يُعمل به بعد انقضاء سنة من تاريخ نشره، وعدد الجريدة مؤرخ في 13 فبراير 2022، فالقانون سارٍ بالحساب منذ منتصف فبراير 2023؛ وتُرك الحقل in_force_since فارغاً لأن اليوم المحدد غير مطبوع ويتوقف على طريقة حساب السنة. تواريخ in_force_since للمرسوم السلطاني 68/2026 (7 سبتمبر 2026) والقرار 34/2024 (5 فبراير 2024) والقرار 6/2025 (20 يناير 2025) محسوبة وليست مطبوعة: فكل نص منها يقضي بالعمل به «من اليوم التالي لتاريخ نشره»، والتاريخ المذكور هو اليوم التالي لتاريخ غلاف عدد الجريدة. أما القرار 448/2025 فينص بنفسه على تاريخه: 1 يناير 2026. مهلة توفيق الأوضاع: منح القرار 34/2024 المخاطبين بأحكام اللائحة عاماً واحداً من تاريخ العمل بها؛ واستبدل القرار 6/2025 هذا النص وحده فجعل المهلة عامين. لا يذكر أي نص تاريخ انتهاء هذه المهلة؛ وبالحساب من تاريخ العمل المحسوب (5 فبراير 2024) تكون قد انتهت في 5 فبراير 2026 أو نحوه. استبدل المرسوم السلطاني 68/2026 المواد 2 و3 و7 و10 و14 و15 و22 و25 و27 من القانون، وغيّر تعريفي البيانات الصحية والمتحكم، وعرّف المعالجة المؤتمتة، وأضاف المادتين 5 مكرراً و10 مكرراً. صارت المادتان 14 و15 تتناولان موضوعين مختلفين عما كانتا عليه عام 2022 (المعالجة المؤتمتة والمحو)؛ وزال واجب الإخطار الكتابي قبل المعالجة، ولم يعد سجل المتحكمين والمعالجين لدى الوزارة مذكوراً في المادة 7. وصار المتحكم معرّفاً بأنه شخص اعتباري. لم تُحدَّث لائحة 2024 بعد مرسوم 2026: فالمادة 22 من اللائحة ما زالت تشترط الموافقة الكتابية للتسويق بينما يشترط القانون الآن الموافقة الصريحة، والمادة 23 ما زالت تتحدث عن مدقق معتمد ومرخص له من الوزارة بينما يقتصر البند (و) من المادة 7 من القانون الآن على اعتماد المدققين، والمادة 18 ما زالت تجيز للمتحكم رفض المحو في حالتين توجب المادة 15 من القانون الآن الاحتفاظ بالبيانات فيهما، ولا تتضمن اللائحة أحكاماً عن القرارات المؤتمتة. يلغي المرسوم كل ما يتعارض معه، لكن لا يوجد نص يعيد صياغة اللائحة، ولذلك تعرض الملخصات الصيغتين حيث تختلفان. طريقة الاستشهاد: تُذكر كل مادة تحت الصك الذي تحمل ترقيمه؛ ومواد القانون المستبدلة أو المضافة عام 2026 تُذكر تحت law-6-2022 مع ملاحظة. ولكل صك جزء إصدار قصير مواده مرقمة بالحروف (الأولى، الثانية، وهكذا)، ويُشار إليها بملاحظة تبيّن ذلك. لا تستعمل النصوص مصطلح «البيانات الحساسة» ولا تعرّفه (تكتفي المادة 39 البند 1 من اللائحة بذكر «درجة حساسية» البيانات ضمن عناصر تقييم النقل)، ولا تحدد سناً للطفل، ولا مدة احتفاظ بالسنوات، ولا تنص على عقوبة سجن. وردت عبارتان كما طُبعتا مع التنبيه إليهما في الملخصات: المادة 30 من القانون (ضمير محتمل المرجع) والمادة 26 البند 1 من اللائحة (يبدو أن كلمة سقطت منها)."
+  "lawyer_questions": [
+    {
+      "question_en": "Is a natural person who runs a business and processes personal data a 'controller' bound by the Law, now that art. 1 defines the controller as the legal person that carries out the processing itself or entrusts it to the processor?",
+      "question_ar": "هل يُعدّ الشخص الطبيعي الذي يزاول نشاطاً ويعالج بيانات شخصية «متحكماً» مخاطباً بأحكام القانون، بعد أن صارت المادة 1 تعرّف المتحكم بأنه الشخص الاعتباري الذي يقوم بالمعالجة بنفسه أو يعهد بها إلى المعالج؟",
+      "articles": [
+        {
+          "instrument": "law-6-2022",
+          "article": "1",
+          "note": "definition of controller, as replaced by art. 1 of the amendments attached to Royal Decree 68/2026"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "3",
+          "note": "item (هـ): processing by a person in a personal or family setting; as replaced by art. 2 of the amendments attached to Royal Decree 68/2026"
+        }
+      ]
+    },
+    {
+      "question_en": "Is a permit from the Ministry required only for processing the categories listed in art. 5 of the Law, or for other processing as well, given that art. 1(3) of the Regulations defines the permit as the Ministry's approval for the controller 'to process personal data' and Decision 448/2025 sets fees for a 'personal data processing permit' without mentioning those categories?",
+      "question_ar": "هل يلزم تصريح الوزارة لمعالجة الفئات المذكورة في المادة 5 من القانون وحدها أم لغيرها أيضاً، والبند 3 من المادة 1 من اللائحة يعرّف التصريح بأنه موافقة الوزارة للمتحكم «لمعالجة البيانات الشخصية»، والقرار 448/2025 يحدد رسوم «تصريح معالجة البيانات الشخصية» دون ذكر تلك الفئات؟",
+      "articles": [
+        {
+          "instrument": "law-6-2022",
+          "article": "5"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "1",
+          "note": "item 3: definition of the permit"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "5"
+        },
+        {
+          "instrument": "md-448-2025",
+          "article": "1",
+          "note": "printed 'المادة الأولى' (First Article): the fee table"
+        }
+      ]
+    },
+    {
+      "question_en": "Do the four cases in which art. 10 bis of the Law allows processing without express consent also remove the express consent that art. 37 of the Regulations requires before a transfer outside Oman, where the definition of processing in art. 1 of the Law mentions moving and transferring data ('عن طريق ... نقلها أو تحويلها') and art. 37 lists only two other exceptions?",
+      "question_ar": "هل تُغني الأحوال الأربعة التي تجيز فيها المادة 10 مكرراً من القانون المعالجة دون موافقة صريحة عن الموافقة الصريحة التي تشترطها المادة 37 من اللائحة قبل النقل إلى خارج السلطنة، وتعريف المعالجة في المادة 1 من القانون يذكر «عن طريق ... نقلها أو تحويلها»، والمادة 37 لا تذكر إلا استثناءين آخرين؟",
+      "articles": [
+        {
+          "instrument": "law-6-2022",
+          "article": "10 bis",
+          "note": "printed '(10) مكررا'; added by art. 4 of the amendments attached to Royal Decree 68/2026"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "1",
+          "note": "definition of processing"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "23"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "37"
+        }
+      ]
+    },
+    {
+      "question_en": "After Royal Decree 68/2026, whose Second Article repeals whatever conflicts with the amendments, do art. 22(1) of the Regulations (written consent for marketing) and art. 18 of the Regulations (the controller may refuse erasure in two cases) still apply as printed, where arts. 22 and 15 of the Law now speak of express consent and of data that must be kept?",
+      "question_ar": "بعد المرسوم السلطاني 68/2026 الذي تلغي مادته الثانية كل ما يخالف التعديلات أو يتعارض معها، هل ما زال البند 1 من المادة 22 من اللائحة (الموافقة الكتابية للتسويق) والمادة 18 من اللائحة (جواز رفض المحو في حالتين) ساريين كما طُبعا، والمادتان 22 و15 من القانون تنصان الآن على الموافقة الصريحة وعلى وجوب الاحتفاظ بالبيانات؟",
+      "articles": [
+        {
+          "instrument": "rd-68-2026",
+          "article": "2",
+          "note": "printed 'المادة الثانية' (Second Article) of the decree"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "22",
+          "note": "as replaced by art. 2 of the amendments attached to Royal Decree 68/2026"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "15",
+          "note": "as replaced by art. 2 of the amendments attached to Royal Decree 68/2026"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "22"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "18"
+        }
+      ]
+    },
+    {
+      "question_en": "Must a breach be reported to the Ministry and to the data subject under arts. 19 and 11(f) of the Law when it does not reach the levels of risk in arts. 30 and 32 of the Regulations, or when it did not involve the 'unlawful access' by which art. 1(5) of the Regulations defines a breach?",
+      "question_ar": "هل يجب إبلاغ الوزارة وإخطار صاحب البيانات بالاختراق بموجب المادة 19 والبند (و) من المادة 11 من القانون إذا لم يبلغ درجات الخطر الواردة في المادتين 30 و32 من اللائحة، أو لم يكن فيه «الدخول غير المشروع» وهو ما يعرّف به البند 5 من المادة 1 من اللائحة الاختراق؟",
+      "articles": [
+        {
+          "instrument": "law-6-2022",
+          "article": "19"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "11",
+          "note": "item (و)"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "1",
+          "note": "item 5: definition of a personal data breach"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "30"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "32"
+        }
+      ]
+    },
+    {
+      "question_en": "Up to what age is a person a 'child' for art. 6 of the Law and arts. 11 to 14 of the Regulations, given that neither text defines the term or states an age?",
+      "question_ar": "حتى أي سن يُعدّ الشخص «طفلاً» في تطبيق المادة 6 من القانون والمواد من 11 إلى 14 من اللائحة، والنصان لا يعرّفان اللفظ ولا يذكران سناً؟",
+      "articles": [
+        {
+          "instrument": "law-6-2022",
+          "article": "6"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "11"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "14"
+        }
+      ]
+    },
+    {
+      "question_en": "When a controller, which art. 1 now defines as a legal person, breaches an article of the Law, is it fined under the article that punishes 'whoever breaches' it (for example 100,000 to 500,000 rials under art. 29 for a transfer abroad) or under art. 30, which fines a legal person 5,000 to 100,000 rials?",
+      "question_ar": "إذا خالف المتحكم، وقد صارت المادة 1 تعرّفه بأنه شخص اعتباري، مادة من مواد القانون، فهل يعاقب بالغرامة الواردة في المادة التي تعاقب «كل من يخالف» تلك المادة (مثلاً من 100000 إلى 500000 ريال في المادة 29 عن النقل إلى الخارج) أم بغرامة المادة 30 المقررة للشخص الاعتباري من 5000 إلى 100000 ريال؟",
+      "articles": [
+        {
+          "instrument": "law-6-2022",
+          "article": "1",
+          "note": "definition of controller, as replaced by art. 1 of the amendments attached to Royal Decree 68/2026"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "29"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "30"
+        }
+      ]
+    },
+    {
+      "question_en": "How do the duties to designate a data protection officer, to obtain a permit and to report breaches apply to a controller with no presence in Oman that processes the personal data of natural persons in Oman, given that art. 2 covers processing done outside Oman and no text mentions a representative?",
+      "question_ar": "كيف تسري واجبات تحديد مسؤول حماية البيانات الشخصية والحصول على التصريح والإبلاغ عن الاختراق على متحكم لا وجود له في السلطنة يعالج بيانات شخصية لأشخاص طبيعيين فيها، والمادة 2 تشمل المعالجة التي تتم خارج السلطنة ولا يذكر أي نص ممثلاً له؟",
+      "articles": [
+        {
+          "instrument": "law-6-2022",
+          "article": "2",
+          "note": "as replaced by art. 2 of the amendments attached to Royal Decree 68/2026"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "20"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "5"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "19"
+        }
+      ]
+    }
+  ],
+  "notes_en": "This pack describes the Personal Data Protection Law (Royal Decree 6/2022) as amended by Royal Decree 68/2026, with the 2024 Executive Regulations. All five texts were read in Arabic from Official Gazette pages. The PDF text layer cannot be extracted (legacy Arabic fonts), so every page was read as an image; .sources/om/notes.md lists each cited article with its gazette page. The ministry's copies of the Law, the 2026 decree and the Regulations were compared with the gazette issues and are the same pages. In force: Royal Decree 6/2022 (Fourth Article) takes effect one year after publication, and the gazette is dated 13 February 2022, so by computation the Law has applied since mid-February 2023; in_force_since is null because the exact day is not printed and depends on how the year is counted. The in_force_since dates of Royal Decree 68/2026 (7 September 2026), Decision 34/2024 (5 February 2024) and Decision 6/2025 (20 January 2025) are computed, not printed: each text says it applies from the day after its publication, and the date given is the day after the gazette cover date. Decision 448/2025 prints its own date, 1 January 2026. Transitional period: Decision 34/2024 gave those covered one year from the Regulations' entry into force to comply; Decision 6/2025 replaced that clause, and only that clause, with two years. No text prints the end of that period; computed from the computed start date of 5 February 2024, it ended on or about 5 February 2026. Royal Decree 68/2026 replaced arts. 2, 3, 7, 10, 14, 15, 22, 25 and 27 of the Law, changed the definitions of health data and controller, defined automated processing, and added arts. 5 bis and 10 bis. Arts. 14 and 15 now deal with other subjects than in 2022 (automated processing and erasure); the old duty to give written notice before processing is gone, and the Ministry's register of controllers and processors is no longer listed in art. 7. The controller is now defined as a legal person. The 2024 Regulations were not updated after the 2026 decree: art. 22 of the Regulations still says written consent for marketing where the Law now says express consent, art. 23 still speaks of auditors accredited and licensed by the Ministry where art. 7(f) of the Law now speaks only of accrediting them, art. 18 still says the controller may refuse erasure in two cases where art. 15 of the Law now says the data must be kept, arts. 4 and 37 still state consent duties without the four exceptions now in art. 10 bis of the Law, and the Regulations have no rules on automated decisions. The decree repeals whatever conflicts with it, but no text restates the Regulations, so the summaries show both wordings where they differ. Citation convention: every article is cited under the instrument whose numbering it carries; articles of the Law replaced or added in 2026 are cited under law-6-2022 with a note. Each instrument also has a short issuing part whose articles are numbered in words (First, Second and so on); those are cited with a note that says so. The texts do not use or define the term 'sensitive data' (art. 39(1) of the Regulations only mentions the data's 'degree of sensitivity' as a factor in the transfer assessment), give no age for a child, set no retention period in years and provide no prison sentence. Two passages are reported as printed and flagged in the summaries: art. 30 of the Law (an ambiguous pronoun) and art. 26(1) of the Regulations (a word seems to be missing).",
+  "notes_ar": "تصف هذه الحزمة قانون حماية البيانات الشخصية (المرسوم السلطاني رقم 6/2022) بصيغته المعدلة بالمرسوم السلطاني رقم 68/2026، مع اللائحة التنفيذية الصادرة عام 2024. قُرئت النصوص الخمسة بالعربية من صفحات الجريدة الرسمية. الطبقة النصية في ملفات PDF غير قابلة للاستخراج (خطوط عربية قديمة)، ولذلك قُرئت كل صفحة كصورة، ويذكر الملف .sources/om/notes.md كل مادة مستشهد بها مع رقم صفحتها في الجريدة. قورنت نسخ الوزارة من القانون ومرسوم 2026 واللائحة بأعداد الجريدة الرسمية فتبيّن أنها الصفحات نفسها. السريان: المرسوم السلطاني 6/2022 (المادة الرابعة) يُعمل به بعد انقضاء سنة من تاريخ نشره، وعدد الجريدة مؤرخ في 13 فبراير 2022، فالقانون سارٍ بالحساب منذ منتصف فبراير 2023؛ وتُرك الحقل in_force_since فارغاً لأن اليوم المحدد غير مطبوع ويتوقف على طريقة حساب السنة. تواريخ in_force_since للمرسوم السلطاني 68/2026 (7 سبتمبر 2026) والقرار 34/2024 (5 فبراير 2024) والقرار 6/2025 (20 يناير 2025) محسوبة وليست مطبوعة: فكل نص منها يقضي بالعمل به «من اليوم التالي لتاريخ نشره»، والتاريخ المذكور هو اليوم التالي لتاريخ غلاف عدد الجريدة. أما القرار 448/2025 فينص بنفسه على تاريخه: 1 يناير 2026. مهلة توفيق الأوضاع: منح القرار 34/2024 المخاطبين بأحكام اللائحة عاماً واحداً من تاريخ العمل بها؛ واستبدل القرار 6/2025 هذا النص وحده فجعل المهلة عامين. لا يذكر أي نص تاريخ انتهاء هذه المهلة؛ وبالحساب من تاريخ العمل المحسوب (5 فبراير 2024) تكون قد انتهت في 5 فبراير 2026 أو نحوه. استبدل المرسوم السلطاني 68/2026 المواد 2 و3 و7 و10 و14 و15 و22 و25 و27 من القانون، وغيّر تعريفي البيانات الصحية والمتحكم، وعرّف المعالجة المؤتمتة، وأضاف المادتين 5 مكرراً و10 مكرراً. صارت المادتان 14 و15 تتناولان موضوعين مختلفين عما كانتا عليه عام 2022 (المعالجة المؤتمتة والمحو)؛ وزال واجب الإخطار الكتابي قبل المعالجة، ولم يعد سجل المتحكمين والمعالجين لدى الوزارة مذكوراً في المادة 7. وصار المتحكم معرّفاً بأنه شخص اعتباري. لم تُحدَّث لائحة 2024 بعد مرسوم 2026: فالمادة 22 من اللائحة ما زالت تشترط الموافقة الكتابية للتسويق بينما يشترط القانون الآن الموافقة الصريحة، والمادة 23 ما زالت تتحدث عن مدقق معتمد ومرخص له من الوزارة بينما يقتصر البند (و) من المادة 7 من القانون الآن على اعتماد المدققين، والمادة 18 ما زالت تجيز للمتحكم رفض المحو في حالتين توجب المادة 15 من القانون الآن الاحتفاظ بالبيانات فيهما، والمادتان 4 و37 ما زالتا تنصان على واجب الحصول على الموافقة دون الأحوال الأربعة الواردة الآن في المادة 10 مكرراً من القانون، ولا تتضمن اللائحة أحكاماً عن القرارات المؤتمتة. يلغي المرسوم كل ما يتعارض معه، لكن لا يوجد نص يعيد صياغة اللائحة، ولذلك تعرض الملخصات الصيغتين حيث تختلفان. طريقة الاستشهاد: تُذكر كل مادة تحت الصك الذي تحمل ترقيمه؛ ومواد القانون المستبدلة أو المضافة عام 2026 تُذكر تحت law-6-2022 مع ملاحظة. ولكل صك جزء إصدار قصير مواده مرقمة بالحروف (الأولى، الثانية، وهكذا)، ويُشار إليها بملاحظة تبيّن ذلك. لا تستعمل النصوص مصطلح «البيانات الحساسة» ولا تعرّفه (تكتفي المادة 39 البند 1 من اللائحة بذكر «درجة حساسية» البيانات ضمن عناصر تقييم النقل)، ولا تحدد سناً للطفل، ولا مدة احتفاظ بالسنوات، ولا تنص على عقوبة سجن. وردت عبارتان كما طُبعتا مع التنبيه إليهما في الملخصات: المادة 30 من القانون (ضمير محتمل المرجع) والمادة 26 البند 1 من اللائحة (يبدو أن كلمة سقطت منها)."
 }

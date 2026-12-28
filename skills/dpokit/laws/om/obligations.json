@@ -42,10 +42,113 @@
       "verification": "verified"
     },
     {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "المتحكم والمعالج. يجوز للمتحكم، في سبيل معالجته للبيانات الشخصية، التعاقد مع المعالج. ويكون المعالج في علاقته بالغير فيما يقدمه من خدمات نائباً عن المتحكم، وذلك في نطاق تطبيق أحكام المسؤولية المدنية والمسؤولية الإدارية أمام الوزارة، ودون إخلال بالمسؤولية الجزائية للمعالج عما يقع منه بالمخالفة للقانون واللائحة. لا تبين النصوص ما يجب أن يتضمنه العقد مع المعالج ولا شكله. ويخاطب القانون المتحكم وحده في بعض مواده (13 الضوابط والإجراءات، 19 الإبلاغ عن الاختراق، 20 مسؤول حماية البيانات الشخصية، 21 السرية، 22 موافقة التسويق، 23 النقل إلى الخارج)، ويخاطب المتحكم والمعالج معاً في مواد أخرى (14 المعالجة المؤتمتة، 15 المحو، 16 المدقق الخارجي، 17 الاحتفاظ بمستندات المعالجة، 18 التعاون مع الوزارة).",
+      "summary_en": "Controller and processor. The controller may contract with a processor to carry out its processing. In its dealings with third parties over the services it provides, the processor stands in for the controller (نائباً عن المتحكم) for the purposes of civil liability and of administrative liability before the Ministry; this is without prejudice to the processor's own criminal liability for what it does in breach of the Law and the Regulations. The texts do not say what the contract with the processor must contain or what form it takes. The Law addresses the controller alone in some articles (13 controls and procedures, 19 breach notification, 20 data protection officer, 21 confidentiality, 22 marketing consent, 23 transfer abroad) and the controller and the processor together in others (14 automated processing, 15 erasure, 16 external auditor, 17 keeping processing documents, 18 cooperating with the Ministry).",
+      "articles": [
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "3"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "1",
+          "note": "definitions of controller (as replaced by art. 1 of the amendments attached to Royal Decree 68/2026) and processor"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "13"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "14",
+          "note": "as replaced by art. 2 of the amendments attached to Royal Decree 68/2026"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "15",
+          "note": "as replaced by art. 2 of the amendments attached to Royal Decree 68/2026"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "16"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "17"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "18"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "19"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "20"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "21"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "22",
+          "note": "as replaced by art. 2 of the amendments attached to Royal Decree 68/2026"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "23"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "مهلة توفيق الأوضاع. أوجب قرار إصدار اللائحة على المخاطبين بأحكامها توفيق أوضاعهم طبقاً لها خلال مدة لا تزيد على عام من تاريخ العمل بها (نص 2024)، ثم استُبدل هذا النص عام 2025 فصارت المدة لا تزيد على عامين من تاريخ العمل باللائحة. يُعمل باللائحة من اليوم التالي لتاريخ نشرها، وعدد الجريدة الرسمية مؤرخ في 4 فبراير 2024؛ فبالحساب تبدأ المهلة في 5 فبراير 2024 وتنتهي في 5 فبراير 2026 أو نحوه، ولا يطبع أي نص تاريخ انتهائها. تتعلق هذه المهلة باللائحة وحدها. أما المرسوم السلطاني 68/2026 فيُعمل به من اليوم التالي لتاريخ نشره ولا يتضمن مهلة لتوفيق الأوضاع مع تعديلاته.",
+      "summary_en": "Transitional period. The decision issuing the Regulations required those the Regulations address to bring their situation into line with them within no more than one year from the date the Regulations came into force (2024 text); that clause was replaced in 2025, and the period became no more than two years from the same date. The Regulations apply from the day after their publication, and the gazette issue is dated 4 February 2024; by computation the period ran from 5 February 2024 and ended on or about 5 February 2026, and no text prints its end date. The period concerns the Regulations only. Royal Decree 68/2026 applies from the day after its publication and gives no period for adjusting to its amendments.",
+      "articles": [
+        {
+          "instrument": "md-6-2025",
+          "article": "1",
+          "note": "printed 'المادة الأولى' (First Article): replaces the Second Article of Ministerial Decision 34/2024, the transitional clause, and prints the new text in full"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "4",
+          "note": "printed 'المادة الرابعة' (Fourth Article) of the issuing decision, not art. 4 of the Regulations: applies from the day after publication"
+        },
+        {
+          "instrument": "rd-68-2026",
+          "article": "3",
+          "note": "printed 'المادة الثالثة' (Third Article) of the decree: applies from the day after publication; the decree has no transitional clause"
+        }
+      ],
+      "deadline": "No more than two years from the date the Regulations came into force (end date computed, not printed: on or about 5 February 2026)",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "لا تجوز معالجة البيانات الشخصية ولا تغيير الغرض من معالجتها إلا في إطار الشفافية والأمانة واحترام كرامة الإنسان، وبعد الحصول على الموافقة الصريحة لصاحب البيانات. وعلى المتحكم أن يثبت هذه الموافقة. يجب أن يكون طلب الموافقة مكتوباً وواضحاً وصريحاً ومفهوماً، وأن يتضمن: بيانات المتحكم والمعالج إن وجد؛ آلية التواصل مع مسؤول حماية البيانات الشخصية؛ أهداف المعالجة وطبيعتها؛ وأي معلومات أخرى لازمة لاستيفاء شروط المعالجة. وتشترط اللائحة للاعتداد بالموافقة أن تصدر من شخص كامل الأهلية، بطريقة واضحة ودون إكراه، وأن تكون كتابية أو إلكترونية أو بأي وسيلة أخرى يحددها المتحكم. لا تلزم الموافقة في الأحوال الآتية: إذا كانت المعالجة تنفيذاً لالتزام قانوني على المتحكم بموجب قانون أو حكم أو أمر أو قرار من المحكمة؛ إذا كانت البيانات متاحة للجمهور وبما لا يخالف القانون؛ لحماية مصلحة حيوية لصاحب البيانات عند تعذر الاتصال به؛ إذا كانت المعالجة تنفيذاً لعقد يكون صاحب البيانات طرفاً فيه، بشرط أن ينص العقد على أن المعالجة تتم وفقاً للقانون. لصاحب البيانات أن يلغي موافقته دون مساس بالمعالجات التي تمت قبل الإلغاء. وعلى المتحكم ضمان سرية البيانات الشخصية وعدم نشرها إلا بموافقة مسبقة من صاحبها.",
-      "summary_en": "Personal data may be processed, and the purpose of processing may be changed, only with transparency, honesty and respect for human dignity, and after the data subject's express consent. The controller must prove that consent. The request for consent must be written, clear, explicit and easy to understand, and must state: the details of the controller and of the processor if there is one; how to reach the data protection officer; the aims and nature of the processing; and any other information needed to meet the processing conditions. Under the Regulations, consent counts only if it comes from a person with full legal capacity, is given clearly and without coercion, and is written, electronic or given by another means the controller sets. Consent is not needed where: the processing carries out a legal obligation on the controller under a law, judgment, order or court decision; the data is publicly available and the processing does not breach the Law; a vital interest of the data subject must be protected and they cannot be reached; or the processing performs a contract to which the data subject is party, provided the contract says that processing follows the Law. The data subject may withdraw consent; processing done before the withdrawal is not affected. The controller must keep personal data confidential and not publish it without the data subject's prior consent.",
+      "summary_ar": "لا تجوز معالجة البيانات الشخصية ولا تغيير الغرض من معالجتها إلا في إطار الشفافية والأمانة واحترام كرامة الإنسان، وبعد الحصول على الموافقة الصريحة لصاحب البيانات. وعلى المتحكم أن يثبت هذه الموافقة. يجب أن يكون طلب الموافقة مكتوباً وواضحاً وصريحاً ومفهوماً، وأن يتضمن: بيانات المتحكم والمعالج إن وجد؛ آلية التواصل مع مسؤول حماية البيانات الشخصية؛ أهداف المعالجة وطبيعتها؛ وأي معلومات أخرى لازمة لاستيفاء شروط المعالجة. وتشترط اللائحة للاعتداد بالموافقة أن تصدر من شخص كامل الأهلية، بطريقة واضحة ودون إكراه، وأن تكون كتابية أو إلكترونية أو بأي وسيلة أخرى يحددها المتحكم. لا تلزم الموافقة في الأحوال الآتية: إذا كانت المعالجة تنفيذاً لالتزام قانوني على المتحكم بموجب قانون أو حكم أو أمر أو قرار من المحكمة؛ إذا كانت البيانات متاحة للجمهور وبما لا يخالف القانون؛ لحماية مصلحة حيوية لصاحب البيانات عند تعذر الاتصال به؛ إذا كانت المعالجة تنفيذاً لعقد يكون صاحب البيانات طرفاً فيه، بشرط أن ينص العقد على أن المعالجة تتم وفقاً للقانون. وهذه الأحوال الأربعة أضافها القانون عام 2026 (المادة 10 مكرراً)؛ أما المادة 4 من لائحة 2024 فتنص على التزام المتحكم بالحصول على الموافقة الصريحة قبل المعالجة دون أن تذكر استثناءً، ولم يصدر نص يعيد صياغتها. لصاحب البيانات أن يلغي موافقته دون مساس بالمعالجات التي تمت قبل الإلغاء. وعلى المتحكم ضمان سرية البيانات الشخصية وعدم نشرها إلا بموافقة مسبقة من صاحبها.",
+      "summary_en": "Personal data may be processed, and the purpose of processing may be changed, only with transparency, honesty and respect for human dignity, and after the data subject's express consent. The controller must prove that consent. The request for consent must be written, clear, explicit and easy to understand, and must state: the details of the controller and of the processor if there is one; how to reach the data protection officer; the aims and nature of the processing; and any other information needed to meet the processing conditions. Under the Regulations, consent counts only if it comes from a person with full legal capacity, is given clearly and without coercion, and is written, electronic or given by another means the controller sets. Consent is not needed where: the processing carries out a legal obligation on the controller under a law, judgment, order or court decision; the data is publicly available and the processing does not breach the Law; a vital interest of the data subject must be protected and they cannot be reached; or the processing performs a contract to which the data subject is party, provided the contract says that processing follows the Law. These four cases were added to the Law in 2026 (art. 10 bis); art. 4 of the 2024 Regulations states the controller's duty to obtain express consent before processing and mentions no exception, and no text has restated it. The data subject may withdraw consent; processing done before the withdrawal is not affected. The controller must keep personal data confidential and not publish it without the data subject's prior consent.",
       "articles": [
         {
           "instrument": "law-6-2022",
@@ -68,7 +171,8 @@
         },
         {
           "instrument": "exec-reg-34-2024",
-          "article": "4"
+          "article": "4",
+          "note": "2024 text, not updated after Royal Decree 68/2026: states the duty to obtain express consent before processing and mentions no exception"
         }
       ],
       "deadline": null,
@@ -78,7 +182,7 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
@@ -331,8 +435,8 @@
     {
       "category": "breach_notification",
       "status": "found",
-      "summary_ar": "إبلاغ الوزارة. عند حدوث اختراق للبيانات الشخصية يؤدي إلى تدميرها أو تغييرها أو الإفصاح عنها أو الوصول إليها أو معالجتها بصورة غير قانونية، يلتزم المتحكم بإبلاغ الوزارة. يُقدَّم البلاغ إلى الإدارة المختصة خلال مدة لا تتجاوز 72 ساعة من وقت علم المتحكم بالاختراق إذا كان من شأنه أن يؤدي إلى خطر يهدد حقوق أصحاب البيانات. ويذكر البلاغ على الأقل: طبيعة البيانات المخترقة ونتائج الاختراق؛ وسيلة الاتصال بالمتحكم أو بنقطة اتصال أخرى؛ الآثار المحتملة؛ ما سيتخذه المتحكم من إجراءات تصحيحية وتدابير فنية وتنظيمية، ومنها تدابير التخفيف عند الضرورة؛ وما اتخذه فعلاً منذ علمه بالاختراق وقبل الإبلاغ. للإدارة المختصة توثيق البلاغ في سجلها، وتقييم الإجراءات المتخذة، والتوجيه بإخطار صاحب البيانات، وتقديم التوجيه أو الدعم. وعلى المتحكم توثيق كل اختراق وأسبابه ونتائجه والإجراءات التصحيحية في سجل أنشطة المعالجة، والاحتفاظ بذلك للمدة التي تحددها الإدارة المختصة.",
-      "summary_en": "Report to the Ministry. When personal data is breached in a way that leads to its destruction, alteration, disclosure, access or unlawful processing, the controller must inform the Ministry. The report goes to the competent department within 72 hours of the controller learning of the breach, where the breach could lead to a risk that threatens the rights of data subjects. It must at least: describe the nature of the breached data and the consequences of the breach; give the contact details of the controller or another contact point; describe the likely effects; set out the corrective, technical and organisational measures the controller will take, including measures to limit harm where needed; and set out what the controller did on learning of the breach and before reporting. The department may log the report, assess the measures taken, direct the controller to notify data subjects, and give guidance or support. The controller must document each breach, its causes, its consequences and the corrective measures in its record of processing activities, and keep that documentation for the period the department sets.",
+      "summary_ar": "إبلاغ الوزارة. عند حدوث اختراق للبيانات الشخصية يؤدي إلى تدميرها أو تغييرها أو الإفصاح عنها أو الوصول إليها أو معالجتها بصورة غير قانونية، يلتزم المتحكم بإبلاغ الوزارة (المادة 19 من القانون، وهي لا تحدد مدة ولا درجة خطر وتحيل إلى اللائحة). وتعرّف اللائحة اختراق البيانات الشخصية بأنه الدخول غير المشروع إليها بشكل يؤدي إلى هذه النتائج. وبحسب المادة 30 من اللائحة يُقدَّم البلاغ إلى الإدارة المختصة خلال مدة لا تتجاوز 72 ساعة من وقت علم المتحكم بالاختراق إذا كان من شأنه أن يؤدي إلى خطر يهدد حقوق أصحاب البيانات. ويذكر البلاغ على الأقل: طبيعة البيانات المخترقة ونتائج الاختراق؛ وسيلة الاتصال بالمتحكم أو بنقطة اتصال أخرى؛ الآثار المحتملة؛ ما سيتخذه المتحكم من إجراءات تصحيحية أو تدابير فنية وتنظيمية، ومنها تدابير التخفيف عند الضرورة؛ وما اتخذه فعلاً منذ علمه بالاختراق وقبل الإبلاغ. للإدارة المختصة توثيق البلاغ في سجلها، وتقييم الإجراءات المتخذة، والتوجيه بإخطار صاحب البيانات، وتقديم التوجيه أو الدعم. وعلى المتحكم توثيق كل اختراق وأسبابه ونتائجه والإجراءات التصحيحية في سجل أنشطة المعالجة، والاحتفاظ بذلك للمدة التي تحددها الإدارة المختصة.",
+      "summary_en": "Report to the Ministry. When personal data is breached in a way that leads to its destruction, alteration, disclosure, access or unlawful processing, the controller must inform the Ministry (Law art. 19, which sets no period and no level of risk and leaves the rules to the Regulations). The Regulations define a personal data breach as unlawful access to personal data that leads to those results. Under art. 30 of the Regulations the report goes to the competent department within 72 hours of the controller learning of the breach, where the breach could lead to a risk that threatens the rights of data subjects. It must at least: describe the nature of the breached data and the consequences of the breach; give the contact details of the controller or another contact point; describe the likely effects; set out the corrective actions or the technical and organisational measures the controller will take, including measures to limit harm where needed; and set out what the controller did on learning of the breach and before reporting. The department may log the report, assess the measures taken, direct the controller to notify data subjects, and give guidance or support. The controller must document each breach, its causes, its consequences and the corrective measures in its record of processing activities, and keep that documentation for the period the department sets.",
       "articles": [
         {
           "instrument": "law-6-2022",
@@ -356,8 +460,8 @@
           "article": "33"
         }
       ],
-      "deadline": "72 hours from the time the controller learns of the breach",
-      "threshold": "Breach that could lead to a risk threatening the rights of data subjects",
+      "deadline": "72 hours from the time the controller learns of the breach (Regulations art. 30; Law art. 19 states no period)",
+      "threshold": "Regulations art. 30: breach that could lead to a risk threatening the rights of data subjects; Law art. 19 states no level of risk",
       "applies_to": [
         "controller",
         "regulator"
@@ -368,8 +472,8 @@
     {
       "category": "breach_notification",
       "status": "found",
-      "summary_ar": "إخطار صاحب البيانات. لصاحب البيانات الشخصية الحق في أن يُخطَر بأي اختراق أو انتهاك لبياناته وبما اتُّخذ من إجراءات في هذا الشأن. ويلتزم المتحكم بإخطاره خلال مدة لا تتجاوز 72 ساعة من علمه بالاختراق إذا كان من شأن الاختراق أن يسبب ضرراً جسيماً أو مخاطر عالية على صاحب البيانات. ويجب أن يتضمن الإخطار: نوع الاختراق وطبيعته؛ تفاصيل البيانات الشخصية التي تعرضت للاختراق؛ وتوصيات للحد من آثار الاختراق أو التخفيف منها إن تطلب الأمر. وللإدارة المختصة كذلك أن توجه المتحكم بإخطار صاحب البيانات بالاختراق.",
-      "summary_en": "Notice to the data subject. The data subject has the right to be told of any breach of their data and of the action taken. The controller must notify the data subject within 72 hours of learning of the breach where it could cause serious harm or high risks to that person. The notice must state: the type and nature of the breach; the details of the personal data affected; and, if needed, recommendations for limiting or reducing the effects. The competent department may also direct the controller to notify the data subject of a breach.",
+      "summary_ar": "إخطار صاحب البيانات. لصاحب البيانات الشخصية الحق في أن يُخطَر بأي اختراق أو انتهاك لبياناته وبما اتُّخذ من إجراءات في هذا الشأن. وبحسب المادة 32 من اللائحة يلتزم المتحكم بإخطاره خلال مدة لا تتجاوز 72 ساعة من علمه بالاختراق إذا كان من شأن الاختراق أن يسبب ضرراً جسيماً أو مخاطر عالية على صاحب البيانات. ويجب أن يتضمن الإخطار: نوع الاختراق وطبيعته؛ تفاصيل البيانات الشخصية التي تعرضت للاختراق؛ وتوصيات للحد من آثار الاختراق أو التخفيف منها إن تطلب الأمر. وللإدارة المختصة كذلك أن توجه المتحكم بإخطار صاحب البيانات بالاختراق.",
+      "summary_en": "Notice to the data subject. The data subject has the right to be told of any breach or violation of their data and of the action taken. Under art. 32 of the Regulations the controller must notify the data subject within 72 hours of learning of the breach where it could cause serious harm or high risks to that person. The notice must state: the type and nature of the breach; the details of the personal data affected; and, if needed, recommendations for limiting or reducing the effects. The competent department may also direct the controller to notify the data subject of a breach.",
       "articles": [
         {
           "instrument": "law-6-2022",
@@ -390,8 +494,8 @@
           "note": "item 2: the department may direct notification"
         }
       ],
-      "deadline": "72 hours from the time the controller learns of the breach",
-      "threshold": "Breach that could cause serious harm or high risks to the data subject",
+      "deadline": "72 hours from the time the controller learns of the breach (Regulations art. 32; Law art. 19 states no period)",
+      "threshold": "Regulations art. 32: breach that could cause serious harm or high risks to the data subject; Law art. 19 states no level of risk",
       "applies_to": [
         "controller",
         "data_subject"
@@ -402,8 +506,8 @@
     {
       "category": "cross_border_transfer",
       "status": "found",
-      "summary_ar": "يجوز للمتحكم نقل البيانات الشخصية والسماح بتحويلها خارج حدود سلطنة عُمان وفقاً للضوابط الواردة في اللائحة، مع عدم الإخلال باختصاصات مركز الدفاع الإلكتروني. ويُحظر النقل إذا تمت معالجة البيانات بالمخالفة للقانون أو كان من شأن النقل إلحاق ضرر بصاحب البيانات. قبل النقل أو التحويل يلتزم المتحكم بالآتي: الحصول على الموافقة الصريحة لصاحب البيانات؛ ألا يترتب على النقل مساس بالأمن الوطني أو المصالح العليا للدولة؛ ضمان أن لدى جهة المعالجة الخارجية قدراً كافياً من الحماية لا يقل عن مستوى الحماية المقرر في القانون واللائحة؛ وإجراء تقييم لمستوى الحماية لدى تلك الجهة ولمخاطر النقل. يتضمن التقييم على الأخص: طبيعة البيانات وحجمها ودرجة حساسيتها؛ الغرض من المعالجة ونطاقها والجهات التي ستُشارَك معها البيانات؛ المدة الزمنية للمعالجة ومدى تكرارها؛ مراحل النقل والدول التي قد تمر بها البيانات ووجهتها النهائية؛ والآثار والمخاطر على صاحب البيانات. لا تُشترط الموافقة إذا كان النقل تنفيذاً لالتزام دولي بموجب اتفاقية تكون السلطنة طرفاً فيها، أو تم بطريقة تخفي هوية صاحب البيانات وتمنع التعرف عليه. للوزارة طلب نسخة من تقرير التقييم، ولها وقف تحويل البيانات إلى دولة أخرى أو منظمة دولية. ويجب أن تشمل ضوابط المتحكم إجراءات نقل البيانات وتحويلها، وأن يبين سجل أنشطة المعالجة حركة البيانات عبر الحدود.",
-      "summary_en": "The controller may transfer personal data outside Oman under the conditions in the Regulations, without prejudice to the powers of the Cyber Defence Centre. Transfer is forbidden if the data was processed in breach of the Law or if the transfer would harm the data subject. Before a transfer the controller must: obtain the data subject's express consent; make sure the transfer does not affect national security or the higher interests of the State; make sure the foreign party that will process the data offers adequate protection, not lower than the level under the Law and the Regulations; and assess that party's level of protection and the risks of the transfer. The assessment covers in particular: the nature, volume and sensitivity of the data; the purpose and scope of the processing and who the data will be shared with; how long and how often the processing will take place; the stages of the transfer, the countries the data may pass through and its final destination; and the effects and risks for the data subject. Consent is not required where the transfer carries out an international obligation under an agreement to which Oman is party, or where the data is transferred in a way that hides the data subject's identity and prevents them being identified. The Ministry may ask for a copy of the assessment report and may stop a transfer to another state or an international organisation. The controller's own procedures must include rules for transferring data, and the record of processing activities must show cross-border movements.",
+      "summary_ar": "يجوز للمتحكم نقل البيانات الشخصية والسماح بتحويلها خارج حدود سلطنة عُمان وفقاً للضوابط الواردة في اللائحة، مع عدم الإخلال باختصاصات مركز الدفاع الإلكتروني. ويُحظر النقل إذا تمت معالجة البيانات بالمخالفة للقانون أو كان من شأنها إلحاق ضرر بصاحب البيانات (الضمير في النص مؤنث، فيعود على البيانات أو معالجتها لا على لفظ النقل). قبل النقل أو التحويل يلتزم المتحكم بالآتي: الحصول على الموافقة الصريحة لصاحب البيانات؛ ألا يترتب على النقل مساس بالأمن الوطني أو المصالح العليا للدولة؛ ضمان أن لدى جهة المعالجة الخارجية قدراً كافياً من الحماية لا يقل عن مستوى الحماية المقرر في القانون واللائحة. وعلى المتحكم كذلك إجراء تقييم لمستوى الحماية لدى تلك الجهة ولمخاطر النقل (المادة 39 من اللائحة، وليس فيها لفظ «قبل»). يتضمن التقييم على الأخص: طبيعة البيانات وحجمها ودرجة حساسيتها؛ الغرض من المعالجة ونطاقها والجهات التي ستُشارَك معها البيانات؛ المدة الزمنية للمعالجة ومدى تكرارها؛ مراحل النقل والدول التي قد تمر بها البيانات ووجهتها النهائية؛ والآثار والمخاطر على صاحب البيانات. لا تُشترط الموافقة إذا كان النقل تنفيذاً لالتزام دولي بموجب اتفاقية تكون السلطنة طرفاً فيها، أو تم بطريقة تخفي هوية صاحب البيانات وتمنع التعرف عليه. وهذه أحكام المادة 37 من لائحة 2024. أما المادة 10 مكرراً التي أضيفت إلى القانون عام 2026 فتجيز معالجة البيانات الشخصية دون الموافقة الصريحة في أربع أحوال (التزام قانوني، بيانات متاحة للجمهور، مصلحة حيوية، عقد)، وتعريف «المعالجة» في المادة 1 من القانون ينتهي بعبارة «أو الإفصاح عنها، عن طريق إرسالها أو توزيعها أو نقلها أو تحويلها أو إتاحتها بوسائل أخرى»؛ وقد صيغت المادة 10 مكرراً استثناءً من المادة 10 ولا تذكر المادة 23 ولا النقل إلى الخارج. لا يبين أي نص كيف يجتمع الحكمان. للوزارة طلب نسخة من تقرير التقييم، ولها وقف تحويل البيانات إلى دولة أخرى أو منظمة دولية. ويجب أن تشمل ضوابط المتحكم إجراءات نقل البيانات وتحويلها، وأن يبين سجل أنشطة المعالجة حركة البيانات عبر الحدود.",
+      "summary_en": "The controller may transfer personal data outside Oman under the conditions in the Regulations, without prejudice to the powers of the Cyber Defence Centre. Transfer is forbidden if the data was processed in breach of the Law or if they would harm the data subject (the printed pronoun is feminine: it fits the data or their processing, not the word 'transfer'). Before a transfer the controller must: obtain the data subject's express consent; make sure the transfer does not affect national security or the higher interests of the State; and make sure the foreign party that will process the data offers adequate protection, not lower than the level under the Law and the Regulations. The controller must also assess that party's level of protection and the risks of the transfer (art. 39 of the Regulations, which does not print 'before'). The assessment covers in particular: the nature, volume and sensitivity of the data; the purpose and scope of the processing and who the data will be shared with; how long and how often the processing will take place; the stages of the transfer, the countries the data may pass through and its final destination; and the effects and risks for the data subject. Consent is not required where the transfer carries out an international obligation under an agreement to which Oman is party, or where the data is transferred in a way that hides the data subject's identity and prevents them being identified. Those are the terms of art. 37 of the 2024 Regulations. Art. 10 bis, added to the Law in 2026, allows personal data to be processed without express consent in four cases (legal obligation, publicly available data, vital interest, contract), and the definition of 'processing' in art. 1 of the Law ends with the words 'or disclosing it, by way of sending it, distributing it, moving it, transferring it or making it available by other means' (نقلها أو تحويلها); art. 10 bis is worded as an exception to art. 10 and mentions neither art. 23 nor transfers abroad. No text says how the two fit together. The Ministry may ask for a copy of the assessment report and may stop a transfer to another state or an international organisation. The controller's own procedures must include rules for transferring data, and the record of processing activities must show cross-border movements.",
       "articles": [
         {
           "instrument": "law-6-2022",
@@ -439,6 +543,16 @@
           "instrument": "exec-reg-34-2024",
           "article": "28",
           "note": "items 7 and 8: transfers in the record of processing"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "10 bis",
+          "note": "printed '(10) مكررا'; added by art. 4 of the amendments attached to Royal Decree 68/2026: four cases of processing without express consent, worded as an exception to art. 10"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "1",
+          "note": "definition of processing, which ends 'أو الإفصاح عنها، عن طريق إرسالها أو توزيعها أو نقلها أو تحويلها أو إتاحتها بوسائل أخرى'"
         }
       ],
       "deadline": null,
@@ -448,7 +562,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "retention",
@@ -643,6 +757,42 @@
       "verification": "verified"
     },
     {
+      "category": "records_of_processing",
+      "status": "found",
+      "summary_ar": "تحديد المخاطر والتقييم. لا تستعمل النصوص مصطلح «تقييم الأثر»، ولا توجب الرجوع إلى الوزارة قبل المعالجة، عدا التصريح المنصوص عليه في المادة 5 من القانون والمادة 5 من اللائحة (انظر التسجيل والترخيص). يجب أن تشمل ضوابط المتحكم وإجراءاته تحديد المخاطر التي قد تقع على صاحب البيانات جراء المعالجة. وعند نقل البيانات أو تحويلها إلى خارج السلطنة يجب على المتحكم إجراء تقييم لمستوى الحماية الذي توفره جهة المعالجة الخارجية ولمخاطر النقل أو التحويل، وللوزارة طلب نسخة من تقرير التقييم.",
+      "summary_en": "Risk identification and assessment. The texts do not use the term 'impact assessment' and do not require the Ministry to be consulted before processing, apart from the permit rule in art. 5 of the Law and art. 5 of the Regulations (see registration and licensing). The controller's controls and procedures must cover identifying the risks the processing may cause to the data subject. For a transfer of data outside Oman the controller must assess the level of protection offered by the foreign processing party and the risks of the transfer, and the Ministry may ask for a copy of the assessment report.",
+      "articles": [
+        {
+          "instrument": "law-6-2022",
+          "article": "13",
+          "note": "item (أ): identifying the risks to the data subject"
+        },
+        {
+          "instrument": "law-6-2022",
+          "article": "5"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "5"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "39"
+        },
+        {
+          "instrument": "exec-reg-34-2024",
+          "article": "40"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
       "category": "security_measures",
       "status": "found",
       "summary_ar": "يلتزم المتحكم بوضع الضوابط والإجراءات الواجب الالتزام بها عند معالجة البيانات الشخصية، ويجب أن تشمل على وجه الخصوص: تحديد المخاطر التي قد تقع على صاحب البيانات جراء المعالجة؛ إجراءات وضوابط نقل البيانات وتحويلها؛ والتدابير الفنية والإجرائية لضمان تنفيذ المعالجة وفقاً للقانون. ويلتزم المتحكم بضمان سرية البيانات الشخصية، وتوجب اللائحة لذلك: (1) وضع الأنظمة الإلكترونية واستخدامها وتفعيلها «من» الوصول غير المشروع إلى البيانات أو تسريبها أو العبث بها أو إساءة استخدامها؛ هكذا طُبع النص، ويبدو أن كلمة مثل «للحماية» سقطت منه، ويُقرأ هنا على أنه أنظمة تقي من هذه الأمور؛ (2) وضع أنظمة لاستعادة البيانات عند وقوع حادث مادي أو تقني؛ (3) وجود عمليات اختبار لفعالية الإجراءات التقنية لديه. وعند استخدام المعالجة المؤتمتة يلتزم المتحكم والمعالج باتخاذ الإجراءات والتدابير المناسبة لحماية خصوصية البيانات وسريتها. وعلى المتحكم الذي يطلب تصريحاً أن يرفق التدابير الاحترازية المعتمدة لديه عند حدوث اختراق. لا تسمي النصوص معياراً تقنياً بعينه مثل التشفير أو شهادة مطابقة.",
@@ -718,8 +868,8 @@
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "الغرامات المقررة في القانون (بالريال العماني)، مع عدم الإخلال بأي عقوبة أشد في قانون الجزاء أو أي قانون آخر؛ ولا ينص القانون نفسه على عقوبة سجن. من 500 إلى 2000: مخالفة المادة 10 (الموافقة وطلب الموافقة). من 1000 إلى 5000: مخالفة المواد 15 (المحو عند انتهاء الغرض) أو 16 (المدقق الخارجي) أو 17 (الاحتفاظ بمستندات المعالجة) أو 18 (التعاون مع الوزارة) أو 20 (مسؤول حماية البيانات الشخصية) أو 22 (موافقة التسويق). من 5000 إلى 10000: مخالفة المادتين 13 (الضوابط والإجراءات) أو 14 (المعالجة المؤتمتة). من 15000 إلى 20000: مخالفة المواد 5 (تصريح الفئات المحددة) أو 6 (بيانات الطفل) أو 19 (الإبلاغ عن الاختراق) أو 21 (السرية). من 100000 إلى 500000: مخالفة المادة 23 (نقل البيانات خارج السلطنة). يعاقب الشخص الاعتباري بغرامة من 5000 إلى 100000 إذا ارتُكبت الجريمة باسمه أو لحسابه من رئيس أو أحد أعضاء مجلس إدارته أو مديره أو أي مسؤول آخر، وكان ذلك بموافقة أو تستر أو إهمال جسيم، مع بقاء المسؤولية الجزائية للأشخاص الطبيعيين؛ والضمير في عبارة المادة 30 المطبوعة («بموافقته ... أو إهمال جسيم منه») يحتمل أن يعود على الشخص الاعتباري أو على المسؤول، ولا يحسم هذا الملخص ذلك. وللمحكمة أن تحكم إضافة إلى الغرامة بمصادرة الأدوات التي استُعملت في ارتكاب الجريمة. استُبدلت المادتان 25 و27 عام 2026، وصارت المادة 26 تحيل إلى المادتين 15 و22 بصيغتيهما الجديدتين.",
-      "summary_en": "Fines set by the Law (in Omani rials), without prejudice to any heavier penalty in the Penal Law or another law; the Law itself provides no prison sentence. 500 to 2,000: breach of art. 10 (consent and the consent request). 1,000 to 5,000: breach of arts. 15 (erasure when the purpose ends), 16 (external auditor), 17 (keeping processing documents), 18 (cooperating with the Ministry), 20 (data protection officer) or 22 (marketing consent). 5,000 to 10,000: breach of arts. 13 (controls and procedures) or 14 (automated processing). 15,000 to 20,000: breach of arts. 5 (permit for the listed categories), 6 (children's data), 19 (breach notification) or 21 (confidentiality). 100,000 to 500,000: breach of art. 23 (transfer outside Oman). A legal person is fined 5,000 to 100,000 where the offence was committed in its name or on its behalf by its chairman, a board member, its manager or another officer, where there was consent, cover-up or gross negligence; the natural persons remain criminally liable. As printed, the pronoun in art. 30 ('with his/its consent ... or gross negligence on his/its part') can refer to the legal person or to the officer, and this summary does not settle which. The court may also order confiscation of the tools used to commit the offence. Arts. 25 and 27 were replaced in 2026, and art. 26 now points to arts. 15 and 22 in their new wording.",
+      "summary_ar": "الغرامات المقررة في القانون (بالريال العماني)، مع عدم الإخلال بأي عقوبة أشد في قانون الجزاء أو أي قانون آخر؛ ولا ينص القانون نفسه على عقوبة سجن. وتعاقب كل مادة من مواد الغرامات الآتية «كل من يخالف» أحكام المواد التي تذكرها، دون أن تسمي المتحكم أو المعالج، ويسمي القانون هذه الأفعال «جرائم» (المادة 24). من 500 إلى 2000: مخالفة المادة 10 (الموافقة وطلب الموافقة). من 1000 إلى 5000: مخالفة المواد 15 (المحو عند انتهاء الغرض) أو 16 (المدقق الخارجي) أو 17 (الاحتفاظ بمستندات المعالجة) أو 18 (التعاون مع الوزارة) أو 20 (مسؤول حماية البيانات الشخصية) أو 22 (موافقة التسويق). من 5000 إلى 10000: مخالفة المادتين 13 (الضوابط والإجراءات) أو 14 (المعالجة المؤتمتة). من 15000 إلى 20000: مخالفة المواد 5 (تصريح الفئات المحددة) أو 6 (بيانات الطفل) أو 19 (الإبلاغ عن الاختراق) أو 21 (السرية). من 100000 إلى 500000: مخالفة المادة 23 (نقل البيانات خارج السلطنة). يعاقب الشخص الاعتباري بغرامة من 5000 إلى 100000 إذا ارتُكبت الجريمة باسمه أو لحسابه من رئيس أو أحد أعضاء مجلس إدارته أو مديره أو أي مسؤول آخر، وكان ذلك بموافقة أو تستر أو إهمال جسيم، مع بقاء المسؤولية الجزائية للأشخاص الطبيعيين؛ والضمير في عبارة المادة 30 المطبوعة («بموافقته ... أو إهمال جسيم منه») يحتمل أن يعود على الشخص الاعتباري أو على المسؤول، ولا يحسم هذا الملخص ذلك. وللمحكمة أن تحكم إضافة إلى الغرامة بمصادرة الأدوات التي استُعملت في ارتكاب الجريمة. استُبدلت المادتان 25 و27 عام 2026، وصارت المادة 26 تحيل إلى المادتين 15 و22 بصيغتيهما الجديدتين.",
+      "summary_en": "Fines set by the Law (in Omani rials), without prejudice to any heavier penalty in the Penal Law or another law; the Law itself provides no prison sentence. Each fine article below punishes 'whoever breaches' (كل من يخالف) the articles it names, without naming the controller or the processor, and the Law calls these acts offences (art. 24). 500 to 2,000: breach of art. 10 (consent and the consent request). 1,000 to 5,000: breach of arts. 15 (erasure when the purpose ends), 16 (external auditor), 17 (keeping processing documents), 18 (cooperating with the Ministry), 20 (data protection officer) or 22 (marketing consent). 5,000 to 10,000: breach of arts. 13 (controls and procedures) or 14 (automated processing). 15,000 to 20,000: breach of arts. 5 (permit for the listed categories), 6 (children's data), 19 (breach notification) or 21 (confidentiality). 100,000 to 500,000: breach of art. 23 (transfer outside Oman). A legal person is fined 5,000 to 100,000 where the offence was committed in its name or on its behalf by its chairman, a board member, its manager or another officer, where there was consent, cover-up or gross negligence; the natural persons remain criminally liable. As printed, the pronoun in art. 30 ('with his/its consent ... or gross negligence on his/its part') can refer to the legal person or to the officer, and this summary does not settle which. The court may also order confiscation of the tools used to commit the offence. Arts. 25 and 27 were replaced in 2026, and art. 26 now points to arts. 15 and 22 in their new wording.",
       "articles": [
         {
           "instrument": "law-6-2022",
@@ -764,7 +914,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
