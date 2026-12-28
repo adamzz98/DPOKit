@@ -83,7 +83,7 @@ Free-zone regimes (DIFC, ADGM, QFC) are not covered.
 
 ## Use it
 
-Requires Node.js 22 or later. No dependencies, no network, no account.
+Requires Node.js 22 or later. No dependencies, no network, no account. Tested on Windows and Linux.
 
 ```
 git clone <this repository>

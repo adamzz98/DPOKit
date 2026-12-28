@@ -5,6 +5,7 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { checkProfile } from '../skills/dpokit/report/build-report.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const SKILL = join(HERE, '..', 'skills', 'dpokit');
@@ -38,4 +39,14 @@ test('every path the skill instructions name exists in the skill folder', () => 
   const named = [...text.matchAll(/<skill-dir>\/([\w./-]+)/g)].map((m) => m[1].replace(/\/$/, ''));
   assert.ok(named.length > 0);
   for (const rel of new Set(named)) assert.ok(existsSync(join(SKILL, rel)), `SKILL.md names ${rel}, which is missing`);
+});
+
+test('the profile the skill instructions show is one the report accepts without a warning', () => {
+  const text = readFileSync(join(SKILL, 'SKILL.md'), 'utf8');
+  const blocks = [...text.matchAll(/```json\n([\s\S]*?)```/g)].map((m) => m[1].trim());
+  const profile = JSON.parse(blocks.find((b) => b.startsWith('{')));
+  const observations = JSON.parse(`{${blocks.find((b) => b.startsWith('"observations"'))}}`).observations;
+  const answer = /`"(\w+)": "([^"]+)"`/.exec(text);
+  const { warnings } = checkProfile({ ...profile, observations, answers: { [answer[1]]: answer[2] } });
+  assert.deepEqual(warnings, []);
 });

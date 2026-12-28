@@ -305,6 +305,9 @@ test('an id on a field is read past an arrow function, a comparison or a long cl
   assert.deepEqual(fieldsOf('<form><input value={a > b ? a : b} id="email" /></form>'), ['email']);
   assert.deepEqual(fieldsOf(`<form><input className="${'px-4 py-2 rounded '.repeat(30)}" id="email" /></form>`), ['email']);
   assert.deepEqual(fieldsOf('<form><input name="q"><fieldset id="billing-address"></fieldset><footer id="office-address"></footer></form>'), []);
+  assert.deepEqual(fieldsOf('<form><Input prefix={<Icon />} suffix={ok ? <Check /> : null} id="phone" /></form>'), ['phone']);
+  assert.deepEqual(fieldsOf('<form><label htmlFor="email">Email</label><input id="email" /><input name="q" /> <div id="home-address"></div></form>'), ['email']);
+  assert.deepEqual(fieldsOf('<form>{show && <TextField id="nationalId" />}</form>'), ['nationalId']);
 });
 
 test('Python dependency lists: only real dependencies are read, in the common layouts', () => {
@@ -379,10 +382,23 @@ test('a repository nested inside the scanned repository is scanned too', { skip:
     'repo/backend/db/schema.sql': 'create table users (email text, phone text);',
     'repo/backend/.env': 'SECRET=THIS_MUST_NOT_APPEAR\n',
   });
-  execFileSync('git', ['init', '-q', join(dir, 'repo')]);
-  execFileSync('git', ['init', '-q', join(dir, 'repo', 'backend')]);
-  const result = scan(join(dir, 'repo'));
-  assert.ok(ids(result).includes('stripe'));
+  const repo = join(dir, 'repo');
+  const inner = join(repo, 'backend');
+  const gitIn = (where, ...args) => execFileSync('git', ['-C', where, '-c', 'user.name=t', '-c', 'user.email=t@example.com', '-c', 'commit.gpgsign=false', ...args], { stdio: 'pipe' });
+  execFileSync('git', ['init', '-q', repo]);
+  execFileSync('git', ['init', '-q', inner]);
+  gitIn(inner, 'add', 'package.json', 'db/schema.sql');
+  gitIn(inner, 'commit', '-q', '-m', 'inner');
+  // Untracked nested repository: git lists it as one folder entry.
+  let result = scan(repo);
+  assert.ok(ids(result).includes('stripe'), 'untracked nested repository');
+  assert.deepEqual(columns(result), ['users.email', 'users.phone']);
+  // Committed as a link to that repository (what a submodule is): git lists the folder name alone.
+  gitIn(repo, 'add', 'index.html', 'backend');
+  gitIn(repo, 'commit', '-q', '-m', 'outer');
+  assert.match(execFileSync('git', ['-C', repo, 'ls-files', '-s', 'backend'], { encoding: 'utf8' }), /^160000 /);
+  result = scan(repo);
+  assert.ok(ids(result).includes('stripe'), 'nested repository committed as a link');
   assert.deepEqual(columns(result), ['users.email', 'users.phone']);
   assert.ok(result.personal_data_fields.every((f) => f.file === 'backend/db/schema.sql'));
   assert.equal(result.stats.env_files_not_read, 1);

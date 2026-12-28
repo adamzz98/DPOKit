@@ -371,6 +371,22 @@ const MARKUP_EXT = new Set(['.html', '.htm', '.jsx', '.tsx', '.vue', '.svelte', 
 const SCRIPT_EXT = new Set(['.js', '.jsx', '.ts', '.tsx', '.mjs', '.cjs', '.vue', '.svelte']);
 const TYPE_TO_NAME = { email: 'email', tel: 'phone', password: 'password' };
 
+/**
+ * Name of the tag an attribute at `offset` belongs to, or ''. Walks back to the nearest tag opening
+ * that is not inside a `{...}` expression, so `onChange={(e) => f(e)}`, `value={a > b ? a : b}` and
+ * `prefix={<Icon />}` in front of the attribute do not hide the tag.
+ */
+export function tagHolding(text, offset) {
+  let depth = 0;
+  for (let i = offset - 1, stop = Math.max(0, offset - 4000); i >= stop; i -= 1) {
+    const ch = text[i];
+    if (ch === '}') depth += 1;
+    else if (ch === '{') depth = Math.max(0, depth - 1);
+    else if (ch === '<' && depth === 0) return /^[A-Za-z][\w.-]*/.exec(text.slice(i + 1, i + 60))?.[0] ?? '';
+  }
+  return '';
+}
+
 export function detectForms(file, text, acc) {
   const isMarkup = MARKUP_EXT.has(file.ext);
   const isScript = SCRIPT_EXT.has(file.ext);
@@ -415,13 +431,7 @@ export function detectForms(file, text, acc) {
     each(/\bautocomplete=["']([\w-]+)["']/gi, (m) => add(m[1], m.index, 'autocomplete', { onlyNewKind: true }));
     each(/\bid=["']([\w-]+)["']/g, (m) => {
       // An id says what a field holds only when it sits on a field, not on a section or a footer.
-      // The tag is the nearest one opened before the id and not yet closed; an arrow function or a
-      // comparison inside an attribute does not close it.
-      const before = text.slice(Math.max(0, m.index - 2000), m.index);
-      const opens = [...before.matchAll(/<([A-Za-z][\w.-]*)/g)];
-      const last = opens[opens.length - 1];
-      if (!last || /\/>|<\//.test(before.slice(last.index))) return;
-      if (/input|textarea|select|field(?!set)|picker|combobox/i.test(last[1])) add(m[1], m.index, 'input_id', { onlyNewKind: true });
+      if (/input|textarea|select|field(?!set)|picker|combobox/i.test(tagHolding(text, m.index))) add(m[1], m.index, 'input_id', { onlyNewKind: true });
     });
   }
 
