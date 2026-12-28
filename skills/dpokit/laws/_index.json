@@ -7,28 +7,34 @@
       "name_ar": "الجزائر",
       "name_en": "Algeria",
       "status": "covered",
-      "note_en": "Law 18-07 as amended by Law 25-11, read in the official gazette (French edition, checked against the Arabic original)."
+      "note_en": "Law 18-07 as amended by Law 25-11, read whole in the official gazette in Arabic (the original) and in its French edition.",
+      "scope_note_en": "The Arabic and French editions differ in arts. 3, 4, 12, 19, 34, 36, 37, 43 and 55; the pack states both wordings. The 2025 rules on the impact study, five-day breach notice, prior consultation and automated decisions sit in a Title on criminal-justice processing, and the text does not say whether they bind other controllers. Law 25-11 has no entry-into-force or transition clause. Implementing regulations and the authority's decisions were not retrieved.",
+      "scope_note_ar": "تختلف الطبعتان العربية والفرنسية في المواد 3 و4 و12 و19 و34 و36 و37 و43 و55، والحزمة تذكر الصياغتين. قواعد 2025 الخاصة بدراسة الأثر والإخطار بالخرق خلال خمسة أيام والاستشارة المسبقة والقرارات الآلية وردت في باب خاص بالمعالجة لأغراض جزائية، ولا يذكر النص هل تُلزم غير ذلك من المسؤولين عن المعالجة. القانون 25-11 لا يتضمن حكماً لبدء السريان ولا حكماً انتقالياً. النصوص التنظيمية وقرارات السلطة الوطنية لم تُسترجع."
     },
     {
       "code": "BH",
       "name_ar": "البحرين",
       "name_en": "Bahrain",
       "status": "covered",
-      "note_en": "Law 30/2018, Decree 78/2019 and the implementing ministerial orders (2022, 2025), read in Arabic from the Legislation and Legal Opinion Commission."
+      "note_en": "Law 30/2018, Decree 78/2019 and the implementing ministerial orders (2022, 2025), read in Arabic from the Legislation and Legal Opinion Commission.",
+      "scope_note_en": "The breach rule (Order 43/2022 art. 4) is worded as a duty to have procedures for notifying the Authority within 72 hours and sets no period for telling data subjects. No Board decision naming which controllers must appoint a data protection guardian was found.",
+      "scope_note_ar": "قاعدة الإخطار بالخرق (المادة 4 من القرار رقم 43 لسنة 2022) مصوغة كالتزام بوضع إجراءات لإخطار الهيئة خلال 72 ساعة ولا تحدد مدة لإخطار أصحاب البيانات. ولم يُعثر على قرار من مجلس الإدارة يحدد مدراء البيانات الملزمين بتعيين مراقب حماية بيانات."
     },
     {
       "code": "KM",
       "name_ar": "جزر القمر",
       "name_en": "Comoros",
       "status": "covered",
-      "note_en": "2014 personal data law read in French from the Ministry of Justice copy (its promulgation could not be confirmed, so its status is shown as unclear), plus the personal-data provisions of the 2021 cybersecurity law."
+      "note_en": "2014 personal data law read in French from the Ministry of Justice copy (its promulgation could not be confirmed, so its status is shown as unclear), plus the personal-data provisions of the 2021 cybersecurity law.",
+      "scope_note_en": "No promulgation act or gazette reference was found for the 2014 personal data law, so whether and since when it applies is not established; nothing was found showing that its regulator (the CNIL) has been set up, and declarations, authorisations and administrative sanctions all depend on it. The 2021 text is a cybersecurity and cybercrime law, used here only for its personal-data offences, provider retention duties and incident reporting to ANADEN. Neither text contains a duty to notify a personal data breach.",
+      "scope_note_ar": "لم يُعثر على مرسوم إصدار ولا على إشارة إلى الجريدة الرسمية لقانون حماية البيانات الشخصية لسنة 2014، فلم يثبت هل يُطبَّق ولا منذ متى؛ ولم يُعثر على ما يدل على أن الجهة الرقابية (CNIL) قد شُكّلت، والتصريح والترخيص والجزاءات الإدارية كلها مرتبطة بها. نص 2021 قانون للأمن السيبراني والجريمة السيبرانية، واستُعملت منه هنا فقط جرائمه المتصلة بالبيانات الشخصية وواجبات الحفظ على مقدمي الخدمات والإبلاغ عن الحوادث إلى ANADEN. لا يتضمن أي من النصين واجباً بالإخطار بخرق البيانات الشخصية."
     },
     {
       "code": "DJ",
       "name_ar": "جيبوتي",
       "name_en": "Djibouti",
       "status": "covered",
-      "note_en": "Digital Code 2025, Book One (personal data), read in French from the official gazette site. The code text is a PDF attached to the adopting law; its status is given as unclear."
+      "note_en": "Digital Code 2025, Book One (personal data), plus the operator, direct-marketing and personal-data offence articles of Books Five and Six, read in French from the official gazette site. The code text is a PDF attached to the adopting law; its status is given as unclear and no entry-into-force date is printed."
     },
     {
       "code": "EG",
@@ -51,7 +57,9 @@
       "name_ar": "الأردن",
       "name_en": "Jordan",
       "status": "covered",
-      "note_en": "Law 24/2023, Regulation 28/2025 and the Council instructions on the register and on security measures, read in Arabic from archived copies of the Ministry of Digital Economy files. The gazette issue was not seen, so no in-force date is given."
+      "note_en": "Law 24/2023, Regulation 28/2025 and the Council instructions on the register and on security measures, read in Arabic from archived copies of the Ministry of Digital Economy files. The gazette issue was not seen, so no in-force date is given.",
+      "scope_note_en": "the regulation on data subject rights and consent procedures (law arts. 4(D), 24(B)) and the licences and permits regulation (art. 24(A)) were not retrieved, so the periods for answering data-subject requests and who needs a licence are not known. The DPO accreditation criteria carry no date and their status is unclear.",
+      "scope_note_ar": "لم يُسترجع نظام حقوق الشخص المعني وإجراءات الموافقة (المادتان 4/د و24/ب من القانون) ولا نظام التراخيص والتصاريح (المادة 24/أ)، ولذلك مدد الرد على طلبات الشخص المعني ومن يلزمه ترخيص غير معروفة. ومعايير اعتماد المراقب غير مؤرخة وحالتها غير واضحة."
     },
     {
       "code": "KW",
@@ -59,15 +67,17 @@
       "name_en": "Kuwait",
       "status": "covered",
       "note_en": "No comprehensive law (per secondary sources). Covered: the CITRA Data Privacy Protection Regulation (Decision 26/2024), which applies only to service providers licensed by CITRA.",
-      "scope_note_en": "only the CITRA Data Privacy Protection Regulation, which applies to telecom and internet service providers licensed by CITRA. No comprehensive law for other businesses was found (per secondary sources).",
-      "scope_note_ar": "لائحة حماية خصوصية البيانات الصادرة عن هيئة الاتصالات (CITRA) فقط، وتنطبق على مقدمي خدمات الاتصالات والإنترنت المرخّص لهم من الهيئة. لم يُعثر على قانون شامل لباقي الأنشطة (وفق مصادر ثانوية)."
+      "scope_note_en": "only the CITRA Data Privacy Protection Regulation, which binds service providers licensed by CITRA (public telecom services, telecom networks or internet service; its definition also names providers of information or content delivered over the telecom network). It places no duty on other businesses. No comprehensive law for other businesses was found (per secondary sources).",
+      "scope_note_ar": "لائحة حماية خصوصية البيانات الصادرة عن هيئة الاتصالات (CITRA) فقط، وتُلزم مقدمي الخدمة المرخّص لهم من الهيئة (خدمات الاتصالات العامة أو شبكات الاتصالات أو خدمة الإنترنت، ويذكر تعريفها كذلك مقدمي المعلومات أو المحتوى عبر شبكة الاتصالات). لا تفرض التزاماً على باقي المنشآت. لم يُعثر على قانون شامل لباقي الأنشطة (وفق مصادر ثانوية)."
     },
     {
       "code": "LB",
       "name_ar": "لبنان",
       "name_en": "Lebanon",
       "status": "covered",
-      "note_en": "Law 81/2018 (Part V, personal data, plus the unsolicited-messages rule), read in a database copy on the Lebanese University legal informatics site, not in the printed gazette."
+      "note_en": "Law 81/2018 (Part V, personal data, plus the unsolicited-messages rule), read in a database copy on the Lebanese University legal informatics site, not in the printed gazette.",
+      "scope_note_en": "Text read in a re-keyed database copy, not the printed Official Gazette; no number was checked against the gazette. No implementing decree (arts. 94, 134) and no Ministry of Economy and Trade declaration form or procedure was found. The Law creates no data-protection authority; fines are in Lebanese pounds as printed in 2018.",
+      "scope_note_ar": "قُرئ النص من نسخة قاعدة بيانات أُعيد إدخالها لا من الجريدة الرسمية المطبوعة، ولم يُقابَل أي رقم بالجريدة. لم يُعثر على أي مرسوم تطبيقي (المادتان 94 و134) ولا على نموذج أو إجراء للتصريح لدى وزارة الاقتصاد والتجارة. لا ينشئ القانون هيئة لحماية البيانات، والغرامات بالليرة اللبنانية كما وردت سنة 2018."
     },
     {
       "code": "LY",
@@ -81,7 +91,9 @@
       "name_ar": "موريتانيا",
       "name_en": "Mauritania",
       "status": "covered",
-      "note_en": "Law 2017-020 and Decree 2022-13 read in the official gazette (French, checked against the Arabic), plus the authority's internal rules and two 2025 deliberations on transfers abroad."
+      "note_en": "Law 2017-020 and Decree 2022-13 read in the official gazette (French, checked against the Arabic), plus the authority's internal rules and two 2025 deliberations on transfers abroad.",
+      "scope_note_en": "Rules follow the French official gazette. The Arabic copies differ in places (law art. 16; internal rules arts. 31 and 34). Four penalty articles (85, 90, 92, 94) print fines whose words and figures disagree. The law and Deliberation 004/2025 state different steps for transfers to non-listed States; both are given. The authority's forms, simplified-declaration standards and exemption list were not retrieved.",
+      "scope_note_ar": "القواعد مكتوبة من الجريدة الرسمية بالفرنسية. والنسخ العربية تختلف عنها في مواضع (المادة 16 من القانون؛ والمادتان 31 و34 من النظام الداخلي). أربع مواد عقابية (85 و90 و92 و94) مطبوعة بغرامات لا تتطابق حروفها مع أرقامها. والقانون والمداولة رقم 004/2025 يذكران خطوات مختلفة للنقل إلى الدول غير المدرجة في القائمة، والحزمة تذكر النصين. ونماذج السلطة ومعايير التصريح المبسّط وقائمة الإعفاءات لم تُسترجع."
     },
     {
       "code": "MA",
@@ -95,28 +107,36 @@
       "name_ar": "عُمان",
       "name_en": "Oman",
       "status": "covered",
-      "note_en": "Personal Data Protection Law (Royal Decree 6/2022) as amended by Royal Decree 68/2026, its Executive Regulations (MD 34/2024, MD 6/2025) and the permit-fee decision, read in Arabic from the Official Gazette."
+      "note_en": "Personal Data Protection Law (Royal Decree 6/2022) as amended by Royal Decree 68/2026, its Executive Regulations (MD 34/2024, MD 6/2025) and the permit-fee decision, read in Arabic from the Official Gazette.",
+      "scope_note_en": "The 2024 Executive Regulations were not updated after the Law was amended in September 2026; where the two differ (consent exceptions, marketing consent, erasure, auditors, transfers) the pack shows both wordings and does not say which applies. Since 2026 the Law defines the controller as a legal person.",
+      "scope_note_ar": "لم تُحدَّث اللائحة التنفيذية الصادرة عام 2024 بعد تعديل القانون في سبتمبر 2026؛ وحيث يختلف النصان (استثناءات الموافقة، موافقة التسويق، المحو، المدققون، النقل إلى الخارج) تعرض الحزمة الصيغتين دون ترجيح. ومنذ 2026 يعرّف القانون المتحكم بأنه شخص اعتباري."
     },
     {
       "code": "PS",
       "name_ar": "فلسطين",
       "name_en": "Palestine",
       "status": "covered",
-      "note_en": "Decree-Law 24/2026 on personal data protection, read in Arabic from Official Gazette issue 243 (copy hosted by An-Najah University). Much detail is left to secondary legislation that was not retrieved."
+      "note_en": "Decree-Law 24/2026 on personal data protection, read in Arabic from Official Gazette issue 243 (copy hosted by An-Najah University). Much detail is left to secondary legislation that was not retrieved.",
+      "scope_note_en": "Decree-Law 24/2026 only. Much of the working detail (breach-reporting periods, conditions for transfers abroad, DPO risk and volume thresholds, who must register, impact-assessment cases, controls for sensitive and children's data, the amount of the Authority's fine) is left to Council of Ministers regulations and Authority instructions that were not retrieved and may not yet exist. The text prints no in-force date: it takes effect 30 days after publication (art. 35), and gives 12 months from publication to comply, extendable (art. 32).",
+      "scope_note_ar": "القرار بقانون رقم 24 لسنة 2026 فقط. كثير من التفاصيل العملية (مدد الإبلاغ عن الاختراق، شروط النقل إلى الخارج، معايير الخطر والحجم الموجبة لتعيين مسؤول حماية البيانات، من يلزمه التسجيل، حالات تقييم الأثر، ضوابط البيانات الحساسة وبيانات الأطفال، مقدار غرامة الهيئة) متروك لأنظمة مجلس الوزراء وتعليمات الهيئة، وهي لم تُسترجع وقد لا تكون صدرت. لا يطبع النص تاريخاً لبدء العمل به: يُعمل به بعد 30 يوماً من النشر (المادة 35)، ويمنح 12 شهراً من النشر لتصويب الأوضاع قابلة للتمديد (المادة 32)."
     },
     {
       "code": "QA",
       "name_ar": "قطر",
       "name_en": "Qatar",
       "status": "covered",
-      "note_en": "Law 13/2016 read in Arabic from the Official Gazette scan and the Ministry of Justice legal portal, plus four regulator guidelines (guidance, read in English). QFC is not covered."
+      "note_en": "Law 13/2016 read in Arabic from the Official Gazette scan and the Ministry of Justice legal portal, plus four regulator guidelines (guidance, read in English). QFC is not covered.",
+      "scope_note_en": "Law 13 of 2016 and four regulator guidelines. The 72-hour breach deadline and the 30-day response time come from the guidelines, not from the Law, which prints no time limits. The ministerial decisions the Law calls for (rights procedures, special-nature permit, privacy policies) were not found. The Qatar Financial Centre regime is not covered.",
+      "scope_note_ar": "القانون رقم 13 لسنة 2016 وأربع وثائق إرشادية من الجهة الرقابية. مهلة الـ72 ساعة للإخطار بالاختراق ومهلة الـ30 يوماً للرد على الطلبات مصدرهما الإرشادات لا القانون، والقانون لا يذكر أي مهلة. لم يُعثر على القرارات الوزارية التي يحيل إليها القانون (إجراءات الحقوق، تصريح البيانات ذات الطبيعة الخاصة، سياسات الخصوصية). نظام مركز قطر للمال غير مغطى."
     },
     {
       "code": "SA",
       "name_ar": "السعودية",
       "name_en": "Saudi Arabia",
       "status": "covered",
-      "note_en": "Personal Data Protection Law (M/19 as amended by M/148), its Implementing Regulation and the transfer regulation, read in Arabic from the official gazette (Umm Al-Qura); two SDAIA rule documents read in English from archive captures."
+      "note_en": "Personal Data Protection Law (M/19 as amended by M/148), its Implementing Regulation and the transfer regulation, read in Arabic from the official gazette (Umm Al-Qura); two SDAIA rule documents read in Arabic (page images) and English from archive captures.",
+      "scope_note_en": "SDAIA's DPO appointment rules are not confirmed as finally issued, and entries resting on them are marked. The in-force date (14 September 2023) and the end of the one-year adjustment period are computed, not printed. Where the Law and the Implementing Regulation word a duty differently (breach notice, marketing consent, destruction on request, impact assessment), both are stated and the difference is on the lawyer list.",
+      "scope_note_ar": "قواعد تعيين مسؤول حماية البيانات الصادرة عن سدايا غير مؤكد صدورها بصيغة نهائية، والقواعد المبنية عليها مُعلَّمة بذلك. تاريخ النفاذ (14 سبتمبر 2023) ونهاية سنة تعديل الأوضاع محسوبان وليسا مطبوعين. وحيث تختلف صياغة النظام عن صياغة اللائحة التنفيذية في التزام واحد (الإشعار بالتسرب، موافقة التسويق، الإتلاف بناءً على الطلب، تقويم الأثر) تُذكر الصيغتان ويُدرج الفرق في أسئلة المحامي."
     },
     {
       "code": "SO",
@@ -124,8 +144,8 @@
       "name_en": "Somalia",
       "status": "covered",
       "note_en": "Data Protection Act (Law 005 of 2023), read in the regulator's Somali and English versions, which differ on several points. The Somali text is followed.",
-      "scope_note_en": "the Act was read in Somali and in English, and the two official versions differ. A second reader checked every rule and every figure, but no rule is counted as double-checked, because the Somali wording could not be confirmed by a reader of Somali.",
-      "scope_note_ar": "قُرئ القانون بالصومالية وبالإنجليزية، والنسختان الرسميتان تختلفان. راجع قارئ ثانٍ كل قاعدة وكل رقم، لكن لا تُحتسب أي قاعدة «مراجَعة مرتين» لأن الصياغة الصومالية لم يؤكدها قارئ يجيد الصومالية."
+      "scope_note_en": "the Act was read in Somali and in English, and the two official versions differ. A second and a third reader checked every rule and every figure, but no rule is counted as double-checked, because the Somali wording could not be confirmed by a reader of Somali. An implementing 'General Regulation' (Ministerial Decree No. 193, named in the regulator's draft guidelines) was not retrieved, so the answers on registration (including of processors), fees, data protection officers and impact assessments may be incomplete.",
+      "scope_note_ar": "قُرئ القانون بالصومالية وبالإنجليزية، والنسختان الرسميتان تختلفان. راجع قارئ ثانٍ وقارئ ثالث كل قاعدة وكل رقم، لكن لا تُحتسب أي قاعدة «مراجَعة مرتين» لأن الصياغة الصومالية لم يؤكدها قارئ يجيد الصومالية. ولم تُسترجع «اللائحة العامة» التنفيذية (المرسوم الوزاري رقم 193 الذي تذكره مسودات إرشادات الجهة الرقابية)، ولذلك قد تكون الإجابات عن التسجيل (ومنه تسجيل المعالجين) والرسوم ومسؤول حماية البيانات وتقييم الأثر غير مكتملة."
     },
     {
       "code": "SD",
@@ -139,14 +159,18 @@
       "name_ar": "سوريا",
       "name_en": "Syria",
       "status": "covered",
-      "note_en": "Law 12/2024 and its Executive Instructions (Decision 29/2024), read in Arabic from the Ministry of Communications website. Issued in March 2024; whether they are applied after December 2024 could not be confirmed, so the status is shown as unclear."
+      "note_en": "Law 12/2024 and its Executive Instructions (Decision 29/2024), read in Arabic from the Ministry of Communications website. Issued in March 2024; whether they are applied after December 2024 could not be confirmed, so the status is shown as unclear.",
+      "scope_note_en": "Electronic-form personal data only. Whether the Law and its Executive Instructions are applied today could not be confirmed. The Instructions differ from the Law on consent, breach notice to the data subject, transfers abroad, sharing with third parties and licence sanctions; both are stated side by side. Many duties depend on licences, forms and standards of the Authority that were not retrieved.",
+      "scope_note_ar": "البيانات الشخصية بصيغتها الإلكترونية فقط. لم يمكن التأكد من أن القانون وتعليماته التنفيذية مطبَّقان اليوم. تختلف التعليمات عن القانون في الموافقة، وإعلام صاحب البيانات بالخرق، والنقل إلى الخارج، والمشاركة مع الغير، وجزاءات الترخيص؛ والحزمة تذكر النصين جنباً إلى جنب. وكثير من الالتزامات يتوقف على تراخيص ونماذج ومعايير للهيئة لم تُسترجع."
     },
     {
       "code": "TN",
       "name_ar": "تونس",
       "name_en": "Tunisia",
       "status": "covered",
-      "note_en": "Organic Law 2004-63 and Decrees 2007-3003 and 2007-3004, read in the Official Journal in Arabic and in its French information translation; where the two differ the Arabic is followed. No replacement law had been published by 25 December 2026."
+      "note_en": "Organic Law 2004-63 and Decrees 2007-3003 and 2007-3004, read in the Official Journal in Arabic and in its French information translation; where the two differ the Arabic is followed. No replacement law had been published by 25 December 2026.",
+      "scope_note_en": "Written from the Arabic original of the Official Journal; the French edition is an information translation and differs in places (arts. 29, 42, 47, 71, 96), where the pack follows the Arabic. The INPDP's decisions of 2017-2019 on countries with adequate protection, health data and video-surveillance were not read and are not covered. The law and Decree 2007-3004 differ on whether health data needs an authorisation; both are stated. Sanctions are criminal (prison and fines).",
+      "scope_note_ar": "كُتب الملف من الأصل العربي للرائد الرسمي؛ والنسخة الفرنسية ترجمة للإعلام تختلف عنه في مواضع (الفصول 29 و42 و47 و71 و96) اتُّبع فيها النص العربي. قرارات الهيئة للسنوات 2017-2019 (الدول ذات الحماية الملائمة، المعطيات الصحية، المراقبة البصرية) لم تُقرأ وغير مشمولة. القانون والأمر عدد 3004 لسنة 2007 يختلفان في استوجاب الترخيص لمعالجة المعطيات الصحية، ويعرض الملف النصين. العقوبات جزائية (سجن وغرامات)."
     },
     {
       "code": "AE",
@@ -154,8 +178,8 @@
       "name_en": "United Arab Emirates",
       "status": "covered",
       "note_en": "Federal Decree-Law 45/2021, read in Arabic in a Ministry of Justice compilation (October 2025 edition). The Executive Regulations were not retrieved; DIFC and ADGM are not covered.",
-      "scope_note_en": "the federal Decree-Law only. Its Executive Regulations were not retrieved, so the breach-notification period and the penalties are not in this pack. The DIFC and ADGM free zones are not covered. Press and law-firm reports say a new federal authority replaces the UAE Data Office from 1 January 2027; no official text was found, so the pack still names the UAE Data Office.",
-      "scope_note_ar": "المرسوم بقانون الاتحادي فقط. لم تُسترجع لائحته التنفيذية، فمهلة الإخطار بالخرق والعقوبات غير موجودة في هذه الحزمة. المنطقتان الحرتان DIFC و ADGM غير مغطاتين. تذكر تقارير صحفية ومكاتب محاماة أن هيئة اتحادية جديدة تحل محل مكتب الإمارات للبيانات من 1 يناير 2027؛ لم يُعثر على نص رسمي، لذلك ما زالت الحزمة تذكر مكتب الإمارات للبيانات."
+      "scope_note_en": "the federal Decree-Law only. Its Executive Regulations were not retrieved, so the breach-notification period is not in this pack; the Cabinet decision that sets violations and administrative penalties (art. 26) was not retrieved either, so no penalty is stated. The compliance period in art. 29 runs from the issue of those Regulations. The DIFC and ADGM free zones are not covered. Press and law-firm reports say a new federal authority replaces the UAE Data Office from 1 January 2027; no official text was found, so the pack still names the UAE Data Office.",
+      "scope_note_ar": "المرسوم بقانون الاتحادي فقط. لم تُسترجع لائحته التنفيذية، فمهلة الإخطار بالخرق غير موجودة في هذه الحزمة؛ ولم يُسترجع قرار مجلس الوزراء المحدِّد للمخالفات والجزاءات الإدارية (المادة 26)، فلا تذكر الحزمة أي جزاء. ومهلة توفيق الأوضاع في المادة 29 تبدأ من صدور اللائحة. المنطقتان الحرتان DIFC و ADGM غير مغطاتين. تذكر تقارير صحفية ومكاتب محاماة أن هيئة اتحادية جديدة تحل محل مكتب الإمارات للبيانات من 1 يناير 2027؛ لم يُعثر على نص رسمي، لذلك ما زالت الحزمة تذكر مكتب الإمارات للبيانات."
     },
     {
       "code": "YE",
