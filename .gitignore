@@ -5,3 +5,5 @@ node_modules/
 examples/*
 !examples/.gitkeep
 *.log
+# Drafts that are not part of the project (posts, notes).
+drafts/
