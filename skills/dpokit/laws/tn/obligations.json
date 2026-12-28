@@ -7,45 +7,82 @@
       "summary_ar": "يسري القانون على المعالجة الآلية وغير الآلية للمعطيات الشخصية التي يقوم بها أشخاص طبيعيون أو معنويون. المعطيات الشخصية هي كل بيانات تجعل شخصاً طبيعياً معرَّفاً أو قابلاً للتعريف بصورة مباشرة أو غير مباشرة، باستثناء المعلومات المتصلة بالحياة العامة أو المعتبرة كذلك قانوناً. لا يسري القانون على المعالجة لغايات لا تتجاوز الاستعمال الشخصي أو العائلي بشرط عدم إحالة المعطيات إلى الغير. يعرّف الفصل 6 المعالجة والمعني بالأمر والمسؤول عن المعالجة والمناول والغير والإحالة والمستفيد. لا يتضمن النص حكماً عن النطاق الإقليمي.",
       "summary_en": "The law covers automated and non-automated processing of personal data by natural or legal persons. Personal data is any information that identifies a natural person or makes them identifiable, directly or indirectly, except information tied to public life or treated as such by law. Processing that does not go beyond personal or family use is outside the law, provided the data is not passed to third parties. Art. 6 defines processing, data subject, controller, processor, third party, communication and recipient. The text has no clause on territorial reach.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "2" },
-        { "instrument": "law-2004-63", "article": "3" },
-        { "instrument": "law-2004-63", "article": "4" },
-        { "instrument": "law-2004-63", "article": "5" },
-        { "instrument": "law-2004-63", "article": "6" }
+        {
+          "instrument": "law-2004-63",
+          "article": "2"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "3"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "4"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "5"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "6"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "scope",
       "status": "found",
-      "summary_ar": "يشترط القانون في الشخص الطبيعي أو الممثل القانوني للشخص المعنوي الراغب في معالجة المعطيات الشخصية وفي أعوانهما أن يكون كل منهم تونسي الجنسية ومقيماً بالبلاد التونسية ونقي السوابق العدلية. وتنطبق هذه الشروط على المناول وأعوانه. ويجب أن يتضمن التصريح أو طلب الترخيص إقراراً بتوفر هذه الشروط.",
-      "summary_en": "A natural person, or the legal representative of a legal person, who wants to process personal data, and their agents, must each be a Tunisian national, resident in Tunisia and without a criminal record. The same conditions apply to the processor and its agents. The declaration or the authorisation request must state that these conditions are met.",
+      "summary_ar": "مع مراعاة القوانين والتراتيب الجاري بها العمل (والنسخة الفرنسية تقول «sans préjudice»)، يشترط القانون في الشخص الطبيعي أو الممثل القانوني للشخص المعنوي الراغب في معالجة المعطيات الشخصية وفي أعوانهما أن يكون كل منهم تونسي الجنسية ومقيماً بالبلاد التونسية ونقي السوابق العدلية. وتنطبق هذه الشروط على المناول وأعوانه. ويجب أن يتضمن التصريح أو طلب الترخيص إقراراً بتوفر هذه الشروط.",
+      "summary_en": "Subject to the laws and regulations in force (Arabic: «مع مراعاة»; the French edition says 'sans préjudice'), a natural person, or the legal representative of a legal person, who wants to process personal data, and their agents, must each be a Tunisian national, resident in Tunisia and without a criminal record. The same conditions apply to the processor and its agents. The declaration or the authorisation request must state that these conditions are met.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "22" },
-        { "instrument": "law-2004-63", "article": "8", "note": "authorisation request states the art. 22 conditions are met" },
-        { "instrument": "decree-2007-3004", "article": "8", "note": "same statement in the declaration form" }
+        {
+          "instrument": "law-2004-63",
+          "article": "22"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "8",
+          "note": "authorisation request states the art. 22 conditions are met"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "8",
+          "note": "same statement in the declaration form"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "scope",
       "status": "found",
-      "summary_ar": "لا تنطبق الفصول 7 و8 و27 و28 و31 و47 (التصريح، الترخيص، الموافقة، موافقة ولي الطفل، الإعلام المسبق، الإحالة إلى الغير) على معالجة المؤجر للمعطيات المتعلقة بالوضعية المهنية للأجير إذا كانت ضرورية لسير العمل وتنظيمه. ولا تنطبق هذه الفصول كذلك على المعالجة التي تقتضيها متابعة الحالة الصحية للمعني بالأمر.",
-      "summary_en": "Arts. 7, 8, 27, 28, 31 and 47 (declaration, authorisation, consent, consent for a child, prior information, communication to third parties) do not apply when an employer processes data about an employee's professional situation and the processing is needed to run and organise work. Those articles also do not apply to processing required to follow the data subject's state of health.",
+      "summary_ar": "لا تنطبق الفصول 7 و8 و27 و28 و31 و47 (التصريح، طلب الترخيص، الموافقة، موافقة ولي الطفل، الإعلام المسبق، الإحالة إلى الغير) على معالجة المؤجر للمعطيات المتعلقة بالوضعية المهنية للأجير إذا كانت ضرورية لسير العمل وتنظيمه. ولا تنطبق هذه الفصول كذلك على المعالجة التي تقتضيها متابعة الحالة الصحية للمعني بالأمر.",
+      "summary_en": "Arts. 7, 8, 27, 28, 31 and 47 (declaration, the authorisation request, consent, consent for a child, prior information, communication to third parties) do not apply when an employer processes data about an employee's professional situation and the processing is needed to run and organise work. Those articles also do not apply to processing required to follow the data subject's state of health.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "16" }
+        {
+          "instrument": "law-2004-63",
+          "article": "16"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -55,12 +92,20 @@
       "summary_ar": "للأشخاص العموميين نظام خاص. المعالجة التي تقوم بها السلطات العمومية والجماعات المحلية والمؤسسات العمومية ذات الصبغة الإدارية في إطار الأمن العام أو الدفاع الوطني أو التتبعات الجزائية أو لتنفيذ مهامها القانونية لا تخضع للفصول 7 و8 و13 و27 و28 و37 و44 و49، ولا للفصول 14 و15 و42 ولا لأحكام المراقبة البصرية. أما المؤسسات العمومية للصحة والمؤسسات العمومية الأخرى التي تمارس صلاحيات السلطة العمومية فتُعفى من القائمة الأولى فقط.",
       "summary_en": "Public bodies have a special regime. Processing by public authorities, local authorities and administrative public establishments for public security, national defence, criminal prosecution or the performance of their legal missions is exempt from arts. 7, 8, 13, 27, 28, 37, 44 and 49, and also from arts. 14, 15 and 42 and the video-surveillance section. Public health establishments and other public establishments using public-authority powers are exempt from the first list only.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "53" },
-        { "instrument": "law-2004-63", "article": "54" }
+        {
+          "instrument": "law-2004-63",
+          "article": "53"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "54"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -70,12 +115,21 @@
       "summary_ar": "حكم انتقالي: على من كان يمارس نشاط معالجة المعطيات الشخصية عند صدور القانون أن يسوّي وضعه وفق أحكامه في أجل سنة من دخوله حيز التنفيذ. ويلغي القانون الأحكام المخالفة له وخاصة الفصول 38 و41 و42 من القانون عدد 83 لسنة 2000 المتعلق بالمبادلات والتجارة الإلكترونية.",
       "summary_en": "Transitional rule: anyone already processing personal data when the law was promulgated had one year from its entry into force to comply. The law repeals contrary provisions, in particular arts. 38, 41 and 42 of Law No. 2000-83 on electronic exchanges and commerce.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "105" },
-        { "instrument": "law-2004-63", "article": "104" }
+        {
+          "instrument": "law-2004-63",
+          "article": "105"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "104"
+        }
       ],
       "deadline": "One year from the law's entry into force (the text does not print that date)",
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -85,33 +139,62 @@
       "summary_ar": "مبادئ المعالجة: تتم المعالجة في إطار احترام كرامة الإنسان والحياة الخاصة والحريات العامة، ويُحجَّر استعمال المعطيات للإساءة إلى الأشخاص أو التشهير بهم. لا تُجمع المعطيات إلا لأغراض مشروعة ومحددة وواضحة، وتُعالَج بأمانة وفي حدود ما هو ضروري للغرض، وعلى المسؤول عن المعالجة الحرص على أن تكون صحيحة ودقيقة ومحيّنة. لا تجوز المعالجة لغير الأغراض التي جُمعت من أجلها إلا بموافقة المعني بالأمر أو لتحقيق مصلحة حيوية له أو لأغراض علمية ثابتة.",
       "summary_en": "Processing principles: processing must respect human dignity, private life and public freedoms, and data may never be used to harm people or their reputation. Data may be collected only for lawful, specified and explicit purposes, must be processed fairly and only as far as the purpose requires, and the controller must make sure it is accurate, precise and up to date. Use for a purpose other than the one of collection is allowed only with the data subject's consent, to protect a vital interest of theirs, or for established scientific purposes.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "9" },
-        { "instrument": "law-2004-63", "article": "10" },
-        { "instrument": "law-2004-63", "article": "11" },
-        { "instrument": "law-2004-63", "article": "12" }
+        {
+          "instrument": "law-2004-63",
+          "article": "9"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "10"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "11"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "12"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "القاعدة هي الموافقة الصريحة والكتابية للمعني بالأمر، إلا في الحالات التي ينص عليها هذا القانون أو القوانين الجاري بها العمل، وله أو لوليه الرجوع فيها في كل وقت. لا تُشترط الموافقة إذا كان من الجلي أن المعالجة في مصلحته وتعذّر الاتصال به، أو كان الحصول عليها يتطلب مجهودات مرهقة، أو كانت المعالجة مقررة بقانون أو باتفاق يكون طرفاً فيه. الموافقة على شكل معين أو غاية معينة لا تمتد إلى أشكال أو غايات أخرى. ويُحجَّر ربط إسداء خدمة أو منح منفعة بقبول معالجة المعطيات أو استعمالها لغير أغراضها.",
-      "summary_en": "The default basis is the data subject's express written consent, except in cases provided by this law or other laws in force; the person or their guardian may withdraw it at any time. Consent is not required where the processing is plainly in the person's interest and they cannot be contacted, where obtaining it would take disproportionate effort, or where the processing is provided for by law or by an agreement the person is party to. Consent given for one form or purpose does not extend to others. Making a service or benefit conditional on accepting processing, or on use for other purposes, is prohibited.",
+      "summary_ar": "القاعدة هي الموافقة الصريحة والكتابية للمعني بالأمر، إلا في الحالات التي ينص عليها هذا القانون أو القوانين الجاري بها العمل، وله أو لوليه الرجوع فيها في كل وقت. لا تخضع للموافقة المعالجة التي يكون من الجلي أنها تعود عليه بالمصلحة وتعذّر الاتصال به أو كان الحصول على موافقته يتطلب مجهودات مرهقة، أو إذا كانت المعالجة يقتضيها القانون أو اتفاق يكون طرفاً فيه. هكذا ورد ترتيب الفصل 29 بالعربية، وهو يحتمل أن تكون «المجهودات المرهقة» حالة مستقلة أو بديلاً عن تعذّر الاتصال داخل حالة المصلحة الجلية؛ والنسخة الفرنسية تعدّد ثلاث حالات مستقلة. الموافقة على شكل معين أو غاية معينة لا تمتد إلى أشكال أو غايات أخرى. ويُحجَّر ربط إسداء خدمة أو منح منفعة بقبول معالجة المعطيات أو استعمالها لغير أغراضها.",
+      "summary_en": "The default basis is the data subject's express written consent, except in cases provided by this law or other laws in force; the person or their guardian may withdraw it at any time. Consent is not required for processing that is plainly in the person's interest and they cannot be contacted or obtaining their consent would take disproportionate effort, or where the processing is provided for by law or by an agreement the person is party to. That is the order of art. 29 in the Arabic original, which can be read with disproportionate effort either as a case of its own or as an alternative to being unable to contact the person inside the plain-interest case; the French edition lists three separate cases. Consent given for one form or purpose does not extend to others. Making a service or benefit conditional on accepting processing, or on use for other purposes, is prohibited.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "27" },
-        { "instrument": "law-2004-63", "article": "29" },
-        { "instrument": "law-2004-63", "article": "30" },
-        { "instrument": "law-2004-63", "article": "17" }
+        {
+          "instrument": "law-2004-63",
+          "article": "27"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "29"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "30"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "17"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
@@ -119,11 +202,16 @@
       "summary_ar": "الإعلام المسبق: بعد انقضاء أجل اعتراض الهيئة على التصريح، يجب إعلام الأشخاص الذين ستُجمع معطياتهم مسبقاً وبوسيلة تترك أثراً كتابياً بـ: نوع المعطيات، أهداف المعالجة، الطابع الإلزامي أو الاختياري للأجوبة ونتائج عدم الجواب، المستفيد من المعطيات، هوية المسؤول عن المعالجة ومقره، حقهم في النفاذ وفي الرجوع في الموافقة وفي الاعتراض، مدة الحفظ، وصف موجز لاحتياطات الأمان، والبلد الذي يُعتزم نقل المعطيات إليه عند الاقتضاء.",
       "summary_en": "Prior information: once the INPDP's period for objecting to the declaration has passed, the people whose data will be collected must be told in advance, by a means that leaves a written record: the kind of data, the purposes, whether answers are mandatory or optional and the effect of not answering, who receives the data, the controller's identity and address, their rights of access, withdrawal of consent and objection, the retention period, a short description of the security measures, and the country to which the data may be transferred.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "31" }
+        {
+          "instrument": "law-2004-63",
+          "article": "31"
+        }
       ],
       "deadline": "At least one month before the date set for the processing",
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -133,97 +221,242 @@
       "summary_ar": "مصدر الجمع: لا تُجمع المعطيات الشخصية إلا من المعني بالأمر مباشرة. الجمع من الغير يستوجب موافقة المعني بالأمر أو ورثته أو وليه، إلا إذا نص عليه القانون، أو كان الجمع من المعني بالأمر يتطلب مجهودات مرهقة، أو كان من الواضح أنه لا يمس بمصالحه المشروعة، أو كان متوفى.",
       "summary_en": "Source of collection: personal data must be collected directly from the data subject. Collecting it from third parties needs the consent of the person, their heirs or guardian, unless the law provides for it, collecting from the person would take disproportionate effort, it plainly does not affect their legitimate interests, or the person has died.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "44" }
+        {
+          "instrument": "law-2004-63",
+          "article": "44"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "الإحالة إلى الغير: تُحجَّر إحالة المعطيات الشخصية إلى الغير دون موافقة صريحة بوسيلة تترك أثراً كتابياً من المعني بالأمر أو ورثته أو وليه، إلا إذا كانت ضرورية لمهام السلطة العمومية في إطار الأمن العام أو الدفاع الوطني أو للتتبعات الجزائية أو لتنفيذ مهامها القانونية. ويمكن للهيئة أن ترخّص في الإحالة إذا كانت ضرورية لمصلحتهم الحيوية أو لبحوث ودراسات تاريخية أو علمية أو لتنفيذ عقد يكون المعني بالأمر طرفاً فيه، مع تعهد المحال إليه بالضمانات. شرط هذا الترخيص يختلف بين اللغتين: النص العربي الأصلي يقول «عند عدم موافقة المعني بالأمر أو ورثته أو وليه الكتابية والصريحة»، والنسخة الفرنسية تقول «في حالة الرفض الكتابي والصريح». والفصل 48 يحتسب أجل تقديم الطلب في اللغتين من تاريخ رفض المعني بالأمر. وإعادة المعالجة لغايات تاريخية أو علمية تستوجب الموافقة وترخيص الهيئة.",
-      "summary_en": "Communication to third parties: personal data may not be communicated to third parties without the express consent, given by a means leaving a written record, of the person, their heirs or guardian, unless public authorities need it for public security, national defence, criminal prosecution or their legal missions. The INPDP may still authorise a communication needed for their vital interests, for historical or scientific research, or to perform a contract the person is party to, if the recipient commits to the required safeguards. The condition for that authorisation differs by language: the Arabic original says where the written, explicit consent of the person, their heirs or guardian has not been given; the French edition says in case of their written, explicit refusal. Art. 48 counts the time for the request from the person's refusal in both languages. Communication for re-processing for historical or scientific purposes needs both consent and INPDP authorisation.",
+      "summary_ar": "الإحالة إلى الغير: تُحجَّر إحالة المعطيات الشخصية إلى الغير دون موافقة صريحة بوسيلة تترك أثراً كتابياً من المعني بالأمر أو ورثته أو وليه، إلا إذا كانت ضرورية لمهام السلطة العمومية في إطار الأمن العام أو الدفاع الوطني أو للتتبعات الجزائية أو لتنفيذ مهامها القانونية. ويمكن للهيئة أن ترخّص في الإحالة إذا كانت ضرورية لمصلحتهم الحيوية أو لبحوث ودراسات تاريخية أو علمية أو لتنفيذ اتفاق يكون المعني بالأمر طرفاً فيه، مع تعهد المحال إليه بالضمانات. شرط هذا الترخيص يختلف بين اللغتين: النص العربي الأصلي يقول «عند عدم موافقة المعني بالأمر أو ورثته أو وليه الكتابية والصريحة»، والنسخة الفرنسية تقول «في حالة الرفض الكتابي والصريح». والفصل 48 يحتسب أجل تقديم الطلب في اللغتين من تاريخ رفض المعني بالأمر. والفصل 11 من الأمر عدد 3004 لسنة 2007 يذكر «إحالة المعطيات الشخصية إلى الغير رغم عدم موافقة المعني بالأمر أو ورثته أو وليه» (بالفرنسية: «en l'absence du consentement»). والإحالة لإعادة المعالجة لغايات تاريخية أو علمية تستوجب الموافقة وترخيص الهيئة. وإذا كان المعني بالأمر طفلاً تنطبق أحكام الفصل 28 (الفصلان 47 و49).",
+      "summary_en": "Communication to third parties: personal data may not be communicated to third parties without the express consent, given by a means leaving a written record, of the person, their heirs or guardian, unless public authorities need it for public security, national defence, criminal prosecution or their legal missions. The INPDP may still authorise a communication needed for their vital interests, for historical or scientific research, or to perform an agreement the person is party to, if the recipient commits to the required safeguards. The condition for that authorisation differs by language: the Arabic original says where the written, explicit consent of the person, their heirs or guardian has not been given; the French edition says in case of their written, explicit refusal. Art. 48 counts the time for the request from the person's refusal in both languages. Art. 11 of Decree 2007-3004 lists 'communication of personal data to third parties despite the non-consent of the data subject, their heirs or guardian' (French: 'en l'absence du consentement'). Communication for re-processing for historical or scientific purposes needs both consent and INPDP authorisation. Where the data subject is a child, art. 28 applies (arts. 47 and 49).",
       "articles": [
-        { "instrument": "law-2004-63", "article": "47" },
-        { "instrument": "law-2004-63", "article": "48" },
-        { "instrument": "law-2004-63", "article": "49" },
-        { "instrument": "decree-2007-3004", "article": "11" }
+        {
+          "instrument": "law-2004-63",
+          "article": "47"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "48"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "49"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "11"
+        }
       ],
       "deadline": "Request to the INPDP within one month of the refusal; the INPDP decides within one month and informs the applicant within fifteen days of its decision",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "البحث العلمي: المعطيات الشخصية التي جُمعت أو سُجّلت لغايات البحث العلمي لا يمكن معالجتها أو استعمالها إلا لأهداف البحث العلمي. ويجب تجريدها مما يدل على هوية المعني بالأمر كلما سمحت مقتضيات البحث العلمي بذلك، وتسجيل المعطيات التي تدل على وضعية شخص طبيعي معرَّف أو قابل للتعريف بصفة منفصلة، ولا تُجمَّع مع المعطيات الخاصة بالشخص إلا إذا كانت ضرورية للبحث. ولا يجوز نشر المعطيات المعالَجة في إطار البحث العلمي إلا إذا وافق المعني بالأمر أو ورثته أو وليه على ذلك صراحة بوسيلة تترك أثراً كتابياً، أو إذا كان النشر ضرورياً لتقديم نتائج البحث المتعلقة بأحداث أو ظواهر قائمة زمن تقديم النتائج؛ وإذا كان المعني بالأمر طفلاً تنطبق أحكام الفصل 28. هذه الفصول لا تسمّي من يقع عليه الواجب، والفصل 87 يعاقب «كل من» خالف الفصل 68 بالسجن مدة عامين وغرامة قدرها عشرة آلاف دينار.",
+      "summary_en": "Scientific research: personal data collected or recorded for scientific research may be processed or used only for scientific research. It must be stripped of whatever reveals the data subject's identity whenever the research allows, and data showing the situation of an identified or identifiable natural person must be recorded separately and combined with the person's own data only if that is necessary for the research. Data processed for scientific research may be published only if the person, their heirs or guardian expressly agrees by a means leaving a written record, or if publication is necessary to present research results about events or phenomena existing at the time the results are presented; for a child, art. 28 applies. These articles do not name who carries the duty; art. 87 punishes 'anyone' who breaches art. 68 with two years in prison and a fine of 10,000 dinars.",
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "66"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "67"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "68"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "87",
+          "note": "penalty for breaching art. 68"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "إحالة الأشخاص العموميين المعطيات إلى الخواص: يُحجَّر على الأشخاص المذكورين بالفصل 53 (السلطات العمومية والجماعات المحلية والمؤسسات العمومية، في الحدود التي يضبطها ذلك الفصل) إحالة المعطيات الشخصية إلى الذوات الخاصة دون موافقة صريحة من المعني بالأمر أو وليه أو ورثته بوسيلة تترك أثراً كتابياً. وإذا كان المعني بالأمر طفلاً تنطبق أحكام الفصل 28. وتبقى الإحالة فيما عدا ذلك خاضعة لأحكام القوانين الخاصة الجاري بها العمل.",
+      "summary_en": "Public bodies passing data to private parties: the bodies listed in art. 53 (public authorities, local authorities and public establishments, within the limits that article sets) may not communicate personal data to private persons without the express consent of the data subject, their guardian or heirs, given by a means leaving a written record. Where the data subject is a child, art. 28 applies. Other communications stay governed by the specific laws in force.",
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "57"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "53",
+          "note": "lists the public bodies concerned"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "حق النفاذ: للمعني بالأمر أو ورثته أو وليه الاطلاع على جميع المعطيات الخاصة به والحصول على نسخة منها بلغة واضحة ومطابقة للتسجيلات. ويُدخل الفصل 32 في تعريف حق النفاذ طلب إصلاح المعطيات أو إتمامها أو تعديلها أو تحيينها أو تغييرها أو توضيحها أو التشطيب عليها إذا كانت غير صحيحة أو غامضة أو كانت معالجتها ممنوعة. لا يمكن التنازل عنه مسبقاً، ويُمارَس في آجال معقولة وبطريقة غير مرهقة (والنسخة الفرنسية تقول «à des intervalles raisonnables et de façon non excessive»)، ويُمارَس لدى كل مسؤول عن المعالجة ولدى المناول. يُقدَّم الطلب كتابياً أو بوسيلة تترك أثراً كتابياً. لا يُحدّ منه إلا إذا كانت المعالجة لأغراض علمية ومساسها بالحياة الخاصة محدوداً، أو لحماية المعني بالأمر نفسه أو الغير. عند الرفض أو التأجيل يُرفع الأمر إلى الهيئة التي تبتّ في أجل شهر، وتبتّ في طلب منع إعدام المعطيات أو إخفائها في أجل سبعة أيام، ويُمنع الإعدام أو الإخفاء بمجرد تقديم ذلك الطلب.",
+      "summary_en": "Right of access: the data subject, their heirs or guardian may consult all data about the person and get a copy in clear language that matches the records. Art. 32 also puts inside the definition of the right of access the right to ask for data to be corrected, completed, modified, updated, changed, clarified or erased when it is inaccurate or ambiguous or its processing is prohibited. The right cannot be waived in advance, is exercised within reasonable time limits and in a way that is not burdensome (Arabic original; the French edition says 'at reasonable intervals and not excessively'), and can be used against each controller and the processor. The request is made in writing or by a means leaving a written record. Access may be limited only where the processing is for scientific purposes and affects private life in a limited way, or to protect the person or third parties. On refusal or delay the person may go to the INPDP, which decides within one month; it rules within seven days on a request to stop data being destroyed or hidden, and destruction or concealment is prohibited as soon as that request is filed.",
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "32"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "33"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "34"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "35"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "36"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "38"
+        }
+      ],
+      "deadline": "Copies within one month of the request; complaint to the INPDP within one month of the refusal",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor",
+        "data_subject",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "حق النفاذ: للمعني بالأمر أو ورثته أو وليه الاطلاع على جميع المعطيات الخاصة به والحصول على نسخة منها بلغة واضحة ومطابقة للتسجيلات. لا يمكن التنازل عنه مسبقاً، ويُمارَس في آجال معقولة وبطريقة غير مرهقة، ويُمارَس لدى كل مسؤول عن المعالجة ولدى المناول. يُقدَّم الطلب كتابياً أو بوسيلة تترك أثراً كتابياً. لا يُحدّ منه إلا إذا كانت المعالجة لأغراض علمية ومساسها بالحياة الخاصة محدوداً، أو لحماية المعني بالأمر نفسه أو الغير. عند الرفض أو التأجيل يُرفع الأمر إلى الهيئة التي تبتّ في أجل شهر، وتبتّ في طلب منع إعدام المعطيات أو إخفائها في أجل سبعة أيام.",
-      "summary_en": "Right of access: the data subject, their heirs or guardian may consult all data about the person and get a copy in clear language that matches the records. The right cannot be waived in advance, is exercised at reasonable intervals and without excess, and can be used against each controller and the processor. The request is made in writing or by a means leaving a written record. Access may be limited only where the processing is for scientific purposes and affects private life in a limited way, or to protect the person or third parties. On refusal or delay the person may go to the INPDP, which decides within one month; it rules within seven days on a request to stop data being destroyed or hidden.",
+      "summary_ar": "التصحيح والتشطيب: للمعني بالأمر أو ورثته أو وليه طلب إصلاح المعطيات أو إتمامها أو تعديلها أو توضيحها أو تحيينها أو التشطيب عليها إذا كانت غير صحيحة أو ناقصة أو غامضة، وطلب إعدامها إذا جُمعت أو استُعملت خلافاً للقانون، وطلب نسخة منها دون مصاريف بعد القيام بالإجراء المطلوب والتنصيص على ما لم يُنجز منه. على المسؤول عن المعالجة والمناول، من تلقاء نفسيهما، إصلاح البطاقات والتشطيب على المعطيات متى علما بعدم صحتها أو نقصها، وإعلام المعني بالأمر والمستفيد بكل تغيير، والتنصيص على وجود النزاع ما دامت صحة المعطيات محل نزاع. وعلى المسؤول عن المعالجة الآلية والمناول توفير وسائل تقنية لإرسال هذه الطلبات إلكترونياً.",
+      "summary_en": "Correction and erasure: the person, their heirs or guardian may ask for data to be corrected, completed, modified, clarified, updated or erased when it is inaccurate, incomplete or ambiguous, for its destruction when it was collected or used in breach of the law, and for a copy free of charge after the requested action has been taken and what was not done has been noted. On their own initiative the controller and processor must correct their files and erase data once they learn it is inaccurate or insufficient, tell the data subject and the recipient about each change, and flag a dispute for as long as the accuracy of data is contested. The controller of automated processing and the processor must provide technical means to send such requests electronically.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "32" },
-        { "instrument": "law-2004-63", "article": "33" },
-        { "instrument": "law-2004-63", "article": "34" },
-        { "instrument": "law-2004-63", "article": "35" },
-        { "instrument": "law-2004-63", "article": "36" },
-        { "instrument": "law-2004-63", "article": "38" }
-      ],
-      "deadline": "Copies within one month of the request; complaint to the INPDP within one month of the refusal",
-      "threshold": null,
-      "applies_to": ["controller", "processor", "data_subject", "regulator"],
-      "review": "unreviewed",
-      "verification": "verified"
-    },
-    {
-      "category": "data_subject_rights",
-      "status": "found",
-      "summary_ar": "التصحيح والتشطيب: للمعني بالأمر أو ورثته أو وليه طلب إصلاح المعطيات أو إتمامها أو تعديلها أو توضيحها أو تحيينها أو التشطيب عليها إذا كانت غير صحيحة أو ناقصة أو غامضة، وطلب إعدامها إذا جُمعت أو استُعملت خلافاً للقانون، وطلب نسخة منها دون مصاريف. على المسؤول عن المعالجة والمناول، من تلقاء نفسيهما، إصلاح البطاقات والتشطيب على المعطيات متى علما بعدم صحتها أو نقصها، وإعلام المعني بالأمر والمستفيد بكل تغيير، والتنصيص على وجود النزاع ما دامت صحة المعطيات محل نزاع. وعلى المسؤول عن المعالجة الآلية والمناول توفير وسائل تقنية لإرسال هذه الطلبات إلكترونياً.",
-      "summary_en": "Correction and erasure: the person, their heirs or guardian may ask for data to be corrected, completed, modified, clarified, updated or erased when it is inaccurate, incomplete or ambiguous, for its destruction when it was collected or used in breach of the law, and for a copy free of charge. On their own initiative the controller and processor must correct their files and erase data once they learn it is inaccurate or insufficient, tell the data subject and the recipient about each change, and flag a dispute for as long as the accuracy of data is contested. The controller of automated processing and the processor must provide technical means to send such requests electronically.",
-      "articles": [
-        { "instrument": "law-2004-63", "article": "40" },
-        { "instrument": "law-2004-63", "article": "21" },
-        { "instrument": "law-2004-63", "article": "37" },
-        { "instrument": "law-2004-63", "article": "39" }
+        {
+          "instrument": "law-2004-63",
+          "article": "40"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "21"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "37"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "39"
+        }
       ],
       "deadline": "Copy within one month of the request; notice of a change within two months of the change; referral to the INPDP within one month after the one-month period ends",
       "threshold": null,
-      "applies_to": ["controller", "processor", "data_subject"],
+      "applies_to": [
+        "controller",
+        "processor",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "حق الاعتراض: للمعني بالأمر أو ورثته أو وليه الاعتراض في كل وقت على معالجة معطياته لأسباب وجيهة ومشروعة وجدية، إلا إذا كانت المعالجة مقررة بالقانون أو تقتضيها طبيعة الالتزام. وله الاعتراض على إحالة معطياته إلى الغير لاستعمالها في أغراض دعائية. يوقف الاعتراض المعالجة فوراً. تنظر الهيئة في النزاعات المتعلقة بالنفاذ وبالاعتراض وتصدر قرارها في أجل شهر من تعهدها، وينظر قاضي الأسرة في نزاعات الاعتراض إذا كان المعني بالأمر طفلاً.",
-      "summary_en": "Right to object: the person, their heirs or guardian may object at any time to the processing of their data for valid, legitimate and serious reasons, unless the processing is provided for by law or required by the nature of the obligation. They may also object to their data being communicated to third parties for advertising. An objection suspends the processing immediately. The INPDP handles disputes about access and objection and decides within one month of referral; the family judge decides objection disputes when the data subject is a child.",
+      "summary_ar": "حق الاعتراض: للمعني بالأمر أو ورثته أو وليه الاعتراض في كل وقت على معالجة معطياته لأسباب وجيهة ومشروعة وجدية تتعلق به (عبارة «تتعلق به» ترد في النص العربي ولا مقابل لها في النسخة الفرنسية)، إلا إذا كانت المعالجة مقررة بالقانون أو تقتضيها طبيعة الالتزام. وله الاعتراض على إحالة معطياته إلى الغير لاستعمالها في أغراض دعائية. يوقف الاعتراض المعالجة فوراً. تنظر الهيئة في النزاعات المتعلقة بالنفاذ وبالاعتراض وتصدر قرارها في أجل شهر من تعهدها، وينظر قاضي الأسرة في نزاعات الاعتراض إذا كان المعني بالأمر طفلاً.",
+      "summary_en": "Right to object: the person, their heirs or guardian may object at any time to the processing of their data for valid, legitimate and serious reasons relating to the person (the words 'relating to the person' are in the Arabic original and have no counterpart in the French edition), unless the processing is provided for by law or required by the nature of the obligation. They may also object to their data being communicated to third parties for advertising. An objection suspends the processing immediately. The INPDP handles disputes about access and objection and decides within one month of referral; the family judge decides objection disputes when the data subject is a child.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "42" },
-        { "instrument": "law-2004-63", "article": "43" },
-        { "instrument": "law-2004-63", "article": "41" }
+        {
+          "instrument": "law-2004-63",
+          "article": "42"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "43"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "41"
+        }
       ],
       "deadline": "Objection suspends processing immediately; the INPDP decides within one month of referral",
       "threshold": null,
-      "applies_to": ["controller", "processor", "data_subject", "regulator"],
+      "applies_to": [
+        "controller",
+        "processor",
+        "data_subject",
+        "regulator"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "الحقوق تجاه الأشخاص العموميين: لا يُمارَس حق النفاذ إلى المعطيات التي تعالجها الأشخاص المذكورة بالفصل 53. لكن في ما يخص المؤسسات العمومية للصحة والمؤسسات العمومية الأخرى (الفقرة الثانية من الفصل 53) يمكن طلب إصلاح المعطيات غير الصحيحة أو التشطيب عليها، والاعتراض على معالجة مخالفة للأحكام المنطبقة عليها، وتبتّ الهيئة في هذه النزاعات في أجل شهر. وعلى جميع هذه الأشخاص إصلاح بطاقاتها متى أُعلمت كتابياً بعدم صحة المعطيات أو نقصها.",
-      "summary_en": "Rights against public bodies: the right of access cannot be exercised against the bodies listed in art. 53. For public health establishments and the other public establishments in art. 53 paragraph 2, however, the person may ask for inaccurate data to be corrected or erased and may object to processing that breaches the rules applying to it; the INPDP decides these disputes within one month. All these bodies must correct their files once told in writing that data is inaccurate or insufficient.",
+      "summary_ar": "الحقوق تجاه الأشخاص العموميين: لا يُمارَس حق النفاذ إلى المعطيات التي تعالجها الأشخاص المذكورة بالفصل 53. لكن في ما يخص المؤسسات العمومية للصحة والمؤسسات العمومية الأخرى (الفقرة الثانية من الفصل 53) يمكن لأسباب وجيهة طلب إصلاح المعطيات أو التشطيب عليها إذا كانت غير صحيحة وعلم المعني بالأمر بذلك، والاعتراض على معالجة مخالفة للأحكام المنطبقة عليها، وتبتّ الهيئة في هذه النزاعات في أجل شهر. وعلى جميع هذه الأشخاص إصلاح بطاقاتها متى أُعلمت كتابياً بعدم صحة المعطيات أو نقصها.",
+      "summary_en": "Rights against public bodies: the right of access cannot be exercised against the bodies listed in art. 53. For public health establishments and the other public establishments in art. 53 paragraph 2, however, the person may, for valid reasons, ask for data to be corrected or erased when it is inaccurate and they have learned of it, and may object to processing that breaches the rules applying to it; the INPDP decides these disputes within one month. All these bodies must correct their files once told in writing that data is inaccurate or insufficient.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "55" },
-        { "instrument": "law-2004-63", "article": "56" },
-        { "instrument": "law-2004-63", "article": "58" },
-        { "instrument": "law-2004-63", "article": "59" }
+        {
+          "instrument": "law-2004-63",
+          "article": "55"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "56"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "58"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "59"
+        }
       ],
       "deadline": "The INPDP decides within one month of referral",
       "threshold": null,
-      "applies_to": ["controller", "data_subject", "regulator"],
+      "applies_to": [
+        "controller",
+        "data_subject",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -237,22 +470,53 @@
     {
       "category": "registration_licensing",
       "status": "found",
-      "summary_ar": "التصريح المسبق: تخضع كل عملية معالجة معطيات شخصية لتصريح مسبق يقدّمه المسؤول عن المعالجة أو ممثله القانوني، ويودع بمقر الهيئة مقابل وصل أو يوجَّه برسالة مضمونة الوصول أو بأي وسيلة تترك أثراً كتابياً. يُقدَّم وفق مطبوعة ورقية أو إلكترونية يمضيها المسؤول عن المعالجة شخصياً أو الممثل القانوني للشخص المعنوي، وتتضمن هويته وهوية المناول، أهداف المعالجة، المعطيات ومصدرها، المستفيدين، مكان الحفظ ومدته، تدابير السرية والأمان، وقواعد البيانات المرتبط بها. عدم اعتراض الهيئة في أجل شهر يُعتبر قبولاً. وإذا طلبت الهيئة بيانات أو ضمانات إضافية ينقطع الأجل ثم يُحتسب من جديد. التصريح لا يعفي من المسؤولية إزاء الغير.",
-      "summary_en": "Prior declaration: every processing operation needs a prior declaration made by the controller or its legal representative, filed at the INPDP's seat against a receipt or sent by registered letter or any means leaving a written record. It is made on a paper or electronic form signed personally by the controller or, for a legal person, its legal representative, stating the identity of the controller and processor, the purposes, the data and its origin, the recipients, the place and length of storage, the confidentiality and security measures, and the databases it is linked to. If the INPDP does not object within one month, the declaration is accepted. If the INPDP asks for more information or safeguards, the time limit is interrupted and starts again. A declaration does not remove liability towards third parties.",
+      "summary_ar": "التصريح المسبق: تخضع كل عملية معالجة معطيات شخصية لتصريح مسبق يقدّمه المسؤول عن المعالجة أو ممثله القانوني، ويودع بمقر الهيئة مقابل وصل أو يوجَّه برسالة مضمونة الوصول أو بأي وسيلة تترك أثراً كتابياً. هذه صياغة الفصل 7 من القانون؛ أما الفصل 2 من الأمر عدد 3004 لسنة 2007 فيقول إن كل عملية معالجة تخضع «لتصريح مسبّق أو لترخيص في الحالات التي اقتضاها القانون الأساسي»، ويُعرض النصان هنا كما وردا دون التوفيق بينهما. يُقدَّم وفق مطبوعة ورقية أو إلكترونية يمضيها المسؤول عن المعالجة شخصياً أو الممثل القانوني للشخص المعنوي، وتتضمن هويته وهوية المناول، أهداف المعالجة، المعطيات ومصدرها، المستفيدين، مكان الحفظ ومدته، تدابير السرية والأمان، وقواعد البيانات المرتبط بها. عدم اعتراض الهيئة في أجل شهر يُعتبر قبولاً. وإذا طلبت الهيئة بيانات أو ضمانات إضافية ينقطع الأجل ثم يُحتسب من جديد. التصريح لا يعفي من المسؤولية إزاء الغير.",
+      "summary_en": "Prior declaration: every processing operation needs a prior declaration made by the controller or its legal representative, filed at the INPDP's seat against a receipt or sent by registered letter or any means leaving a written record. That is art. 7 of the law; art. 2 of Decree 2007-3004 says every processing operation is subject 'to a prior declaration or to an authorisation in the cases the organic law requires'; both are given here as printed, without reconciling them. It is made on a paper or electronic form signed personally by the controller or, for a legal person, its legal representative, stating the identity of the controller and processor, the purposes, the data and its origin, the recipients, the place and length of storage, the confidentiality and security measures, and the databases it is linked to. If the INPDP does not object within one month, the declaration is accepted. If the INPDP asks for more information or safeguards, the time limit is interrupted and starts again. A declaration does not remove liability towards third parties.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "7" },
-        { "instrument": "decree-2007-3004", "article": "2" },
-        { "instrument": "decree-2007-3004", "article": "3" },
-        { "instrument": "decree-2007-3004", "article": "4" },
-        { "instrument": "decree-2007-3004", "article": "5" },
-        { "instrument": "decree-2007-3004", "article": "6" },
-        { "instrument": "decree-2007-3004", "article": "8" },
-        { "instrument": "decree-2007-3004", "article": "9" },
-        { "instrument": "decree-2007-3003", "article": "11", "note": "the INPDP permanent secretariat receives declarations, authorisation requests and complaints" }
+        {
+          "instrument": "law-2004-63",
+          "article": "7"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "2"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "3"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "4"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "5"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "6"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "8"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "9"
+        },
+        {
+          "instrument": "decree-2007-3003",
+          "article": "11",
+          "note": "the INPDP permanent secretariat receives declarations, authorisation requests and complaints"
+        }
       ],
       "deadline": "The INPDP has one month from filing to object; no objection in that time counts as acceptance",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -262,37 +526,81 @@
       "summary_ar": "الترخيص: يجب الحصول على ترخيص من الهيئة قبل: معالجة المعطيات المذكورة بالفصل 14 (الفصل 15 من القانون يستثني المعطيات الصحية، بينما تذكر قائمة الفصل 11 من الأمر الصحة)، إحالة المعطيات إلى الغير دون موافقة المعني بالأمر، نقل المعطيات إلى الخارج، إحالة المعطيات الصحية إلى القائمين بالبحث العلمي، واستعمال وسائل المراقبة البصرية. يتضمن الطلب البيانات المعددة بالفصل 8 من القانون، وكل تغيير فيها يستوجب ترخيصاً جديداً. يُعتبر عدم جواب الهيئة في الأجل رفضاً. ويمكن للهيئة ربط الترخيص باحتياطات يلتزم بها المسؤول عن المعالجة كتابياً بإمضاء معرَّف به. الترخيص لا يعفي من المسؤولية إزاء الغير.",
       "summary_en": "Authorisation: INPDP authorisation is required before processing the data listed in art. 14 (art. 15 of the law excepts health data, while the list in art. 11 of the decree includes health), communicating data to third parties without the data subject's consent, transferring data abroad, communicating health data to scientific researchers, and using video-surveillance. The request contains the items listed in art. 8 of the law, and any change to them needs a new authorisation. If the INPDP does not answer in time, the request is refused. The INPDP may make the authorisation subject to precautions that the controller undertakes in a signed, legalised commitment. An authorisation does not remove liability towards third parties.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "8" },
-        { "instrument": "law-2004-63", "article": "15", "note": "excepts health data from the authorisation" },
-        { "instrument": "decree-2007-3004", "article": "10" },
-        { "instrument": "decree-2007-3004", "article": "11", "note": "its list of operations needing authorisation includes health data" },
-        { "instrument": "decree-2007-3004", "article": "12" }
+        {
+          "instrument": "law-2004-63",
+          "article": "8"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "15",
+          "note": "excepts health data from the authorisation"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "10"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "11",
+          "note": "its list of operations needing authorisation includes health data"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "12"
+        }
       ],
       "deadline": "The INPDP answers within thirty days of receipt (law art. 15) or one month from filing (decree art. 12); no answer counts as refusal",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "registration_licensing",
       "status": "found",
-      "summary_ar": "المراقبة البصرية: يخضع استعمال وسائل المراقبة البصرية لترخيص مسبق من الهيئة. لا تُستعمل إلا في الفضاءات المفتوحة للعموم ومداخلها، والمآوي ووسائل النقل العمومي ومحطاتها والموانئ البحرية والجوية، وأماكن العمل الجماعية، وفقط إذا كانت ضرورية لسلامة الأشخاص أو الوقاية من الحوادث أو حماية الممتلكات أو تنظيم الدخول والخروج. لا يجوز أن تُرفق التسجيلات البصرية بتسجيلات صوتية، ويجب إعلام العموم بوجودها بطريقة واضحة ومستمرة. لا تُحال التسجيلات إلا بالموافقة أو لمهام السلطة العمومية أو لمعاينة الجرائم أو الكشف عنها أو تتبع مرتكبيها. وتُعدم متى لم تعد ضرورية للغاية التي وُضعت من أجلها أو إذا اقتضت مصلحة المعني بالأمر عدم إبقائها، إلا إذا كانت ضرورية للأبحاث والتحريات في التتبعات الجزائية.",
-      "summary_en": "Video-surveillance: using video-surveillance needs prior INPDP authorisation. It may be used only in places open to the public and their entrances, car parks, public transport, stations, sea ports and airports, and collective workplaces, and only where needed for the safety of people, accident prevention, protection of property or managing entry and exit. Video may not be accompanied by sound recording, and the public must be told clearly and permanently that it is in place. Recordings may be communicated only with consent, for the missions of public authorities, or to establish, detect or prosecute offences. They must be destroyed once no longer needed for their purpose, or when the data subject's interest requires it, unless they are needed for criminal investigations and prosecutions.",
+      "summary_ar": "المراقبة البصرية: مع مراعاة التشريع الجاري به العمل، يخضع استعمال وسائل المراقبة البصرية لترخيص مسبق من الهيئة. لا تُستعمل إلا في الفضاءات المفتوحة للعموم ومداخلها، والمآوي ووسائل النقل العمومي ومحطاتها والموانئ البحرية والجوية، وأماكن العمل الجماعية، وفقط إذا كانت ضرورية لضمان سلامة الأشخاص والوقاية من الحوادث وحماية الممتلكات أو لتنظيم حركة الدخول إلى الفضاءات والخروج منها (هكذا أدوات العطف في النص العربي؛ والنسخة الفرنسية تعدّد الأغراض الأربعة بفواصل ثم «ou»). لا يجوز أن تُرفق التسجيلات البصرية بتسجيلات صوتية، ويجب إعلام العموم بوجودها بطريقة واضحة ومستمرة. لا تُحال التسجيلات إلا بالموافقة أو لمهام السلطة العمومية أو لمعاينة الجرائم أو الكشف عنها أو تتبع مرتكبيها. وتُعدم متى لم تعد ضرورية للغاية التي وُضعت من أجلها أو إذا اقتضت مصلحة المعني بالأمر عدم إبقائها، إلا إذا كانت ضرورية للأبحاث والتحريات في التتبعات الجزائية.",
+      "summary_en": "Video-surveillance: subject to the legislation in force, using video-surveillance needs prior INPDP authorisation. It may be used only in places open to the public and their entrances, car parks, public transport, stations, sea ports and airports, and collective workplaces, and only where needed to ensure the safety of people and the prevention of accidents and the protection of property, or to manage entry to and exit from those places (these are the connectors of the Arabic original; the French edition lists the four purposes with commas and a final 'ou'). Video may not be accompanied by sound recording, and the public must be told clearly and permanently that it is in place. Recordings may be communicated only with consent, for the missions of public authorities, or to establish, detect or prosecute offences. They must be destroyed once no longer needed for their purpose, or when the data subject's interest requires it, unless they are needed for criminal investigations and prosecutions.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "69" },
-        { "instrument": "law-2004-63", "article": "70" },
-        { "instrument": "law-2004-63", "article": "71" },
-        { "instrument": "law-2004-63", "article": "72" },
-        { "instrument": "law-2004-63", "article": "73" },
-        { "instrument": "law-2004-63", "article": "74" },
-        { "instrument": "decree-2007-3004", "article": "10" }
+        {
+          "instrument": "law-2004-63",
+          "article": "69"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "70"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "71"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "72"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "73"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "74"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "10"
+        }
       ],
       "deadline": "The INPDP decides within one month of the request",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -300,14 +608,30 @@
       "summary_ar": "سحب الترخيص ومنع المعالجة: للهيئة، بعد سماع المسؤول عن المعالجة أو المناول، سحب الترخيص أو منع المعالجة إذا أخلّ بواجباته، ويمكنها قبل ذلك منحه أجلاً لتدارك الإخلالات. وفي حالة التأكد وإذا كان التمادي في المعالجة خرقاً واضحاً للقانون، يمكنها منع المعالجة مؤقتاً. قرارات الهيئة معللة وتُبلَّغ بواسطة عدل منفذ، ويمكن الطعن فيها أمام محكمة الاستئناف بتونس، وتُنفَّذ بقطع النظر عن الطعن.",
       "summary_en": "Withdrawal and prohibition: after hearing the controller or processor, the INPDP may withdraw an authorisation or prohibit processing if they have breached their obligations; it may first give them time to fix the failings. In urgent cases where continuing would be a flagrant breach of the law, it may prohibit the processing provisionally. INPDP decisions state reasons, are notified by a bailiff, can be appealed to the Tunis Court of Appeal, and are enforced despite the appeal.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "81" },
-        { "instrument": "law-2004-63", "article": "82" },
-        { "instrument": "decree-2007-3004", "article": "13" },
-        { "instrument": "decree-2007-3004", "article": "14" }
+        {
+          "instrument": "law-2004-63",
+          "article": "81"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "82"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "13"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "14"
+        }
       ],
       "deadline": "Summons at least seven days before the hearing; provisional ban for no more than one month; appeal within one month of notification",
       "threshold": null,
-      "applies_to": ["controller", "processor", "regulator"],
+      "applies_to": [
+        "controller",
+        "processor",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -324,14 +648,29 @@
       "summary_ar": "نقل المعطيات إلى الخارج: يجب في كل الحالات الحصول على ترخيص من الهيئة قبل النقل. لا يجوز النقل إلى بلد آخر إلا إذا وفّر مستوى ملائماً من الحماية يُقدَّر بحسب طبيعة المعطيات والغرض من معالجتها ومدتها والبلد المنقول إليه واحتياطات الأمان. ويُحجَّر في كل الحالات إحالة المعطيات أو نقلها إلى بلاد أجنبية إذا كان من شأن ذلك المساس بالأمن العام أو بالمصالح الحيوية للبلاد التونسية. يتضمن طلب الترخيص المعطيات المعدّة للإحالة وطبيعتها والبلاد التي ستحال إليها المعطيات. وإذا تعلقت المعطيات بطفل يُقدَّم الطلب إلى قاضي الأسرة.",
       "summary_en": "Transfers abroad: INPDP authorisation is required in every case before a transfer. Data may go to another country only if that country ensures an adequate level of protection, judged by the nature of the data, the purpose and length of the processing, the destination country and the security precautions. Communicating or transferring data to a foreign country is prohibited in all cases where it could harm public security or Tunisia's vital interests. The authorisation request states the data to be sent, its nature and the country it will be sent to. If the data concerns a child, the request goes to the family judge.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "50" },
-        { "instrument": "law-2004-63", "article": "51" },
-        { "instrument": "law-2004-63", "article": "52" },
-        { "instrument": "decree-2007-3004", "article": "11" }
+        {
+          "instrument": "law-2004-63",
+          "article": "50"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "51"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "52"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "11"
+        }
       ],
       "deadline": "The INPDP decides within one month of the request",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -341,31 +680,84 @@
       "summary_ar": "مدة الحفظ والإعدام: لا يحدد القانون مدة رقمية. يجب إعدام المعطيات الشخصية بمجرد انتهاء الأجل المحدد لحفظها بالتصريح أو بالترخيص أو بالقوانين الخاصة، أو عند تحقق الغرض الذي جُمعت من أجله، أو إذا لم تعد ضرورية لنشاط المسؤول عن المعالجة. يُحرَّر في ذلك محضر بواسطة عدل منفذ وبحضور خبير تعيّنه الهيئة، والمصاريف على المسؤول عن المعالجة. المعطيات المحالة أو المعدّة للإحالة إلى الأشخاص العموميين لا تُعدم إلا بعد أخذ رأيهم وترخيص الهيئة. معالجة المعطيات الصحية لا تتجاوز المدة الضرورية لغرضها.",
       "summary_en": "Retention and destruction: the law sets no period in figures. Personal data must be destroyed as soon as the storage period fixed in the declaration, the authorisation or specific laws ends, when the purpose of collection has been achieved, or when it is no longer needed for the controller's activity. A report is drawn up by a bailiff in the presence of an expert appointed by the INPDP, at the controller's cost. Data communicated, or due to be communicated, to public bodies may be destroyed only after their opinion and INPDP authorisation. Health data may not be processed for longer than its purpose requires.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "45" },
-        { "instrument": "law-2004-63", "article": "46" },
-        { "instrument": "law-2004-63", "article": "64" }
+        {
+          "instrument": "law-2004-63",
+          "article": "45"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "46"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "64"
+        }
       ],
       "deadline": "As soon as the storage period ends, the purpose is achieved or the data is no longer needed; the INPDP decides on destruction under art. 46 within one month",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "retention",
       "status": "found",
-      "summary_ar": "التوقف عن النشاط: على المسؤول عن المعالجة أو المناول الذي يعتزم التوقف نهائياً عن نشاطه إعلام الهيئة قبل ثلاثة أشهر من تاريخ التوقف. وفي حالة الوفاة أو التفليس أو حلّ الشخص المعنوي يتولى الإعلام الورثة أو أمين الفلسة أو المصفّي. تأذن الهيئة بإعدام المعطيات، ويمكنها أن تقرر إحالتها إذا كانت صالحة لأغراض تاريخية أو علمية أو إلى شخص يقترحه صاحب الإعلام بعد موافقة المعني بالأمر أو وليه أو ورثته؛ وإن لم تحصل الموافقة وجب إعدامها. وللمعني بالأمر أو ورثته أو كل من له مصلحة أو النيابة العمومية أن يطلبوا من الهيئة تدابير لحفظ المعطيات وحمايتها أو إعدامها.",
-      "summary_en": "End of activity: a controller or processor who intends to stop its activity for good must tell the INPDP three months before the date it stops. On death, bankruptcy or dissolution of a legal person, the heirs, the bankruptcy trustee or the liquidator must tell the INPDP. The INPDP authorises destruction of the data; it may instead decide that the data be communicated if it is useful for historical or scientific purposes, or to a person proposed by the notifier once the data subject, their guardian or heirs agree; without that agreement the data must be destroyed. The data subject, their heirs, anyone with an interest or the public prosecutor may ask the INPDP for measures to keep and protect the data or to destroy it.",
+      "summary_ar": "التوقف عن النشاط: على المسؤول عن المعالجة أو المناول الذي يعتزم التوقف نهائياً عن نشاطه إعلام الهيئة قبل ثلاثة أشهر من تاريخ التوقف. وفي حالة الوفاة أو التفليس أو حلّ الشخص المعنوي يتولى الإعلام الورثة أو أمين الفلسة أو المصفّي. تأذن الهيئة بإعدام المعطيات في أجل لا يتجاوز شهراً من تاريخ إعلامها «طبق الفقرة المتقدمة» (وهي فقرة الوفاة أو التفليس أو الحلّ)، ويمكنها أن تقرر إحالتها إذا كانت صالحة لأغراض تاريخية أو علمية أو إلى شخص يقترحه صاحب الإعلام بعد موافقة المعني بالأمر أو وليه أو ورثته؛ وإن لم تحصل الموافقة وجب إعدامها. وللمعني بالأمر أو ورثته أو كل من له مصلحة أو النيابة العمومية أن يطلبوا من الهيئة تدابير لحفظ المعطيات وحمايتها أو إعدامها.",
+      "summary_en": "End of activity: a controller or processor who intends to stop its activity for good must tell the INPDP three months before the date it stops. On death, bankruptcy or dissolution of a legal person, the heirs, the bankruptcy trustee or the liquidator must tell the INPDP. The INPDP authorises destruction of the data within one month of being informed 'under the preceding paragraph' (the paragraph on death, bankruptcy and dissolution); it may instead decide that the data be communicated if it is useful for historical or scientific purposes, or to a person proposed by the notifier once the data subject, their guardian or heirs agree; without that agreement the data must be destroyed. The data subject, their heirs, anyone with an interest or the public prosecutor may ask the INPDP for measures to keep and protect the data or to destroy it.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "24" },
-        { "instrument": "law-2004-63", "article": "25" },
-        { "instrument": "law-2004-63", "article": "26" }
+        {
+          "instrument": "law-2004-63",
+          "article": "24"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "25"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "26"
+        }
       ],
-      "deadline": "Three months before stopping; within three months of the death, bankruptcy or dissolution; the INPDP authorises destruction within one month of being informed; destruction if no agreement within three months of the request for it; the INPDP rules on protective measures within ten days",
+      "deadline": "Three months before stopping; within three months of the death, bankruptcy or dissolution; the INPDP authorises destruction within one month of being informed 'under the preceding paragraph' (art. 24 para. 3); destruction if no agreement within three months of the request for it; the INPDP rules on protective measures within ten days",
       "threshold": null,
-      "applies_to": ["controller", "processor", "regulator"],
+      "applies_to": [
+        "controller",
+        "processor",
+        "regulator"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
+    },
+    {
+      "category": "retention",
+      "status": "found",
+      "summary_ar": "الأشخاص العموميون: على الأشخاص المذكورين بالفصل 53 إعدام المعطيات الشخصية بمجرد انتهاء الأجل المحدد بالقوانين الخاصة لحفظها، أو عند تحقق الغرض الذي جُمعت من أجله، أو إذا لم تعد ضرورية للنشاط الذي يقومون به وفق القوانين الجاري بها العمل، ويُحرَّر في ذلك محضر إداري. وفي صورة حلّ أحد هؤلاء الأشخاص أو اندماجه، الواجب على سلطة الإشراف لا على المسؤول عن المعالجة: تتخذ التدابير اللازمة لحفظ المعطيات وحمايتها، ولها أن تقرر إعدامها أو إحالتها إذا رأت أنها صالحة لأن تُستخدم في أغراض تاريخية أو علمية (بالفرنسية: «historiques et scientifiques»)، ويُحرَّر في كل الحالات محضر إداري.",
+      "summary_en": "Public bodies: the bodies listed in art. 53 must destroy personal data as soon as the storage period set by specific laws ends, when the purpose of collection has been achieved, or when the data is no longer needed for the activity they carry out under the laws in force; an administrative report is drawn up. When one of these bodies is dissolved or merged, the duty lies on its supervisory authority, not on the controller: it takes the measures needed to keep and protect the data, and may decide to destroy the data, or to communicate it if it finds it fit for historical or scientific purposes (French: 'historiques et scientifiques'); an administrative report is drawn up in every case.",
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "61"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "60"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "53",
+          "note": "lists the public bodies concerned"
+        }
+      ],
+      "deadline": "As soon as the storage period set by specific laws ends, the purpose is achieved or the data is no longer needed (art. 61)",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
     },
     {
       "category": "sensitive_data",
@@ -373,35 +765,76 @@
       "summary_ar": "تُحجَّر معالجة المعطيات المتعلقة بالجرائم ومعاينتها والتتبعات الجزائية والعقوبات والتدابير الاحترازية والسوابق العدلية. وتُحجَّر معالجة المعطيات التي تتعلق بصفة مباشرة أو غير مباشرة بالأصول العرقية أو الجينية أو المعتقدات الدينية أو الأفكار السياسية أو الفلسفية أو النقابية أو الصحة، إلا بموافقة صريحة للمعني بالأمر بوسيلة تترك أثراً كتابياً، أو إذا اكتست المعطيات صبغة عامة بشكل بيّن، أو كانت المعالجة ضرورية لأغراض تاريخية أو علمية أو لحماية المصالح الحيوية للمعني بالأمر. الترخيص: يُخضع الفصل 15 من القانون معالجة المعطيات المذكورة بالفصل 14 لترخيص الهيئة «باستثناء المعطيات المتعلقة بالصحة»، وللهيئة أن تفرض احتياطات. أما الفصل 11 من الأمر عدد 3004 لسنة 2007 فيذكر معالجة الأصناف نفسها، ومنها الصحة، ضمن الأعمال التي تستوجب ترخيص الهيئة. يُعرض الحكمان هنا كما وردا دون التوفيق بينهما. وتخضع معالجة المعطيات الصحية لأحكام الباب الخامس من القانون.",
       "summary_en": "Processing data about offences, their recording, criminal prosecutions, penalties, preventive measures or criminal records is prohibited. Processing data that relates, directly or indirectly, to racial or genetic origin, religious beliefs, political, philosophical or trade-union opinions, or health is also prohibited, unless the person gives express consent by a means leaving a written record, the data has become manifestly public, or the processing is necessary for historical or scientific purposes or to protect the person's vital interests. Authorisation: art. 15 of the law makes processing of the data listed in art. 14 subject to INPDP authorisation 'except data relating to health', and lets the INPDP impose precautions. Art. 11 of Decree 2007-3004 lists processing of the same categories, health included, among the operations that need INPDP authorisation. Both rules are given here as printed, without reconciling them. Processing of health data is governed by Chapter V of the law.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "13" },
-        { "instrument": "law-2004-63", "article": "14" },
-        { "instrument": "law-2004-63", "article": "15", "note": "excepts health data from the authorisation" },
-        { "instrument": "decree-2007-3004", "article": "11", "note": "its list of processing needing authorisation includes health data" },
-        { "instrument": "decree-2007-3004", "article": "12", "note": "one month to decide; no answer is an implied refusal" }
+        {
+          "instrument": "law-2004-63",
+          "article": "13"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "14"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "15",
+          "note": "excepts health data from the authorisation"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "11",
+          "note": "its list of processing needing authorisation includes health data"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "12",
+          "note": "one month to decide; no answer is an implied refusal"
+        }
       ],
       "deadline": "The INPDP answers within thirty days of receiving the request (law art. 15) or one month from filing (decree art. 12); no answer counts as refusal",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "sensitive_data",
       "status": "found",
-      "summary_ar": "المعطيات الصحية: يجوز معالجتها إذا وافق المعني بالأمر أو ورثته أو وليه، أو كانت لازمة لأغراض يقتضيها القانون أو التراتيب، أو ضرورية لتطوير الصحة العمومية وحمايتها، أو تعود بالفائدة على صحة المعني بالأمر أو تقتضيها متابعة حالته، أو كانت في نطاق البحث العلمي الصحي. لا يعالجها إلا أطباء أو أشخاص خاضعون بحكم مهامهم لواجب السر المهني. ويجوز للأطباء إحالتها إلى أشخاص أو مؤسسات تقوم بالبحث العلمي في مجال الصحة بطلب منها وبترخيص من الهيئة، ولها تحديد الاحتياطات الواجبة وتحجير نشر هذه المعطيات. أما ترخيص الهيئة لمعالجة المعطيات الصحية في حد ذاتها فيرد فيه حكمان: الفصل 15 من القانون يستثني المعطيات الصحية من الترخيص المقرر لمعطيات الفصل 14، والفصل 11 من الأمر عدد 3004 لسنة 2007 يذكر الصحة ضمن المعالجات التي تستوجب ترخيصاً؛ ويُعرضان هنا دون التوفيق بينهما.",
-      "summary_en": "Health data: it may be processed where the person, their heirs or guardian consents, where needed for purposes set by law or regulations, where necessary to develop and protect public health, where it benefits the person's health or is needed to follow their condition, or within health research. Only doctors or people bound by professional secrecy because of their duties may process it. Doctors may pass it to people or institutions doing health research at their request and with INPDP authorisation; the INPDP may set the precautions to take and may prohibit publication of the data. Whether processing health data itself needs INPDP authorisation is stated in two ways: art. 15 of the law excepts health data from the authorisation required for art. 14 data, while art. 11 of Decree 2007-3004 lists health among processing that needs authorisation; both are given here without reconciling them.",
+      "summary_ar": "المعطيات الصحية: مع مراعاة أحكام الفصل 14 من القانون (والنسخة الفرنسية تقول «sans préjudice»)، يجوز معالجتها إذا وافق المعني بالأمر أو ورثته أو وليه، أو كانت لازمة لأغراض يقتضيها القانون أو التراتيب، أو ضرورية لتطوير الصحة العمومية وحمايتها، أو تعود بالفائدة على صحة المعني بالأمر أو تقتضيها متابعة حالته، أو كانت في نطاق البحث العلمي الصحي. لا يعالجها إلا أطباء أو أشخاص خاضعون بحكم مهامهم لواجب السر المهني. ويجوز للأطباء إحالتها إلى أشخاص أو مؤسسات تقوم بالبحث العلمي في مجال الصحة بطلب منها وبترخيص من الهيئة، ولها تحديد الاحتياطات الواجبة وتحجير نشر هذه المعطيات. أما ترخيص الهيئة لمعالجة المعطيات الصحية في حد ذاتها فيرد فيه حكمان: الفصل 15 من القانون يستثني المعطيات الصحية من الترخيص المقرر لمعطيات الفصل 14، والفصل 11 من الأمر عدد 3004 لسنة 2007 يذكر الصحة ضمن المعالجات التي تستوجب ترخيصاً؛ ويُعرضان هنا دون التوفيق بينهما.",
+      "summary_en": "Health data: subject to art. 14 of the law (Arabic: «مع مراعاة أحكام الفصل 14»; the French edition says 'sans préjudice'), it may be processed where the person, their heirs or guardian consents, where needed for purposes set by law or regulations, where necessary to develop and protect public health, where it benefits the person's health or is needed to follow their condition, or within health research. Only doctors or people bound by professional secrecy because of their duties may process it. Doctors may pass it to people or institutions doing health research at their request and with INPDP authorisation; the INPDP may set the precautions to take and may prohibit publication of the data. Whether processing health data itself needs INPDP authorisation is stated in two ways: art. 15 of the law excepts health data from the authorisation required for art. 14 data, while art. 11 of Decree 2007-3004 lists health among processing that needs authorisation; both are given here without reconciling them.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "62" },
-        { "instrument": "law-2004-63", "article": "63" },
-        { "instrument": "law-2004-63", "article": "65" },
-        { "instrument": "law-2004-63", "article": "15", "note": "excepts health data from the authorisation for art. 14 data" },
-        { "instrument": "decree-2007-3004", "article": "11", "note": "lists health data, and communication of health data to researchers, among operations needing authorisation" }
+        {
+          "instrument": "law-2004-63",
+          "article": "62"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "63"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "65"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "15",
+          "note": "excepts health data from the authorisation for art. 14 data"
+        },
+        {
+          "instrument": "decree-2007-3004",
+          "article": "11",
+          "note": "lists health data, and communication of health data to researchers, among operations needing authorisation"
+        }
       ],
       "deadline": "The INPDP decides on the research authorisation within one month of the request",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "children_data",
@@ -409,36 +842,82 @@
       "summary_ar": "لا يمكن معالجة معطيات شخصية متعلقة بطفل إلا بعد موافقة وليه وإذن قاضي الأسرة. ويمكن للقاضي الإذن بالمعالجة دون موافقة الولي إذا اقتضت ذلك مصلحة الطفل الفضلى، وله الرجوع في الإذن في كل وقت. تنطبق هذه القاعدة أيضاً على الدعاية والجمع من الغير والإحالة والمعطيات الصحية ونشر نتائج البحث وتسجيلات المراقبة البصرية. يُقدَّم طلب نقل معطيات طفل إلى الخارج إلى قاضي الأسرة، وهو الذي ينظر في نزاعات الاعتراض. لا يحدد النص سناً للطفل.",
       "summary_en": "Data about a child may be processed only with the consent of the child's guardian and the authorisation of the family judge. The judge may order the processing without the guardian's consent where the child's best interest requires it, and may withdraw the authorisation at any time. The same rule applies to advertising, collection from third parties, communication, health data, publication of research results and video recordings. A request to transfer a child's data abroad goes to the family judge, who also decides objection disputes. The text does not state an age for a child.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "28" },
-        { "instrument": "law-2004-63", "article": "30" },
-        { "instrument": "law-2004-63", "article": "43" },
-        { "instrument": "law-2004-63", "article": "44" },
-        { "instrument": "law-2004-63", "article": "47" },
-        { "instrument": "law-2004-63", "article": "52" },
-        { "instrument": "law-2004-63", "article": "62" },
-        { "instrument": "law-2004-63", "article": "68" },
-        { "instrument": "law-2004-63", "article": "73" }
+        {
+          "instrument": "law-2004-63",
+          "article": "28"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "30"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "43"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "44"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "47"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "49"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "52"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "57"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "62"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "68"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "73"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "direct_marketing",
       "status": "found",
-      "summary_ar": "لا يجوز استعمال معالجة المعطيات الشخصية لأغراض دعائية إلا بموافقة صريحة وخاصة من المعني بالأمر أو ورثته أو وليه، وإذا كان طفلاً تنطبق أحكام الفصل 28. وللمعني بالأمر الاعتراض على إحالة معطياته إلى الغير لاستعمالها في أغراض دعائية. لا يتضمن النص قواعد خاصة بالرسائل التسويقية الإلكترونية أو بآلية إلغاء الاشتراك.",
-      "summary_en": "Processing personal data for advertising is prohibited unless the person, their heirs or guardian gives express and specific consent; for a child, art. 28 applies. The person may also object to their data being communicated to third parties for advertising. The text has no specific rules on electronic marketing messages or on an unsubscribe mechanism.",
+      "summary_ar": "لا يجوز استعمال المعطيات الشخصية لأغراض دعائية (والنسخة الفرنسية تقول «استعمال معالجة المعطيات») إلا بموافقة صريحة وخاصة من المعني بالأمر أو ورثته أو وليه، وإذا كان طفلاً تنطبق أحكام الفصل 28. وللمعني بالأمر الاعتراض على إحالة معطياته إلى الغير لاستعمالها في أغراض دعائية. لا يتضمن النص قواعد خاصة بالرسائل التسويقية الإلكترونية أو بآلية إلغاء الاشتراك.",
+      "summary_en": "Using personal data for advertising (the French edition says 'using the processing of personal data') is prohibited unless the person, their heirs or guardian gives express and specific consent; for a child, art. 28 applies. The person may also object to their data being communicated to third parties for advertising. The text has no specific rules on electronic marketing messages or on an unsubscribe mechanism.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "30" },
-        { "instrument": "law-2004-63", "article": "42" }
+        {
+          "instrument": "law-2004-63",
+          "article": "30"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "42"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "records_of_processing",
@@ -453,12 +932,21 @@
       "summary_ar": "على كل من يعالج معطيات شخصية بنفسه أو بواسطة الغير اتخاذ جميع الاحتياطات اللازمة للمحافظة على أمان المعطيات ومنع الغير من تعديلها أو الإضرار بها أو الاطلاع عليها دون إذن صاحبها. يجب أن تضمن الاحتياطات: منع وصول غير المأذون لهم إلى المعدات والتجهيزات، منع قراءة السندات أو نسخها أو تعديلها أو نقلها، منع إقحام معطيات أو الاطلاع عليها أو محوها دون إذن، منع استعمال نظام المعالجة من غير المأذون لهم، إمكانية التثبت اللاحق من هوية من نفذ إلى النظام وما أُدخل ومتى ومن أدخله، حماية المعطيات أثناء إحالتها أو نقل سندها، وإحداث نسخ احتياطية آمنة.",
       "summary_en": "Anyone who processes personal data, directly or through someone else, must take all precautions needed to keep the data secure and to stop third parties changing, damaging or viewing it without the data subject's permission. The precautions must: keep unauthorised people away from the equipment and installations; stop media being read, copied, changed or moved; stop unauthorised entry, viewing or deletion of data; stop unauthorised use of the processing system; allow later checking of who accessed the system, what was entered, when and by whom; protect data while it is communicated or its media transported; and keep secure backup copies.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "18" },
-        { "instrument": "law-2004-63", "article": "19" }
+        {
+          "instrument": "law-2004-63",
+          "article": "18"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "19"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -468,11 +956,17 @@
       "summary_ar": "المناولة: إذا عهد المسؤول عن المعالجة ببعض أعمال المعالجة أو جميعها إلى الغير في إطار عقد مناولة، وجب عليه أن يتحرى في اختيار المناول. وعلى المناول احترام أحكام القانون وألا يتصرف إلا في حدود ما يأذن له به المسؤول عن المعالجة، وأن تكون له الوسائل الفنية اللازمة والملائمة. ويكون المسؤول عن المعالجة والمناول مسؤولين مدنياً عن كل إخلال بأحكام القانون.",
       "summary_en": "Sub-contracting: a controller that entrusts some or all processing operations to someone else under a sub-contracting agreement must choose the processor with great care. The processor must comply with the law, act only within the limits the controller allows, and have the necessary and appropriate technical means. Controller and processor are both civilly liable for breaches of the law.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "20" }
+        {
+          "instrument": "law-2004-63",
+          "article": "20"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -482,12 +976,21 @@
       "summary_ar": "السرية: على المسؤول عن المعالجة والمناول وأعوانهما، ولو بعد انتهاء المعالجة أو زوال صفتهم، المحافظة على سرية المعطيات الشخصية والمعلومات التي تمت معالجتها، إلا ما وافق المعني بالأمر كتابياً على نشره أو في الحالات التي ينص عليها التشريع الجاري به العمل. ويحيل القانون في إفشاء محتوى المعطيات إلى الفصل 254 من المجلة الجنائية.",
       "summary_en": "Confidentiality: the controller, the processor and their agents must keep personal data and processed information confidential, even after the processing ends or they leave their role, except for what the data subject has agreed in writing to release or where legislation in force provides otherwise. For disclosure of the content of data, the law refers to art. 254 of the Penal Code.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "23" },
-        { "instrument": "law-2004-63", "article": "97" }
+        {
+          "instrument": "law-2004-63",
+          "article": "23"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "97"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -497,11 +1000,17 @@
       "summary_ar": "أشد عقوبة: السجن من عامين إلى خمسة أعوام وغرامة من خمسة آلاف إلى خمسين ألف دينار لكل من خالف الفصل 50 (إحالة المعطيات أو نقلها إلى بلاد أجنبية بما يمس بالأمن العام أو بالمصالح الحيوية للبلاد التونسية). والمحاولة موجبة للعقاب.",
       "summary_en": "Heaviest penalty: two to five years in prison and a fine of 5,000 to 50,000 dinars for anyone who breaches art. 50 (communicating or transferring data to a foreign country where that could harm public security or Tunisia's vital interests). Attempt is punishable.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "86" }
+        {
+          "instrument": "law-2004-63",
+          "article": "86"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -511,44 +1020,77 @@
       "summary_ar": "السجن مدة عامين وغرامة قدرها عشرة آلاف دينار لمن خالف الفصل 13، أو الفقرة الأولى من الفصل 14، أو الفقرة الأولى من الفصل 28، أو الفقرة الأولى من الفصل 63، أو الفصلين 70 و71. ونفس العقوبة لمن خالف الفقرة الأولى من الفصل 27 أو الفصول 31 و44 و68. والسجن مدة عام وغرامة قدرها عشرة آلاف دينار لمن حمل شخصاً على إعطاء موافقته على معالجة معطياته باستعمال الحيلة أو العنف أو التهديد.",
       "summary_en": "Two years in prison and a fine of 10,000 dinars for breaching art. 13, art. 14 paragraph 1, art. 28 paragraph 1, art. 63 paragraph 1, or arts. 70 and 71. The same penalty applies for breaching art. 27 paragraph 1 or arts. 31, 44 and 68. One year in prison and a fine of 10,000 dinars for getting a person to consent to the processing of their data by fraud, violence or threat.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "87" },
-        { "instrument": "law-2004-63", "article": "88" }
+        {
+          "instrument": "law-2004-63",
+          "article": "87"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "88"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "السجن مدة عام وغرامة قدرها خمسة آلاف دينار في الحالات التالية: تعمّد إحالة معطيات شخصية لتحقيق منفعة أو للإضرار بالمعني بالأمر؛ تعمّد المعالجة دون تقديم التصريح (الفصل 7) أو دون الترخيص (الفصلان 15 و69) أو الاستمرار فيها بعد المنع أو سحب الترخيص؛ نشر المعطيات الصحية رغم تحجير الهيئة؛ نقل المعطيات إلى الخارج دون ترخيص الهيئة؛ إحالة المعطيات دون موافقة المعني بالأمر أو موافقة الهيئة؛ ومواصلة المعالجة رغم اعتراض المعني بالأمر وفق الفصل 42.",
-      "summary_en": "One year in prison and a fine of 5,000 dinars in these cases: intentionally communicating personal data for gain or to harm the data subject; intentionally processing without the declaration (art. 7) or the authorisation (arts. 15 and 69), or continuing after a prohibition or withdrawal of authorisation; publishing health data despite an INPDP prohibition; transferring data abroad without INPDP authorisation; communicating data without the data subject's consent or the INPDP's agreement; and continuing to process despite an objection made under art. 42.",
+      "summary_ar": "السجن مدة عام وغرامة قدرها خمسة آلاف دينار لـ«كل من» يأتي أحد الأفعال التالية (الفصلان 89 و90): تعمّد إحالة معطيات شخصية لتحقيق منفعة أو للإضرار بالمعني بالأمر؛ تعمّد المعالجة دون تقديم التصريح (الفصل 7) أو دون الترخيص (الفصلان 15 و69) أو الاستمرار فيها بعد المنع أو سحب الترخيص؛ نشر المعطيات الصحية رغم تحجير الهيئة؛ نقل المعطيات إلى الخارج دون ترخيص الهيئة؛ إحالة المعطيات دون موافقة المعني بالأمر أو موافقة الهيئة في الصور المنصوص عليها بالقانون. والعقوبة نفسها للمسؤول عن المعالجة أو المناول الذي يواصل المعالجة رغم اعتراض المعني بالأمر وفق الفصل 42 (الفصل 91).",
+      "summary_en": "One year in prison and a fine of 5,000 dinars for 'anyone' who does one of the following (arts. 89 and 90): intentionally communicating personal data for gain or to harm the data subject; intentionally processing without the declaration (art. 7) or the authorisation (arts. 15 and 69), or continuing after a prohibition or withdrawal of authorisation; publishing health data despite an INPDP prohibition; transferring data abroad without INPDP authorisation; communicating data without the data subject's consent or the INPDP's agreement in the cases the law provides for. The same penalty applies to a controller or processor who continues to process despite an objection made under art. 42 (art. 91).",
       "articles": [
-        { "instrument": "law-2004-63", "article": "89" },
-        { "instrument": "law-2004-63", "article": "90" },
-        { "instrument": "law-2004-63", "article": "91" }
+        {
+          "instrument": "law-2004-63",
+          "article": "89"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "90"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "91"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "السجن مدة ثمانية أشهر وغرامة قدرها ثلاثة آلاف دينار للمسؤول عن المعالجة أو المناول الذي يعمد إلى الحد من حق النفاذ أو الحرمان منه في غير حالات الفصل 35. السجن مدة ثلاثة أشهر وغرامة قدرها ثلاثة آلاف دينار لمن يتعمد نشر معطيات شخصية بمناسبة معالجتها بطريقة تسيء لصاحبها أو لحياته الخاصة، وشهر وألف دينار إذا تم النشر دون قصد الإضرار، ولا يكون التتبع إلا بطلب من المعني بالأمر. السجن مدة ثلاثة أشهر وغرامة قدرها ألف دينار لمن يخالف الفصول 12 و18 و19 والفقرتين الأولى والثانية من الفصل 20 والفصول 21 و37 و45 و64 و74، ولمن يجمع معطيات لأغراض غير مشروعة أو يتعمد معالجة معطيات غير صحيحة أو غير محيّنة أو غير ضرورية.",
-      "summary_en": "Eight months in prison and a fine of 3,000 dinars for a controller or processor who intentionally limits or denies the right of access outside the cases in art. 35. Three months and 3,000 dinars for intentionally publishing personal data, in the course of processing, in a way that harms the person or their private life; one month and 1,000 dinars if there was no intent to harm; prosecution only at the data subject's request. Three months and 1,000 dinars for breaching arts. 12, 18 and 19, art. 20 paragraphs 1 and 2, or arts. 21, 37, 45, 64 and 74, and for collecting data for illegitimate purposes or intentionally processing inaccurate, outdated or unnecessary data.",
+      "summary_ar": "السجن مدة ثمانية أشهر وغرامة قدرها ثلاثة آلاف دينار للمسؤول عن المعالجة أو المناول الذي يعمد إلى الحد من حق النفاذ أو الحرمان منه في غير حالات الفصل 35. السجن مدة ثلاثة أشهر وغرامة قدرها ثلاثة آلاف دينار لمن يتعمد نشر معطيات شخصية بمناسبة معالجتها بطريقة تسيء لصاحبها أو لحياته الخاصة، وشهر وألف دينار إذا تم النشر دون قصد الإضرار، ولا يكون التتبع إلا بطلب من المعني بالأمر. السجن مدة ثلاثة أشهر وغرامة قدرها ألف دينار لمن يخالف الفصول 12 و18 و19 والفقرتين الأولى والثانية من الفصل 20 والفصول 21 و37 و45 و64 و74، ولمن يجمع معطيات لأغراض غير مشروعة أو مخالفة للنظام العام أو يتعمد معالجة معطيات غير صحيحة أو غير محيّنة أو غير ضرورية.",
+      "summary_en": "Eight months in prison and a fine of 3,000 dinars for a controller or processor who intentionally limits or denies the right of access outside the cases in art. 35. Three months and 3,000 dinars for intentionally publishing personal data, in the course of processing, in a way that harms the person or their private life; one month and 1,000 dinars if there was no intent to harm; prosecution only at the data subject's request. Three months and 1,000 dinars for breaching arts. 12, 18 and 19, art. 20 paragraphs 1 and 2, or arts. 21, 37, 45, 64 and 74, and for collecting data for illegitimate purposes or purposes contrary to public order, or intentionally processing inaccurate, outdated or unnecessary data.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "92" },
-        { "instrument": "law-2004-63", "article": "93" },
-        { "instrument": "law-2004-63", "article": "94" }
+        {
+          "instrument": "law-2004-63",
+          "article": "92"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "93"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "94"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -558,14 +1100,29 @@
       "summary_ar": "غرامات دون سجن: عشرة آلاف دينار للمحال له المعطيات الذي لا يلتزم بالضمانات والإجراءات التي تحددها له الهيئة (الفقرة الثانية من الفصل 47 والفقرة الأولى من الفصل 65). خمسة آلاف دينار لمن يتعرض لأعمال الهيئة بمنعها من إنجاز الأعمال الميدانية أو برفض تسليم الوثائق المطلوبة، ولمن يتولى عن سوء نية الإدلاء إلى الهيئة أو إعلام المعني بالأمر ببيانات مخالفة للحقيقة (هذه صياغة النص العربي الأصلي؛ والنسخة الفرنسية تقول «investigations» بدل الأعمال الميدانية، وتشترط سوء النية في الإدلاء إلى الهيئة والتعمد في إعلام المعني بالأمر). ألف دينار للمسؤول عن المعالجة أو المناول أو أمين الفلسة أو المصفي الذي يخالف الفصل 24، وألف دينار لمن يخالف الفصل 39.",
       "summary_en": "Fines without prison: 10,000 dinars for a recipient of data who does not respect the safeguards and measures the INPDP set for them (art. 47 paragraph 2 and art. 65 paragraph 1). 5,000 dinars for obstructing the INPDP's work by preventing its on-site work or refusing to hand over requested documents, and for giving untrue information, in bad faith, to the INPDP or to the data subject (this is the Arabic original; the French edition says 'investigations' instead of on-site work, and asks for bad faith towards the INPDP but intent towards the data subject). 1,000 dinars for a controller, processor, bankruptcy trustee or liquidator who breaches art. 24, and 1,000 dinars for breaching art. 39.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "95" },
-        { "instrument": "law-2004-63", "article": "96" },
-        { "instrument": "law-2004-63", "article": "98" },
-        { "instrument": "law-2004-63", "article": "99" }
+        {
+          "instrument": "law-2004-63",
+          "article": "95"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "96"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "98"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "99"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
@@ -575,15 +1132,68 @@
       "summary_ar": "أحكام مشتركة: يمكن للمحكمة في كل الحالات، علاوة على العقوبات، سحب الترخيص في المعالجة أو إيقاف المعالجة. إذا كان المخالف شخصاً معنوياً تُطبَّق العقوبات بصفة شخصية على مسيّره القانوني أو الفعلي الذي ثبتت مسؤوليته. يعاين الجرائم مأمورو الضابطة العدلية والأعوان المحلفون التابعون للوزارة المكلفة بتكنولوجيات الاتصال. ويمكن إجراء الصلح بالوساطة في الجرائم المقررة بالفقرة الثانية من الفصل 87 وبالفصلين 89 و91. وعلى الهيئة إعلام وكيل الجمهورية بالجرائم التي تبلغ إلى علمها.",
       "summary_en": "Common rules: in every case the court may, on top of the penalties, withdraw the authorisation to process or suspend the processing. Where the offender is a legal person, the penalties apply personally to its legal or de facto manager whose responsibility is established. Offences are recorded by judicial police officers and sworn agents of the ministry in charge of communication technologies. Penal mediation is possible for the offences in art. 87 paragraph 2 and arts. 89 and 91. The INPDP must report offences it learns of to the public prosecutor.",
       "articles": [
-        { "instrument": "law-2004-63", "article": "100" },
-        { "instrument": "law-2004-63", "article": "101" },
-        { "instrument": "law-2004-63", "article": "102" },
-        { "instrument": "law-2004-63", "article": "103" },
-        { "instrument": "law-2004-63", "article": "77" }
+        {
+          "instrument": "law-2004-63",
+          "article": "100"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "101"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "102"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "103"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "77"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor", "regulator"],
+      "applies_to": [
+        "controller",
+        "processor",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "أبحاث الهيئة والشكايات: للهيئة أن تجري الأبحاث اللازمة بسماع «كل شخص ترى فائدة في سماعه» وبالإذن بإجراء المعاينات بالمقرات والأماكن التي تمت فيها المعالجة باستثناء محلات السكنى، ولها أن تستعين بالأعوان المحلفين بالوزارة المكلفة بتكنولوجيات الاتصال أو بخبراء عدليين أو بأي شخص ترى أنه يمكن أن يساهم في إفادتها. ولا يمكن أن تُعارَض الهيئة بالسر المهني. ومن مهامها النفاذ إلى المعطيات موضوع المعالجة قصد التثبت منها وجمع الإرشادات الضرورية لممارسة مهامها. هذه صلاحيات للهيئة وليست واجبات محمولة على المسؤول عن المعالجة، والتعرض لأعمالها معاقب عليه بالفصل 96 (انظر بند الغرامات). وعلى الشاكي، لا المسؤول عن المعالجة، أن يؤمّن مصاريف الاختبار والإعلام بالقرارات وغيرها من المصاريف اللازمة التي يحددها رئيس الهيئة.",
+      "summary_en": "INPDP investigations and complaints: the INPDP may carry out the inquiries it needs by hearing 'any person it sees fit to hear' and by ordering inspections at the premises and places where the processing took place, dwellings excepted; it may be assisted by sworn agents of the ministry in charge of communication technologies, by court experts or by anyone it thinks can help. Professional secrecy cannot be invoked against the INPDP. Its missions include accessing the data being processed in order to check it and collecting the information it needs. These are powers of the INPDP, not duties placed on the controller; obstructing its work is punished under art. 96 (see the fines entry). The complainant, not the controller, must deposit the costs of expert work, of notifying decisions and the other necessary costs set by the INPDP's president.",
+      "articles": [
+        {
+          "instrument": "law-2004-63",
+          "article": "77"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "76",
+          "note": "missions of the INPDP, including access to processed data"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "83",
+          "note": "the complainant deposits the costs"
+        },
+        {
+          "instrument": "law-2004-63",
+          "article": "96",
+          "note": "fine for obstructing the INPDP"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     }
