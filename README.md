@@ -94,6 +94,8 @@ npm run report -- --findings /path/to/your/project/.dpokit/findings.json --count
 
 As an agent skill, the same steps run inside your coding agent, which also does the reading in step 3. The skill is in [`skills/dpokit`](skills/dpokit/SKILL.md) and follows the Agent Skills format; the repository is also laid out as a Claude Code plugin.
 
+The scanner and the report builder send nothing anywhere. When you use the skill, your coding agent reads the code as it does for any other task, under that agent's own data handling.
+
 ## How the rules are sourced
 
 - Only the official text: from the official gazette, the regulator, or the responsible ministry. Where the official text was read in an official translation, or as a gazette copy hosted by a third party such as a university legal database, the pack and the report say so. Law-firm articles and trackers are used to find a text, never as a source.
