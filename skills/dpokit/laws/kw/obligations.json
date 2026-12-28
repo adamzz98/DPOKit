@@ -86,7 +86,7 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
@@ -162,7 +162,7 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "dpo",
@@ -213,7 +213,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "breach_notification",
@@ -242,7 +242,7 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "breach_notification",
@@ -263,13 +263,13 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "cross_border_transfer",
       "status": "found",
-      "summary_ar": "لا تضع اللائحة حظراً ولا موافقة مسبقة ولا شروطاً لنقل البيانات الشخصية إلى خارج الكويت؛ فيها واجبات إعلام وتوثيق فقط. تطبق اللائحة سواء تمت المعالجة داخل الكويت أو خارجها. على مقدم الخدمة أن يقدم معلومات عن مكان تخزين البيانات الشخصية داخل الكويت أو خارجها، وأن يخطر صاحب البيانات إذا كان يعتزم نقل بياناته الشخصية إلى خارج الكويت، وأن يدوّن في سجلات أنشطة المعالجة نقل البيانات الشخصية إلى خارج الكويت مع تحديد الدولة.",
-      "summary_en": "The regulation sets no ban, prior approval or conditions for moving personal data out of Kuwait; it contains information and record-keeping duties only. It applies whether processing takes place inside or outside Kuwait. The service provider must give information on where personal data is stored, inside or outside Kuwait, must notify the data owner if it intends to transfer their personal data outside Kuwait, and must enter in its records of processing activities any transfer of personal data outside Kuwait, naming the country.",
+      "summary_ar": "لا تضع اللائحة حظراً ولا موافقة مسبقة ولا شروطاً لنقل البيانات الشخصية إلى خارج الكويت؛ فيها واجبات إعلام وتوثيق فقط. تطبق اللائحة سواء تمت المعالجة داخل الكويت أو خارجها. على مقدم الخدمة أن يقدم معلومات عن مكان تخزين البيانات الشخصية داخل الكويت أو خارجها، وأن يخطر صاحب البيانات إذا كان يعتزم نقل بياناته الشخصية إلى خارج الكويت، وأن يدوّن في سجلات أنشطة المعالجة نقل البيانات الشخصية، إذا لزم الأمر، إلى خارج الكويت مع تحديد الدولة.",
+      "summary_en": "The regulation sets no ban, prior approval or conditions for moving personal data out of Kuwait; it contains information and record-keeping duties only. It applies whether processing takes place inside or outside Kuwait. The service provider must give information on where personal data is stored, inside or outside Kuwait, must notify the data owner if it intends to transfer their personal data outside Kuwait, and must enter in its records of processing activities the transfer of personal data outside Kuwait, 'if necessary' (as printed), naming the country.",
       "articles": [
         {
           "instrument": "dppr-2024",
@@ -294,7 +294,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "retention",
@@ -322,7 +322,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "sensitive_data",
@@ -349,7 +349,7 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "direct_marketing",
@@ -374,8 +374,8 @@
     {
       "category": "records_of_processing",
       "status": "found",
-      "summary_ar": "على مقدم الخدمة أن يحتفظ بسجلات لأنشطة المعالجة تتضمن: اسم وبيانات الاتصال بمقدم الخدمة، وبممثله إذا كان خارج الكويت، وبمسؤول حماية البيانات؛ وأغراض معالجة البيانات؛ ووصف فئات أصحاب البيانات وفئات البيانات الشخصية؛ ونقل البيانات الشخصية إلى خارج الكويت، إذا لزم، مع تحديد الدولة؛ ووصفاً عاماً للتدابير الأمنية الفنية والتنظيمية المستخدمة. ويجب إتاحة السجلات للهيئة للاطلاع عليها عند الطلب.",
-      "summary_en": "The service provider must keep records of processing activities containing: the name and contact details of the service provider, of its representative if it is outside Kuwait, and of the data protection officer; the purposes of processing; a description of the categories of data owners and of personal data; transfers of personal data outside Kuwait, where they occur, naming the country; and a general description of the technical and organisational security measures used. The records must be made available to CITRA on request.",
+      "summary_ar": "على مقدم الخدمة أن يحتفظ بسجلات لأنشطة المعالجة تتضمن: اسم وبيانات الاتصال بمقدم الخدمة، وبممثله إذا كان خارج الكويت، وبمسؤول حماية البيانات؛ وأغراض معالجة البيانات؛ ووصف فئات أصحاب البيانات وفئات البيانات الشخصية؛ ونقل البيانات الشخصية إلى خارج الكويت، إذا لزم الأمر، مع تحديد الدولة؛ ووصفاً عاماً للتدابير الأمنية الفنية والتنظيمية المستخدمة. ويجب إتاحة السجلات للهيئة للاطلاع عليها عند الطلب.",
+      "summary_en": "The service provider must keep records of processing activities containing: the name and contact details of the service provider, of its representative if it is outside Kuwait, and of the data protection officer; the purposes of processing; a description of the categories of data owners and of personal data; transfers of personal data outside Kuwait, 'if necessary' (as printed), naming the country; and a general description of the technical and organisational security measures used. The records must be made available to CITRA on request.",
       "articles": [
         {
           "instrument": "dppr-2024",
@@ -393,7 +393,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "security_measures",
