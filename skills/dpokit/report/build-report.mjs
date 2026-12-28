@@ -131,7 +131,8 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile: ra
     storage_buckets: () => (findings.storage_buckets ?? []).map((b) => t(`مخزن ملفات: ${code(b.bucket)}`, `File bucket: ${code(b.bucket)}`)),
     browser_storage: () => {
       const n = findings.browser_storage?.local_storage_files?.length ?? 0;
-      return n ? [t(`تخزين في المتصفح (localStorage) في ${n} ملفاً على الأقل.`, `Browser storage (localStorage) used in at least ${n} files.`)] : [];
+      const files = n === 1 ? 'ملف واحد' : n === 2 ? 'ملفين' : n <= 10 ? `${n} ملفات` : `${n} ملفاً`;
+      return n ? [t(`تخزين في المتصفح (localStorage) في ${files} على الأقل.`, `Browser storage (localStorage) used in at least ${n} file${n === 1 ? '' : 's'}.`)] : [];
     },
     managed_auth: () =>
       (findings.needs_review ?? []).some((n) => n.code === 'managed_auth_user_store')

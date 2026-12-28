@@ -54,7 +54,7 @@ _Countries are chosen from where the business operates and where data subjects a
 ### Hosting and storage
 
 - Fly.io — region: fra
-- Browser storage (localStorage) used in at least 1 files.
+- Browser storage (localStorage) used in at least 1 file.
 
 ### Consent and privacy policy
 
@@ -311,7 +311,7 @@ _The rules below are written from the official text and have not been reviewed b
 **In your project:**
 
 - `users.password_hash`
-- Browser storage (localStorage) used in at least 1 files.
+- Browser storage (localStorage) used in at least 1 file.
 
 **Question for the DPO:** Who has access to the database? Is the data encrypted and backed up?
 
@@ -621,7 +621,7 @@ _The rules below are written from the official text and have not been reviewed b
 **In your project:**
 
 - `users.password_hash`
-- Browser storage (localStorage) used in at least 1 files.
+- Browser storage (localStorage) used in at least 1 file.
 
 **Question for the DPO:** Who has access to the database? Is the data encrypted and backed up?
 
