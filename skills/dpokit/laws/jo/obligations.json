@@ -79,8 +79,8 @@
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "لا تلزم الموافقة المسبقة ولا إعلام الشخص المعني في عشر حالات محددة: معالجة جهة عامة مختصة بالقدر الذي تقتضيه مهامها القانونية، أو عبر جهات متعاقدة معها على أن يتضمن التعاقد الالتزامات الواردة في القانون؛ الأغراض الطبية الوقائية أو التشخيص الطبي أو الرعاية الصحية من مرخص له؛ حماية حياة الشخص المعني أو مصالحه الحيوية؛ منع الجريمة أو كشفها من جهة مختصة أو ملاحقة الجرائم؛ ما كان مطلوباً أو مصرحاً به بموجب تشريع أو تنفيذاً له أو بقرار من المحكمة المختصة؛ أعمال الجهات الخاضعة لرقابة البنك المركزي الأردني وفق ما يقرره، بما في ذلك نقل البيانات وتبادلها داخل المملكة أو خارجها؛ المعالجة التي تتم وفق النظام الصادر بمقتضى القانون؛ البحث العلمي أو التاريخي الذي لا يستهدف قراراً أو إجراءً بشأن شخص محدد؛ الأغراض الإحصائية أو متطلبات الأمن الوطني أو المصلحة العامة؛ والبيانات التي أتاحها الشخص المعني للجمهور.",
-      "summary_en": "Consent and prior notice are not needed in ten listed cases: processing by a competent public body to the extent its legal tasks require, or through its contractors where the contract carries the obligations of the law; preventive medicine, medical diagnosis or healthcare by a licensed practitioner; protecting the data subject's life or vital interests; preventing or detecting a crime by a competent body, or prosecuting crimes; processing required or authorised by legislation, or done to implement it, or under a competent court decision; the business of entities supervised by the Central Bank of Jordan, as it determines, including transfer and exchange of data inside or outside Jordan; processing under the regulation issued under the law; scientific or historical research not aimed at a decision or action about a specific person; statistics, national security requirements or the public interest; and data the data subject made available to the public.",
+      "summary_ar": "لا تلزم الموافقة المسبقة ولا إعلام الشخص المعني في عشر حالات محددة: معالجة جهة عامة مختصة بالقدر الذي تقتضيه مهامها القانونية، أو عبر جهات متعاقدة معها على أن يتضمن التعاقد الالتزامات الواردة في القانون؛ الأغراض الطبية الوقائية أو التشخيص الطبي أو الرعاية الصحية من مرخص له؛ حماية حياة الشخص المعني أو مصالحه الحيوية؛ منع الجريمة أو كشفها من جهة مختصة أو ملاحقة الجرائم؛ ما كان مطلوباً أو مصرحاً به بموجب تشريع أو تنفيذاً له أو بقرار من المحكمة المختصة؛ أعمال الجهات الخاضعة لرقابة البنك المركزي الأردني وفق ما يقرره، بما في ذلك نقل البيانات وتبادلها داخل المملكة أو خارجها؛ المعالجة التي تتم وفق النظام الصادر بمقتضى القانون؛ البحث العلمي أو التاريخي الذي لا يستهدف قراراً أو إجراءً بشأن شخص محدد؛ الأغراض الإحصائية أو متطلبات الأمن الوطني أو المصلحة العامة؛ والبيانات التي أتاحها الشخص المعني للجمهور. ويشترط النص أن تكون المعالجة «ضرورية» في حالات الأغراض الطبية، وحماية الحياة أو المصالح الحيوية، ومنع الجريمة أو كشفها أو ملاحقتها، والبحث العلمي أو التاريخي، والأغراض الإحصائية أو الأمن الوطني أو المصلحة العامة، وأن تكون «مطلوبة» لأغراض قيام الجهات الخاضعة لرقابة البنك المركزي بأعمالها.",
+      "summary_en": "Consent and prior notice are not needed in ten listed cases: processing by a competent public body to the extent its legal tasks require, or through its contractors where the contract carries the obligations of the law; preventive medicine, medical diagnosis or healthcare by a licensed practitioner; protecting the data subject's life or vital interests; preventing or detecting a crime by a competent body, or prosecuting crimes; processing required or authorised by legislation, or done to implement it, or under a competent court decision; the business of entities supervised by the Central Bank of Jordan, as it determines, including transfer and exchange of data inside or outside Jordan; processing under the regulation issued under the law; scientific or historical research not aimed at a decision or action about a specific person; statistics, national security requirements or the public interest; and data the data subject made available to the public. The text makes the medical, life or vital-interest, crime, research, and statistics, national-security or public-interest cases conditional on the processing being 'necessary' for them, and the Central Bank case on the processing being 'required' for those entities to carry out their business.",
       "articles": [
         {
           "instrument": "law-24-2023",
@@ -137,6 +137,29 @@
     {
       "category": "lawful_basis_consent",
       "status": "found",
+      "summary_ar": "على المسؤول أن يضع الآليات والإجراءات التي تحكم المعالجة نفسها، لا آلية الشكاوى وحدها، وأن ينشرها على موقعه الإلكتروني وفي وسائل الإعلام المتاحة. وعليه أن يصحح البيانات الناقصة أو غير الدقيقة إذا تبين له أنها غير صحيحة أو لا تطابق الواقع قبل البدء بالمعالجة؛ ويُستثنى من ذلك ما جُمع من بيانات لمنع الجريمة أو اكتشافها أو ملاحقتها.",
+      "summary_en": "The controller must set the mechanisms and procedures that govern the processing itself, not only the complaints mechanism, and publish them on its website and in available media. It must also correct incomplete or inaccurate data where it finds that the data is incorrect or does not match reality before processing starts; data collected to prevent, detect or prosecute crime is excepted.",
+      "articles": [
+        {
+          "instrument": "law-24-2023",
+          "article": "8(C)"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "8(E)"
+        }
+      ],
+      "deadline": "As printed in art. 8(E): where the data is found incorrect 'before processing starts'",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
       "summary_ar": "لا يجوز نقل البيانات أو تبادلها بين المسؤول وأي شخص آخر، بمن فيهم المتلقي، إلا بموافقة الشخص المعني وبشرط أن يحقق النقل مصالح مشروعة للمسؤول والمتلقي وأن يعلم الشخص المعني علماً كافياً بالمتلقي وبالأغراض (الشرط الثالث الخاص بالتسويق مذكور تحت التسويق المباشر). ومع ذلك يجوز نقل البيانات وتبادلها بين الجهات العامة المختصة بالقدر الذي يقتضيه تنفيذ مهامها القانونية؛ النص العربي يقول «بين الجهات العامة المختصة» والترجمة الإنجليزية الرسمية تقول «مع» الجهات العامة المختصة، والمعتمد هو النص العربي. يخضع المتلقي للواجبات ذاتها المقررة على المسؤول. ويشترط نظام الإفصاح عن البيانات في الإفصاح المحافظة على حماية البيانات وسلامتها، وأن يكون متناسباً مع الغرض الذي طُلب من أجله، وألا يؤثر على ممارسة الشخص المعني لحقوقه، وألا يحدد هوية شخص معني آخر، وأن يكون ضمن الحد الأدنى من البيانات الضرورية. ومع مراعاة التشريعات النافذة يجوز الإفصاح دون موافقة لتنفيذ إجراءات قضائية أو لأغراض أمنية، أو التزاماً بالتشريعات النافذة، أو تنفيذاً للاتفاقيات والمعاهدات الدولية الملتزمة بها المملكة، أو لحماية حياة الشخص المعني أو مصالحه الحيوية.",
       "summary_en": "Data may be transferred to or exchanged with any other person, including a recipient, only with the data subject's consent, and only where the transfer serves legitimate interests of the controller and the recipient and the data subject knows enough about the recipient and the purposes (the third condition, on marketing, is under direct marketing). Despite that, competent public bodies may transfer and exchange data between themselves to the extent their legal tasks require; the Arabic says 'between competent public bodies' where the ministry's English translation says 'with competent public entities', and the Arabic is followed. A recipient carries the same duties as the controller. Under the Data Disclosure Regulation, a disclosure must keep the data protected and intact, be proportionate to the purpose for which it was requested, not affect the data subject's exercise of their rights, not identify another data subject, and stay within the minimum data needed. Subject to legislation in force, disclosure without consent is allowed for judicial procedures or security purposes, to comply with legislation in force, to implement international agreements and treaties binding on Jordan, or to protect the data subject's life or vital interests.",
       "articles": [
@@ -166,6 +189,33 @@
       "applies_to": [
         "controller",
         "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "lawful_basis_consent",
+      "status": "found",
+      "summary_ar": "يجيز نظام الإفصاح عن البيانات للمسؤول أن يفصح عن بيانات الشخص المعني للمعالج أو المتلقي أو للأشخاص المخولين لديهما، في حدود الصلاحيات المحددة لهم وبما يتناسب مع طبيعة عملهم، بشرط أن تتفق التدابير الأمنية والتقنية والتنظيمية المتخذة لديهم مع تعليمات التدابير الأمنية والتقنية والتنظيمية. هذه المادة لا تذكر موافقة الشخص المعني، في حين تشترط المادة 14 فقرة (أ) من القانون موافقته على نقل البيانات أو تبادلها بين المسؤول وأي شخص آخر بمن فيهم المتلقي؛ والنصان مذكوران هنا كما وردا دون توفيق بينهما. وعلى المسؤول، إذا أفصح عن بيانات شخصية بناءً على طلب الشخص المعني أو الوحدة أو القضاء أو أي جهة عامة بموجب التشريعات النافذة، أن يتأكد من عدم مخالفة أحكام النظام.",
+      "summary_en": "The Data Disclosure Regulation lets the controller disclose the data subject's data to the processor, the recipient or the persons they authorise, within the powers set for them and as their work requires, provided the security, technical and organisational measures they have in place comply with the security-measures instructions. That article does not mention the data subject's consent, whereas Article 14(A) of the law requires consent for transferring or exchanging data between the controller and any other person, including the recipient; both are stated here as printed and are not reconciled. When the controller discloses personal data at the request of the data subject, the Unit, the judiciary or any public body under legislation in force, it must make sure the Regulation is not breached.",
+      "articles": [
+        {
+          "instrument": "reg-28-2025",
+          "article": "4"
+        },
+        {
+          "instrument": "reg-28-2025",
+          "article": "5"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "14(A)"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller"
       ],
       "review": "unreviewed",
       "verification": "verified"
@@ -248,6 +298,34 @@
     },
     {
       "category": "data_subject_rights",
+      "status": "found",
+      "summary_ar": "هذا البند يصف اختصاصاً للجهة الرقابية لا واجباً على المسؤول. ينظر المجلس في الشكاوى والطلبات التي يقدمها الشخص المعني أو من يفوضه بحق المسؤول، وكذلك التي يقدمها مسؤول بحق مسؤول آخر، ويتخذ الإجراءات اللازمة بشأنها. وتتلقى الوحدة البلاغات والشكاوى المتعلقة بمخالفة القانون والأنظمة والتعليمات وتحقق فيها وتوصي المجلس بالقرار المناسب. ويعتمد المجلس النماذج المتعلقة بالموافقة المسبقة وسحبها والاعتراضات والطلبات المقدمة من الشخص المعني. لا يحدد القانون مدة لتقديم الشكوى أو للبت فيها.",
+      "summary_en": "This entry describes a function of the regulator, not a duty of the controller. The Council examines complaints and requests filed against a controller by the data subject or a person the data subject authorises, and those filed by one controller against another, and takes the necessary action on them. The Unit receives reports and complaints about violations of the law, regulations and instructions, investigates them and recommends a decision to the Council. The Council also adopts the forms for prior consent, withdrawal of consent, objections and data subject requests. The law sets no time limit for filing a complaint or for deciding it.",
+      "articles": [
+        {
+          "instrument": "law-24-2023",
+          "article": "17(D)"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "17(E)"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "18(B)"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "regulator",
+        "data_subject"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "data_subject_rights",
       "status": "unknown",
       "reason_ar": "مدد الرد على طلبات الشخص المعني وإجراءاتها غير واردة في القانون؛ فالمادة 4 فقرة (د) تحيل تنظيم الحقوق إلى نظام، والمادة 24 فقرة (ب) تحيل إجراءات الموافقة المسبقة إلى نظام. ولا يحدد أي من النصوص المحفوظة (القانون والنظام رقم 28 وتعليمات المجلس ومعايير اعتماد المراقب) مدة للرد. يذكر خبر للوزارة مؤرشف في أيلول 2025 أن مجلس الوزراء أقر «نظام تنظيم حقوق الشخص المعني لسنة 2025» ويتناول ممارسة الحقوق والموافقة المسبقة والشكاوى. لم يُسترجع نص هذا النظام ولم يتأكد نشره في الجريدة الرسمية؛ وقائمة النصوص على موقع الوزارة (الصفحة 1 من 2، مؤرشفة في تشرين الأول 2026) لا تتضمنه، والصفحة 2 لم تُحفظ.",
       "reason_en": "Response deadlines and procedures for data subject requests are not in the law; Article 4(D) leaves the rights to a regulation and Article 24(B) leaves the consent procedures to one. None of the saved texts (the law, Regulation 28, the two sets of Council instructions, the DPO criteria) sets a response deadline. A ministry news item archived in September 2025 says the Cabinet approved a 'Regulation on Data Subject Rights of 2025' covering the exercise of rights, prior consent and complaints. The text of that regulation was not retrieved and its publication in the Official Gazette was not confirmed; the ministry's list of texts (page 1 of 2, archived October 2026) does not show it, and page 2 was not captured.",
@@ -256,7 +334,7 @@
     {
       "category": "dpo",
       "status": "found",
-      "summary_ar": "المراقب (مسؤول حماية البيانات) شخص طبيعي يعيَّن للإشراف على قواعد البيانات والمعالجة. على المسؤول تعيين مراقب إذا كان عمله الرئيسي معالجة البيانات الشخصية، أو إذا عالج بيانات شخصية حساسة، أو بيانات من لا يتمتع بالأهلية القانونية، أو بيانات تتضمن معلومات مالية، أو نقل قواعد بيانات إلى خارج المملكة، أو في أي حالة أخرى يقررها المجلس. يتولى المراقب مراقبة إجراءات المسؤول وتوثيق مدى توافقها مع القانون، والتأكد من التقييم والفحص الدوري للأنظمة وتوثيق نتائجه، والعمل كضابط ارتباط مع الوحدة والجهات الأمنية والقضائية، ووضع تعليمات داخلية للشكاوى والطلبات، وتمكين الشخص المعني من حقوقه، وتنظيم تدريب موظفي المسؤول والمعالج. ويُقيَّد المراقب في سجل الوحدة: يدخل المسؤول اسمه وما إذا كان داخلياً أو خارجياً وبيانات الاتصال به.",
+      "summary_ar": "المراقب (مراقب حماية البيانات) شخص طبيعي يعيَّن للإشراف على قواعد البيانات والمعالجة. على المسؤول تعيين مراقب إذا كان عمله الرئيسي معالجة البيانات الشخصية، أو إذا عالج بيانات شخصية حساسة، أو بيانات من لا يتمتع بالأهلية القانونية، أو بيانات تتضمن معلومات مالية، أو نقل قواعد بيانات إلى خارج المملكة، أو في أي حالة أخرى يقررها المجلس. يتولى المراقب مراقبة إجراءات المسؤول وتوثيق مدى توافقها مع القانون، والتأكد من التقييم والفحص الدوري للأنظمة وتوثيق نتائجه، والعمل كضابط ارتباط مع الوحدة والجهات الأمنية والقضائية، ووضع تعليمات داخلية للشكاوى والطلبات، وتمكين الشخص المعني من حقوقه، وتنظيم تدريب موظفي المسؤول والمعالج. ويُقيَّد المراقب في سجل الوحدة: يدخل المسؤول اسمه وما إذا كان داخلياً أو خارجياً وبيانات الاتصال به.",
       "summary_en": "The data protection officer (the law's term is 'muraqib') is a natural person appointed to supervise databases and processing. A controller must appoint one when its main business is processing personal data, when it processes sensitive personal data, data of persons without legal capacity or data containing financial information, when it transfers databases outside Jordan, or in any other case the Council decides. The officer monitors the controller's procedures and documents their compliance, makes sure systems are periodically assessed and tested and records the results, acts as liaison with the Unit and the security and judicial authorities, writes internal instructions for complaints and requests, enables data subjects to use their rights, and organises training for the staff of the controller and the processor. The officer is recorded in the Unit's register: the controller enters the officer's name, whether internal or external, and contact details.",
       "articles": [
         {
@@ -378,6 +456,29 @@
         }
       ],
       "deadline": "Fill in the register within 30 days from the start of actual processing; update within 15 days of any change to the information; adjust to changed register fields within 15 days of the change being approved and published; documents requested by the Unit within 14 days of the request; additional information within 5 working days",
+      "threshold": null,
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "على المسؤول أن يدخل معلومات السجل صحيحة ومحدثة وغير ناقصة «من تاريخ إطلاق السجل»، مدعمة بالوثائق حيثما طُلبت. وإذا كان المسؤول غير أردني الجنسية فعليه تعبئة المعلومات وفق ما هو مطلوب في السجل. ولا تبين التعليمات كيف تُحسب مدة الثلاثين يوماً من بدء المعالجة الفعلية لمن كان يعالج البيانات قبل إطلاق السجل.",
+      "summary_en": "The controller must enter the register information correct, up to date and complete 'from the date the register is launched', supported by documents where the register asks for them. A controller who is not a Jordanian national fills in the information as the register requires. The instructions do not say how the 30 days from the start of actual processing are counted for a controller that was already processing before the register was launched.",
+      "articles": [
+        {
+          "instrument": "instr-register",
+          "article": "5(A)"
+        },
+        {
+          "instrument": "instr-register",
+          "article": "4(A)(2)"
+        }
+      ],
+      "deadline": "From the date the register is launched",
       "threshold": null,
       "applies_to": [
         "controller"
@@ -689,8 +790,8 @@
     {
       "category": "records_of_processing",
       "status": "found",
-      "summary_ar": "تقييم الأثر. لا يذكره القانون نفسه. توجب تعليمات التدابير الأمنية الصادرة عن المجلس على المسؤول إعداد «تقييم أثر حماية البيانات (DPIA)» أثناء إجراءات المعالجة في حالتين. الأولى وردت بهذا النص: «معالجة البيانات الشخصية الحساسة أو نقلها إلى خارج المملكة». معالجة البيانات الشخصية الحساسة مشمولة. أما مدى الضمير في «نقلها» فغير واضح: قد يُقصد به نقل البيانات الشخصية الحساسة فقط، وقد يُقصد به أي نقل للبيانات إلى خارج المملكة؛ والنسخة الإنجليزية المنشورة من الوزارة تستخدم الصياغة نفسها. والحالة الثانية أي حالة أخرى يقررها المجلس. يتضمن التقييم: نوع البيانات وحجمها وتصنيفها والغرض ومصادرها والجهات التي سيفصح لها؛ التدابير المتبعة وتلك التي تتخذ عند الإخلال؛ مدة الاحتفاظ؛ نطاق المعالجة؛ آراء الشركاء ذوي العلاقة إن وجدت؛ احتمالية المخاطر وأثرها؛ وأي معلومات أخرى يرى المراقب تضمينها. يحتفظ المسؤول بنسخة منه ويقدمها للوحدة إذا طُلبت، ويحدثه مرة واحدة سنوياً على الأقل، ويتخذ قراراته بناءً على نتائجه. ولا يوجب أي من النصوص المقروءة استشارة مسبقة للجهة الرقابية.",
-      "summary_en": "Impact assessment. The law itself does not mention one. The Council's security-measures instructions require the controller to prepare a 'data protection impact assessment (DPIA)' during processing in two cases. The first is printed as «معالجة البيانات الشخصية الحساسة أو نقلها إلى خارج المملكة», 'processing sensitive personal data or transferring it outside the Kingdom'. Processing sensitive personal data is covered. How far 'transferring it' reaches is unclear: it may mean only transfers of sensitive personal data, or any transfer of data outside the Kingdom; the ministry's English version uses the same words. The second case is any other case the Council decides. The assessment covers: the type, volume and classification of the data, the purpose, the sources and the parties to whom it will be disclosed; the measures followed and those to be taken on a breach; the retention period; the scope of processing; the views of relevant partners, if any; the likelihood and impact of the risks; and anything else the data protection officer wants included. The controller keeps a copy, gives it to the Unit if required, updates it at least once a year and bases its decisions on the results. None of the texts read requires prior consultation of the regulator.",
+      "summary_ar": "تقييم الأثر. لا يذكره القانون نفسه. توجب تعليمات التدابير الأمنية الصادرة عن المجلس على المسؤول إعداد «تقييم أثر حماية البيانات (DPIA)» أثناء إجراءات المعالجة في حالتين. الأولى وردت بهذا النص: «معالجة البيانات الشخصية الحساسة أو نقلها إلى خارج المملكة». معالجة البيانات الشخصية الحساسة مشمولة. أما مدى الضمير في «نقلها» فغير واضح: قد يُقصد به نقل البيانات الشخصية الحساسة فقط، وقد يُقصد به أي نقل للبيانات إلى خارج المملكة؛ والنسخة الإنجليزية المنشورة من الوزارة تستخدم الصياغة نفسها. والحالة الثانية أي حالة أخرى يقررها المجلس. يتضمن التقييم: نوع البيانات وحجمها وتصنيفها والغرض ومصادرها والجهات التي سيفصح لها؛ التدابير المتبعة وتلك التي تتخذ عند الإخلال؛ مدة الاحتفاظ؛ نطاق المعالجة؛ آراء الشركاء ذوي العلاقة إن وجدت؛ احتمالية المخاطر وأثرها؛ وأي معلومات أخرى يرى المراقب تضمينها. يحتفظ المسؤول بنسخة منه ويقدمها للوحدة إذا طُلبت، ويحدثه مرة واحدة سنوياً على الأقل، ويتخذ قراراته بناءً على نتائجه. وتنص المادة 9 من التعليمات على أن يخضع المتلقي والمعالج للمسؤوليات والواجبات المقررة على المسؤول فيها. ولا يوجب أي من النصوص المقروءة استشارة مسبقة للجهة الرقابية.",
+      "summary_en": "Impact assessment. The law itself does not mention one. The Council's security-measures instructions require the controller to prepare a 'data protection impact assessment (DPIA)' during processing in two cases. The first is printed as «معالجة البيانات الشخصية الحساسة أو نقلها إلى خارج المملكة», 'processing sensitive personal data or transferring it outside the Kingdom'. Processing sensitive personal data is covered. How far 'transferring it' reaches is unclear: it may mean only transfers of sensitive personal data, or any transfer of data outside the Kingdom; the ministry's English version uses the same words. The second case is any other case the Council decides. The assessment covers: the type, volume and classification of the data, the purpose, the sources and the parties to whom it will be disclosed; the measures followed and those to be taken on a breach; the retention period; the scope of processing; the views of relevant partners, if any; the likelihood and impact of the risks; and anything else the data protection officer wants included. The controller keeps a copy, gives it to the Unit if required, updates it at least once a year and bases its decisions on the results. Article 9 of the instructions makes the recipient and the processor subject to the responsibilities and duties the instructions set for the controller. None of the texts read requires prior consultation of the regulator.",
       "articles": [
         {
           "instrument": "instr-security-measures-2025",
@@ -703,12 +804,17 @@
         {
           "instrument": "instr-security-measures-2025",
           "article": "6(C)"
+        },
+        {
+          "instrument": "instr-security-measures-2025",
+          "article": "9"
         }
       ],
       "deadline": "Updated at least once a year",
       "threshold": "As printed in art. 6(A)(1): 'processing sensitive personal data or transferring it outside the Kingdom' (unclear whether 'it' means sensitive personal data only or any data); or any other case the Council decides",
       "applies_to": [
         "controller",
+        "processor",
         "dpo"
       ],
       "review": "unreviewed",
@@ -787,10 +893,30 @@
       "verification": "verified"
     },
     {
+      "category": "security_measures",
+      "status": "found",
+      "summary_ar": "مع مراعاة المادة 14 من القانون، إذا تعاقد المعالج الرئيسي مع معالج آخر لنشاط معالجة معين، سرت على المعالج الآخر الالتزامات ذاتها التي يجب أن يتضمنها عقد المسؤول مع المعالج، ويجب الحصول على موافقة المسؤول الخطية و/أو الإلكترونية وإشعاره قبل إبرام هذا التعاقد وتمكينه من الاعتراض على جهة المعالجة متى كان ذلك ضرورياً.",
+      "summary_en": "Subject to Article 14 of the law, when the main processor contracts with another processor for a specific processing activity, the other processor is bound by the same obligations that the controller's contract with a processor must contain; the controller's written and/or electronic approval must be obtained, the controller must be notified before the contract is made, and it must be able to object to the processing party whenever that is necessary.",
+      "articles": [
+        {
+          "instrument": "instr-security-measures-2025",
+          "article": "8(C)"
+        }
+      ],
+      "deadline": "Controller's approval and notice before the contract with the other processor is made",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
       "category": "penalties",
       "status": "found",
       "summary_ar": "عند ارتكاب مخالفة تنذر الوحدة المخالف للتوقف عنها وإزالة أسبابها وآثارها خلال مدة تحددها. فإذا انقضت المدة دون تنفيذ، يتخذ المجلس بتنسيب الوحدة أياً من الجزاءات التالية: الإنذار بإيقاف الترخيص أو التصريح؛ إيقافه؛ إلغاؤه (وكل ذلك جزئياً أو كلياً)؛ أو غرامة لا تزيد على 500 دينار عن كل يوم تستمر فيه المخالفة، على ألا يزيد مجموعها على 3% من إجمالي الإيرادات السنوية للسنة المالية السابقة للمسؤول المخالف. وللوحدة نشر بيان بالمخالفات الثابتة على نفقة المخالف (عبارة «على نفقة المخالف» غير واردة في الترجمة الإنجليزية الرسمية، والمعتمد هو النص العربي). ولا يمنع ذلك المتضرر من إقامة دعوى التعويض المدني.",
-      "summary_en": "When a violation is committed, the Unit warns the violator to stop it and remove its causes and effects within a period it sets. If that period passes without compliance, the Council, on the Unit's recommendation, may impose any of: a warning that the licence or permit will be suspended; suspension of the licence or permit; cancellation of it (each in whole or in part); or a fine of no more than 500 dinars for each day the violation continues, the total not to exceed 3% of the violating controller's total annual revenue for the previous financial year. The Unit may publish a statement of the proven violations at the violator's expense (the words 'at the violator's expense' are not in the ministry's English translation; the Arabic is followed). None of this prevents the injured person from bringing a civil claim for compensation.",
+      "summary_en": "When a violation is committed, the Unit warns the violator to stop it and remove its causes and effects within a period it sets. If that period passes without compliance, the Council, on the Unit's recommendation, imposes any of: a warning that the licence or permit will be suspended; suspension of the licence or permit; cancellation of it (each in whole or in part); or a fine of no more than 500 dinars for each day the violation continues, the total not to exceed 3% of the violating controller's total annual revenue for the previous financial year. The Unit may publish a statement of the proven violations at the violator's expense (the words 'at the violator's expense' are not in the ministry's English translation; the Arabic is followed). None of this prevents the injured person from bringing a civil claim for compensation.",
       "articles": [
         {
           "instrument": "law-24-2023",
@@ -798,7 +924,7 @@
         }
       ],
       "deadline": "Within the period set in the Unit's warning",
-      "threshold": "Daily fine up to 500 dinars; total capped at 3% of the total annual revenue of the previous financial year",
+      "threshold": "Daily fine up to 500 dinars; total capped at 3% of the violating controller's total annual revenue for the previous financial year",
       "applies_to": [
         "controller",
         "processor",

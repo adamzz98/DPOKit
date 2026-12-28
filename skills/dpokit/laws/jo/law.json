@@ -91,6 +91,136 @@
     "Other Jordanian laws that touch personal data (telecommunications, cybercrime, electronic transactions, health, banking secrecy, access to information).",
     "The list of named organisations annexed to the DPO accreditation criteria (critical infrastructure sectors). It was read but is not reproduced here."
   ],
+  "lawyer_questions": [
+    {
+      "question_en": "Does the controller need the data subject's consent under Article 14(A) of the Law to pass data to its processor or to a recipient, when Article 4 of Regulation 28 permits that disclosure without mentioning consent, and also where the disclosure falls within Article 3(B) of the Regulation or the processing within Article 6(A) of the Law?",
+      "question_ar": "هل يحتاج المسؤول إلى موافقة الشخص المعني وفق المادة 14/أ من القانون ليسلّم البيانات إلى المعالج أو المتلقي، والمادة 4 من نظام الإفصاح عن البيانات تجيز هذا الإفصاح دون ذكر الموافقة، وكذلك حين يدخل الإفصاح في حالات المادة 3/ب من النظام أو تدخل المعالجة في حالات المادة 6/أ من القانون؟",
+      "articles": [
+        {
+          "instrument": "law-24-2023",
+          "article": "14(A)"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "6(A)"
+        },
+        {
+          "instrument": "reg-28-2025",
+          "article": "3(B)"
+        },
+        {
+          "instrument": "reg-28-2025",
+          "article": "4"
+        }
+      ]
+    },
+    {
+      "question_en": "For a transfer outside the Kingdom, do the consent and the three conditions of Article 14(A) apply in addition to Article 15, including where the protection the recipient provides is not lower than the Law's or where one of the six cases in Article 15(A) applies?",
+      "question_ar": "في النقل إلى خارج المملكة، هل تسري الموافقة والشروط الثلاثة الواردة في المادة 14/أ إضافةً إلى المادة 15، حتى إذا كان مستوى الحماية الذي يوفره المتلقي لا يقل عما في القانون أو توافرت إحدى الحالات الست الواردة في المادة 15/أ؟",
+      "articles": [
+        {
+          "instrument": "law-24-2023",
+          "article": "14(A)"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "15(A)"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "15(B)"
+        }
+      ]
+    },
+    {
+      "question_en": "Must the controller tell the data subject about a breach that is not likely to cause serious harm, given that Article 4(B)(8) gives the data subject the right to know of 'any' breach while Article 20(A) imposes the 24-hour and 72-hour notices only where the breach is likely to cause serious harm?",
+      "question_ar": "هل يلزم المسؤول بإعلام الشخص المعني بإخلال ليس من شأنه إحداث ضرر جسيم، والمادة 4/ب/8 تعطي الشخص المعني حق العلم «بأي» خرق أو انتهاك أو إخلال بأمن وسلامة بياناته، بينما لا توجب المادة 20/أ الإبلاغ خلال 24 ساعة و72 ساعة إلا إذا كان الإخلال من شأنه إحداث ضرر جسيم؟",
+      "articles": [
+        {
+          "instrument": "law-24-2023",
+          "article": "4(B)(8)"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "20(A)"
+        }
+      ]
+    },
+    {
+      "question_en": "Can the daily fine in Article 21(A)(4) be imposed on a violator who is not a controller, such as a processor or a recipient, when its ceiling is printed as 3% of the annual revenue 'of the violating controller', and can the same violation also be punished with the fine in Article 22(A)?",
+      "question_ar": "هل يجوز فرض الغرامة اليومية الواردة في المادة 21/أ/4 على مخالف ليس مسؤولاً، كالمعالج أو المتلقي، وسقفها مطبوع بأنه 3% من إجمالي الإيرادات السنوية «للمسؤول المخالف»، وهل يجوز أن يعاقَب على المخالفة ذاتها كذلك بالغرامة الواردة في المادة 22/أ؟",
+      "articles": [
+        {
+          "instrument": "law-24-2023",
+          "article": "21(A)(4)"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "22(A)"
+        }
+      ]
+    },
+    {
+      "question_en": "In Article 6(A)(1) of the security-measures instructions, do the words 'or transferring it outside the Kingdom' refer only to sensitive personal data or to any data, so that every transfer abroad needs a data protection impact assessment?",
+      "question_ar": "في المادة 6/أ/1 من تعليمات التدابير الأمنية والتقنية والتنظيمية، هل يعود الضمير في «أو نقلها إلى خارج المملكة» على البيانات الشخصية الحساسة وحدها أم على أي بيانات، فيلزم تقييم أثر حماية البيانات عند كل نقل إلى الخارج؟",
+      "articles": [
+        {
+          "instrument": "instr-security-measures-2025",
+          "article": "6(A)(1)"
+        }
+      ]
+    },
+    {
+      "question_en": "Does the Law bind a controller that has no presence in Jordan, given that Article 2 defines the controller as a person 'inside or outside the Kingdom', the Law has no article on its territorial reach, and Article 4(A)(2) of the register instructions expects a non-Jordanian controller to fill in the register?",
+      "question_ar": "هل يسري القانون على مسؤول لا وجود له في الأردن، والمادة 2 تعرّف المسؤول بأنه شخص «داخل المملكة أم خارجها»، ولا توجد في القانون مادة تحدد نطاقه الإقليمي، والمادة 4/أ/2 من تعليمات السجل تطلب من المسؤول غير الأردني الجنسية تعبئة السجل؟",
+      "articles": [
+        {
+          "instrument": "law-24-2023",
+          "article": "2"
+        },
+        {
+          "instrument": "law-24-2023",
+          "article": "3"
+        },
+        {
+          "instrument": "instr-register",
+          "article": "4(A)(2)"
+        }
+      ]
+    },
+    {
+      "question_en": "For a controller that was already processing when the register was launched, from when do the 30 days in Article 5(B) of the register instructions run, given that Article 5(A) requires the register information to be entered 'from the date the register is launched' and Article 5(B) counts from the start of actual processing?",
+      "question_ar": "للمسؤول الذي كان يعالج البيانات فعلاً عند إطلاق السجل، من أي تاريخ تُحسب مدة الثلاثين يوماً الواردة في المادة 5/ب من تعليمات السجل، والمادة 5/أ توجب إدخال معلومات السجل «من تاريخ إطلاق السجل» بينما تحسب المادة 5/ب المدة من بدء المعالجة الفعلية؟",
+      "articles": [
+        {
+          "instrument": "instr-register",
+          "article": "5(A)"
+        },
+        {
+          "instrument": "instr-register",
+          "article": "5(B)"
+        }
+      ]
+    },
+    {
+      "question_en": "Are the Council's DPO accreditation criteria in force, given that the saved copy carries no date or number and Article 1 applies them 'from the date the Council approves them', so that the officer must be a Jordanian national (Article 4(A)(1)) and, in the listed critical-infrastructure sectors, may not be appointed before the Council accredits them (Article 3(B))?",
+      "question_ar": "هل معايير اعتماد المراقب الصادرة عن المجلس نافذة، والنسخة المحفوظة لا تحمل تاريخاً ولا رقماً والمادة 1 تقضي بالعمل بها «من تاريخ إقرارها من مجلس حماية البيانات الشخصية»، فيلزم أن يكون المراقب أردني الجنسية (المادة 4/أ/1) ولا يجوز تعيينه في قطاعات البنى التحتية الحرجة المذكورة إلا بعد اعتماده من المجلس (المادة 3/ب)؟",
+      "articles": [
+        {
+          "instrument": "criteria-dpo-accreditation",
+          "article": "1"
+        },
+        {
+          "instrument": "criteria-dpo-accreditation",
+          "article": "3(B)"
+        },
+        {
+          "instrument": "criteria-dpo-accreditation",
+          "article": "4(A)(1)"
+        }
+      ]
+    }
+  ],
   "notes_en": "Sources: every text is a copy of a file hosted by the Ministry of Digital Economy and Entrepreneurship (modee.gov.jo) and was read from an Internet Archive snapshot, because neither official site could be reached: the ministry site did not respond and the Official Gazette site showed a human-verification page. The law, Regulation 28 and the two sets of Council instructions are reproductions of Official Gazette pages. The text layers of the Arabic PDFs are broken (digits substituted, letters dropped), so the first reader and the second reader both read the Arabic pages as images. The ministry's official English translation of the law was also read; the Arabic governs. Where the translation differs from the Arabic, the Arabic is followed: Art. 4(B)(7) (Arabic: from the controller to another controller; English: processor to processor), Art. 14(C) (Arabic: 'between' competent public bodies; English: 'with'), Art. 15(A) (banking operations are numbered item 6 in the Arabic and unnumbered in the English), Art. 16(A)(5) (Arabic: two security-agency representatives), Art. 20(B) (Arabic: 'infringement'; English: 'willful misconduct') and Art. 21(B) (Arabic adds 'at the violator's expense'). Dates: no retrieved page prints a gazette issue number or issue date; the gazette pages carry only page numbers. Regulation 28 prints 6/4/2025 as the date of the Cabinet decision and again under its text; that is not a gazette date. The number 5980 in the source link of the register instructions comes only from the ministry's file name and is not printed on the pages. No in-force date is therefore recorded for any instrument. In force: the law says it takes effect six months after its publication in the Official Gazette (Art. 1). It is treated as in force by inference, not from a printed date: the gazette pages were already on the ministry's site on 25 September 2023 (the date of the archive snapshot), so the six months had run by late March 2024 at the latest, and Regulation 28 of 2025 and the Council instructions were later issued under it. A ministry news item archived in September 2025 also says the law 'entered into force last March', without a day or year; no date is taken from it, and it has not been reconciled with the late-March-2024 bound, which is arithmetic from the snapshot date and is not printed in any text. The exact date must be confirmed from the gazette. Art. 23 gives every entity that handled data before the law took effect no more than one year from its entry into force to conform; the end of that year could not be computed either, though on the same inference it had passed by late March 2025. Regulation 28 and both sets of instructions say they take effect on publication in the Official Gazette, and the copies are gazette pages. The DPO accreditation criteria say they apply from the date the Council approves them; the document is on Council letterhead, shows no date or number and is not a gazette page, so its status is marked unclear and the obligations that rest only on it say so and are not marked verified. Types: 'instructions' (ta'limat) issued by the Council are binding subordinate rules; the schema has no such type, so they are recorded as 'regulation', and the Council criteria as 'guideline'. Article references: the Arabic texts letter their paragraphs in Arabic; this pack writes them in Latin letters, following the ministry's official English translation: أ=A, ب=B, ج=C, د=D, هـ=E, و=F, ز=G, ح=H, ط=I, ي=J, ك=K, ل=L, م=M.",
   "notes_ar": "المصادر: جميع النصوص نسخ من ملفات منشورة على موقع وزارة الاقتصاد الرقمي والريادة (modee.gov.jo)، وقد قُرئت من لقطات محفوظة في أرشيف الإنترنت لتعذر الوصول إلى الموقعين الرسميين: موقع الوزارة لم يستجب وموقع الجريدة الرسمية عرض صفحة تحقق بشري. القانون والنظام رقم 28 وتعليمات المجلس صور لصفحات من الجريدة الرسمية. الطبقة النصية في ملفات PDF العربية معطوبة (أرقام مستبدلة وحروف ساقطة)، ولذلك قرأ القارئ الأول والقارئ الثاني الصفحات العربية كصور. قُرئت كذلك الترجمة الإنجليزية الرسمية للقانون المنشورة من الوزارة، والنص العربي هو المعتمد. وحيث تختلف الترجمة عن النص العربي اعتُمد العربي: المادة 4/ب/7 (العربي: من المسؤول إلى مسؤول آخر؛ الإنجليزي: من معالج إلى معالج)، المادة 14/ج (العربي: «بين» الجهات العامة المختصة؛ الإنجليزي: «مع»)، المادة 15/أ (العمليات المصرفية بند مرقم 6 في العربي وغير مرقم في الإنجليزي)، المادة 16/أ/5 (العربي: ممثلين اثنين عن الأجهزة الأمنية)، المادة 20/ب (العربي: «التعدي»؛ الإنجليزي: willful misconduct)، المادة 21/ب (العربي يضيف «على نفقة المخالف»). التواريخ: لا تحمل أي صفحة مسترجعة رقم عدد الجريدة الرسمية ولا تاريخه؛ صفحات الجريدة تحمل أرقام الصفحات فقط. يحمل النظام رقم 28 التاريخ 6/4/2025 بوصفه تاريخ قرار مجلس الوزراء ثم مرة أخرى أسفل النص، وهذا ليس تاريخ الجريدة. والرقم 5980 الوارد في رابط مصدر تعليمات السجل مأخوذ من اسم الملف على موقع الوزارة فقط وليس مطبوعاً على الصفحات. ولذلك لم يُسجَّل تاريخ نفاذ لأي نص. النفاذ: ينص القانون على أن يُعمل به بعد ستة أشهر من تاريخ نشره في الجريدة الرسمية (المادة 1). وقد عُدَّ نافذاً استنتاجاً لا استناداً إلى تاريخ مطبوع: فصفحات الجريدة كانت منشورة على موقع الوزارة في 25 أيلول 2023 (تاريخ لقطة الأرشيف)، فتكون الأشهر الستة قد انقضت في أواخر آذار 2024 على أبعد تقدير، ثم صدر بمقتضاه النظام رقم 28 لسنة 2025 وتعليمات المجلس. ويذكر خبر للوزارة مؤرشف في أيلول 2025 أن القانون «دخل حيز التنفيذ في آذار الماضي» دون ذكر اليوم أو السنة؛ ولم يُؤخذ منه أي تاريخ، ولم يُوفَّق بينه وبين حد أواخر آذار 2024 المذكور أعلاه، وهذا الحد حساب من تاريخ لقطة الأرشيف وليس مطبوعاً في أي نص. يجب التأكد من التاريخ الدقيق من الجريدة الرسمية. تمنح المادة 23 جميع الجهات التي كانت تتعامل بالبيانات قبل نفاذ القانون مدة لا تتجاوز سنة من تاريخ نفاذه لتوفيق أوضاعها، ولم يمكن حساب نهاية هذه السنة كذلك، وإن كانت بالاستنتاج نفسه قد انقضت في أواخر آذار 2025 على أبعد تقدير. النظام رقم 28 والتعليمات تنص على العمل بها من تاريخ نشرها في الجريدة الرسمية، والنسخ المقروءة صفحات من الجريدة. أما معايير اعتماد المراقب فتنص على العمل بها من تاريخ إقرارها من المجلس، والوثيقة على ورق المجلس ولا تحمل تاريخاً ولا رقماً وليست صفحة من الجريدة، ولذلك وُصفت حالتها بأنها غير واضحة، والبنود التي تستند إليها وحدها تذكر ذلك ولم توصف بأنها مُتحقَّق منها. الأنواع: التعليمات الصادرة عن المجلس قواعد ملزمة، ولا يوجد لها نوع في المخطط، فسُجلت بنوع «regulation»، وسُجلت معايير المجلس بنوع «guideline». الإحالات: كُتبت حروف الفقرات بالحروف اللاتينية وفق الترجمة الإنجليزية الرسمية (أ=A، ب=B، ج=C، د=D، هـ=E، و=F، ز=G، ح=H، ط=I، ي=J، ك=K، ل=L، م=M)."
 }
