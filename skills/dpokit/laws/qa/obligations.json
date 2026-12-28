@@ -311,7 +311,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -521,7 +521,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "sensitive_data",

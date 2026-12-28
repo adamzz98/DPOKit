@@ -80,7 +80,7 @@ test('a pack limit is shown above the rules, and each instrument title is printe
   assert.match(md, /\*\*Limits of this pack:\*\* the telecom regulation only\./);
   assert.match(md, /Reference: Arts\. 7, 9 \(as amended\) — Test Law/);
   assert.match(md, /Threshold: serious harm/);
-  assert.match(md, /not confirmed by the second reader/);
+  assert.match(md, /not confirmed: the rule was not matched/);
   pack.law.lawyer_questions = [{ question_ar: 'من يُخطَر أولاً؟', question_en: 'Who is notified first?', articles: [{ instrument: 'law-1', article: '7' }, { instrument: 'law-1', article: '9' }] }];
   assert.match(buildReport({ findings, packs: [pack], lang: 'en' }), /### Questions for a lawyer in this country\n\n_Raised[^\n]+\n\n- Who is notified first\? \(Arts\. 7, 9 — Test Law\)/);
 });

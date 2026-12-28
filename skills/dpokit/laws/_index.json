@@ -68,9 +68,9 @@
       "name_ar": "الكويت",
       "name_en": "Kuwait",
       "status": "covered",
-      "note_en": "No comprehensive law (per secondary sources). Covered: the CITRA Data Privacy Protection Regulation (Decision 26/2024), which applies only to service providers licensed by CITRA.",
-      "scope_note_en": "only the CITRA Data Privacy Protection Regulation, which binds service providers licensed by CITRA (public telecom services, telecom networks or internet service; its definition also names providers of information or content delivered over the telecom network). It places no duty on other businesses. No comprehensive law for other businesses was found (per secondary sources).",
-      "scope_note_ar": "لائحة حماية خصوصية البيانات الصادرة عن هيئة الاتصالات (CITRA) فقط، وتُلزم مقدمي الخدمة المرخّص لهم من الهيئة (خدمات الاتصالات العامة أو شبكات الاتصالات أو خدمة الإنترنت، ويذكر تعريفها كذلك مقدمي المعلومات أو المحتوى عبر شبكة الاتصالات). لا تفرض التزاماً على باقي المنشآت. لم يُعثر على قانون شامل لباقي الأنشطة (وفق مصادر ثانوية)."
+      "note_en": "No comprehensive law was found. Covered: the CITRA Data Privacy Protection Regulation (Decision 26/2024), which applies to service providers licensed by CITRA.",
+      "scope_note_en": "only the CITRA Data Privacy Protection Regulation, which applies to all service providers licensed by CITRA (public telecom services, telecom networks or internet service; its definition also names providers of information or content delivered over the telecom network). Whether it reaches anyone else is left as a question for a lawyer. No comprehensive law for other businesses was retrieved.",
+      "scope_note_ar": "لائحة حماية خصوصية البيانات الصادرة عن هيئة الاتصالات (CITRA) فقط، وتطبق على جميع مقدمي الخدمة المرخّص لهم من الهيئة (خدمات الاتصالات العامة أو شبكات الاتصالات أو خدمة الإنترنت، ويذكر تعريفها كذلك مقدمي المعلومات أو المحتوى عبر شبكة الاتصالات). وهل تسري على غيرهم سؤال متروك لمحامٍ. لم يُسترجع قانون شامل لباقي الأنشطة."
     },
     {
       "code": "LB",
