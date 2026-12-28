@@ -4,21 +4,85 @@
     {
       "category": "scope",
       "status": "found",
-      "summary_ar": "يسري القانون على المعالجة الآلية للبيانات ذات الطابع الشخصي الموجودة أو المراد إدراجها في ملفات مرقمنة كلياً أو جزئياً أو في ملفات يدوية (المادة 1). ويشمل صراحةً كل آلية لتحديد هوية الأشخاص انطلاقاً من معلومات اسمية وشخصية وبيومترية مأخوذة من وثائق الحالة المدنية ومن أخذ البصمات، مع إسناد رقم تعريف وطني موحد (المادة 3). البيانات ذات الطابع الشخصي هي كل معلومة تتعلق بشخص طبيعي معرَّف أو يمكن تعريفه بشكل مباشر أو غير مباشر؛ والمسؤول عن المعالجة هو الشخص أو السلطة العامة أو المصلحة أو الهيئة التي تحدد غايات المعالجة ووسائلها؛ والمعالج من الباطن هو كل من يعالج البيانات لحساب المسؤول عن المعالجة (المادة 4). واجب التصريح موجَّه إلى الهيئات العامة والخاصة على السواء (المادة 41). لا يتضمن النص قاعدة عن النطاق الإقليمي (لا يبيّن الحكم إذا كان المسؤول عن المعالجة في الخارج) ولا استثناءً للاستعمال الشخصي أو المنزلي. المعالجات المتعلقة بأمن الدولة والدفاع والأمن العام غير مستثناة من القانون: تحتاج إلى ترخيص اللجنة، وطلبات الولوج بشأنها تمر عبر اللجنة (المادتان 17 و43). النص المقروء هو الصيغة التي أقرّتها جمعية الاتحاد في 26 يونيو 2014؛ ولم يتأكد لنا هل دخل حيز النفاذ ومتى (انظر ملاحظات الحزمة).",
-      "summary_en": "The law applies to automated processing of personal data held, or meant to be held, in files that are digitised in whole or in part, or in manual files (art. 1). It expressly covers any system that identifies people from name, personal and biometric information taken from civil-status documents and fingerprint captures and that assigns a unique national identification number (art. 3). Personal data is any information about a natural person who is identified or can be identified, directly or indirectly; the controller is the person, public authority, service or body that decides the purposes and means; a processor is anyone who processes data on the controller's behalf (art. 4). The duty to declare is addressed to public and private bodies alike (art. 41). The text has no rule on territorial reach (it does not say what applies when the controller is abroad) and no exemption for purely personal or household use. Processing for State security, defence and public security is not excluded from the law: it needs the Commission's authorisation, and access requests about it go through the Commission (arts. 17 and 43). The text read is the version adopted by the Assembly of the Union on 26 June 2014; whether and when it entered into force could not be confirmed (see the pack notes).",
+      "summary_ar": "يسري القانون على المعالجة الآلية للبيانات ذات الطابع الشخصي الموجودة أو المراد إدراجها في ملفات مرقمنة كلياً أو جزئياً أو في ملفات يدوية (المادة 1). ويشمل صراحةً كل آلية لتحديد هوية الأشخاص انطلاقاً من معلومات اسمية وشخصية وبيومترية مأخوذة من وثائق الحالة المدنية ومن أخذ البصمات، مع إسناد رقم تعريف وطني موحد (المادة 3). البيانات ذات الطابع الشخصي هي كل معلومة تتعلق بشخص طبيعي معرَّف أو يمكن تعريفه بشكل مباشر أو غير مباشر؛ والمسؤول عن المعالجة هو الشخص أو السلطة العامة أو المصلحة أو الهيئة التي تحدد غايات المعالجة ووسائلها؛ والمعالج من الباطن هو كل من يعالج البيانات لحساب المسؤول عن المعالجة (المادة 4). واجب التصريح موجَّه إلى الهيئات العامة والخاصة على السواء (المادة 41). لا يتضمن قانون 2014 قاعدة عن النطاق الإقليمي (لا يبيّن الحكم إذا كان المسؤول عن المعالجة في الخارج) ولا استثناءً للاستعمال الشخصي أو المنزلي. المعالجات المتعلقة بأمن الدولة والدفاع والأمن العام غير مستثناة من القانون: تحتاج إلى ترخيص اللجنة، وطلبات الولوج بشأنها تمر عبر اللجنة (المادتان 17 و43). النص المقروء هو الصيغة التي أقرّتها جمعية الاتحاد في 26 يونيو 2014؛ ولم يتأكد لنا هل دخل حيز النفاذ ومتى (انظر ملاحظات الحزمة).",
+      "summary_en": "The law applies to automated processing of personal data held, or meant to be held, in files that are digitised in whole or in part, or in manual files (art. 1). It expressly covers any system that identifies people from name, personal and biometric information taken from civil-status documents and fingerprint captures and that assigns a unique national identification number (art. 3). Personal data is any information about a natural person who is identified or can be identified, directly or indirectly; the controller is the person, public authority, service or body that decides the purposes and means; a processor is anyone who processes data on the controller's behalf (art. 4). The duty to declare is addressed to public and private bodies alike (art. 41). The 2014 law has no rule on territorial reach (it does not say what applies when the controller is abroad) and no exemption for purely personal or household use. Processing for State security, defence and public security is not excluded from the law: it needs the Commission's authorisation, and access requests about it go through the Commission (arts. 17 and 43). The text read is the version adopted by the Assembly of the Union on 26 June 2014; whether and when it entered into force could not be confirmed (see the pack notes).",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "1" },
-        { "instrument": "law-14-029-au", "article": "3" },
-        { "instrument": "law-14-029-au", "article": "4" },
-        { "instrument": "law-14-029-au", "article": "17" },
-        { "instrument": "law-14-029-au", "article": "41" },
-        { "instrument": "law-14-029-au", "article": "43" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "1"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "3"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "4"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "17"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "41"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "43"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
+    },
+    {
+      "category": "scope",
+      "status": "found",
+      "summary_ar": "نطاق قانون الأمن السيبراني لسنة 2021 في حدود ما تستعمله هذه الحزمة. ينظّم القانون إطار أمن شبكات الاتصالات الإلكترونية ونظم المعلومات ومكافحة الجريمة السيبرانية، بتعريف الجرائم المرتبطة باستعمال تقنيات المعلومات والاتصال والمعاقبة عليها (المادة 1). تُستثنى من نطاقه المبادلات والخدمات والتطبيقات الخاصة المستعملة في مجال الدفاع والأمن الوطني (المادة 3). وبالنسبة إلى جرائمه: يختص القانون القمري والمحاكم القمرية إذا أمكن تحديد مكان الجريمة في التراب الوطني ولو جزئياً؛ و«هذه الأخيرة» (ces dernières) مختصة كذلك إذا اعتُبرت الجريمة مرتكبة في التراب الوطني؛ وإذا كان الضحية أو مرتكب الجريمة قمري الجنسية جاز تطبيق القانون القمري وجاز للمحاكم القمرية أن تعلن اختصاصها (المادة 4). للقانون تعريفاته الخاصة (المادة 5)، وصياغتها تختلف عن صياغة تعريفات قانون 2014. «البيانات ذات الطابع الشخصي» هي كل معلومة أياً كانت طبيعتها وأياً كانت دعامتها، بما فيها الصوت والصورة، تتعلق بشخص طبيعي معرَّف أو يمكن تعريفه بشكل مباشر أو غير مباشر (بعض كلمات هذا التعريف تحت الختم في الصفحة). و«المعالجة» هي كل عملية أو مجموعة عمليات تُجرى على بيانات ذات طابع شخصي بوسائل آلية أو غير آلية (وردت في النص: «effectuées ou non à l'aide de procédés automatisés ou non»). أما في قانون 2014 فالمادة 1 تقول إن القانون يسري على المعالجة الآلية («traitements automatisés») لبيانات في ملفات مرقمنة أو يدوية، والمادة 4 تعرّف معالجة البيانات ذات الطابع الشخصي بأنها كل عملية «quel que soit le procédé utilisé» (أياً كانت الطريقة المستعملة). لا يبيّن القانون علاقة تعريفاته بتعريفات قانون 2014. وأحكامه المتعلقة بالبيانات الشخصية (المواد 90 إلى 93، انظر بند العقوبات) مصوغة كجرائم («tout fait»، «quiconque»، «le contrevenant») ولا تسمّي مسؤولاً عن المعالجة ولا معالجاً من الباطن.",
+      "summary_en": "Scope of the 2021 cybersecurity law, as far as this pack uses it. The law governs the security framework for electronic communications networks and information systems and the fight against cybercrime, by defining and punishing offences linked to the use of information and communication technologies (art. 1). Exchanges, services and specific applications used for defence and national security are excluded from it (art. 3). For its offences, Comorian law and the Comorian courts are competent when the offence can be located on national territory, even in part; the latter ('ces dernières') are also competent when the offence is deemed committed on national territory; when the victim or the author of the offence is a Comorian national, Comorian law may apply and the Comorian courts may declare themselves competent (art. 4). The law has its own definitions (art. 5), worded differently from those of the 2014 law. 'Personal data' is any information of any kind and on any medium, including sound and image, about a natural person identified or identifiable directly or indirectly (some words of this definition are under the stamp on the page). 'Processing' is any operation or set of operations applied to personal data whether or not by automated processes (printed 'effectuées ou non à l'aide de procédés automatisés ou non'). In the 2014 law, art. 1 says the law applies to automated processing ('traitements automatisés') of data in digitised or manual files, and art. 4 defines processing of personal data as any operation 'quel que soit le procédé utilisé' (whatever the process used). The law does not say how its definitions relate to those of the 2014 law. Its provisions on personal data (arts. 90-93, see the penalties entry) are worded as offences ('tout fait', 'quiconque', 'le contrevenant') and name neither a controller nor a processor.",
+      "articles": [
+        {
+          "instrument": "law-21-012-au",
+          "article": "1"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "3"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "4"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "5",
+          "note": "definitions of 'données à caractère personnel' and 'traitement'"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "1",
+          "note": "for comparison"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "4",
+          "note": "for comparison: definition of 'traitement de données à caractère personnel'"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
@@ -26,53 +90,123 @@
       "summary_ar": "يضع القانون شروطاً لجودة البيانات بدلاً من قائمة بالأسس القانونية للمعالجة: يجب أن تُجمع البيانات وتُعالج بطريقة نزيهة ومشروعة؛ لغايات محددة وصريحة ومشروعة وغير احتيالية؛ وألا تُعالج لاحقاً بطريقة لا تتوافق مع هذه الغايات؛ وأن تكون ملائمة وذات صلة وغير مفرطة؛ وأن تكون صحيحة وكاملة ومحدَّثة عند الاقتضاء، مع اتخاذ ما يلزم لمحو البيانات غير الصحيحة أو الناقصة أو تصحيحها. ويُحظر جمع البيانات أو معالجتها بأي وسيلة احتيالية أو غير نزيهة أو غير مشروعة (المادة 5). لا يجعل النص الموافقة شرطاً عاماً للمعالجة، ولا يعدّد أسساً أخرى مثل العقد أو المصلحة المشروعة. تُشترط الموافقة الصريحة في حالات محددة: البيانات الحساسة (المادة 6)؛ والبيانات التي يجمعها مقدمو خدمات التصديق الإلكتروني من غير الشخص المعني مباشرة أو يعالجونها لغير الغاية التي جُمعت لها (المادة 49)؛ واستعمال البيانات المحتفظ بها بعد مدة الحفظ لغايات غير تاريخية أو إحصائية أو علمية، ما لم ترخّص اللجنة بذلك (المادة 53). لا يعرّف قانون 2014 الموافقة. أما قانون الأمن السيبراني لسنة 2021 فيعرّف، لأغراضه، موافقة الشخص المعني بأنها تعبير صريح وغير ملتبس وحر ومحدد ومستنير عن الإرادة، يصدر عن الشخص أو عن ممثله القانوني أو القضائي أو الاتفاقي بتصريح أو بفعل إيجابي واضح (المادة 5). وهو تعريف فقط، ولم نجد في ذلك القانون حكماً عن معالجة البيانات الشخصية يستعمله.",
       "summary_en": "The law sets data-quality conditions instead of a list of legal bases. Data must be collected and processed fairly and lawfully; for specified, explicit, legitimate and non-fraudulent purposes; not processed later in a way incompatible with those purposes; adequate, relevant and not excessive; accurate, complete and updated where needed, with steps taken to erase or correct inaccurate or incomplete data. Collecting or processing data by any fraudulent, unfair or unlawful means is prohibited (art. 5). The text does not make consent a general condition and does not list other grounds such as contract or legitimate interest. Express consent is required in specific cases: sensitive data (art. 6); data that electronic certification service providers collect otherwise than directly from the person or process for a purpose other than the one it was collected for (art. 49); and use of data kept beyond the retention period for purposes other than historical, statistical or scientific ones, unless the Commission authorises it (art. 53). The 2014 law does not define consent. The 2021 cybersecurity law defines the data subject's consent, for its own purposes, as an express, unambiguous, free, specific and informed expression of will, given by the person or their legal, judicial or contractual representative through a statement or a clear positive act (art. 5). It is a definition only; we found no rule on processing personal data in that law that uses it.",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "5" },
-        { "instrument": "law-14-029-au", "article": "6" },
-        { "instrument": "law-14-029-au", "article": "49" },
-        { "instrument": "law-14-029-au", "article": "53" },
-        { "instrument": "law-21-012-au", "article": "5", "note": "definition of 'consentement de la personne concernée'" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "5"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "6"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "49"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "53"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "5",
+          "note": "definition of 'consentement de la personne concernée'"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "الإعلام والاعتراض. عند جمع البيانات من الشخص نفسه يجب أن يعلمه المسؤول عن المعالجة أو ممثله بما يلي: هوية المسؤول عن المعالجة أو ممثله؛ الهدف من المعالجة؛ هل المعلومات المطلوبة والإجابات إلزامية أم اختيارية؛ المرسل إليهم أو فئاتهم؛ وكيفية ممارسة حقوق الاعتراض والولوج والتصحيح (المادة 12). وإذا لم تُجمع البيانات من الشخص المعني، تُقدَّم له المعلومات عند تسجيل البيانات، أو عند أول إرسال لها على أبعد تقدير إذا كان إرسالها إلى الغير مرتقباً؛ ولا يسري ذلك إذا كان الشخص على علم مسبق، أو إذا تعذر إعلامه أو تطلّب جهداً غير متناسب، ولا، إذا كانت البيانات قد جُمعت في الأصل لغرض آخر، على المعالجات اللازمة لحفظها لأغراض تاريخية أو إحصائية أو علمية (المادة 48؛ وتحيل هذه الفقرة، كما وردت في النص، إلى المعلومات «المعددة في المادة 14»، مع أن المادة 14 تخص الولوج ورسم النسخة وأن قائمة المعلومات واردة في المادة 12). وتوجب المادة 48 كذلك إعلام مستعملي شبكات الاتصالات الإلكترونية بوضوح وبشكل كامل بالغاية من أي عملية تقرأ معلومات مخزنة في أجهزتهم الطرفية أو تسجل معلومات فيها، وبوسائل الاعتراض عليها، إلا إذا كانت العملية تهدف حصراً إلى إتمام الاتصال أو تيسيره، أو كانت ضرورية حتماً لتقديم خدمة على الخط طلبها المستعمل صراحة. لكل شخص طبيعي أن يعترض لأسباب مشروعة على معالجة بياناته (المادة 10)، ولكل شخص أن يعترض مجاناً ودون تبرير على استعمال بياناته لأغراض الترويج (المادة 11). لا يحدد النص أجلاً للرد.",
-      "summary_en": "Information and objection. When data is collected from the person, the controller or its representative must tell them: the identity of the controller or its representative; the aim of the processing; whether the information requested and the answers are compulsory or optional; the recipients or categories of recipients; and how to exercise the rights of objection, access and rectification (art. 12). When data was not collected from the person, the information is given when the data is recorded or, if disclosure to third parties is planned, at the latest at the first disclosure; this does not apply where the person already has the information or where informing them is impossible or needs disproportionate effort, nor, for data first collected for another purpose, to processing needed to keep it for historical, statistical or scientific purposes (art. 48; as printed, that paragraph refers to the information 'listed in article 14', although art. 14 is about access and the copy fee and the list of information items is in art. 12). Art. 48 also requires telling users of electronic communication networks, clearly and fully, the purpose of any action that reads information stored on their terminal equipment or writes information to it, and how to object, unless the action serves only to carry out or ease the communication or is strictly necessary for an online service the user expressly asked for. Every natural person may object, on legitimate grounds, to processing of their data (art. 10), and anyone may object, free of charge and without giving a reason, to use of their data for canvassing (art. 11). The text sets no time limit for answering.",
+      "summary_ar": "الإعلام والاعتراض. عند جمع البيانات من الشخص نفسه يجب أن يعلمه المسؤول عن المعالجة أو ممثله بما يلي: هوية المسؤول عن المعالجة أو ممثله؛ الهدف من المعالجة؛ هل المعلومات المطلوبة والإجابات إلزامية أم اختيارية؛ المرسل إليهم أو فئاتهم؛ وكيفية ممارسة حقوق الاعتراض والولوج والتصحيح (المادة 12). وإذا لم تُجمع البيانات من الشخص المعني، تُقدَّم له المعلومات عند تسجيل البيانات، أو عند أول إرسال لها على أبعد تقدير إذا كان إرسالها إلى الغير مرتقباً؛ ولا يسري ذلك إذا كان الشخص على علم مسبق، أو إذا تعذر إعلامه أو تطلّب جهداً غير متناسب، ولا، إذا كانت البيانات قد جُمعت في الأصل لغرض آخر، على المعالجات اللازمة لحفظها لأغراض تاريخية أو إحصائية أو علمية (المادة 48؛ وتحيل هذه الفقرة، كما وردت في النص، إلى المعلومات «المعددة في المادة 14»، مع أن المادة 14 تخص الولوج ورسم النسخة وأن قائمة المعلومات واردة في المادة 12). وتوجب المادة 48 كذلك إعلام مستعملي شبكات الاتصالات الإلكترونية بوضوح وبشكل كامل بالغاية من أي عملية تقرأ معلومات مخزنة في أجهزتهم الطرفية أو تسجل معلومات فيها، وبوسائل الاعتراض عليها، إلا إذا كانت العملية تهدف حصراً إلى إتمام الاتصال أو تيسيره، أو كانت ضرورية حتماً لتقديم خدمة على الخط طلبها المستعمل صراحة. لكل شخص طبيعي أن يعترض لأسباب مشروعة على معالجة بياناته (المادة 10)، ولكل شخص أن يعترض مجاناً ودون تبرير على استعمال بياناته لأغراض الترويج (المادة 11). لا يحدد النص أجلاً للرد. أما قانون الأمن السيبراني لسنة 2021 فصياغته مختلفة: بموجب مادته 93، معالجة بيانات شخصية دون إعلام الأشخاص المعنيين مسبقاً وبصفة فردية بحقهم في الولوج أو التصحيح أو الاعتراض وبطبيعة البيانات المرسلة وبالمرسل إليهم، أو معالجتها رغم اعتراض الشخص المعني، تُعدّ «معالجة غير مأذون بها» وجريمة (انظر بند العقوبات). ولا تنص تلك المادة على أي استثناء، ولا تكرر بشأن الاعتراض شرط «الأسباب المشروعة» الوارد في المادة 10 من قانون 2014.",
+      "summary_en": "Information and objection. When data is collected from the person, the controller or its representative must tell them: the identity of the controller or its representative; the aim of the processing; whether the information requested and the answers are compulsory or optional; the recipients or categories of recipients; and how to exercise the rights of objection, access and rectification (art. 12). When data was not collected from the person, the information is given when the data is recorded or, if disclosure to third parties is planned, at the latest at the first disclosure; this does not apply where the person already has the information or where informing them is impossible or needs disproportionate effort, nor, for data first collected for another purpose, to processing needed to keep it for historical, statistical or scientific purposes (art. 48; as printed, that paragraph refers to the information 'listed in article 14', although art. 14 is about access and the copy fee and the list of information items is in art. 12). Art. 48 also requires telling users of electronic communication networks, clearly and fully, the purpose of any action that reads information stored on their terminal equipment or writes information to it, and how to object, unless the action serves only to carry out or ease the communication or is strictly necessary for an online service the user expressly asked for. Every natural person may object, on legitimate grounds, to processing of their data (art. 10), and anyone may object, free of charge and without giving a reason, to use of their data for canvassing (art. 11). The text sets no time limit for answering. The 2021 cybersecurity law is worded differently: under its art. 93, processing personal data without having first informed the people concerned individually of their right of access, rectification or objection, of the nature of the data transmitted and of its recipients, or processing it despite the person's objection, is 'unauthorised processing' and an offence (see the penalties entry). That article states no exception, and for the objection it does not repeat the 'legitimate grounds' of art. 10 of the 2014 law.",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "10" },
-        { "instrument": "law-14-029-au", "article": "11" },
-        { "instrument": "law-14-029-au", "article": "12" },
-        { "instrument": "law-14-029-au", "article": "48", "note": "para. 3 refers to 'article 14' as printed; the list of information items is in art. 12" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "10"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "11"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "12"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "48",
+          "note": "para. 3 refers to 'article 14' as printed; the list of information items is in art. 12"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "93",
+          "note": "offence of 'traitement non autorisé de données'"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "الولوج والتصحيح. لكل شخص يثبت هويته أن يسأل المصالح أو الهيئات المكلفة بتنفيذ المعالجات الآلية هل تتضمن معلومات تخصه، وأن يحصل عليها (المادة 13). يجب أن تُبلَّغ المعلومات بلغة واضحة وأن تطابق مضمون التسجيلات. تُسلَّم نسخة لمن يطلبها مقابل رسم جزافي يختلف بحسب فئة المعالجة، يُحدَّد بقرار من اللجنة ويُعتمد بقرار من الوزير المكلف بالمالية. وللجنة، بطلب من المسؤول عن الملف وبعد سماع الطرفين، أن تمنحه آجالاً للرد وأن تأذن له بعدم الاستجابة لطلبات تعسفية بشكل ظاهر بسبب عددها أو تكرارها أو طابعها المنهجي. ويمكن أن يُطلب من القاضي الأمر بما يمنع إخفاء المعلومات أو إتلافها (المادة 14). للشخص الطبيعي أن يطلب من المسؤول عن المعالجة تصحيح بياناته أو إكمالها أو تحديثها أو حجبها أو محوها إذا كانت غير صحيحة أو ناقصة أو ملتبسة أو متقادمة، أو إذا كان جمعها أو استعمالها أو إرسالها أو حفظها محظوراً. تُسلَّم عند الطلب نسخة مجانية من التسجيل المعدَّل، ويُردّ رسم الولوج إذا تم التعديل. وعند النزاع يقع عبء الإثبات على المصلحة، إلا إذا ثبت أن المعلومات المتنازع فيها قدّمها الشخص نفسه أو قُدّمت بموافقته (المادة 15). يجب إبلاغ الغير الذي أُرسلت إليه المعلومة بتصحيحها أو إلغائها، إلا إذا أعفت اللجنة من ذلك؛ ويجوز للهيئة، بعد رأي موافق من اللجنة، أن تصحح الملف أو تكمله من تلقاء نفسها (المادة 16). في المعالجات المتعلقة بأمن الدولة والدفاع والأمن العام يُوجَّه الطلب إلى اللجنة، التي تعيّن أحد أعضائها لإجراء التحريات وإدخال التعديلات اللازمة، ويُبلَّغ الطالب بأن التحقق قد تم (المادة 17). لا تُبلَّغ المعلومات الطبية إلى صاحبها إلا بواسطة طبيب يختاره (المادة 18). لا يحدد القانون أجلاً للرد على طلبات الولوج أو التصحيح.",
-      "summary_en": "Access and rectification. Anyone who proves their identity may ask the services or bodies that run automated processing whether it covers information about them and obtain that information (art. 13). It must be given in clear language and match the records. A copy is issued on request against a flat fee that varies by category of processing, set by a decision of the Commission and approved by order of the finance minister. At the file controller's request and after hearing both sides, the Commission may grant it time limits for answering and may allow it to disregard requests that are manifestly abusive by their number or their repetitive or systematic nature. A court can be asked to order measures that stop the information being hidden or destroyed (art. 14). A natural person may require the controller to correct, complete, update, block or erase data that is inaccurate, incomplete, ambiguous or out of date, or whose collection, use, disclosure or retention is prohibited. On request, a copy of the amended record is issued free of charge, and the access fee is refunded when a change is obtained. In a dispute the burden of proof lies on the service, unless the contested information came from the person or was given with their agreement (art. 15). A third party that received the information must be told of its correction or cancellation, unless the Commission grants an exemption; with the Commission's favourable opinion, a body may correct or complete a file on its own initiative (art. 16). For processing relating to State security, defence and public security, the request goes to the Commission, which appoints one of its members to investigate and have the necessary changes made, and the applicant is told that the checks were done (art. 17). Medical information is passed to the person only through a doctor they choose (art. 18). The law sets no deadline for answering access or rectification requests.",
+      "summary_ar": "الولوج والتصحيح. لكل شخص يثبت هويته أن يسأل المصالح أو الهيئات المكلفة بتنفيذ المعالجات الآلية «التي تكون قائمتها في متناول الجمهور» هل تتضمن معلومات تخصه، وأن يحصل عليها (المادة 13). يجب أن تُبلَّغ المعلومات بلغة واضحة وأن تطابق مضمون التسجيلات. تُسلَّم نسخة لمن يطلبها مقابل رسم جزافي يختلف بحسب فئة المعالجة، يُحدَّد بقرار من اللجنة ويُعتمد بقرار من الوزير المكلف بالمالية. وللجنة، بطلب من المسؤول عن الملف وبعد سماع الطرفين، أن تمنحه آجالاً للرد وأن تأذن له بعدم الاستجابة لطلبات تعسفية بشكل ظاهر بسبب عددها أو تكرارها أو طابعها المنهجي. ويمكن أن يُطلب من القاضي الأمر بما يمنع إخفاء المعلومات أو إتلافها (المادة 14). للشخص الطبيعي الذي يثبت هويته أن يطلب من المسؤول عن المعالجة تصحيح بياناته أو إكمالها أو تحديثها أو حجبها أو محوها إذا كانت غير صحيحة أو ناقصة أو ملتبسة أو متقادمة، أو إذا كان جمعها أو استعمالها أو إرسالها أو حفظها محظوراً. تُسلَّم عند الطلب نسخة مجانية من التسجيل المعدَّل، ويُردّ رسم الولوج إذا تم التعديل. وعند النزاع يقع عبء الإثبات على المصلحة، إلا إذا ثبت أن المعلومات المتنازع فيها قدّمها الشخص نفسه أو قُدّمت بموافقته (المادة 15). يجب إبلاغ الغير الذي أُرسلت إليه المعلومة بتصحيحها أو إلغائها، إلا إذا أعفت اللجنة من ذلك؛ ويجوز للهيئة، بعد رأي موافق من اللجنة، أن تصحح الملف أو تكمله من تلقاء نفسها (المادة 16). في المعالجات المتعلقة بأمن الدولة والدفاع والأمن العام يُوجَّه الطلب إلى اللجنة، التي تعيّن أحد أعضائها لإجراء التحريات وإدخال التعديلات اللازمة، ويُبلَّغ الطالب بأن التحقق قد تم (المادة 17). لا تُبلَّغ المعلومات الطبية إلى صاحبها إلا بواسطة طبيب يختاره (المادة 18). تتلقى اللجنة التظلمات والعرائض والشكاوى المتعلقة بتنفيذ معالجات البيانات ذات الطابع الشخصي وتُعلم أصحابها بمآلها، وتتلقى الشكاوى وتحقق فيها (المادتان 21 و34). لا يحدد القانون أجلاً للرد على طلبات الولوج أو التصحيح.",
+      "summary_en": "Access and rectification. Anyone who proves their identity may ask the services or bodies that run the automated processing 'whose list is accessible to the public' whether it covers information about them and obtain that information (art. 13). It must be given in clear language and match the records. A copy is issued on request against a flat fee that varies by category of processing, set by a decision of the Commission and approved by order of the finance minister. At the file controller's request and after hearing both sides, the Commission may grant it time limits for answering and may allow it to disregard requests that are manifestly abusive by their number or their repetitive or systematic nature. A court can be asked to order measures that stop the information being hidden or destroyed (art. 14). A natural person who proves their identity may require the controller to correct, complete, update, block or erase data that is inaccurate, incomplete, ambiguous or out of date, or whose collection, use, disclosure or retention is prohibited. On request, a copy of the amended record is issued free of charge, and the access fee is refunded when a change is obtained. In a dispute the burden of proof lies on the service, unless the contested information came from the person or was given with their agreement (art. 15). A third party that received the information must be told of its correction or cancellation, unless the Commission grants an exemption; with the Commission's favourable opinion, a body may correct or complete a file on its own initiative (art. 16). For processing relating to State security, defence and public security, the request goes to the Commission, which appoints one of its members to investigate and have the necessary changes made, and the applicant is told that the checks were done (art. 17). Medical information is passed to the person only through a doctor they choose (art. 18). The Commission receives claims, petitions and complaints about the carrying out of processing of personal data and tells their authors what was done with them, and it receives and investigates complaints (arts. 21 and 34). The law sets no deadline for answering access or rectification requests.",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "13" },
-        { "instrument": "law-14-029-au", "article": "14" },
-        { "instrument": "law-14-029-au", "article": "15" },
-        { "instrument": "law-14-029-au", "article": "16" },
-        { "instrument": "law-14-029-au", "article": "17" },
-        { "instrument": "law-14-029-au", "article": "18" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "13"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "14"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "15"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "16"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "17"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "18"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "21"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "34"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "data_subject", "regulator"],
+      "applies_to": [
+        "controller",
+        "data_subject",
+        "regulator"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "dpo",
@@ -87,20 +221,54 @@
       "summary_ar": "التصريح. المعالجات الآلية للبيانات ذات الطابع الشخصي التي تنفذها هيئات عامة أو خاصة يجب، قبل الشروع فيها، أن يُصرَّح بها لدى اللجنة أو أن تُقيَّد في سجل يمسكه شخص يعيّنه المسؤول عن المعالجة لهذا الغرض (المادة 41). لا يلزم التصريح بمعالجات الهيئات العامة أو الخاصة لمسك محاسبتها العامة، أو لتسيير أجور مستخدميها، أو لتسيير مورّديها، ولا بمعالجات الجمعيات والهيئات غير الربحية المقتصرة على البيانات المطابقة لغرضها والمتعلقة بأعضائها وبمن لهم معها اتصال منتظم (المادة 42)؛ وتُعفى من الإجراءات المسبقة المعالجات التي تقتصر غايتها على الحفظ الطويل الأمد لوثائق الأرشيف (المادة 53). يتضمن التصريح: هوية المسؤول عن المعالجة وعنوانه؛ غاية أو غايات المعالجة؛ البيانات المسجلة ومصدرها ومدة حفظها؛ الأشخاص المخوّل لهم الولوج إلى البيانات أو تلقيها؛ المصلحة التي يُمارَس لديها حق الولوج؛ نقل البيانات إلى دول أخرى عند الاقتضاء؛ تدابير الأمان؛ والتعهد بمطابقة المعالجة لأحكام القانون (المادة 45). تحدد اللجنة كيفيات التصريح ومضمونه (المادة 46)، ولها أن تضع قواعد مبسطة أو أن تعفي من التصريح (المادة 36). يجب على المسؤول عن المعالجة أن يبلّغ اللجنة دون تأخير بكل تغيير في المعلومات المقدَّمة وبحذف المعالجة (المادة 52). أحكام انتقالية: المعالجات القائمة المنفذة لحساب الدولة أو جزيرة متمتعة بالحكم الذاتي أو جماعة محلية أو شخص معنوي خاص يدير مرفقاً عاماً تخضع للتصريح فقط (المادة 66)؛ وابتداءً من دخول القانون حيز النفاذ يجب أن تمتثل جميع المعالجات خلال سنة بالنسبة إلى هذه الجهات وخلال ستة أشهر بالنسبة إلى غيرها (المادة 67). إجراء معالجة دون استيفاء الإجراءات المسبقة جريمة، ولو وقع بإهمال (المادة 64).",
       "summary_en": "Declaration. Automated processing of personal data by public or private bodies must, before it starts, be declared to the Commission or entered in a register kept by a person the controller designates for that purpose (art. 41). No declaration is needed for processing by public or private bodies for their general accounting, for their staff payroll or for managing their suppliers, nor for processing by associations and non-profit bodies limited to data matching their object and concerning their members and regular contacts (art. 42); processing whose only purpose is the long-term keeping of archive documents is exempt from prior formalities (art. 53). The declaration states: the controller's identity and address; the purpose or purposes; the data recorded, its origin and its retention period; who may access or receive the data; the service where the right of access is exercised; any transfers to other States; the security measures; and an undertaking that the processing complies with the law (art. 45). The Commission specifies the form and content of the declaration (art. 46) and may adopt simplified rules or exemptions (art. 36). The controller must notify the Commission without delay of any change to the information given and of the deletion of the processing (art. 52). Transitional rules: existing processing run for the State, an autonomous island, a local authority or a private legal person running a public service needs only a declaration (art. 66); from the law's entry into force, all processing must comply within one year for those bodies and within six months for others (art. 67). Processing without the prior formalities is a criminal offence, even when done by negligence (art. 64).",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "36" },
-        { "instrument": "law-14-029-au", "article": "41" },
-        { "instrument": "law-14-029-au", "article": "42" },
-        { "instrument": "law-14-029-au", "article": "45" },
-        { "instrument": "law-14-029-au", "article": "46", "note": "as printed, refers to 'the declaration referred to in article 32'; the duty to declare is in art. 41" },
-        { "instrument": "law-14-029-au", "article": "52" },
-        { "instrument": "law-14-029-au", "article": "53" },
-        { "instrument": "law-14-029-au", "article": "64" },
-        { "instrument": "law-14-029-au", "article": "66" },
-        { "instrument": "law-14-029-au", "article": "67" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "36"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "41"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "42"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "45"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "46",
+          "note": "as printed, refers to 'the declaration referred to in article 32'; the duty to declare is in art. 41"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "52"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "53"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "64"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "66"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "67"
+        }
       ],
       "deadline": "Before the processing starts (declaration); without delay (changes and deletion of the processing); transitional: 1 year or 6 months from the law's entry into force (art. 67)",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -110,31 +278,56 @@
       "summary_ar": "الترخيص المسبق. لا يجوز الشروع في المعالجات الآتية إلا بعد ترخيص اللجنة ومراقبتها المسبقة: المعالجات التي تتضمن رقم تعريف وطنياً، وكل معالجة ذات نطاق وطني تحصي السكان كلهم أو بعضهم؛ المعالجات التي تتضمن بيانات بيومترية لازمة للتحقق من هوية الأشخاص؛ المعالجات التي تتضمن بيانات عن صحة الأشخاص أو عن «وضعهم»؛ المعالجات التي تتضمن بيانات عن الجرائم والإدانات؛ المعالجات التي تهم أمن الدولة أو الدفاع أو الأمن العام، وتلك التي يكون موضوعها الوقاية من الجرائم أو البحث عنها أو معاينتها أو ملاحقتها أو تنفيذ الأحكام الجزائية؛ الربط بين ملفات تخدم مصالح مختلفة؛ المعالجات التي قد تحرم أشخاصاً من حق أو خدمة أو عقد؛ والمعالجات التي تنص على نقل بيانات شخصية إلى دول أخرى عندما تضمن المعالجة مستوى كافياً من الحماية، خصوصاً بموجب بنود تعاقدية أو قواعد داخلية (المادة 43). يجب أن تبتّ اللجنة خلال شهرين من تاريخ تسلّم طلب الترخيص، ما عدا الحالات المنصوص عليها في المادة 17؛ والرأي الذي لا يصدر عند انقضاء هذا الأجل يُعدّ موافقاً (المادة 44). تضع اللجنة قائمة المعالجات المرخَّص بها في متناول الجمهور (المادة 33).",
       "summary_en": "Prior authorisation. The following may be put into operation only after authorisation and prior checking by the Commission: processing that includes a national identification number, and any nationwide processing that lists all or part of the population; processing that includes biometric data needed to check people's identity; processing that includes data on people's health or 'their situation'; processing that includes data on offences and convictions; processing concerning State security, defence or public security, and processing aimed at preventing, investigating, establishing or prosecuting criminal offences or enforcing criminal sentences; interconnection of files that serve different interests; processing that may exclude people from a right, a benefit or a contract; and processing that provides for transfers of personal data to other States where the processing guarantees a sufficient level of protection, in particular through contractual clauses or internal rules (art. 43). The Commission must decide within two months of receiving the authorisation request, except in the cases of art. 17; an opinion not given by the end of that period is deemed favourable (art. 44). The Commission keeps the list of authorised processing available to the public (art. 33).",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "33" },
-        { "instrument": "law-14-029-au", "article": "43" },
-        { "instrument": "law-14-029-au", "article": "44" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "33"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "43"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "44"
+        }
       ],
       "deadline": "The Commission decides within 2 months of receiving the authorisation request; an opinion not given in that time is deemed favourable",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "breach_notification",
       "status": "found",
-      "summary_ar": "لا يتضمن أي من النصين المقروءين واجباً بالإخطار بخرق للبيانات ذات الطابع الشخصي، لا تجاه اللجنة ولا تجاه الأشخاص المعنيين. قانون 2014 لا يتناول المسألة. وقانون الأمن السيبراني لسنة 2021 يعرّف «انتهاك البيانات ذات الطابع الشخصي» (المادة 5) لكنه لا يربط به واجب إخطار. غير أن قانون الأمن السيبراني يتضمن واجبين للإبلاغ عن الحوادث الأمنية (لا عن خرق البيانات الشخصية)، وكلاهما تجاه الوكالة الوطنية للتنمية الرقمية (ANADEN): على كل مستغل («exploitant») لنظام معلوماتي أو شبكة، سواء كان هيئة عامة أو خاصة، أن يعلم الوكالة فوراً بكل الهجمات والاختراقات والاضطرابات الأخرى التي قد تعرقل عمل نظام معلوماتي آخر أو شبكة أخرى، وأن يلتزم بالتدابير التي تقررها الوكالة (المادة 46)؛ وفي الفصل الخاص بالبنى التحتية الرقمية الحيوية والحرجة، عند وقوع حادث رقمي يجب على «المشغّل المعني» أن يرسل إلى الوكالة البيانات والتقارير المتعلقة بالهجمات والاختراقات والحوادث التي تعرّض لها خلال ثمانٍ وأربعين ساعة من وقوعها، مع أي معلومات إضافية تطلبها الوكالة (المادة 60؛ وفُهمت هنا على أنها موجَّهة إلى مشغّلي تلك البنى بسبب موضع المادة).",
-      "summary_en": "Neither text read contains a duty to notify a personal data breach, whether to the Commission or to the people concerned. The 2014 law does not deal with it. The 2021 cybersecurity law defines a 'personal data breach' (art. 5) but attaches no notification duty to it. The cybersecurity law does contain two duties to report security incidents (not personal data breaches), both to ANADEN, the national digital development agency: any operator ('exploitant') of an information system or network, whether a public or a private body, must immediately inform ANADEN of all attacks, intrusions and other disturbances likely to hinder the working of another information system or network, and must follow the measures ANADEN decides (art. 46); and, in the chapter on vital and critical digital infrastructure, when a digital incident occurs 'the operator concerned' must send ANADEN the data and reports on the attacks, intrusions and incidents it suffered within 48 hours of their occurrence, plus any further information ANADEN requests (art. 60; read here as addressed to operators of that infrastructure because of where the article sits).",
+      "summary_ar": "لا يتضمن أي من النصين المقروءين واجباً بالإخطار بخرق للبيانات ذات الطابع الشخصي، لا تجاه اللجنة ولا تجاه الأشخاص المعنيين. قانون 2014 لا يتناول المسألة. وقانون الأمن السيبراني لسنة 2021 يعرّف «انتهاك البيانات ذات الطابع الشخصي» (المادة 5) لكنه لا يربط به واجب إخطار. غير أن قانون الأمن السيبراني يتضمن واجبين للإبلاغ عن الحوادث الأمنية (لا عن خرق البيانات الشخصية)، وكلاهما تجاه الوكالة الوطنية للتنمية الرقمية (ANADEN): على كل مستغل («exploitant») لنظام معلوماتي أو شبكة، سواء كان هيئة عامة أو خاصة، أن يعلم الوكالة فوراً بكل الهجمات والاختراقات والاضطرابات الأخرى التي قد تعرقل عمل نظام معلوماتي آخر أو شبكة أخرى، وأن يلتزم بالتدابير التي تقررها الوكالة (المادة 46)؛ وفي الفصل الخاص بالبنى التحتية الرقمية الحيوية والحرجة، عند وقوع حادث رقمي يجب على «المشغّل المعني» أن يرسل إلى الوكالة البيانات والتقارير المتعلقة بالهجمات والاختراقات والحوادث التي تعرّض لها خلال ثمانٍ وأربعين ساعة من وقوعها، مع أي معلومات إضافية تطلبها الوكالة (المادة 60؛ وفُهمت هنا على أنها موجَّهة إلى مشغّلي تلك البنى بسبب موضع المادة). وتعرّف المادة 5 «حادث الأمن الرقمي» («incident de sécurité numérique») بأنه حدث يمسّ توافر بنية تحتية أو سريتها أو سلامتها، مثل الاستعمال غير المشروع لكلمة مرور أو سرقة معدات معلوماتية أو اختراق ملف أو تطبيق؛ والمادة 60 تستعمل عبارة «incident numérique».",
+      "summary_en": "Neither text read contains a duty to notify a personal data breach, whether to the Commission or to the people concerned. The 2014 law does not deal with it. The 2021 cybersecurity law defines a 'personal data breach' (art. 5) but attaches no notification duty to it. The cybersecurity law does contain two duties to report security incidents (not personal data breaches), both to ANADEN, the national digital development agency: any operator ('exploitant') of an information system or network, whether a public or a private body, must immediately inform ANADEN of all attacks, intrusions and other disturbances likely to hinder the working of another information system or network, and must follow the measures ANADEN decides (art. 46); and, in the chapter on vital and critical digital infrastructure, when a digital incident occurs 'the operator concerned' must send ANADEN the data and reports on the attacks, intrusions and incidents it suffered within 48 hours of their occurrence, plus any further information ANADEN requests (art. 60; read here as addressed to operators of that infrastructure because of where the article sits). Art. 5 defines a 'digital security incident' ('incident de sécurité numérique') as an event that harms the availability, confidentiality or integrity of an infrastructure, such as unlawful use of a password, theft of computer equipment or intrusion into a file or an application; art. 60 uses the words 'incident numérique'.",
       "articles": [
-        { "instrument": "law-21-012-au", "article": "5", "note": "definition of 'violation de données à caractère personnel' only" },
-        { "instrument": "law-21-012-au", "article": "46" },
-        { "instrument": "law-21-012-au", "article": "60" }
+        {
+          "instrument": "law-21-012-au",
+          "article": "5",
+          "note": "definitions only: 'violation de données à caractère personnel' and 'incident de sécurité numérique'"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "46"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "60"
+        }
       ],
-      "deadline": "None for personal data breaches. Security incidents under the cybersecurity law: immediately (art. 46, any operator of an information system or network, to ANADEN); within 48 hours of the incident (art. 60, 'the operator concerned' in the chapter on vital and critical digital infrastructure, to ANADEN)",
+      "deadline": "None for personal data breaches. Security incidents under the cybersecurity law: immediately (art. 46, any operator of an information system or network, to ANADEN); within 48 hours of their occurrence (art. 60, 'the operator concerned' in the chapter on vital and critical digital infrastructure, to ANADEN)",
       "threshold": "Art. 46: attacks, intrusions and other disturbances likely to hinder the working of another information system or network",
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "cross_border_transfer",
@@ -142,49 +335,95 @@
       "summary_ar": "لا يجوز للمسؤول عن المعالجة نقل البيانات إلى دولة أجنبية إلا إذا كانت تلك الدولة تضمن مستوى كافياً من حماية الحياة الخاصة والحريات والحقوق الأساسية للأشخاص المعنيين. تُقدَّر كفاية مستوى الحماية خصوصاً بالنظر إلى أحكام الحماية السارية في تلك الدولة، وتدابير الأمان المطبقة فيها، وخصائص المعالجة مثل غايتها ومدتها، وطبيعة البيانات ومصدرها ووجهتها (المادة 9). المعالجات التي تنص على نقل بيانات شخصية إلى دول أخرى، عندما تضمن المعالجة مستوى كافياً من الحماية خصوصاً بموجب بنود تعاقدية أو قواعد داخلية، تحتاج إلى ترخيص مسبق من اللجنة (المادة 43)؛ وتبتّ اللجنة خلال شهرين ويُعدّ عدم صدور رأيها رأياً موافقاً (المادة 44). يجب ذكر النقل إلى دول أخرى في التصريح (المادة 45). لا يتضمن النص قائمة بالدول ذات الحماية الكافية، ولا يبيّن من يقدّر الكفاية وفق المادة 9، ولا ينص على استثناءات مثل موافقة الشخص المعني.",
       "summary_en": "A controller may transfer data to a foreign State only if that State ensures a sufficient level of protection of the privacy and the fundamental rights and freedoms of the people concerned. Sufficiency is judged in particular from the protection rules in force in that State, the security measures applied there, the features of the processing such as its purpose and duration, and the nature, origin and destination of the data (art. 9). Processing that provides for transfers of personal data to other States, where the processing guarantees a sufficient level of protection in particular through contractual clauses or internal rules, needs the Commission's prior authorisation (art. 43); the Commission decides within two months and an opinion not given in that time counts as favourable (art. 44). Transfers to other States must be stated in the declaration (art. 45). The text gives no list of States with sufficient protection, does not say who assesses sufficiency under art. 9, and provides no exceptions such as the data subject's consent.",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "9" },
-        { "instrument": "law-14-029-au", "article": "43" },
-        { "instrument": "law-14-029-au", "article": "44" },
-        { "instrument": "law-14-029-au", "article": "45" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "9"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "43"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "44"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "45"
+        }
       ],
       "deadline": "The Commission decides on an authorisation request within 2 months (art. 44)",
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "retention",
       "status": "found",
-      "summary_ar": "لا يجوز حفظ البيانات في شكل يسمح بتحديد هوية الأشخاص إلا للمدة اللازمة لبلوغ الغايات التي جُمعت أو عولجت من أجلها (المادة 5). لا يحدد القانون مدداً ثابتة؛ وتُذكر مدة الحفظ في التصريح المقدَّم إلى اللجنة (المادة 45). بعد هذه المدة لا تُحفظ البيانات إلا لمعالجتها لأغراض تاريخية أو إحصائية أو علمية؛ واستعمالها لغايات أخرى يتطلب موافقة صريحة من الشخص المعني أو ترخيصاً من اللجنة (المادة 53). حفظ البيانات بعد المدة المذكورة في التصريح المسبق، لغير تلك الأغراض، جريمة (المادة 64).",
-      "summary_en": "Data may be kept in a form that identifies people only for as long as is needed to achieve the purposes for which it was collected or processed (art. 5). The law sets no fixed periods; the retention period is stated in the declaration made to the Commission (art. 45). Beyond that period, data may be kept only to be processed for historical, statistical or scientific purposes; using it for other purposes needs the person's express agreement or the Commission's authorisation (art. 53). Keeping data longer than the period stated in the prior declaration, other than for those purposes, is a criminal offence (art. 64).",
+      "summary_ar": "لا يجوز حفظ البيانات في شكل يسمح بتحديد هوية الأشخاص إلا للمدة اللازمة لبلوغ الغايات التي جُمعت أو عولجت من أجلها (المادة 5). لا يحدد القانون مدداً ثابتة؛ وتُذكر مدة الحفظ في التصريح المقدَّم إلى اللجنة (المادة 45). بعد المدة المنصوص عليها في المادة 5 لا تُحفظ البيانات إلا لمعالجتها لأغراض تاريخية أو إحصائية أو علمية؛ واستعمالها لغايات أخرى يتطلب موافقة صريحة من الشخص المعني أو ترخيصاً من اللجنة (المادة 53). حفظ البيانات بعد المدة المذكورة في التصريح المسبق، لغير تلك الأغراض، جريمة (المادة 64).",
+      "summary_en": "Data may be kept in a form that identifies people only for as long as is needed to achieve the purposes for which it was collected or processed (art. 5). The law sets no fixed periods; the retention period is stated in the declaration made to the Commission (art. 45). Beyond the period of art. 5, data may be kept only to be processed for historical, statistical or scientific purposes; using it for other purposes needs the person's express agreement or the Commission's authorisation (art. 53). Keeping data longer than the period stated in the prior declaration, other than for those purposes, is a criminal offence (art. 64).",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "5" },
-        { "instrument": "law-14-029-au", "article": "45" },
-        { "instrument": "law-14-029-au", "article": "53" },
-        { "instrument": "law-14-029-au", "article": "64" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "5"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "45"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "53"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "64"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "retention",
       "status": "found",
-      "summary_ar": "واجبات حفظ مفروضة على مقدمي الخدمات على الإنترنت في قانون الأمن السيبراني لسنة 2021: واجبات بالاحتفاظ بالبيانات للمدة المذكورة. الأشخاص الطبيعيون أو المعنويون الذين يوفرون النفاذ إلى خدمات الاتصال على الخط، أو يخزّنون ولو مجاناً محتوى يقدمه المستعملون لإتاحته للجمهور على الخط (الأشخاص المذكورون في المادة 109)، يجب أن يحوزوا ويحفظوا لمدة ثلاث سنوات البيانات التي تسمح بتحديد هوية كل من ساهم في إنشاء محتوى في خدماتهم، وفق الأحكام القانونية أو التنظيمية المتعلقة بحماية البيانات ذات الطابع الشخصي؛ وللسلطة القضائية أن تطلب منهم تسليم بيانات تعريف مستعملي خدماتهم (المادة 116). وفي الفصل الخاص بالإجراءات الجزائية، يجب على مقدمي الخدمات («fournisseurs de services») حفظ البيانات المتعلقة بالمشتركين وحماية سلامتها لمدة عشر سنوات؛ وإذا تعذر الوصول إلى صاحب اتصال إلكتروني بسبب عدم حفظ هذه البيانات، يتعرض مقدم الخدمة لغرامة من 10.000.000 إلى 50.000.000 فرنك قمري (المادة 136).",
-      "summary_en": "Retention duties for online providers under the 2021 cybersecurity law: duties to keep data for the stated period. Natural or legal persons who offer access to online communication services, or who store, even free of charge, content supplied by users for making it available to the public online (the persons of art. 109), must hold and keep for three years the data that can identify anyone who contributed to creating content on their services, in line with the legal or regulatory rules on personal data protection; the judicial authority may require them to hand over the identification data of the users of their services (art. 116). In the chapter on criminal procedure, service providers ('fournisseurs de services') must keep subscriber data and protect its integrity for ten years; where the author of an electronic communication cannot be traced because that data was not kept, the provider faces a fine of 10,000,000 to 50,000,000 Comorian francs (art. 136).",
+      "summary_ar": "واجبات حفظ مفروضة على مقدمي الخدمات على الإنترنت في قانون الأمن السيبراني لسنة 2021: واجبات بالاحتفاظ بالبيانات للمدة المذكورة. الأشخاص الطبيعيون أو المعنويون الذين يوفرون النفاذ إلى خدمات الاتصال على الخط، أو يخزّنون ولو مجاناً محتوى يقدمه المستعملون لإتاحته للجمهور على الخط (الأشخاص المذكورون في المادة 109)، يجب أن يحوزوا ويحفظوا لمدة ثلاث سنوات البيانات التي تسمح بتحديد هوية كل من ساهم في إنشاء محتوى في خدماتهم، وفق الأحكام القانونية أو التنظيمية المتعلقة بحماية البيانات ذات الطابع الشخصي؛ وللسلطة القضائية أن تطلب منهم تسليم بيانات تعريف مستعملي خدماتهم (المادة 116). وعدم الوفاء بالالتزامات المحددة في ذلك الفصل (الفصل الخامس الذي تقع فيه المادة 116) يعاقَب عليه بالحبس من سنة إلى خمس سنوات وبغرامة وردت في النص هكذا: «1.00.000 à 5.000.000» فرنك قمري؛ والمادة 118 تستهدف، كما وردت، الشخص الطبيعي أو المسيّر القانوني أو الفعلي لشخص معنوي «يمارس أحد الأنشطة المذكورة في المادة 68»، مع أن المادة 68 تخص الاعتداء على نظم المعلومات، في حين تُلزم المادة 116 «les personnes mentionnées à l'article 109» (المادة 118). وفي الفصل الخاص بالإجراءات الجزائية، يجب على مقدمي الخدمات («fournisseurs de services») حفظ البيانات المتعلقة بالمشتركين وحماية سلامتها لمدة عشر سنوات؛ وإذا تعذر الوصول إلى صاحب اتصال إلكتروني بسبب عدم حفظ هذه البيانات، يتعرض مقدم الخدمة لغرامة من 10.000.000 إلى 50.000.000 فرنك قمري (المادة 136).",
+      "summary_en": "Retention duties for online providers under the 2021 cybersecurity law: duties to keep data for the stated period. Natural or legal persons who offer access to online communication services, or who store, even free of charge, content supplied by users for making it available to the public online (the persons of art. 109), must hold and keep for three years the data that can identify anyone who contributed to creating content on their services, in line with the legal or regulatory rules on personal data protection; the judicial authority may require them to hand over the identification data of the users of their services (art. 116). Not meeting the obligations of that chapter (chapter V, where art. 116 sits) is punished with one to five years' imprisonment and a fine printed as '1.00.000 à 5.000.000' Comorian francs; as printed, art. 118 aims at a natural person, or the de jure or de facto manager of a legal person, 'carrying on one of the activities mentioned in article 68', although art. 68 is about attacks on information systems, while art. 116 binds 'les personnes mentionnées à l'article 109' (art. 118). In the chapter on criminal procedure, service providers ('fournisseurs de services') must keep subscriber data and protect its integrity for ten years; where the author of an electronic communication cannot be traced because that data was not kept, the provider faces a fine of 10,000,000 to 50,000,000 Comorian francs (art. 136).",
       "articles": [
-        { "instrument": "law-21-012-au", "article": "109", "note": "says which persons art. 116 applies to" },
-        { "instrument": "law-21-012-au", "article": "116" },
-        { "instrument": "law-21-012-au", "article": "136" }
+        {
+          "instrument": "law-21-012-au",
+          "article": "109",
+          "note": "says which persons art. 116 applies to"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "116"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "118",
+          "note": "refers to 'article 68' as printed; lower fine printed '1.00.000'"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "136"
+        }
       ],
       "deadline": "3 years (identification data of content contributors, art. 116); 10 years (subscriber data, art. 136)",
-      "threshold": null,
-      "applies_to": ["controller"],
+      "threshold": "Art. 118: imprisonment of 1 to 5 years and a fine printed '1.00.000 à 5.000.000' Comorian francs for not meeting the obligations of the chapter where art. 116 sits; art. 136: fine of 10,000,000 to 50,000,000 Comorian francs where the author of an electronic communication cannot be traced because subscriber data was not kept",
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "sensitive_data",
@@ -192,17 +431,43 @@
       "summary_ar": "يُحظر، إلا بموافقة صريحة من الشخص المعني، جمع أو معالجة بيانات شخصية تكشف بشكل مباشر أو غير مباشر الآراء السياسية أو الفلسفية أو الدينية أو الانتماء النقابي، أو بيانات تتعلق بالصحة أو بالحياة الجنسية (المادة 6). يجوز للتجمعات ذات الطابع الديني أو الفلسفي أو السياسي أو النقابي أن تمسك سجلاً آلياً بأعضائها أو مراسليها، ولا تجوز مراقبتها لهذا السبب. ويجوز كذلك الاستثناء من الحظر لدواعي المصلحة العامة باقتراح من اللجنة أو برأي مطابق منها. وبقدر ما تقتضيه غاية المعالجة، لا يسري الحظر على: المعالجات التي أعطى الشخص المعني موافقته الصريحة عليها، إلا إذا نص القانون على أن الحظر لا يُرفع حتى بالموافقة؛ المعالجات اللازمة لحماية حياة إنسان عندما يتعذر على الشخص أن يوافق بسبب عدم أهلية قانونية أو استحالة مادية؛ معالجات الجمعيات والهيئات غير الربحية أو ذات الطابع الديني أو الفلسفي أو النقابي لتسيير أعضائها ومن لهم معها اتصال منتظم؛ المعالجات اللازمة لإثبات حق أمام القضاء أو ممارسته أو الدفاع عنه؛ المتابعة العلاجية أو الطبية الفردية للمرضى؛ والبحث في مجال الصحة (المادة 7). بيانات الجرائم والإدانات وتدابير الأمن لا يعالجها إلا: المحاكم والسلطات العامة والأشخاص المعنوية التي تدير مرفقاً عاماً في حدود اختصاصاتها القانونية؛ ومساعدو القضاء للحاجات الحصرية لمهامهم القانونية؛ والأشخاص المعنوية الأخرى للحاجات الحصرية لتسيير المنازعات المتعلقة بجرائم كانت ضحيتها (المادة 8). معالجة البيانات البيومترية للتحقق من الهوية وبيانات الصحة وبيانات الجرائم والإدانات وأرقام التعريف الوطنية تحتاج إلى ترخيص مسبق من اللجنة (المادة 43). لا تُبلَّغ المعلومات الطبية إلى صاحبها إلا بواسطة طبيب يختاره (المادة 18). جمع بيانات حساسة أو بيانات جرائم أو رقم تعريف وطني دون احترام الشروط القانونية يُعدّ إخلالاً جسيماً (المادة 60). لا تذكر قائمة قانون 2014 الأصل العرقي أو الإثني ولا البيانات الجينية ضمن الفئات المحظورة. ولقانون الأمن السيبراني لسنة 2021 تعريف خاص به وأوسع للبيانات الحساسة (المادة 5)، يشمل كذلك الحياة «العرقية» (وردت في النص «la vie sexuelle ou raciale») والتدابير الاجتماعية والملاحقات والعقوبات الجزائية أو الإدارية؛ وهو تعريف فقط، ولم نجد في ذلك القانون حكماً مرتبطاً به.",
       "summary_en": "Unless the person gives express consent, it is prohibited to collect or process personal data that reveals, directly or indirectly, political, philosophical or religious opinions or trade-union membership, or data on health or sex life (art. 6). Religious, philosophical, political and trade-union groups may keep an automated register of their members or correspondents, and may not be checked on that account. The prohibition may also be lifted for reasons of public interest, on a proposal or with the assent of the Commission. As far as the purpose of the processing requires, the prohibition does not apply to: processing to which the person gave express consent, unless a law says consent cannot lift the prohibition; processing needed to protect human life when the person cannot consent because of legal incapacity or material impossibility; processing by associations and other non-profit, religious, philosophical or trade-union bodies to manage their members and regular contacts; processing needed to establish, exercise or defend a legal claim; individual therapeutic or medical follow-up of patients; and health research (art. 7). Data on offences, convictions and security measures may be processed only by courts, public authorities and legal persons running a public service within their legal remit, by officers of the court for the strict needs of their statutory tasks, and by other legal persons for the strict needs of handling litigation over offences of which they were victims (art. 8). Processing of biometric data for identity checks, health data, offence and conviction data and national identification numbers needs the Commission's prior authorisation (art. 43). Medical information is given to the person only through a doctor they choose (art. 18). Collecting sensitive data, offence data or a national identification number without meeting the legal conditions is a serious breach (art. 60). The 2014 list does not mention racial or ethnic origin or genetic data among the prohibited categories. The 2021 cybersecurity law has its own, wider definition of sensitive data (art. 5), which also covers 'racial' life (printed as 'la vie sexuelle ou raciale'), social measures, prosecutions and criminal or administrative sanctions; it is a definition only, and we found no rule in that law attached to it.",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "6" },
-        { "instrument": "law-14-029-au", "article": "7" },
-        { "instrument": "law-14-029-au", "article": "8" },
-        { "instrument": "law-14-029-au", "article": "18" },
-        { "instrument": "law-14-029-au", "article": "43" },
-        { "instrument": "law-14-029-au", "article": "60" },
-        { "instrument": "law-21-012-au", "article": "5", "note": "definition of 'données sensibles'" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "6"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "7"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "8"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "18"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "43"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "60"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "5",
+          "note": "definition of 'données sensibles'"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "data_subject", "regulator"],
+      "applies_to": [
+        "controller",
+        "data_subject",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -219,13 +484,25 @@
       "summary_ar": "لكل شخص أن يعترض، مجاناً ودون تبرير، على استعمال بياناته لأغراض الترويج، خصوصاً التجاري أو الخيري أو السياسي (المادة 11 من قانون 2014)؛ وكيفية ممارسة حق الاعتراض جزء من المعلومات الواجب تقديمها عند جمع البيانات (المادة 12). وفي قانون الأمن السيبراني لسنة 2021 (المادة 90، وهي تسري على كل من يرسل الرسالة)، يُسمّى إرسال رسالة إلكترونية غير مطلوبة استناداً إلى بيانات شخصية مجموعة «إرسال رسالة غير مطلوبة» ضمن فصل الجرائم المتصلة بالبيانات الشخصية؛ ويجب أن تتضمن كل رسالة من هذا النوع رابطاً يتيح للمرسل إليه إلغاء الاشتراك؛ وعدم احترام «هذا الحكم» يعرّض المخالف لغرامة من 500.000 إلى 2.000.000 فرنك قمري. لا تبيّن المادة هل الغرامة مرتبطة بغياب الرابط فقط أم بإرسال الرسالة غير المطلوبة نفسه. لا يتضمن أي من النصين قاعدة صريحة تشترط موافقة مسبقة قبل إرسال الرسائل التسويقية.",
       "summary_en": "Anyone may object, free of charge and without giving a reason, to the use of their data for canvassing, in particular commercial, charitable or political (art. 11 of the 2014 law); how to exercise the right to object is part of the information to be given when data is collected (art. 12). In the 2021 cybersecurity law (art. 90, which applies to whoever sends the message), sending an unsolicited electronic message on the basis of collected personal data is named 'sending an unsolicited message' in the chapter on personal-data offences; every such message must contain a link that lets the recipient unsubscribe; and not respecting 'this provision' exposes the offender to a fine of 500,000 to 2,000,000 Comorian francs. The article does not say whether the fine attaches only to a missing link or to the unsolicited message itself. Neither text states an express rule requiring prior consent (opt-in) before marketing messages are sent.",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "11" },
-        { "instrument": "law-14-029-au", "article": "12" },
-        { "instrument": "law-21-012-au", "article": "90" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "11"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "12"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "90"
+        }
       ],
       "deadline": null,
       "threshold": "Fine of 500,000 to 2,000,000 Comorian francs for not respecting art. 90 of Law 21-012/AU (unsolicited electronic messages)",
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -235,15 +512,33 @@
       "summary_ar": "لا يفرض القانون واجباً عاماً بمسك سجل لأنشطة المعالجة. لكنه يتيح، بدلاً من التصريح بالمعالجة لدى اللجنة، قيدها في سجل يمسكه شخص يعيّنه المسؤول عن المعالجة لهذا الغرض (المادة 41)؛ ولا يبيّن النص ما يجب أن يتضمنه هذا السجل، والمضمون الذي يعدّده هو مضمون التصريح (المادة 45). للجنة أن تأمر المسؤولين عن الملفات بتزويدها بكل المعلومات المفيدة عن الملفات المعلوماتية التي يستعملونها (المادة 37)، وهي تضع قائمة المعالجات المرخَّص بها في متناول الجمهور (المادة 33). لا يتضمن قانون 2014 واجباً بإجراء تقييم للأثر؛ والمراقبة المسبقة التي تجريها اللجنة على المعالجات ذات المخاطر الخاصة هي ترخيص (المادة 43، انظر بند الترخيص المسبق).",
       "summary_en": "The law has no general duty to keep a record of processing activities. As an alternative to declaring a processing operation to the Commission, it allows the operation to be entered in a register kept by a person the controller designates for that purpose (art. 41); the text does not say what that register must contain, and the content it lists is that of the declaration (art. 45). The Commission may order file controllers to give it all useful information on the computer files they use (art. 37), and it keeps the list of authorised processing available to the public (art. 33). The 2014 law has no impact-assessment duty; the prior check by the Commission of processing with particular risks is an authorisation (art. 43, see the prior-authorisation entry).",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "33" },
-        { "instrument": "law-14-029-au", "article": "37" },
-        { "instrument": "law-14-029-au", "article": "41" },
-        { "instrument": "law-14-029-au", "article": "43" },
-        { "instrument": "law-14-029-au", "article": "45" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "33"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "37"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "41"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "43"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "45"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -253,16 +548,72 @@
       "summary_ar": "على المسؤول عن المعالجة أن يتخذ كل الاحتياطات المفيدة، بالنظر إلى طبيعة البيانات والمخاطر التي تنطوي عليها المعالجة، للحفاظ على أمن البيانات، وخصوصاً لمنع تحريفها أو إتلافها أو وصول غير المأذون لهم إليها (المادة 50). لا يجوز للمعالج من الباطن، ولا لأي شخص يعمل تحت سلطة المسؤول عن المعالجة أو سلطة المعالج من الباطن، أن يعالج البيانات إلا بتعليمات من المسؤول عن المعالجة. يجب أن يقدّم المعالج من الباطن ضمانات كافية لتنفيذ تدابير الأمان والسرية، ولا يعفي ذلك المسؤول عن المعالجة من واجب السهر على احترامها. ويجب أن يبيّن العقد بين الطرفين التزامات المعالج من الباطن في مجال حماية أمن البيانات وسريتها، وأن ينص على أنه لا يتصرف إلا بتعليمات من المسؤول عن المعالجة (المادة 51). تدابير الأمان جزء من التصريح المقدَّم إلى اللجنة (المادة 45). لا يسمّي القانون تدابير تقنية محددة. إجراء معالجة دون تنفيذ التدابير التي يوجبها القانون جريمة (المادة 64).",
       "summary_en": "The controller must take all useful precautions, given the nature of the data and the risks of the processing, to keep the data secure and in particular to prevent it from being distorted or damaged or accessed by unauthorised third parties (art. 50). A processor, and anyone acting under the authority of the controller or of the processor, may process data only on the controller's instruction. The processor must offer sufficient guarantees for carrying out the security and confidentiality measures, and this does not relieve the controller of its duty to see that they are respected. The contract between them must set out the processor's obligations on data security and confidentiality and state that the processor acts only on the controller's instruction (art. 51). Security measures are part of the declaration made to the Commission (art. 45). The law names no specific technical measures. Processing data without putting in place the measures the law prescribes is a criminal offence (art. 64).",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "45" },
-        { "instrument": "law-14-029-au", "article": "50" },
-        { "instrument": "law-14-029-au", "article": "51" },
-        { "instrument": "law-14-029-au", "article": "64" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "45"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "50"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "51"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "64"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "مراقبة اللجنة وواجب التعاون معها (قانون 2014). لا يجوز للوزراء والسلطات العامة ومسيّري المؤسسات العامة أو الخاصة ومسؤولي التجمعات المختلفة، وبصفة أعم لحائزي ومستعملي المعالجات أو ملفات البيانات ذات الطابع الشخصي، أن يعترضوا على عمل اللجنة، وعليهم اتخاذ كل التدابير المفيدة لتيسير مهمتها (المادة 39)؛ والمادة تسمّي حائزي ومستعملي المعالجات أو الملفات ولا تستعمل عبارة «المسؤول عن المعالجة». للجنة أن تأمر المسؤولين عن الملفات بتزويدها بكل المعلومات المفيدة عن الملفات المعلوماتية التي يستعملونها (المادة 37). يتولى أعضاء اللجنة وأعوان مصالحها مراقبة تنفيذ المعالجة، ولهم من أجل ذلك الدخول إلى الأماكن والمحلات والحُرُم (enceintes) والمنشآت والمؤسسات المستعملة في تنفيذ معالجة بيانات ذات طابع شخصي. وإذا اعترض المسؤول عن المكان أو المسؤول عن المعالجة، لا تجري الزيارة إلا بإذن من رئيس المحكمة الابتدائية المختصة أو القاضي الذي يفوّضه. وفي ختام الزيارة يُحرَّر محضر حضوري («contradictoirement») بالتحققات والزيارات، ويُرسل إلى اللجنة لإبداء الملاحظات (المادة 47). ويُعفى المعلوماتيون («informaticiens») المدعوون إلى تقديم معلومات للجنة أو إلى الشهادة أمامها من واجب التكتم بالقدر اللازم (المادة 30). منع مصالح اللجنة من إجراء مهمة مراقبة في عين المكان أو عرقلتها إخلال جسيم (المادة 60)؛ ومعارضة مهام أعضائها أو أعوانها المخوّلين، أو رفض تسليمهم المعلومات والوثائق المفيدة أو إخفاؤها أو إتلافها، جريمة (المادة 64؛ والعقوبات في بند العقوبات الجزائية). لا يحدد النص أجلاً للإشعار بالزيارة ولا أجلاً للرد على اللجنة.",
+      "summary_en": "Checks by the Commission and the duty to cooperate (2014 law). Ministers, public authorities, managers of public or private undertakings, heads of groupings of any kind and, more generally, holders and users of processing operations or of personal data files may not oppose the Commission's action and must take all useful steps to make its task easier (art. 39); the article names holders and users of processing operations or files and does not use the term 'responsable du traitement'. The Commission may order file controllers to give it all useful information on the computer files they use (art. 37). The Commission's members and the agents of its services check how processing is carried out and, for that purpose, have access to the places, premises, enclosures, installations or establishments used for processing personal data. If the person in charge of the premises or the controller objects, the visit may take place only with the authorisation of the president of the competent court of first instance or of the judge he delegates. At the end of the visit a report (procès-verbal) of the checks and visits is drawn up 'contradictoirement' (the text names no party) and is sent to the Commission for observations (art. 47). IT specialists ('informaticiens') called to give information to the Commission or to testify before it are released, as far as needed, from their duty of discretion (art. 30). Preventing the Commission's services from carrying out an on-site inspection, or obstructing one, is a serious breach (art. 60); opposing the tasks of its members or authorised agents, refusing them useful information and documents, or hiding or destroying these, is a criminal offence (art. 64; penalties in the criminal entry). The text sets no notice period for a visit and no time limit for answering the Commission.",
+      "articles": [
+        {
+          "instrument": "law-14-029-au",
+          "article": "30"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "37"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "39"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "47"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "60"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "64"
+        }
+      ],
+      "deadline": null,
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "processor",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "unverified"
     },
     {
       "category": "penalties",
@@ -270,37 +621,80 @@
       "summary_ar": "الجزاءات الإدارية والتدابير المدنية. للجنة أن توجّه تنبيهاً إلى المسؤول عن المعالجة الذي لا يحترم التزاماته، وأن تنذره بوضع حد للإخلال في أجل تحدده لا يتجاوز ثمانية أيام (المادة 54). إذا لم يمتثل للإنذار، جاز للجنة، بعد سماعه، أن توقّع عليه: جزاءً مالياً (إلا إذا كانت المعالجة تنفذها الدولة)؛ أمراً بوقف المعالجة؛ سحب الترخيص؛ حجب بعض البيانات (المادة 55). يمكن أن يُرفق بأي جزاء أمر بإجراء أي تعديل أو حذف مفيد في سير المعالجة في أجل لا يتجاوز ثمانية أيام (المادة 56). تُوقَّع الجزاءات بناءً على تقرير يُبلَّغ إلى المسؤول عن المعالجة، الذي له أن يقدّم ملاحظات كتابية أو شفوية وأن يحضر الجلسات أو يُمثَّل فيها؛ والقرارات معللة ومبلَّغة (المادة 57)، ويمكن الطعن فيها أمام القضاء الإداري (المادة 58). لا يحدد القانون مبلغ الجزاء المالي ولا حداً أقصى له: يكون متناسباً مع جسامة الإخلالات ومع المنافع المتحصلة منها (المادة 59). الإخلالات الجسيمة هي: الجمع غير النزيه للبيانات؛ إرسالها إلى غير مأذون له؛ جمع بيانات حساسة أو بيانات جرائم أو رقم تعريف وطني دون احترام الشروط القانونية؛ جمع أو استعمال يُلحق مساساً جسيماً بالحقوق الأساسية أو بالحياة الخاصة؛ وعرقلة مهمة مراقبة في عين المكان (المادة 60). يمكن للجنة نشر الجزاءات (المادة 61). عند المساس الجسيم أو الفوري بالحقوق والحريات المذكورة في المادة 2، للجنة أو للشخص المتضرر أن يطلب من القضاء المستعجل الأمر بتدابير حمائية، تحت طائلة غرامة تهديدية عند الاقتضاء (المادة 62)، وللمتضرر أن يطالب بالتعويض أمام القضاء (المادة 63).",
       "summary_en": "Administrative sanctions and civil measures. The Commission may issue a warning to a controller that does not meet its obligations and may give it formal notice to end the breach within a period it sets, of no more than eight days (art. 54). If the controller does not comply with the formal notice, the Commission may, after hearing it, impose: a financial penalty (not where the processing is run by the State); an order to stop the processing; withdrawal of the authorisation; blocking of certain data (art. 55). Any sanction may come with an order to make any useful change or deletion in the working of the processing within no more than eight days (art. 56). Sanctions are based on a report notified to the controller, who may reply in writing or orally and attend or be represented at the sittings; decisions are reasoned and notified (art. 57) and may be challenged before the administrative court (art. 58). The law sets no amount or ceiling for the financial penalty: it is proportionate to the seriousness of the breaches and to the gains drawn from them (art. 59). Serious breaches are: unfair collection of data; disclosing it to an unauthorised third party; collecting sensitive data, offence data or a national identification number without meeting the legal conditions; collection or use that seriously harms fundamental rights or privacy; and obstructing an on-site inspection (art. 60). The Commission may make sanctions public (art. 61). Where the rights and freedoms named in art. 2 are seriously or immediately harmed, the Commission or the person affected may ask the court, in urgent proceedings, to order protective measures, with a periodic penalty payment if needed (art. 62), and an injured person may claim damages in court (art. 63).",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "54" },
-        { "instrument": "law-14-029-au", "article": "55" },
-        { "instrument": "law-14-029-au", "article": "56" },
-        { "instrument": "law-14-029-au", "article": "57" },
-        { "instrument": "law-14-029-au", "article": "58" },
-        { "instrument": "law-14-029-au", "article": "59" },
-        { "instrument": "law-14-029-au", "article": "60" },
-        { "instrument": "law-14-029-au", "article": "61" },
-        { "instrument": "law-14-029-au", "article": "62" },
-        { "instrument": "law-14-029-au", "article": "63" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "54"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "55"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "56"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "57"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "58"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "59"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "60"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "61"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "62"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "63"
+        }
       ],
       "deadline": "Formal notice: the breach must end within a period set by the Commission, at most 8 days (art. 54); an order attached to a sanction: at most 8 days (art. 56)",
       "threshold": "No amount or ceiling is stated for the financial penalty (art. 59: proportionate to the seriousness of the breach and the gains made)",
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "العقوبات الجزائية في قانون 2014. لجميع الجرائم المعددة في المادة 64 العقوبة نفسها: الحبس من خمس إلى عشر سنوات وغرامة من 10.000.000 إلى 35.000.000 فرنك، أو إحدى هاتين العقوبتين فقط؛ ويعاقَب على الاشتراك والشروع بالعقوبات نفسها، وللمحكمة أن تأمر بمحو كل البيانات موضوع المعالجة أو بعضها (المادة 65). الجرائم هي: عرقلة عمل اللجنة (معارضة مهام أعضائها أو أعوانها المخوّلين، أو رفض تسليمهم المعلومات والوثائق أو إخفاؤها أو إتلافها، أو تقديم معلومات لا تطابق مضمون التسجيلات)؛ إجراء معالجة دون استيفاء الإجراءات المسبقة، ولو بإهمال؛ إجراء معالجة، خارج الشروط المنصوص عليها في القانون، تتضمن «بيانات حساسة متعلقة بجرائم» أو بيانات متعلقة برقم التعريف الوطني (هكذا وردت في البند (ج) من المادة 64: «des données sensibles relatives à des infractions» بلا فاصلة، في حين يذكر البند (ج) من المادة 60 البيانات الحساسة وبيانات الجرائم كصنفين منفصلين)؛ إجراء معالجة دون تنفيذ التدابير التي يوجبها القانون؛ جمع البيانات بوسيلة احتيالية أو غير نزيهة أو غير مشروعة؛ قيام من يحوز البيانات بمناسبة معالجتها بتحويلها عن غرضها أو التلاعب بها؛ معالجة بيانات شخص طبيعي رغم طلبه التصحيح أو اعتراضه، إذا كان الطلب أو الاعتراض مبنياً على أسباب مشروعة؛ مخالفة أحكام إعلام الأشخاص؛ مخالفة أحكام حق الولوج؛ حفظ البيانات بعد المدة المذكورة في التصريح المسبق لغير أغراض تاريخية أو إحصائية أو علمية؛ إطلاع غير ذي صفة، دون إذن صاحب الشأن، على بيانات يمسّ إفشاؤها اعتباره أو حياته الخاصة؛ والمشاركة في جمعية أو اتفاق بقصد ارتكاب هذه الجرائم (المادة 64).",
-      "summary_en": "Criminal penalties in the 2014 law. All the offences listed in art. 64 carry the same penalty: five to ten years' imprisonment and a fine of 10,000,000 to 35,000,000 francs, or only one of the two; complicity and attempt carry the same penalties, and the court may order all or part of the data in the processing to be erased (art. 65). The offences are: obstructing the Commission (opposing the tasks of its members or authorised agents, refusing them information and documents or hiding or destroying these, or giving information that does not match the records); processing without the prior formalities, even by negligence; processing, outside the conditions laid down in the law, that includes 'sensitive data relating to offences' or data relating to the national identification number (as printed in art. 64(c): 'des données sensibles relatives à des infractions', with no comma, whereas art. 60(c) lists sensitive data and offence data as separate items); processing without putting in place the measures the law prescribes; collecting data by fraudulent, unfair or unlawful means; diverting or manipulating data by a person who holds it in the course of processing; processing a natural person's data despite their rectification request or objection, where that request or objection is based on legitimate grounds; breaching the rules on informing people; breaching the rules on the right of access; keeping data beyond the period stated in the prior declaration, other than for historical, statistical or scientific purposes; disclosing, without the person's authorisation, data whose disclosure would harm their reputation or privacy to a third party not entitled to receive it; and taking part in an association or agreement formed to commit these offences (art. 64).",
+      "summary_ar": "العقوبات الجزائية في قانون 2014. لجميع الجرائم المعددة في المادة 64 العقوبة نفسها: الحبس من خمس إلى عشر سنوات وغرامة من 10.000.000 إلى 35.000.000 فرنك، أو إحدى هاتين العقوبتين فقط؛ ويعاقَب على الاشتراك والشروع بالعقوبات نفسها، وللمحكمة أن تأمر بمحو كل البيانات موضوع المعالجة أو بعضها (المادة 65). لا تسمّي المادة 64 مرتكب الجرائم («le fait de ...»)؛ والبندان (f) و(k) يذكران «toute personne». الجرائم هي: عرقلة عمل اللجنة (معارضة مهام أعضائها أو أعوانها المخوّلين، أو رفض تسليمهم المعلومات والوثائق أو إخفاؤها أو إتلافها، أو تقديم معلومات لا تطابق مضمون التسجيلات)؛ إجراء معالجة دون استيفاء الإجراءات المسبقة، ولو بإهمال؛ إجراء معالجة، خارج الشروط المنصوص عليها في القانون، تتضمن «بيانات حساسة متعلقة بجرائم» أو بيانات متعلقة برقم التعريف الوطني (هكذا وردت في البند (ج) من المادة 64: «des données sensibles relatives à des infractions» بلا فاصلة، في حين يذكر البند (ج) من المادة 60 البيانات الحساسة وبيانات الجرائم كصنفين منفصلين)؛ إجراء معالجة دون تنفيذ التدابير التي يوجبها القانون؛ جمع البيانات بوسيلة احتيالية أو غير نزيهة أو غير مشروعة؛ قيام من يحوز البيانات بمناسبة معالجتها بتحويلها عن غرضها أو التلاعب بها؛ معالجة بيانات شخص طبيعي رغم طلبه التصحيح أو اعتراضه، إذا كان الطلب أو الاعتراض مبنياً على أسباب مشروعة؛ مخالفة أحكام إعلام الأشخاص؛ مخالفة أحكام حق الولوج؛ حفظ البيانات بعد المدة المذكورة في التصريح المسبق لغير أغراض تاريخية أو إحصائية أو علمية؛ إطلاع غير ذي صفة، دون إذن صاحب الشأن، على بيانات يمسّ إفشاؤها اعتباره أو حياته الخاصة؛ والمشاركة في جمعية أو اتفاق بقصد ارتكاب هذه الجرائم (المادة 64).",
+      "summary_en": "Criminal penalties in the 2014 law. All the offences listed in art. 64 carry the same penalty: five to ten years' imprisonment and a fine of 10,000,000 to 35,000,000 francs, or only one of the two; complicity and attempt carry the same penalties, and the court may order all or part of the data in the processing to be erased (art. 65). Art. 64 names no author for the offences ('le fait de ...'); items (f) and (k) say 'toute personne'. The offences are: obstructing the Commission (opposing the tasks of its members or authorised agents, refusing them information and documents or hiding or destroying these, or giving information that does not match the records); processing without the prior formalities, even by negligence; processing, outside the conditions laid down in the law, that includes 'sensitive data relating to offences' or data relating to the national identification number (as printed in art. 64(c): 'des données sensibles relatives à des infractions', with no comma, whereas art. 60(c) lists sensitive data and offence data as separate items); processing without putting in place the measures the law prescribes; collecting data by fraudulent, unfair or unlawful means; diverting or manipulating data by a person who holds it in the course of processing; processing a natural person's data despite their rectification request or objection, where that request or objection is based on legitimate grounds; breaching the rules on informing people; breaching the rules on the right of access; keeping data beyond the period stated in the prior declaration, other than for historical, statistical or scientific purposes; disclosing, without the person's authorisation, data whose disclosure would harm their reputation or privacy to a third party not entitled to receive it; and taking part in an association or agreement formed to commit these offences (art. 64).",
       "articles": [
-        { "instrument": "law-14-029-au", "article": "64", "note": "item (c) is reported as printed" },
-        { "instrument": "law-14-029-au", "article": "65" }
+        {
+          "instrument": "law-14-029-au",
+          "article": "64",
+          "note": "item (c) is reported as printed"
+        },
+        {
+          "instrument": "law-14-029-au",
+          "article": "65"
+        }
       ],
       "deadline": null,
       "threshold": "Imprisonment of 5 to 10 years and a fine of 10,000,000 to 35,000,000 francs, or one of the two (art. 65)",
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
@@ -308,17 +702,41 @@
       "summary_ar": "الجرائم المتصلة بالبيانات الشخصية في قانون الأمن السيبراني لسنة 2021 (الباب الثاني الخاص بمكافحة الجريمة السيبرانية، الفصل الثاني، المواد 90 إلى 93). تسري على كل من يرتكب الفعل («quiconque»، «le contrevenant») لا على المسؤولين عن المعالجة وحدهم؛ والمادتان 91 و92 جريمتا احتيال تتصلان بالبيانات الشخصية وليستا واجبين على المسؤول عن المعالجة. عدم احترام الحكم الخاص بالرسائل الإلكترونية غير المطلوبة المرسلة استناداً إلى بيانات شخصية مجموعة، التي يجب أن تتضمن رابطاً لإلغاء الاشتراك: غرامة من 500.000 إلى 2.000.000 فرنك قمري (المادة 90). استعمال عناصر تعريف شخص طبيعي أو معنوي لخداع متلقّي رسالة إلكترونية أو مستعملي موقع إلكتروني كي يدلوا ببيانات شخصية أو معلومات سرية: الحبس خمس سنوات وغرامة 10.000.000 فرنك قمري (المادة 91). استعمال بيانات شخصية أو معلومات سرية جرى الإدلاء بها بقصد اختلاس أموال عامة أو خاصة: الحبس عشر سنوات وغرامة 20.000.000 فرنك قمري (المادة 92). معالجة بيانات شخصية دون إعلام كل شخص معني مسبقاً وبصفة فردية بحقه في الولوج أو التصحيح أو الاعتراض وبطبيعة البيانات المرسلة وبالمرسل إليهم، أو معالجتها رغم اعتراضه، تُعدّ «معالجة غير مأذون بها» ويعاقَب عليها بـ«العقوبات المنصوص عليها في القانون المتعلق بحماية البيانات ذات الطابع الشخصي»؛ ولا تذكر المادة رقم ذلك القانون ولا عقوبة خاصة بها (المادة 93). قواعد عامة في القانون نفسه: الأشخاص المعنوية، ما عدا الدولة، مسؤولة جزائياً عن الجرائم التي يرتكبها ممثلوها لحسابها، وغرامتها ضعف غرامة الشخص الطبيعي (المادة 133)؛ ويجوز الأمر بمحو البيانات الشخصية موضوع المعالجة التي نشأت عنها الجريمة، ولأعضاء اللجنة الوطنية للمعلوماتية والحريات وأعوانها معاينة المحو (المادة 148)؛ ويُعلم وكيل الجمهورية رئيس اللجنة بالملاحقات وبمآلها (المادة 149).",
       "summary_en": "Offences involving personal data in the 2021 cybersecurity law (Title II on the fight against cybercrime, chapter II, arts. 90-93). They apply to whoever commits the act ('quiconque', 'le contrevenant'), not only to controllers; arts. 91 and 92 are fraud offences that involve personal data, not controller duties. Not respecting the rule on unsolicited electronic messages sent on the basis of collected personal data, which must contain an unsubscribe link: a fine of 500,000 to 2,000,000 Comorian francs (art. 90). Using the identifying elements of a natural or legal person to trick the recipients of an electronic message or the users of a website into giving personal data or confidential information: five years' imprisonment and a fine of 10,000,000 Comorian francs (art. 91). Using personal data or confidential information that was communicated, in order to divert public or private funds: ten years' imprisonment and a fine of 20,000,000 Comorian francs (art. 92). Processing personal data without first informing each person concerned individually of their right of access, rectification or objection, of the nature of the data transmitted and of its recipients, or processing it despite the person's objection, is 'unauthorised processing' and is punished with 'the penalties laid down by the law on the protection of personal data'; the article gives no number for that law and no penalty of its own (art. 93). General rules of the same law: legal persons other than the State are criminally liable for offences committed on their behalf by their representatives, with a fine double that of a natural person (art. 133); erasure of the personal data in the processing that gave rise to the offence may be ordered, and the CNIL's members and agents may verify it (art. 148); the public prosecutor informs the CNIL's president of prosecutions and their outcome (art. 149).",
       "articles": [
-        { "instrument": "law-21-012-au", "article": "90" },
-        { "instrument": "law-21-012-au", "article": "91" },
-        { "instrument": "law-21-012-au", "article": "92" },
-        { "instrument": "law-21-012-au", "article": "93" },
-        { "instrument": "law-21-012-au", "article": "133" },
-        { "instrument": "law-21-012-au", "article": "148" },
-        { "instrument": "law-21-012-au", "article": "149" }
+        {
+          "instrument": "law-21-012-au",
+          "article": "90"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "91"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "92"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "93"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "133"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "148"
+        },
+        {
+          "instrument": "law-21-012-au",
+          "article": "149"
+        }
       ],
       "deadline": null,
       "threshold": "Fine of 500,000 to 2,000,000 FC (art. 90); 5 years and 10,000,000 FC (art. 91); 10 years and 20,000,000 FC (art. 92); art. 93 refers to the penalties of the personal data law; fine doubled for legal persons (art. 133)",
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     }
