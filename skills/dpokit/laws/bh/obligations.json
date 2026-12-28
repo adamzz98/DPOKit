@@ -7,15 +7,35 @@
       "summary_ar": "يسري القانون على معالجة البيانات الشخصية بوسائل آلية كلياً أو جزئياً، وعلى المعالجة غير الآلية لبيانات تشكل جزءاً من منظومة ملفات أو يُقصد أن تشكل جزءاً منها. ويسري على: كل شخص طبيعي يقيم عادة في البحرين أو له مقر عمل فيها، وكل شخص اعتباري له مقر عمل فيها، وكل شخص ليس مقيماً ولا مقر عمل له فيها لكنه يعالج بيانات بوسائل موجودة في البحرين، إلا إذا كانت هذه الوسائل لمجرد مرور البيانات عبر المملكة. و«الشخص» يشمل الجهات العامة. ولا يسري على معالجة يقوم بها فرد لشؤونه الشخصية أو العائلية، ولا على عمليات المعالجة المتعلقة بالأمن الوطني التي تتولاها وزارة الدفاع أو وزارة الداخلية أو الحرس الوطني أو جهاز الأمن الوطني أو غيرها من الأجهزة الأمنية.",
       "summary_en": "The Law covers processing of personal data by wholly or partly automated means, and non-automated processing of data that is, or is meant to be, part of a filing system. It applies to: any natural person habitually resident in Bahrain or with a place of business there; any legal person with a place of business there; and any person with neither who processes data using means located in Bahrain, unless those means only pass data through the Kingdom. 'Person' includes public bodies. It does not apply to processing by an individual for personal or family affairs, or to national-security processing by the Ministry of Defence, the Ministry of Interior, the National Guard, the National Security Agency or other security bodies.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "1", "note": "definitions of personal data, processing, filing system, person" },
-        { "instrument": "law-30-2018", "article": "2(1)" },
-        { "instrument": "law-30-2018", "article": "2(2)" },
-        { "instrument": "law-30-2018", "article": "2(4)" },
-        { "instrument": "law-30-2018", "article": "2(5)", "note": "confidentiality in Bahrain Defence Force matters is preserved" }
+        {
+          "instrument": "law-30-2018",
+          "article": "1",
+          "note": "definitions of personal data, processing, filing system, person"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "2(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "2(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "2(4)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "2(5)",
+          "note": "confidentiality in Bahrain Defence Force matters is preserved"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -25,11 +45,16 @@
       "summary_ar": "على كل شخص اعتباري ليس له مقر عمل في البحرين ويعالج بيانات بوسائل موجودة فيها أن يعيّن ممثلاً مفوضاً عنه في المملكة لمباشرة التزاماته بموجب القانون، وأن يخطر الهيئة فور التعيين وبأي تغيير يطرأ عليه. ولا يمنع هذا التعيين اتخاذ إجراء قانوني ضد مدير البيانات نفسه.",
       "summary_en": "A legal person with no place of business in Bahrain that processes data using means located there must appoint an authorised representative in the Kingdom to carry out its obligations under the Law, and must tell the Authority as soon as it makes the appointment and of any change to it. The appointment does not stop legal action against the controller itself.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "2(3)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "2(3)"
+        }
       ],
       "deadline": "Immediately on appointing the representative and on any change",
       "threshold": "Legal persons covered by art. 2(2)(c): no residence or place of business in Bahrain, processing with means located in Bahrain",
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -39,11 +64,16 @@
       "summary_ar": "لا تسري المواد (3) و(4) و(5) من القانون (جودة البيانات، وشروط المعالجة المشروعة، والبيانات الحساسة) على المعالجة التي تتم حصراً لأغراض صحفية أو فنية أو أدبية، بشرط أن تكون البيانات صحيحة ودقيقة وتخضع للتحديث والتصحيح، وأن توجد تدابير تمنع استخدامها لأغراض أخرى، وألا يُخلّ ذلك بتشريعات الصحافة والطباعة والنشر.",
       "summary_en": "Articles 3, 4 and 5 of the Law (data quality, conditions for lawful processing, sensitive data) do not apply to processing done solely for journalistic, artistic or literary purposes, provided the data is correct, accurate and subject to updating and correction, measures prevent its use for other purposes, and the press, printing and publishing legislation is respected.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "6" }
+        {
+          "instrument": "law-30-2018",
+          "article": "6"
+        }
       ],
       "deadline": null,
       "threshold": "Processing done solely for journalistic, artistic or literary purposes",
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -53,11 +83,16 @@
       "summary_ar": "تُحظر معالجة البيانات الشخصية دون موافقة صاحبها، إلا إذا كانت ضرورية لأحد الأمور الآتية: تنفيذ عقد يكون صاحب البيانات طرفاً فيه؛ اتخاذ خطوات بناءً على طلبه بهدف إبرام عقد؛ تنفيذ التزام يرتبه القانون (غير الالتزام العقدي) أو أمر من محكمة مختصة أو النيابة العامة؛ حماية المصالح الحيوية لصاحب البيانات؛ مباشرة المصالح المشروعة لمدير البيانات أو لطرف ثالث يُفصح له عن البيانات، ما لم يتعارض ذلك مع الحقوق والحريات الأساسية لصاحب البيانات.",
       "summary_en": "Processing personal data without the data subject's consent is prohibited unless it is necessary for one of the following: performing a contract to which the data subject is a party; taking steps at the data subject's request with a view to a contract; complying with an obligation imposed by law (not by contract) or an order of a competent court or the Public Prosecution; protecting the data subject's vital interests; or pursuing the legitimate interests of the controller or of a third party to whom the data is disclosed, unless this conflicts with the data subject's fundamental rights and freedoms.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "4" }
+        {
+          "instrument": "law-30-2018",
+          "article": "4"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -67,11 +102,17 @@
       "summary_ar": "يجب أن تكون معالجة البيانات منصفة ومشروعة، وأن تكون البيانات قد جُمعت لغرض مشروع ومحدد وواضح، وألا تُعالج لاحقاً بما لا يتوافق مع هذا الغرض. ولا تُعد المعالجة اللاحقة التي تتم حصراً لأغراض تاريخية أو إحصائية أو للبحث العلمي غير متوافقة، بشرط ألا تُستخدم لدعم قرار أو إجراء بشأن فرد محدد. ويجب أن تكون البيانات كافية وذات صلة وغير مفرطة بالنظر للغرض، وأن تكون صحيحة ودقيقة ومحدّثة عند الاقتضاء.",
       "summary_en": "Processing must be fair and lawful. Data must have been collected for a legitimate, specific and clear purpose and must not be further processed in a way that does not fit that purpose. Further processing done solely for historical, statistical or scientific research purposes is not treated as incompatible, provided it is not used to support a decision or measure about a specific individual. Data must be adequate, relevant and not excessive for the purpose, and correct, accurate and updated where needed.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "3", "note": "items 1 to 4; item 5 (storage) is under retention" }
+        {
+          "instrument": "law-30-2018",
+          "article": "3",
+          "note": "items 1 to 4; item 5 (storage) is under retention"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -81,33 +122,69 @@
       "summary_ar": "يُشترط للاعتداد بالموافقة أن تصدر عن شخص كامل الأهلية، وأن تكون مكتوبة وصريحة وواضحة ومحددة بمعالجة بيانات معينة، وأن تصدر بإرادة حرة بعد إحاطة صاحب البيانات تماماً بأغراض المعالجة، وعند الاقتضاء بعواقب عدم الموافقة. وعلى مدير البيانات، إذا حصل على البيانات من صاحبها مباشرة، أن يحصل على موافقته الصريحة كتابياً أو بوسيلة إلكترونية قبل بدء المعالجة، مع بقاء الحالات التي يجيز فيها القانون المعالجة دون موافقة. ولا يُعتد بالموافقة إذا كان «جدار ملفات تعريف الارتباط» يلزم المستخدم بالموافقة المسبقة قبل تصفح الموقع. ولصاحب البيانات سحب موافقته في أي وقت؛ وإذا كانت المعالجة تستند إلى الموافقة فقط فيكون السحب دون مقابل ودون مسؤولية وبإجراءات ميسّرة بعد إثبات الهوية، وعلى مدير البيانات وضع إجراءات واضحة للرد خلال مدة معقولة. ولا يؤثر السحب في مشروعية ما تم من معالجة قبله.",
       "summary_en": "For consent to count it must come from a person with full legal capacity; be written, explicit, clear and specific to the processing of particular data; and be given freely after the data subject has been fully told the purposes of processing and, where needed, the consequences of refusing. Where the data is obtained directly from the data subject, the controller must obtain explicit consent in writing or by electronic means before processing starts; the cases where the Law allows processing without consent remain. Consent does not count if a 'cookie wall' forces the user to agree before browsing the site. The data subject may withdraw consent at any time; where processing rests on consent alone, withdrawal is free, carries no liability and must be possible through easy procedures after proof of identity, and the controller must have clear procedures to answer within a reasonable time. Withdrawal does not affect the lawfulness of processing done before it.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "24(1)" },
-        { "instrument": "law-30-2018", "article": "24(3)" },
-        { "instrument": "order-48-2022", "article": "4" },
-        { "instrument": "order-48-2022", "article": "5" },
-        { "instrument": "order-48-2022", "article": "6" }
+        {
+          "instrument": "law-30-2018",
+          "article": "24(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "24(3)"
+        },
+        {
+          "instrument": "order-48-2022",
+          "article": "4"
+        },
+        {
+          "instrument": "order-48-2022",
+          "article": "5"
+        },
+        {
+          "instrument": "order-48-2022",
+          "article": "6"
+        }
       ],
       "deadline": "Consent before processing starts (Order 48/2022 art. 4); reply to a withdrawal within a reasonable time (Order 48/2022 art. 6), no number of days stated",
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "السجلات التي تتضمن بيانات شخصية ويتاح للجمهور الاطلاع عليها: يجب أن تكون البيانات المدرجة فيها في حدود الضرورة وللأغراض التي أنشئ السجل من أجلها. ولا تُدرج بيانات إلا بعد موافقة صاحبها وفق المادة (24) من القانون وبعد إحاطته بالمعلومات المتعلقة بالإدراج وبغرض السجل. وإذا أُخذت البيانات من وسيلة علنية يكفي إحاطة صاحبها بالإدراج وبغرض السجل. ولا تُشترط الموافقة ولا الإخطار إذا كان الإدراج لتنفيذ التزام قانوني أو أمر من المحكمة أو النيابة العامة أو لتنفيذ عقد يكون صاحب البيانات طرفاً فيه. ويجب تمكين صاحب البيانات من تعديل بياناته أو شطبها دون مقابل في الأحوال التي يجيزها القانون، وأن يتضمن السجل نوع البيانات والغاية من جمعها وتاريخ آخر تحديث، وأن يحدّثه مدير البيانات بانتظام ويحميه من الاختراق والتلاعب.",
-      "summary_en": "Registers that hold personal data and are open to the public: the data entered must be limited to what is necessary and to the purposes for which the register was created. Data may be entered only with the data subject's consent under art. 24 of the Law, after telling them about the entry and the purpose of the register. Where the data was taken from a public source, it is enough to tell the data subject about the entry and the register's purpose. Neither consent nor notice is required where the entry carries out a legal obligation, an order of the court or the Public Prosecution, or a contract to which the data subject is a party. The data subject must be able to amend or delete their entry free of charge where the law allows it; the register must show the type of data, the purpose of collection and the date of the last update; and the controller must update it regularly and protect it against intrusion and tampering.",
+      "summary_ar": "السجلات التي تتضمن بيانات شخصية ويتاح للجمهور الاطلاع عليها: يجب أن تكون البيانات المدرجة فيها في حدود الضرورة وللأغراض التي أنشئ السجل من أجلها. ولا تُدرج بيانات إلا بعد موافقة صاحبها وفق المادة (24) من القانون وبعد إحاطته بالمعلومات المتعلقة بالإدراج وبغرض السجل. وإذا أُخذت البيانات من وسيلة علنية اقتصر التزام مدير البيانات على إحاطة صاحبها بالإدراج وبغرض السجل وبأي معلومات ضرورية أخرى بحسب ظروف كل حالة. ولا تُشترط الموافقة ولا الإخطار إذا كان الإدراج لتنفيذ التزام قانوني أو أمر من المحكمة أو النيابة العامة أو لتنفيذ عقد يكون صاحب البيانات طرفاً فيه. ويجب تمكين صاحب البيانات من تعديل بياناته أو شطبها دون مقابل في الأحوال التي يجيزها القانون، وأن يتضمن السجل نوع البيانات والغاية من جمعها وتاريخ آخر تحديث، وأن يحدّثه مدير البيانات بانتظام ويحميه من الاختراق والتلاعب.",
+      "summary_en": "Registers that hold personal data and are open to the public: the data entered must be limited to what is necessary and to the purposes for which the register was created. Data may be entered only with the data subject's consent under art. 24 of the Law, after telling them about the entry and the purpose of the register. Where the data was taken from a public source, the controller's duty is limited to telling the data subject about the entry, the register's purpose and any other information the circumstances make necessary. Neither consent nor notice is required where the entry carries out a legal obligation, an order of the court or the Public Prosecution, or a contract to which the data subject is a party. The data subject must be able to amend or delete their entry free of charge where the law allows it; the register must show the type of data, the purpose of collection and the date of the last update; and the controller must update it regularly and protect it against intrusion and tampering.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "11(1)" },
-        { "instrument": "order-51-2022", "article": "1", "note": "definition of 'register'" },
-        { "instrument": "order-51-2022", "article": "2" },
-        { "instrument": "order-51-2022", "article": "3" },
-        { "instrument": "order-51-2022", "article": "4" }
+        {
+          "instrument": "law-30-2018",
+          "article": "11(1)"
+        },
+        {
+          "instrument": "order-51-2022",
+          "article": "1",
+          "note": "definition of 'register'"
+        },
+        {
+          "instrument": "order-51-2022",
+          "article": "2"
+        },
+        {
+          "instrument": "order-51-2022",
+          "article": "3"
+        },
+        {
+          "instrument": "order-51-2022",
+          "article": "4"
+        }
       ],
       "deadline": null,
       "threshold": "Any register containing personal data that the public may consult, in print or electronic form, paid or free (Order 51/2022 art. 1)",
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -117,13 +194,24 @@
       "summary_ar": "الإحاطة عند جمع البيانات: إذا حصل مدير البيانات على البيانات من صاحبها مباشرة فعليه عند تسجيلها أن يحيطه بـ: اسمه كاملاً ومجال نشاطه أو مهنته وعنوانه؛ أغراض المعالجة؛ وأي معلومات أخرى ضرورية لجعل المعالجة منصفة، ومنها أسماء متسلّمي البيانات أو فئاتهم، وهل الإجابة عن الأسئلة إجبارية أو اختيارية وعواقب الامتناع، وحقه في أن يُخطر ببياناته كاملة وفي تصحيحها، وهل ستُستخدم البيانات للتسويق المباشر. وإذا حصل على البيانات من غير صاحبها فعليه إحاطته خلال خمسة أيام من بدء تسجيلها بالمعلومات نفسها مع أغراض الجمع وفئات البيانات ومصدرها (إلا إذا منع سر المهنة المقرر قانوناً الإفصاح عن المصدر). ولا يلزم ذلك في الحالة الثانية إذا كانت المعالجة لأغراض تاريخية أو إحصائية أو للبحث العلمي وكانت الإحاطة متعذرة أو تتطلب جهداً مرهقاً غير عادي، أو كانت المعالجة لتنفيذ التزام يرتبه القانون (غير الالتزام العقدي) أو أمر من محكمة مختصة أو النيابة العامة أو قاضي التحقيق أو النيابة العسكرية.",
       "summary_en": "Information at collection: where the controller obtains data directly from the data subject, it must tell them, when the data is recorded: its full name, field of activity or profession, and address; the purposes of processing; and any other information needed to make the processing fair, including the names or categories of recipients, whether answering questions is mandatory or optional and what follows from not answering, the right to be told their data in full and to have it corrected, and whether the data will be used for direct marketing. Where the data comes from someone else, the controller must give the data subject the same information within five days of starting to record it, plus the purposes of collection, the categories of data and the source (unless legal professional secrecy bars naming the source). The second duty does not apply where processing is for historical, statistical or scientific research purposes and informing is impossible or needs unusually burdensome effort, or where processing carries out an obligation imposed by law (not by contract) or an order of a competent court, the Public Prosecution, the investigating judge or the Military Prosecution.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "17(1)" },
-        { "instrument": "law-30-2018", "article": "17(2)" },
-        { "instrument": "law-30-2018", "article": "17(3)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "17(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "17(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "17(3)"
+        }
       ],
       "deadline": "When the data is recorded, if obtained from the data subject; within five days of starting to record it, if obtained from someone else",
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -133,14 +221,29 @@
       "summary_ar": "حق الاطلاع: على مدير البيانات، بناءً على طلب من صاحب البيانات مشفوع بما يثبت هويته، أن يخطره دون مقابل خلال مدة أقصاها خمسة عشر يوم عمل من تاريخ الطلب عما إذا كان يعالج بيانات تخصه. فإن كان يعالجها أخطره بصورة مفهومة بـ: البيانات كاملة؛ ما يتوافر عن مصدرها (إلا إذا فرض القانون سرية المصدر)؛ غرض المعالجة؛ أسماء المتسلّمين أو فئاتهم؛ والطريقة المستخدمة إذا كان سيُتخذ بناءً على هذه البيانات وحدها قرار يمس مصلحة شخصية ومباشرة له، دون مساس بحقوق الملكية الفكرية أو الأسرار التجارية. ولمدير البيانات خلال عشرة أيام من تسلّم الطلب أن يطلب استيفاء أي نقص فيه. وله عدم قبول الطلب غير المستوفى بشرط أن يكون قد طلب استيفاء النقص على النحو المذكور وفاتت مدة الإعذار، وله رفض الطلب المتعسف، وعليه عندئذ إخطار مقدّمه بالأسباب خلال خمسة عشر يوم عمل من تسلّم الطلب. ولصاحب البيانات عند الرفض أو انقضاء المدة دون رد أن يشكو إلى الهيئة.",
       "summary_en": "Right of access: on a request from the data subject with proof of identity, the controller must tell them, free of charge and within no more than 15 working days of the request, whether it processes data about them. If it does, it must tell them in an understandable form: the data in full; what it knows about the source (unless the law requires the source to stay confidential); the purpose of processing; the names or categories of recipients; and the method used where a decision affecting a personal and direct interest of the data subject is to be taken on this data alone, without harming intellectual property rights or trade secrets. Within 10 days of receiving the request the controller may ask for missing information. It may decline an incomplete request, provided it asked for the missing information as above and the notice period has passed, or refuse an abusive one, and must then tell the applicant why within 15 working days of receiving the request. If the request is refused or the time passes with no answer, the data subject may complain to the Authority.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "18(1)" },
-        { "instrument": "law-30-2018", "article": "18(2)" },
-        { "instrument": "law-30-2018", "article": "18(3)" },
-        { "instrument": "law-30-2018", "article": "18(4)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "18(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "18(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "18(3)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "18(4)"
+        }
       ],
       "deadline": "15 working days from the request; 10 days from receipt to ask for missing information; 15 working days from receipt to notify a refusal",
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -150,16 +253,38 @@
       "summary_ar": "حق التصحيح والحجب والمسح: لصاحب البيانات أن يطلب، مع إثبات هويته، تصحيح بياناته أو حجبها أو مسحها إذا كانت معالجتها مخالفة للقانون، وخصوصاً إذا كانت غير صحيحة أو ناقصة أو غير محدّثة أو كانت معالجتها غير مشروعة. وعلى مدير البيانات، ما لم يكن لديه مسوّغ مقبول قانوناً، الاستجابة دون مقابل خلال عشرة أيام عمل من تسلّم الطلب، وأن يخطر صاحب الطلب خلال المدة نفسها بالاستجابة أو الاستجابة الجزئية أو الرفض وأسبابه. ولا يسري ذلك على سجل عام يضع قانونه إجراءات خاصة للتصحيح أو الحجب أو المسح. ولا تجوز معالجة البيانات المحجوبة إلا بموافقة صاحبها أو لغرض الإثبات أو لحماية حقوق طرف ثالث. وعلى مدير البيانات خلال خمسة عشر يوماً من استجابته أن يخطر أي طرف ثالث أفصح له عن البيانات بما تم من تصحيح أو مسح أو حجب، ما لم يكن ذلك متعذراً.",
       "summary_en": "Rectification, blocking and erasure: the data subject may ask, with proof of identity, to have their data corrected, blocked or erased where its processing breaches the Law, in particular where the data is incorrect, incomplete or out of date or the processing is unlawful. Unless it has a legally acceptable justification, the controller must comply free of charge within 10 working days of receiving the request, and within the same time tell the applicant whether it complied, complied in part, or refused and why. This does not apply to a public register whose own law sets special procedures for correction, blocking or erasure. Blocked data may be processed only with the data subject's consent, for evidence, or to protect a third party's rights. Within 15 days of complying, the controller must tell any third party to whom it disclosed the data about the correction, erasure or blocking, unless that is impossible.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "23(1)" },
-        { "instrument": "law-30-2018", "article": "23(2)" },
-        { "instrument": "law-30-2018", "article": "23(3)" },
-        { "instrument": "law-30-2018", "article": "23(4)", "note": "applies the reply rule of art. 20(2)" },
-        { "instrument": "law-30-2018", "article": "23(5)" },
-        { "instrument": "law-30-2018", "article": "20(2)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "23(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "23(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "23(3)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "23(4)",
+          "note": "applies the reply rule of art. 20(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "23(5)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "20(2)"
+        }
       ],
       "deadline": "10 working days from receiving the request; 15 days from complying to notify third parties",
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -169,15 +294,34 @@
       "summary_ar": "حق الاعتراض على معالجة تُلحق ضرراً: إذا قدّم صاحب البيانات طلباً مشفوعاً بأسبابه وأدلته وبما يثبت هويته، فعلى مدير البيانات ألا يبدأ المعالجة أو أن يتوقف عنها كلياً أو لغرض معيّن أو على نحو معيّن، إذا كانت تُلحق بصاحب البيانات أو غيره ضرراً مادياً أو معنوياً غير يسير وغير مبرر، أو قامت أسباب معقولة ترجّح ذلك. وعن التوقيت تقول المادة 21(1) إن على مدير البيانات ذلك «بعد مُضي فترة لا تجاوز عشرة أيام عمل» من تاريخ تسلّمه الطلب. والنص لا يقول «خلال»، فلا يتضح من الصياغة وحدها هل العشرة أيام عمل حد أقصى للتوقف؛ والترجمة الإنجليزية لمجلس التنمية الاقتصادية تستعمل (within) أي «خلال». ولا يسري هذا الحق إذا كان صاحب البيانات قد وافق على المعالجة أو توافرت إحدى الحالات الأربع الأولى في المادة (4) من القانون، أو في حالات أخرى يحددها قرار من مجلس الإدارة (لم يُعثر على قرار كهذا). وعلى مدير البيانات إخطار صاحب الطلب دون مقابل خلال عشرة أيام عمل من تسلّم الطلب بالاستجابة، أو الاستجابة الجزئية وسببها ومداها، أو الرفض وأسبابه؛ ولصاحب البيانات أن يشكو إلى الهيئة إذا لم يقبل الرد أو انقضت المدة دون رد. وعلى مدير البيانات أن يضع إجراءات واضحة لتقديم الاعتراضات وأن ينشرها في وسائل التواصل الخاصة به.",
       "summary_en": "Right to object to harmful processing: where the data subject files a request with reasons, evidence and proof of identity, the controller must not start the processing, or must stop it, wholly or for a given purpose or in a given manner, where it causes the data subject or others material or moral damage that is not minor and not justified, or where there are reasonable grounds to think it is likely to. On timing, art. 21(1) says the controller must do this 'after a period not exceeding ten working days' from receiving the request. The text does not say 'within', so the wording alone does not make plain whether ten working days is the latest date for stopping; the EDB English translation says 'within a period not exceeding ten working days'. The right does not apply where the data subject consented to the processing or one of the first four cases in art. 4 of the Law applies, or in other cases set by a Board decision (none was found). The controller must tell the applicant, free of charge and within 10 working days of receiving the request, whether it complied, complied in part (with the reason and extent), or refused and why; the data subject may complain to the Authority if they do not accept the answer or the time passes with no answer. The controller must set clear procedures for filing objections and publish them in its own communication channels.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "21(1)" },
-        { "instrument": "law-30-2018", "article": "21(2)" },
-        { "instrument": "law-30-2018", "article": "21(3)", "note": "applies the reply rule of art. 20(2)" },
-        { "instrument": "law-30-2018", "article": "20(2)" },
-        { "instrument": "order-48-2022", "article": "7" }
+        {
+          "instrument": "law-30-2018",
+          "article": "21(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "21(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "21(3)",
+          "note": "applies the reply rule of art. 20(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "20(2)"
+        },
+        {
+          "instrument": "order-48-2022",
+          "article": "7"
+        }
       ],
       "deadline": "Reply to the applicant within 10 working days of receiving the request (art. 20(2)). Not starting or stopping the processing: 'after a period not exceeding ten working days' from receipt (art. 21(1)); the wording does not make plain whether this is a maximum",
       "threshold": "Damage, material or moral, that is not minor and not justified, or reasonable grounds that it is likely",
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
@@ -187,13 +331,25 @@
       "summary_ar": "القرارات المبنية على المعالجة الآلية: إذا اتُّخذ قرار استناداً فقط إلى معالجة آلية لتقييم صاحب البيانات من ناحية أدائه في العمل أو مركزه المالي أو كفاءته للاقتراض أو سلوكه أو جدارته بالثقة، فله أن يطلب اتباع أسلوب آخر لا يعتمد على المعالجة الآلية وحدها، وعلى متخذ القرار إجابته دون مقابل. ولا يسري ذلك إذا اتُّخذ القرار في سياق إبرام عقد مع صاحب البيانات أو تنفيذه، بشرط اتخاذ التدابير الكفيلة بضمان حقوقه ومنها سماع وجهة نظره. وعلى مدير البيانات في هذه الحالات إطلاع صاحب البيانات على قرار المعالجة الآلية، ووضع قواعد واضحة (إلكترونية أو غيرها) لتقديم الاعتراض والبت فيه وإعلامه بالنتيجة خلال مدة معقولة.",
       "summary_en": "Decisions based on automated processing: where a decision rests solely on automated processing that assesses the data subject's work performance, financial position, creditworthiness, conduct or reliability, they may ask for another method that does not rely on automated processing alone, and the decision-maker must agree free of charge. This does not apply where the decision is taken while concluding or performing a contract with the data subject, provided measures protect their rights, including the chance to be heard. In these cases the controller must tell the data subject about the automated decision, and set clear rules (electronic or otherwise) for filing the objection, deciding it and telling them the outcome within a reasonable time.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "22(1)" },
-        { "instrument": "law-30-2018", "article": "22(2)" },
-        { "instrument": "order-48-2022", "article": "3" }
+        {
+          "instrument": "law-30-2018",
+          "article": "22(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "22(2)"
+        },
+        {
+          "instrument": "order-48-2022",
+          "article": "3"
+        }
       ],
       "deadline": "Outcome of the objection within a reasonable time (Order 48/2022 art. 3); no number of days stated",
       "threshold": "Decisions based solely on automated processing that assess work performance, financial position, creditworthiness, conduct or reliability",
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -203,48 +359,113 @@
       "summary_ar": "الحصول على البيانات ونقلها: يجوز لصاحب البيانات الحصول على بياناته الشخصية التي حصل عليها مدير البيانات لمعالجتها، بشكل منظّم وقابل للقراءة آلياً. ويجوز له أن يطلب من مدير البيانات نقل بياناته إلى مدير بيانات آخر متى كان ذلك ضرورياً وممكناً من الناحية التقنية. لا يحدد النص مدة للرد.",
       "summary_en": "Obtaining and porting data: the data subject may obtain the personal data that the controller obtained for processing, in a structured, machine-readable form. They may also ask the controller to transfer their data to another controller where that is necessary and technically possible. The text sets no time limit for answering.",
       "articles": [
-        { "instrument": "order-48-2022", "article": "3 bis", "note": "inserted by Order 80/2025, in force from the day after Gazette No. 3836 of 2 October 2025" },
-        { "instrument": "order-80-2025", "article": "1", "note": "printed as 'First Article' (المادة الأولى): the inserting provision" }
+        {
+          "instrument": "order-48-2022",
+          "article": "3 bis",
+          "note": "inserted by Order 80/2025, in force from the day after Gazette No. 3836 of 2 October 2025"
+        },
+        {
+          "instrument": "order-80-2025",
+          "article": "1",
+          "note": "printed as 'First Article' (المادة الأولى): the inserting provision"
+        }
       ],
       "deadline": null,
       "threshold": "Transfer to another controller only where necessary and technically possible",
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "الشكوى والتعويض: لكل صاحب مصلحة أو صفة أن يشكو إلى الهيئة إذا كان لديه ما يحمله على الاعتقاد بوقوع مخالفة للقانون. تُقدَّم الشكوى على الأنموذج المعد لذلك في موقع الهيئة الإلكتروني، وتتضمن اسم الشاكي وصفته وعنوانه ومعلومات التواصل معه، واسم المشكو في حقه وعنوانه، والوقائع، والأدلة والمستندات. وإذا قُبلت الشكوى أخطرت الهيئة المشكو في حقه، وعليه الرد خلال مدة لا تزيد على سبعة أيام عمل من تاريخ الإخطار. ولمن لحقه ضرر من معالجة بياناته من قِبل مدير البيانات، أو من إخلال مراقب حماية البيانات بأحكام القانون، أن يطالب بالتعويض.",
-      "summary_en": "Complaint and compensation: anyone with an interest or standing may complain to the Authority if they have reason to believe the Law has been breached. The complaint is filed on the form on the Authority's website and gives the complainant's name, capacity, address and contact details, the name and address of the party complained of, the facts, and the evidence and documents. If the complaint is accepted, the Authority notifies the party complained of, who must answer within no more than seven working days of the notice. A person harmed by the controller's processing of their data, or by a data protection guardian's breach of the Law, may claim compensation.",
+      "summary_ar": "الشكوى والتعويض: لكل صاحب مصلحة أو صفة أن يشكو إلى الهيئة إذا كان لديه ما يحمله على الاعتقاد بوقوع مخالفة للقانون. تُقدَّم الشكوى على الأنموذج المعد لذلك في موقع الهيئة الإلكتروني، وتتضمن اسم الشاكي وصفته وعنوانه ومعلومات التواصل معه، واسم المشكو في حقه وعنوانه، والوقائع، والأدلة والمستندات. وإذا قُبلت الشكوى أخطرت الهيئة المشكو في حقه، وعليه الرد خلال مدة لا تزيد على سبعة أيام عمل من تاريخ الإخطار. والمادة (5) من القرار رقم 49 لسنة 2022 تصوغ ذلك التزاماً وتحسب أيام العمل السبعة من تاريخ الإخطار، أما المادة 47(3) من القانون، في شأن الإخطار الذي توجهه الهيئة قبل البدء في إجراءات التحقيق، فتصوغه حقاً لمدير البيانات أو مراقب حماية البيانات في الرد خلال سبعة أيام عمل من تاريخ وصول الإخطار إليه. ولمن لحقه ضرر من معالجة بياناته من قِبل مدير البيانات، أو من إخلال مراقب حماية البيانات بأحكام القانون، أن يطالب بالتعويض.",
+      "summary_en": "Complaint and compensation: anyone with an interest or standing may complain to the Authority if they have reason to believe the Law has been breached. The complaint is filed on the form on the Authority's website and gives the complainant's name, capacity, address and contact details, the name and address of the party complained of, the facts, and the evidence and documents. If the complaint is accepted, the Authority notifies the party complained of, who must answer within no more than seven working days of the notice. Order 49/2022 art. 5 words this as a duty and counts the seven working days from the date of the notice; art. 47(3) of the Law, on the notice the Authority sends before it starts an investigation, words it as a right of the controller or data protection guardian to reply within seven working days of the date the notice reaches them. A person harmed by the controller's processing of their data, or by a data protection guardian's breach of the Law, may claim compensation.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "25" },
-        { "instrument": "order-49-2022", "article": "2" },
-        { "instrument": "order-49-2022", "article": "3" },
-        { "instrument": "order-49-2022", "article": "5" },
-        { "instrument": "law-30-2018", "article": "57" }
+        {
+          "instrument": "law-30-2018",
+          "article": "25"
+        },
+        {
+          "instrument": "order-49-2022",
+          "article": "2"
+        },
+        {
+          "instrument": "order-49-2022",
+          "article": "3"
+        },
+        {
+          "instrument": "order-49-2022",
+          "article": "5"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "47(3)",
+          "note": "right to reply within seven working days of the notice reaching the controller or guardian"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "57"
+        }
       ],
-      "deadline": "Seven working days from the Authority's notice for the party complained of to answer",
+      "deadline": "Seven working days from the date of the Authority's notice for the party complained of to answer (Order 49/2022 art. 5); seven working days from the date the notice reaches the controller or guardian (Law art. 47(3))",
       "threshold": null,
-      "applies_to": ["data_subject", "controller", "dpo", "regulator"],
+      "applies_to": [
+        "data_subject",
+        "controller",
+        "dpo",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "dpo",
       "status": "found",
-      "summary_ar": "تعيين مراقب حماية البيانات اختياري في الأصل: يجوز لمدير البيانات أن يعيّن مراقباً لحماية البيانات، خارجياً أو داخلياً. ويجوز لمجلس الإدارة أن يصدر قراراً يُلزم فئات معينة من مدراء البيانات بالتعيين متى رأى أن نوع العمل أو طبيعة النشاط أو حجم المعاملات أو أسلوب المعالجة يتطلب ذلك. وفي جميع الأحوال يجب إخطار الهيئة بالتعيين خلال ثلاثة أيام عمل من القيام به. ويُشترط لاعتماد المراقب أن يكون مقيّداً في «سجل مراقبي حماية البيانات» لدى الهيئة. وتعيين مراقب يعفي مدير البيانات من تقديم الإخطار المسبق بالمعالجة.",
-      "summary_en": "Appointing a data protection guardian (the Law's data protection officer) is optional by default: the controller may appoint one, external or internal. The Board may issue a decision requiring certain categories of controllers to appoint one where it considers that the type of work, the nature of the activity, the volume of transactions or the way data is processed calls for it. In every case the Authority must be told of the appointment within three working days of making it. To be accredited, the guardian must be entered in the Authority's Data Protection Guardians Register. Appointing a guardian exempts the controller from the prior notification of processing.",
+      "summary_ar": "تعيين مراقب حماية البيانات (وهو بتعريف المادة (1) من القانون الشخص الذي تعتمده الهيئة وفق المادة (10)) اختياري في الأصل: يجوز لمدير البيانات أن يعيّن مراقباً لحماية البيانات، خارجياً (شخص طبيعي أو اعتباري مقيّد في قسم المراقبين الخارجيين من السجل) أو داخلياً (شخص طبيعي يعمل لدى مدير البيانات ومقيّد في قسم المراقبين الداخليين). ويجوز لمجلس الإدارة أن يصدر قراراً يُلزم فئات معينة من مدراء البيانات بالتعيين متى رأى أن نوع العمل أو طبيعة النشاط أو حجم المعاملات أو أسلوب المعالجة يتطلب ذلك. وفي جميع الأحوال يجب على مدير البيانات إخطار الهيئة بالتعيين خلال ثلاثة أيام عمل من القيام به. ويُشترط لاعتماد المراقب أن يكون مقيّداً في «سجل مراقبي حماية البيانات» لدى الهيئة. وتعيين مراقب يعفي مدير البيانات من تقديم الإخطار المسبق بالمعالجة.",
+      "summary_en": "Appointing a data protection guardian (defined in art. 1 of the Law as the person accredited by the Authority under art. 10) is optional by default: the controller may appoint one, external (a natural or legal person entered in the external section of the register) or internal (a natural person who works for the controller, entered in the internal section). The Board may issue a decision requiring certain categories of controllers to appoint one where it considers that the type of work, the nature of the activity, the volume of transactions or the way data is processed calls for it. In every case the controller must tell the Authority of the appointment within three working days of making it. To be accredited, the guardian must be entered in the Authority's Data Protection Guardians Register. Appointing a guardian exempts the controller from the prior notification of processing.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "10(4)" },
-        { "instrument": "law-30-2018", "article": "10(2)" },
-        { "instrument": "law-30-2018", "article": "14(1)", "note": "item (d): exemption from notification where a guardian is appointed" },
-        { "instrument": "order-46-2022", "article": "2" },
-        { "instrument": "order-46-2022", "article": "4" }
+        {
+          "instrument": "law-30-2018",
+          "article": "1",
+          "note": "definition of data protection guardian"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "10(4)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "10(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "14(1)",
+          "note": "item (d): exemption from notification where a guardian is appointed"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "1",
+          "note": "definitions of external and internal guardian"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "2"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "4"
+        }
       ],
       "deadline": "Notify the Authority within three working days of the appointment",
       "threshold": "Optional, unless a Board decision requires it for a category of controllers",
-      "applies_to": ["controller", "dpo"],
+      "applies_to": [
+        "controller",
+        "dpo"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -258,16 +479,27 @@
     {
       "category": "dpo",
       "status": "found",
-      "summary_ar": "مهام مراقب حماية البيانات: مساعدة مدير البيانات في مباشرة حقوقه والالتزام بواجباته؛ التنسيق بين الهيئة ومدير البيانات؛ التحقق من أن المعالجة تتم وفق القانون وإخطار مدير البيانات فوراً بأي دلائل على مخالفة؛ إخطار الهيئة بالمخالفات التي قامت دلائل جدية على وقوعها ولم يعالجها مدير البيانات رغم مضي أكثر من عشرة أيام على إخطاره؛ مسك سجل عمليات المعالجة وإرسال نسخة محدّثة منه إلى الهيئة مرة كل شهر؛ ومباشرة مهامه في استقلال وحيدة. وعليه أن يفصح لمدير البيانات عن أي تعارض مصالح أو ما يؤثر في استقلاله وأن يجدد الإفصاح فور أي تغيير، وألا يفشي معلومات مدير البيانات أو أسرار العمل أو يستخدمها لمصلحته أو لمصلحة الغير. ولا يُسأل المراقب تأديبياً بسبب أداء التزاماته.",
-      "summary_en": "Duties of the data protection guardian: help the controller exercise its rights and meet its duties; liaise between the Authority and the controller; check that processing follows the Law and tell the controller at once of any sign of a breach; tell the Authority of breaches for which there are serious indications and which the controller has not fixed more than ten days after being told; keep the register of processing operations and send the Authority an updated copy once a month; and act independently and impartially. The guardian must disclose to the controller any conflict of interest or anything affecting their independence, renew the disclosure at once on any change, and must not reveal the controller's information or business secrets or use them for their own or others' benefit. A guardian is not to be disciplined for carrying out these duties.",
+      "summary_ar": "مهام مراقب حماية البيانات: مساعدة مدير البيانات في مباشرة حقوقه والالتزام بواجباته؛ التنسيق بين الهيئة ومدير البيانات؛ التحقق من أن المعالجة تتم وفق القانون وإخطار مدير البيانات فوراً بأي دلائل على مخالفة؛ إخطار الهيئة بالمخالفات التي قامت دلائل جدية على وقوعها ولم يعالجها مدير البيانات رغم مضي أكثر من عشرة أيام على إخطاره؛ مسك سجل عمليات المعالجة وإرسال نسخة محدّثة منه إلى الهيئة مرة كل شهر؛ ومباشرة مهامه في استقلال وحيدة. وعليه أن يفصح لمدير البيانات عن أي تعارض مصالح أو ما يؤثر في استقلاله، وعما إذا كان معيّناً أو سبق تعيينه مراقباً خارجياً لدى مدير بيانات منافس أو تربطه به مصالح شخصية قد تؤثر في قبول مهمته أو تتعارض معه، وأن يجدد الإفصاح فور أي تغيير، وألا يفشي دون وجه حق معلومات مدير البيانات أو أسرار العمل أو يستخدمها لمصلحته أو لمصلحة الغير. ولا يُسأل المراقب تأديبياً بسبب أداء التزاماته.",
+      "summary_en": "Duties of the data protection guardian: help the controller exercise its rights and meet its duties; liaise between the Authority and the controller; check that processing follows the Law and tell the controller at once of any sign of a breach; tell the Authority of breaches for which there are serious indications and which the controller has not fixed more than ten days after being told; keep the register of processing operations and send the Authority an updated copy once a month; and act independently and impartially. The guardian must disclose to the controller any conflict of interest or anything affecting their independence, and whether they are or were appointed as an external guardian with a competing controller or have personal interests with it that may affect or conflict with accepting the task, renew the disclosure at once on any change, and must not, without right, reveal the controller's information or business secrets or use them for their own or others' benefit. A guardian is not to be disciplined for carrying out these duties.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "10(1)" },
-        { "instrument": "order-46-2022", "article": "13" },
-        { "instrument": "order-46-2022", "article": "18" }
+        {
+          "instrument": "law-30-2018",
+          "article": "10(1)"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "13"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "18"
+        }
       ],
       "deadline": "Report to the Authority breaches not fixed more than ten days after telling the controller; updated register to the Authority once a month",
       "threshold": null,
-      "applies_to": ["dpo"],
+      "applies_to": [
+        "dpo"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -277,18 +509,93 @@
       "summary_ar": "القيد في سجل مراقبي حماية البيانات: للسجل قسم للمراقبين الخارجيين وقسم للداخليين، ويُنشر على موقع الهيئة. يُشترط في الشخص الطبيعي: كمال الأهلية؛ بكالوريوس على الأقل في تقنية المعلومات أو شهادة مهنية في الأمن المعلوماتي أو التدقيق عليه أو الأمن الإلكتروني، أو خبرة عملية لا تقل عن سنتين في أحد هذه المجالات؛ حسن السيرة والسلوك وألا يكون قد حُكم عليه بعقوبة جناية أو في جريمة مخلة بالشرف والأمانة ما لم يكن قد رُدّ إليه اعتباره؛ وألا يكون قد فُصل من عمله أو شُطب قيده بحكم أو قرار تأديبي. ويُشترط في الشخص الاعتباري (مراقب خارجي) أن يكون مرخصاً له بالعمل في البحرين، وأن يرتبط مجال عمله بالاستشارات القانونية أو التدقيق أو تقنية المعلومات أو إدارة الأعمال أو المحاسبة أو إدارة المخاطر، وأن يستوفي ثلاثة من موظفيه على الأقل شروط الشخص الطبيعي. ويُشترط في المراقب الداخلي فوق ذلك أن يكون من العاملين لدى مدير البيانات أو شركة تابعة له أو فرع أو ضمن مجموعته، وأن تكون إقامته دائمة داخل البحرين، ويقدّم مدير البيانات طلب قيده. تبت الهيئة في الطلب خلال ثلاثين يوماً من تقديمه مستوفياً، وتخطر مقدّمه خلال سبعة أيام من صدور القرار، وعدم الإخطار رفض ضمني يجوز الطعن فيه خلال ثلاثين يوماً. مدة القيد سنة واحدة، ويُطلب تجديده قبل انتهائها بثلاثين يوماً على الأقل. الرسوم: مراقب خارجي طبيعي 300 دينار للقيد و100 دينار للتجديد السنوي؛ مراقب خارجي اعتباري 500 دينار و150 ديناراً؛ مراقب داخلي 100 دينار و30 ديناراً.",
       "summary_en": "Entry in the Data Protection Guardians Register: the register has a section for external guardians and one for internal guardians and is published on the Authority's website. A natural person must: have full legal capacity; hold at least a bachelor's degree in information technology, or a professional certificate in information security, information-security auditing or cybersecurity, or have at least two years' practical experience in one of these fields; be of good conduct, with no conviction for a felony or for an offence against honour or trust unless rehabilitated; and not have been dismissed or struck off by a judgment or disciplinary decision. A legal person (external guardian) must be licensed to operate in Bahrain, work in a field related to legal consulting, auditing, information technology, business administration, accounting or risk management, and have at least three employees who meet the natural-person conditions. An internal guardian must in addition work for the controller, a subsidiary, a branch or its group and be permanently resident in Bahrain; the controller files the application. The Authority decides within 30 days of a complete application and tells the applicant within seven days of deciding; no notice counts as refusal, which may be appealed within 30 days. Entry lasts one year and renewal must be requested at least 30 days before it ends. Fees: external natural person BD 300 for entry and BD 100 for annual renewal; external legal person BD 500 and BD 150; internal guardian BD 100 and BD 30.",
       "articles": [
-        { "instrument": "order-46-2022", "article": "3" },
-        { "instrument": "order-46-2022", "article": "5" },
-        { "instrument": "order-46-2022", "article": "7" },
-        { "instrument": "order-46-2022", "article": "9" },
-        { "instrument": "order-46-2022", "article": "10" },
-        { "instrument": "order-46-2022", "article": "11" },
-        { "instrument": "order-46-2022", "article": "14" },
-        { "instrument": "order-47-2022", "article": "1", "note": "with the fee table annexed to the Order" }
+        {
+          "instrument": "order-46-2022",
+          "article": "3"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "5"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "7"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "9"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "10"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "11"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "14"
+        },
+        {
+          "instrument": "order-47-2022",
+          "article": "1",
+          "note": "with the fee table annexed to the Order"
+        }
       ],
       "deadline": "Authority decides within 30 days of a complete application and notifies within seven days; entry lasts one year; renewal request at least 30 days before expiry",
       "threshold": "At least two years' practical experience where the person has no qualifying degree or certificate; at least three qualifying employees for a legal person",
-      "applies_to": ["dpo", "controller", "regulator"],
+      "applies_to": [
+        "dpo",
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "dpo",
+      "status": "found",
+      "summary_ar": "مراقبو حماية البيانات: الإفصاح وانتهاء القيد والمسؤولية والرسوم. على المراقب الخارجي الذي يجمع بين القيد في السجل وعمله لدى جهة عامة أو خاصة أن يفصح لجهة عمله في كل مرة قبل تعيينه مراقباً خارجياً، وأن يفصح لمدير البيانات عن جهة عمله. وينتهي القيد في السجل بوفاة الشخص الطبيعي أو شطب قيد الشخص الاعتباري في السجل التجاري، أو بانتهاء مدة القيد دون تجديده. ويُلغى القيد عند فقد أي شرط من شروطه، أو ثبوت حصوله بناءً على وثائق أو معلومات أو بيانات غير صحيحة، أو بطلب كتابي من المراقب الخارجي أو من مدير البيانات بحسب الأحوال، أو إذا اتُّخذ ضد المراقب أي من التدابير المنصوص عليها في القانون لارتكابه مخالفة جسيمة. وتنص المادة (16) من القرار رقم 46 لسنة 2022 على وجوب سداد الرسم المقرر على طلب القيد أو طلب تجديده فور موافقة الهيئة على الطلب، وتنص المادة (14) على أن طلب التجديد يُقدَّم قبل انتهاء المدة بثلاثين يوماً على الأقل «وبعد سداد الرسم المقرر للتجديد». ويُسأل المراقبون الخارجيون من الأشخاص الاعتباريين عن أعمال الأشخاص الطبيعيين التابعين لهم المقيدين في السجل كمراقبين، دون إخلال بمسؤولية هؤلاء عما وقع منهم. ويجوز طلب الإعفاء من رسوم القيد والتجديد على الأنموذج المعد لذلك في موقع الهيئة مشفوعاً بكشف حساب بنكي لآخر ثلاثة شهور «للجهة الملزمة بتعيين مراقب داخلي» وبنسخة من التقرير السنوي للتدقيق المحاسبي لآخر سنة مالية، وتبت الهيئة فيه خلال مدة لا تجاوز خمسة أيام عمل من تقديمه. وتُرد الرسوم كلها أو بعضها عند وجود خطأ في تقدير الرسم، ويُرد على طلب الرد خلال عشرة أيام عمل من تقديمه، ولا يُعتد بطلب الرد بعد مضي شهر واحد من تاريخ سداد الرسم.",
+      "summary_en": "Guardians: disclosure, end of registration, liability and fees. An external guardian who is entered in the register and also works for a public or private body must tell that employer each time before being appointed as an external guardian, and must tell the controller who the employer is. Entry in the register ends on the death of a natural person or the striking of a legal person from the commercial register, or when its term ends without renewal. It is cancelled where a condition of entry is lost; where the entry is shown to rest on incorrect documents, information or data; on a written request by the external guardian or by the controller, as the case may be; or where one of the measures in the Law is taken against the guardian for a serious breach. Art. 16 of Order 46/2022 says the fee set for an application for entry or for its renewal must be paid as soon as the Authority approves the application; art. 14 says renewal is requested at least thirty days before the term ends and 'after paying the set renewal fee'. External guardians that are legal persons answer for the acts of the natural persons belonging to them who are entered in the register as guardians, without prejudice to those persons' own responsibility. Exemption from the entry and renewal fees may be requested on the form on the Authority's website, with a bank statement for the last three months of 'the body obliged to appoint an internal guardian' and a copy of the annual audit report for the last financial year; the Authority decides within no more than five working days of the request. Fees are refunded in whole or in part where the fee was wrongly assessed; a refund request is answered within ten working days of being filed and is not considered once one month has passed since the fee was paid.",
+      "articles": [
+        {
+          "instrument": "order-46-2022",
+          "article": "8"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "14",
+          "note": "second paragraph: renewal after paying the fee"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "15"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "16"
+        },
+        {
+          "instrument": "order-46-2022",
+          "article": "19"
+        },
+        {
+          "instrument": "order-47-2022",
+          "article": "3"
+        },
+        {
+          "instrument": "order-47-2022",
+          "article": "4"
+        }
+      ],
+      "deadline": "Fee exemption decided within five working days of the request; refund request answered within ten working days and not considered after one month from payment of the fee",
+      "threshold": null,
+      "applies_to": [
+        "dpo",
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -296,21 +603,51 @@
       "category": "registration_licensing",
       "status": "found",
       "summary_ar": "الإخطار المسبق: على مدير البيانات إخطار الهيئة قبل بدء أي عملية معالجة تتم آلياً كلياً أو جزئياً، أو مجموعة عمليات لغرض واحد أو أغراض مترابطة. ويُعفى من الإخطار: المعالجة التي غرضها الوحيد مسك سجل وفق القانون لتوفير معلومات للجمهور؛ المعالجة في سياق أنشطة الجمعيات والنقابات وغيرها من الجهات غير الربحية؛ معالجة صاحب العمل لبيانات العاملين لديه في الحدود الضرورية؛ والحالات التي يُعيَّن فيها مراقب حماية بيانات. يُقدَّم الإخطار على الأنموذج في موقع الهيئة ويتضمن: اسم مدير البيانات وعنوانه ومعالج البيانات إن وُجد؛ غرض المعالجة؛ وصف البيانات وفئات أصحابها ومتسلّميها؛ أي نقل معتزم إلى خارج المملكة؛ وبياناً يمكّن الهيئة من تقييم مبدئي لتدابير الأمان. وللهيئة خلال عشرة أيام عمل من تسلّمه أن تطلب استيفاء النقص في مدة لا تجاوز خمسة عشر يوماً من الطلب، وعلى مقدّمه التوقف عن المعالجة لحين الاستيفاء. ويجب إخطار الهيئة بأي تغيير في المعلومات خلال ثلاثين يوماً من حدوثه. ولا يغني الإخطار عن موافقة صاحب البيانات حيث يشترطها القانون. وتُقيَّد الإخطارات في سجل لدى الهيئة يحق لأي شخص طلب الاطلاع عليه دون مقابل. يجيز القانون لمجلس الإدارة الاكتفاء بإخطار مبسّط في حالات يحددها بقرار؛ ولم يُعثر على قرار كهذا.",
-      "summary_en": "Prior notification: the controller must notify the Authority before starting any wholly or partly automated processing operation, or a set of operations serving one purpose or related purposes. Exempt are: processing whose sole purpose is keeping a register required by law to inform the public; processing in the course of the activities of associations, unions and other non-profit bodies; an employer's processing of its workers' data within what is necessary; and cases where a data protection guardian is appointed. The notification is filed on the form on the Authority's website and states: the name and address of the controller and of any processor; the purpose; a description of the data and the categories of data subjects and recipients; any planned transfer outside the Kingdom; and a statement that lets the Authority make a first assessment of the security measures. Within 10 working days of receipt the Authority may ask for missing information to be supplied within no more than 15 days of its request, and the controller must stop processing until it is supplied. Any change to the notified information must be notified within 30 days of the change. Notification does not replace the data subject's consent where the Law requires it. Notifications are entered in a register at the Authority that anyone may ask to consult free of charge. The Law lets the Board accept a simplified notification in cases it sets by decision; no such decision was found.",
+      "summary_en": "Prior notification: the controller must notify the Authority before starting any wholly or partly automated processing operation, or a set of operations serving one purpose or related purposes. Exempt are: processing whose sole purpose is keeping a register in accordance with the law to inform the public; processing in the course of the activities of associations, unions and other non-profit bodies; an employer's processing of its workers' data within what is necessary; and cases where a data protection guardian is appointed. The notification is filed on the form on the Authority's website and states: the name and address of the controller and of any processor; the purpose; a description of the data and the categories of data subjects and recipients; any planned transfer outside the Kingdom; and a statement that lets the Authority make a first assessment of the security measures. Within 10 working days of receipt the Authority may ask for missing information to be supplied within no more than 15 days of its request, and the controller must stop processing until it is supplied. Any change to the notified information must be notified within 30 days of the change. Notification does not replace the data subject's consent where the Law requires it. Notifications are entered in a register at the Authority that anyone may ask to consult free of charge. The Law lets the Board accept a simplified notification in cases it sets by decision; no such decision was found.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "14(1)" },
-        { "instrument": "law-30-2018", "article": "14(2)" },
-        { "instrument": "law-30-2018", "article": "14(3)" },
-        { "instrument": "law-30-2018", "article": "14(4)" },
-        { "instrument": "law-30-2018", "article": "14(6)" },
-        { "instrument": "law-30-2018", "article": "16(1)" },
-        { "instrument": "law-30-2018", "article": "16(3)" },
-        { "instrument": "order-44-2022", "article": "2" },
-        { "instrument": "order-44-2022", "article": "7" }
+        {
+          "instrument": "law-30-2018",
+          "article": "14(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "14(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "14(3)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "14(4)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "14(6)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "16(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "16(3)"
+        },
+        {
+          "instrument": "order-44-2022",
+          "article": "2"
+        },
+        {
+          "instrument": "order-44-2022",
+          "article": "7"
+        }
       ],
       "deadline": "Before processing starts; missing information within 15 days of the Authority's request; changes within 30 days of the change",
       "threshold": "Wholly or partly automated processing, outside the four exemptions in art. 14(1)",
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -320,17 +657,74 @@
       "summary_ar": "التصريح المسبق: يُحظر دون تصريح كتابي مسبق من الهيئة إجراء أي من الآتي: المعالجة الآلية لبيانات شخصية حساسة في الحالة المذكورة في المادة 5(2) من القانون؛ المعالجة الآلية لبيانات القياسات الحيوية المستخدمة للتعرف على الشخصية؛ المعالجة الآلية للبيانات الوراثية، عدا ما يقوم به الأطباء والمتخصصون في منشأة طبية مرخصة لأغراض الطب الوقائي أو التشخيص أو العلاج أو الرعاية الصحية؛ المعالجة الآلية التي تنطوي على ربط ملفات بيانات شخصية لدى اثنين أو أكثر من مدراء البيانات تُعالج لأغراض مختلفة؛ والمعالجة بالتسجيل البصري لأغراض المراقبة. يُقدَّم الطلب على الأنموذج في موقع الهيئة متضمناً بيانات الإخطار نفسها. وللهيئة خلال خمسة أيام عمل من تسلّمه أن تطلب استيفاء النقص، وعلى مدير البيانات استيفاؤه خلال أيام العمل الخمسة التالية. وتبت الهيئة وتخطر بالنتيجة خلال ثلاثين يوماً من تقديم الطلب، وعدم الرد خلالها رفض ضمني. وفي طلبات التسجيل البصري أو القياسات الحيوية يجب إجراء تقييم لأثر حماية البيانات وبيان كيفية تحقيق الشفافية، والاكتفاء بالقدر اللازم للغرض، وقصر الوصول على المصرح لهم، وتمكين أصحاب البيانات من الوصول إلى بياناتهم. وعلى المصرح له بالمعالجة أن يلتزم بالشفافية مع أصحاب البيانات في كيفية معالجة بياناتهم، وأن يكتفي بالقدر اللازم للغرض، وأن يقصر المعالجة على المصرح لهم، وأن يمكّن أصحاب البيانات من الوصول إلى بياناتهم عند طلبهم. ولا يغني التصريح عن موافقة صاحب البيانات حيث يشترطها القانون.",
       "summary_en": "Prior authorisation: without prior written authorisation from the Authority it is prohibited to carry out: automated processing of sensitive personal data in the case described in art. 5(2) of the Law; automated processing of biometric data used to identify a person; automated processing of genetic data, except by doctors and specialists in a licensed medical facility for preventive medicine, diagnosis, treatment or healthcare; automated processing that links personal data files held by two or more controllers and processed for different purposes; and processing by visual recording used for surveillance. The application is filed on the form on the Authority's website with the same information as a notification. Within five working days of receipt the Authority may ask for missing information, which the controller must supply within the next five working days. The Authority decides and gives notice of the result within 30 days of the application; no answer in that time counts as refusal. Applications for visual recording or biometric processing require a data protection impact assessment and a statement of how transparency, limiting processing to what the purpose needs, restricting access to authorised persons, and data subjects' access to their data will be achieved. A controller that holds an authorisation must be open with data subjects about how their data is processed, keep processing to what the purpose needs, limit it to authorised persons, and give data subjects access to their processed data on request. Authorisation does not replace the data subject's consent where the Law requires it.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "15(1)" },
-        { "instrument": "law-30-2018", "article": "15(2)" },
-        { "instrument": "law-30-2018", "article": "15(3)" },
-        { "instrument": "order-44-2022", "article": "3" },
-        { "instrument": "order-44-2022", "article": "4" },
-        { "instrument": "order-44-2022", "article": "5" },
-        { "instrument": "order-44-2022", "article": "6" }
+        {
+          "instrument": "law-30-2018",
+          "article": "15(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "15(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "15(3)"
+        },
+        {
+          "instrument": "order-44-2022",
+          "article": "3"
+        },
+        {
+          "instrument": "order-44-2022",
+          "article": "4"
+        },
+        {
+          "instrument": "order-44-2022",
+          "article": "5"
+        },
+        {
+          "instrument": "order-44-2022",
+          "article": "6"
+        }
       ],
       "deadline": "Authority decides and gives notice within 30 days of the application; the Authority may ask for missing information within five working days of receipt, and the controller must supply it within the next five working days",
       "threshold": "The five kinds of processing listed in art. 15(1)",
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "registration_licensing",
+      "status": "found",
+      "summary_ar": "استكمال القيد في السجل وتحديثه: تُقيَّد الإخطارات في سجل الإخطارات والتصاريح فور تسلّمها. وتنص المادة 14(5) من القانون على أن على الهيئة، حال طلبها من مدير البيانات استيفاء نقص في بيانات الإخطار وفق المادة 14(4)، أن تصدر قراراً مسبباً بشطب قيد الإخطار غير المستوفى من السجل وأن تخطر مدير البيانات بالقرار فور صدوره. وتوجب المادة (7) من القرار رقم 44 لسنة 2022 على مدير البيانات إخطار الهيئة بأي تغيير يطرأ على البيانات الواردة في الإخطار أو في طلب التصريح المسبق المقيدة في السجل خلال ثلاثين يوماً من حدوث التغيير، على الأنموذج المعد لذلك في موقع الهيئة الإلكتروني مع بيان أوجه التغيير بوضوح؛ أما المادة 14(6) من القانون فتنص على هذا الالتزام بشأن المعلومات التي أُخطرت بها الهيئة، والجريمة في المادة 58(1)(د) تذكر التغيير في البيانات المُخطَر بها إعمالاً للمادة 14(1).",
+      "summary_en": "Keeping the register entry complete and current: notifications are entered in the Notifications and Authorisations Register as soon as they are received. Art. 14(5) of the Law says that where the Authority asks the controller under art. 14(4) to supply missing notification information, it must issue a reasoned decision striking the incomplete notification off the register and tell the controller of that decision at once. Order 44/2022 art. 7 requires the controller to notify the Authority of any change to the data in a notification or in a prior-authorisation application entered in the register, within thirty days of the change, on the form on the Authority's website, stating the changes clearly; art. 14(6) of the Law states this duty for the information notified to the Authority, and the offence in art. 58(1)(d) names changes to data notified under art. 14(1).",
+      "articles": [
+        {
+          "instrument": "law-30-2018",
+          "article": "14(5)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "14(6)"
+        },
+        {
+          "instrument": "order-44-2022",
+          "article": "7"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "58(1)",
+          "note": "item (d)"
+        }
+      ],
+      "deadline": "Changes to notification or prior-authorisation data within thirty days of the change (Order 44/2022 art. 7; Law art. 14(6) for notified information)",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -340,13 +734,25 @@
       "summary_ar": "إخطار الهيئة: القانون نفسه لا ينص على إخطار بالخرق، وإنما ورد ذلك في القرار رقم 43 لسنة 2022. يلتزم مدير البيانات بتوثيق حالات خرق أو انتهاك البيانات وأسبابها وآثارها والإجراءات التصحيحية المتخذة، ويجب عليه وضع إجراءات محددة لإخطار الهيئة بالخرق خلال مدة لا تجاوز اثنتين وسبعين ساعة من وقت اكتشافه، ما لم يكن من غير المحتمل أن يؤدي الخرق إلى خطر يهدد حقوق أصحاب البيانات. وإذا تأخر الإخطار عن المدة وجب أن يُشفع بمبررات التأخير. ويتضمن الإخطار للهيئة: وصف طبيعة الخرق، ومنه الفئات والعدد التقريبي لأصحاب البيانات ولسجلات البيانات المعنية متى أمكن؛ بيانات الاتصال بمراقب البيانات أو أي نقطة اتصال أخرى؛ الآثار المحتملة؛ التدابير المتخذة أو المقترحة؛ والإجراءات المتخذة لمعالجة السبب الرئيسي ومنع تكراره. ويجوز تقديم المعلومات على مراحل فوراً دون تأخير إذا تعذّر تقديمها دفعة واحدة. فمدة الاثنتين والسبعين ساعة وردت في صيغة التزام بوضع إجراءات للإخطار، ولا يحدد النص مدة لإخطار أصحاب البيانات.",
       "summary_en": "Notifying the Authority: the Law itself has no breach-notification rule; it is in Order 43/2022. The controller must document data breaches, their causes, their effects and the corrective action taken, and must have specific procedures to notify the Authority of a breach within no more than 72 hours of discovering it, unless the breach is unlikely to lead to a risk that threatens data subjects' rights. A notification made after that time must come with the reasons for the delay. The notification to the Authority covers: the nature of the breach, including the categories and approximate number of data subjects and of data records concerned where possible; contact details of the data guardian or another contact point; the likely effects; the measures taken or proposed; and the steps taken to deal with the root cause and prevent a repeat. If the information cannot all be given at once, it may be given in stages, at once and without delay. The 72 hours is thus worded as a duty to have notification procedures, and the text sets no time limit for telling data subjects.",
       "articles": [
-        { "instrument": "order-43-2022", "article": "4(b)" },
-        { "instrument": "order-43-2022", "article": "4(e)", "note": "item 2: content of the notice to the Authority" },
-        { "instrument": "order-43-2022", "article": "4(f)" }
+        {
+          "instrument": "order-43-2022",
+          "article": "4(b)"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "4(e)",
+          "note": "item 2: content of the notice to the Authority"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "4(f)"
+        }
       ],
       "deadline": "The controller must have set procedures to notify the Authority within no more than 72 hours of discovering the breach (worded as a duty to have procedures), unless the breach is unlikely to lead to a risk that threatens data subjects' rights; a later notification must give the reasons for the delay. No time limit is set for telling data subjects",
       "threshold": "Not required where the breach is unlikely to lead to a risk that threatens data subjects' rights",
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -356,15 +762,35 @@
       "summary_ar": "إخطار أصحاب البيانات: على مدير البيانات فتح قنوات اتصال مباشرة مع أصحاب البيانات أو من ينوب عنهم للإبلاغ عن الخرق أو الانتهاكات. وإذا لم يبادر بإخطار أصحاب البيانات بحادثة الخرق فللهيئة أن تلزمه بذلك إذا رأت أن الحادثة قد تؤدي إلى مخاطر عالية. ولا يُلزم بإخطار صاحب البيانات إذا كانت البيانات المخترقة غير مفهومة لغير المصرح لهم (كأن تكون مشفرة)، أو إذا اتخذ تدابير لاحقة تضمن عدم احتمال ظهور مخاطر عالية على حقوق وحريات أصحاب البيانات. وإذا كان الإخطار يتطلب جهوداً مرهقة غير عادية فيكون بوسيلة علنية. ويتضمن الإخطار لأصحاب البيانات: نوع الخرق وطبيعته، وتفاصيل البيانات التي تعرضت له، وتوصيات للحد من آثاره. لا يحدد النص مدة لإخطار أصحاب البيانات.",
       "summary_en": "Notifying data subjects: the controller must open channels for direct contact with data subjects or their legal representatives for reporting breaches. If the controller does not tell data subjects about a breach, the Authority may order it to do so where it considers the incident may lead to high risks. The controller need not tell the data subject where the breached data cannot be understood by anyone not authorised to access it (for example because it is encrypted), or where it has later taken measures that make high risks to data subjects' rights and freedoms unlikely. Where telling each data subject would need unusually burdensome effort, the notice is made by public means. The notice to data subjects covers: the type and nature of the breach, details of the data affected, and advice on limiting its effects. The text sets no time limit for telling data subjects.",
       "articles": [
-        { "instrument": "order-43-2022", "article": "4(a)" },
-        { "instrument": "order-43-2022", "article": "4(b)", "note": "second paragraph: the Authority may require notice to data subjects" },
-        { "instrument": "order-43-2022", "article": "4(c)" },
-        { "instrument": "order-43-2022", "article": "4(d)" },
-        { "instrument": "order-43-2022", "article": "4(e)", "note": "item 1: content of the notice to data subjects" }
+        {
+          "instrument": "order-43-2022",
+          "article": "4(a)"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "4(b)",
+          "note": "second paragraph: the Authority may require notice to data subjects"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "4(c)"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "4(d)"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "4(e)",
+          "note": "item 1: content of the notice to data subjects"
+        }
       ],
       "deadline": null,
       "threshold": "The Authority may require notice where the incident may lead to high risks",
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -374,11 +800,16 @@
       "summary_ar": "التحقيق الداخلي: على مدير البيانات وضع قواعد واضحة للتحقيق الداخلي تهدف إلى كشف أسباب الخرق أو الانتهاك والوصول إلى المسؤولين عنه، وتوثيق هذه الإجراءات كتابياً، والاحتفاظ بما يثبت حصول الخرق وتقديمه للهيئة أو الجهات القضائية إن لزم.",
       "summary_en": "Internal investigation: the controller must set clear rules for internal investigation aimed at finding the causes of a breach and those responsible, document those steps in writing, and keep the evidence that the breach took place and give it to the Authority or the judicial bodies if needed.",
       "articles": [
-        { "instrument": "order-43-2022", "article": "5" }
+        {
+          "instrument": "order-43-2022",
+          "article": "5"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -388,44 +819,82 @@
       "summary_ar": "القاعدة العامة: يُحظر على مدير البيانات نقل البيانات الشخصية إلى خارج المملكة إلا في حالتين: (1) أن يكون النقل إلى بلد أو إقليم مدرج في الكشف الذي تعدّه الهيئة وتحدّثه وتنشره في الجريدة الرسمية بالبلدان والأقاليم التي تكفل مستوى كافياً من الحماية؛ والكشف المرافق للقرار رقم 42 لسنة 2022 يضم 83 بلداً وإقليماً، والنقل إليها مباشر دون تصريح. (2) أن يكون النقل بتصريح من الهيئة في كل حالة على حدة إذا قدّرت أن البيانات سيتوافر لها مستوى كافٍ من الحماية، مع مراعاة طبيعة البيانات وغرض المعالجة ومدتها، وبلد المصدر والوجهة النهائية وما يتوافر فيهما من تدابير، والاتفاقيات الدولية والتشريعات المعمول بها في بلد الوجهة. ويجوز أن يكون التصريح مشروطاً أو لمدة محددة.",
       "summary_en": "General rule: the controller may not transfer personal data outside the Kingdom except in two cases: (1) the transfer is to a country or territory on the list that the Authority prepares, updates and publishes in the Official Gazette of countries and territories that ensure an adequate level of protection; the list annexed to Order 42/2022 names 83 countries and territories, and transfers to them need no authorisation. (2) the Authority authorises the transfer case by case because it considers the data will have an adequate level of protection, taking into account the nature of the data and the purpose and length of processing, the country of origin and final destination and the measures available there, and the international agreements and legislation in force in the destination. The authorisation may be conditional or for a limited time.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "12" },
-        { "instrument": "order-42-2022", "article": "2", "note": "with the list of countries and territories annexed to the Order" }
+        {
+          "instrument": "law-30-2018",
+          "article": "12"
+        },
+        {
+          "instrument": "order-42-2022",
+          "article": "2",
+          "note": "with the list of countries and territories annexed to the Order"
+        }
       ],
       "deadline": null,
       "threshold": "No authorisation needed for the 83 listed countries and territories; case-by-case authorisation otherwise",
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "cross_border_transfer",
       "status": "found",
-      "summary_ar": "الاستثناءات: يجوز لمدير البيانات نقل بيانات شخصية إلى بلد أو إقليم لا يوفر مستوى كافياً من الحماية في أي من الحالات الآتية: موافقة صاحب البيانات على النقل؛ أن تكون البيانات مستخرجة من سجل أنشئ وفق القانون لتوفير معلومات للجمهور؛ أن يكون النقل ضرورياً لتنفيذ عقد بين صاحب البيانات ومدير البيانات أو لخطوات سابقة بطلب صاحب البيانات بهدف إبرام عقد، أو لتنفيذ أو إبرام عقد بين مدير البيانات وطرف ثالث لمصلحة صاحب البيانات، أو لحماية مصالح حيوية لصاحب البيانات، أو لتنفيذ التزام يرتبه القانون (غير الالتزام العقدي) أو أمر من محكمة مختصة أو النيابة العامة أو قاضي التحقيق أو النيابة العسكرية، أو لإعداد مطالبة قانونية أو مباشرتها أو الدفاع عنها. ويجوز للهيئة كذلك التصريح بالنقل إلى بلد لا يكفل مستوى كافياً إذا قدّم مدير البيانات ضمانات كافية لحماية الخصوصية والحقوق والحريات الأساسية، ومنها ضمانات بعقد يكون مدير البيانات طرفاً فيه، وتقرن الهيئة التصريح بشروط.",
-      "summary_en": "Exceptions: the controller may transfer personal data to a country or territory that does not provide an adequate level of protection in any of these cases: the data subject consented to the transfer; the data comes from a register created by law to inform the public; the transfer is necessary to perform a contract between the data subject and the controller or for steps taken at the data subject's request with a view to a contract, to perform or conclude a contract between the controller and a third party in the data subject's interest, to protect the data subject's vital interests, to comply with an obligation imposed by law (not by contract) or an order of a competent court, the Public Prosecution, the investigating judge or the Military Prosecution, or to prepare, pursue or defend a legal claim. The Authority may also authorise a transfer to a country without adequate protection where the controller offers sufficient safeguards for privacy and for fundamental rights and freedoms, including safeguards in a contract to which the controller is a party; the Authority attaches conditions to such an authorisation.",
+      "summary_ar": "الاستثناءات: يجوز لمدير البيانات نقل بيانات شخصية إلى بلد أو إقليم لا يوفر مستوى كافياً من الحماية في أي من الحالات الآتية: موافقة صاحب البيانات على النقل؛ أن تكون البيانات مستخرجة من سجل أنشئ وفق القانون لتوفير معلومات للجمهور، سواء كان الاطلاع عليه متاحاً للكافة أو مقصوراً على ذوي المصلحة بشروط، ويتعيّن عندئذ استيفاء الشروط المقررة للاطلاع على السجل؛ أن يكون النقل ضرورياً لتنفيذ عقد بين صاحب البيانات ومدير البيانات أو لخطوات سابقة بطلب صاحب البيانات بهدف إبرام عقد، أو لتنفيذ أو إبرام عقد بين مدير البيانات وطرف ثالث لمصلحة صاحب البيانات، أو لحماية مصالح حيوية لصاحب البيانات، أو لتنفيذ التزام يرتبه القانون (غير الالتزام العقدي) أو أمر من محكمة مختصة أو النيابة العامة أو قاضي التحقيق أو النيابة العسكرية، أو لإعداد مطالبة قانونية أو مباشرتها أو الدفاع عنها. ويجوز للهيئة كذلك التصريح بالنقل إلى بلد لا يكفل مستوى كافياً إذا قدّم مدير البيانات ضمانات كافية لحماية الخصوصية والحقوق والحريات الأساسية، ومنها ضمانات بعقد يكون مدير البيانات طرفاً فيه، وتقرن الهيئة التصريح بشروط.",
+      "summary_en": "Exceptions: the controller may transfer personal data to a country or territory that does not provide an adequate level of protection in any of these cases: the data subject consented to the transfer; the data is taken from a register created in accordance with the law to inform the public, whether open to all or limited to those with an interest under set conditions, and the conditions set for consulting the register must then be met; the transfer is necessary to perform a contract between the data subject and the controller or for steps taken at the data subject's request with a view to a contract, to perform or conclude a contract between the controller and a third party in the data subject's interest, to protect the data subject's vital interests, to comply with an obligation imposed by law (not by contract) or an order of a competent court, the Public Prosecution, the investigating judge or the Military Prosecution, or to prepare, pursue or defend a legal claim. The Authority may also authorise a transfer to a country without adequate protection where the controller offers sufficient safeguards for privacy and for fundamental rights and freedoms, including safeguards in a contract to which the controller is a party; the Authority attaches conditions to such an authorisation.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "13(1)" },
-        { "instrument": "law-30-2018", "article": "13(2)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "13(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "13(2)"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "regulator"],
+      "applies_to": [
+        "controller",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "cross_border_transfer",
       "status": "found",
-      "summary_ar": "طلب التصريح بالنقل والعقود: يُقدَّم طلب التصريح على الأنموذج في موقع الهيئة متضمناً: اسم مدير البيانات وعنوانه واسم معالج البيانات وعنوانه إن وُجد؛ طبيعة البيانات وغرض معالجتها ومدتها؛ بلد المصدر والوجهة النهائية وما يتوافر فيهما من تدابير حماية؛ مع بيان بالاتفاقيات الدولية والتشريعات المعمول بها في بلد الوجهة، وبيان ما إذا سيتوافر مستوى كافٍ من الحماية. وإذا كان النقل ضمن مجموعة إقليمية أو دولية إلى بلد غير مدرج في الكشف وجب الحصول على التصريح والالتزام بقواعد المؤسسة إن وُجدت. وإذا كان النقل بموجب عقد إلى مدير بيانات أو طرف ثالث خارج البلدان المدرجة وجب الحصول على التصريح وتقديم نسخة من العقد، ويجب أن ينص العقد على: قصر المعالجة على الأغراض المحددة فيه؛ عدم الاحتفاظ بالبيانات أطول مما يقتضيه غرض النقل؛ صحة البيانات ودقتها وصلتها وتحديثها؛ الالتزام بالتدابير الفنية والتنظيمية؛ إبلاغ صاحب البيانات بغرض المعالجة وبالمعلومات الأخرى اللازمة لمعالجة منصفة؛ وتمكينه من الاطلاع على بياناته، ومن تصحيحها أو حجبها أو مسحها إذا لم تمتثل معالجتها للقانون والقرارات الصادرة تنفيذاً له. وتُضمَّن هذه الأحكام كذلك في أي عقد مع معالج بيانات خارجي أو طرف ثالث تُنقل إليه البيانات.",
-      "summary_en": "Transfer authorisation and contracts: the application is filed on the form on the Authority's website and states: the name and address of the controller and of any processor; the nature of the data and the purpose and length of processing; the country of origin and the final destination and the protection measures available there; with a statement of the international agreements and legislation in force in the destination, and a statement of whether an adequate level of protection will be provided. A transfer within a regional or international group to a country not on the list needs the authorisation and compliance with the group's binding corporate rules, if any. A transfer under a contract to a controller or third party outside the listed countries needs the authorisation and a copy of the contract, which must provide for: processing limited to the purposes set in it; no retention beyond what the purpose of the transfer needs; data that is correct, accurate, relevant and updated; compliance with the technical and organisational measures; telling the data subject the purpose of processing and the other information needed for fair processing; and letting them see their data, and have it corrected, blocked or erased where its processing does not comply with the Law and the orders made under it. The same terms must go into any contract with an external processor or third party to whom data is transferred.",
+      "summary_ar": "طلب التصريح بالنقل والعقود: يُقدَّم طلب التصريح على الأنموذج في موقع الهيئة متضمناً: اسم مدير البيانات وعنوانه واسم معالج البيانات وعنوانه إن وُجد؛ طبيعة البيانات وغرض معالجتها ومدتها؛ بلد المصدر والوجهة النهائية وما يتوافر فيهما من تدابير حماية؛ مع بيان بالاتفاقيات الدولية والتشريعات المعمول بها في بلد الوجهة، وبيان ما إذا سيتوافر مستوى كافٍ من الحماية. وإذا كان النقل ضمن مجموعة إقليمية أو دولية إلى بلد غير مدرج في الكشف وجب الحصول على التصريح والالتزام بقواعد المؤسسة إن وُجدت (وهي بتعريف المادة (1) من القرار سياسات وإجراءات ملزمة مجموعة في وثيقة مكتوبة واحدة تضعها المجموعة وتُقدَّم للهيئة). وإذا كان النقل بموجب عقد إلى مدير بيانات أو طرف ثالث خارج البلدان المدرجة وجب الحصول على التصريح وتقديم نسخة من العقد، ويجب أن ينص العقد على: قصر المعالجة على الأغراض المحددة فيه؛ عدم الاحتفاظ بالبيانات أطول مما يقتضيه غرض النقل؛ صحة البيانات ودقتها وصلتها وتحديثها؛ الالتزام بالتدابير الفنية والتنظيمية؛ إبلاغ صاحب البيانات بغرض المعالجة وبالمعلومات الأخرى اللازمة لمعالجة منصفة؛ وتمكينه من الاطلاع على بياناته، ومن تصحيحها أو حجبها أو مسحها إذا لم تمتثل معالجتها للقانون والقرارات الصادرة تنفيذاً له. وعلى مدير البيانات تضمين هذه الأحكام كذلك في أي عقد مع معالج بيانات خارجي أو طرف ثالث تُنقل إليه البيانات.",
+      "summary_en": "Transfer authorisation and contracts: the application is filed on the form on the Authority's website and states: the name and address of the controller and of any processor; the nature of the data and the purpose and length of processing; the country of origin and the final destination and the protection measures available there; with a statement of the international agreements and legislation in force in the destination, and a statement of whether an adequate level of protection will be provided. A transfer within a regional or international group to a country not on the list needs the authorisation and compliance with the group's 'corporate rules' (قواعد المؤسسة, defined in art. 1 of the Order as the group's binding policies and procedures set out in one written document and submitted to the Authority), if any. A transfer under a contract to a controller or third party outside the listed countries needs the authorisation and a copy of the contract, which must provide for: processing limited to the purposes set in it; no retention beyond what the purpose of the transfer needs; data that is correct, accurate, relevant and updated; compliance with the technical and organisational measures; telling the data subject the purpose of processing and the other information needed for fair processing; and letting them see their data, and have it corrected, blocked or erased where its processing does not comply with the Law and the orders made under it. The controller must put the same terms into any contract with an external processor or third party to whom data is transferred.",
       "articles": [
-        { "instrument": "order-42-2022", "article": "3" },
-        { "instrument": "order-42-2022", "article": "4" },
-        { "instrument": "order-42-2022", "article": "5" },
-        { "instrument": "order-43-2022", "article": "6" }
+        {
+          "instrument": "order-42-2022",
+          "article": "1",
+          "note": "definitions of regional or international group and of corporate rules"
+        },
+        {
+          "instrument": "order-42-2022",
+          "article": "3"
+        },
+        {
+          "instrument": "order-42-2022",
+          "article": "4"
+        },
+        {
+          "instrument": "order-42-2022",
+          "article": "5"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "6"
+        }
       ],
       "deadline": null,
       "threshold": "Transfers to a country or territory not on the list annexed to Order 42/2022",
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -435,12 +904,22 @@
       "summary_ar": "لا يحدد القانون مدة رقمية للاحتفاظ. القاعدة أن البيانات يجب ألا تبقى في صورة تسمح بمعرفة صاحبها بعد استنفاد الغرض من جمعها أو من المعالجة اللاحقة لها. والبيانات التي تُخزَّن لفترات أطول لأغراض تاريخية أو إحصائية أو للبحث العلمي تُحفظ في صورة مجهولة لا تمكّن من نسبتها إلى صاحبها، وإن تعذّر ذلك وجب تشفير هوية أصحابها. ومن التدابير التي يذكرها القرار رقم 43 لسنة 2022 تنظيم مدة الاحتفاظ بالبيانات ومحوها.",
       "summary_en": "The Law sets no retention period in numbers. The rule is that data must not stay in a form that allows the data subject to be identified once the purpose of its collection or further processing has been met. Data stored for longer for historical, statistical or scientific research purposes must be kept in an anonymous form that cannot be linked to the data subject; if that is not possible, the identity of the data subjects must be encrypted. The measures named in Order 43/2022 include regulating how long data is kept and its erasure.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "3", "note": "item 5" },
-        { "instrument": "order-43-2022", "article": "2", "note": "item 3" }
+        {
+          "instrument": "law-30-2018",
+          "article": "3",
+          "note": "item 5"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "2",
+          "note": "item 3"
+        }
       ],
       "deadline": "Until the purpose of collection or further processing is met; no fixed period stated",
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -450,13 +929,27 @@
       "summary_ar": "قواعد احتفاظ خاصة في القرارات: البيانات الشخصية الحساسة لا يُحتفظ بها لمدة تجاوز المدة المحددة في موافقة صاحب البيانات، أو في تصريح الهيئة، أو المدد المنصوص عليها في الأنظمة واللوائح التي يخضع لها نشاط مدير البيانات. وبعد سحب الموافقة يجوز لمدير البيانات الاحتفاظ بالبيانات للمدة المحددة قانوناً مع تدابير تكفل حمايتها وسريتها. وعقد نقل البيانات إلى خارج البلدان المدرجة يجب أن ينص على عدم الاحتفاظ بها أطول مما يقتضيه غرض النقل.",
       "summary_en": "Specific retention rules in the orders: sensitive personal data must not be kept longer than the period set in the data subject's consent, in the Authority's authorisation, or in the regulations that govern the controller's activity. After consent is withdrawn, the controller may keep the data for the period set by law, with measures that protect it and keep it confidential. A contract for transferring data outside the listed countries must provide that the data is not kept longer than the purpose of the transfer needs.",
       "articles": [
-        { "instrument": "order-45-2022", "article": "4", "note": "item 3" },
-        { "instrument": "order-48-2022", "article": "6", "note": "third paragraph" },
-        { "instrument": "order-42-2022", "article": "5", "note": "item 2" }
+        {
+          "instrument": "order-45-2022",
+          "article": "4",
+          "note": "item 3"
+        },
+        {
+          "instrument": "order-48-2022",
+          "article": "6",
+          "note": "third paragraph"
+        },
+        {
+          "instrument": "order-42-2022",
+          "article": "5",
+          "note": "item 2"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -466,13 +959,25 @@
       "summary_ar": "البيانات الشخصية الحساسة هي أي معلومات شخصية تكشف بشكل مباشر أو غير مباشر عن أصل الفرد العرقي أو الإثني، أو آرائه السياسية أو الفلسفية، أو معتقداته الدينية، أو انتمائه النقابي، أو سجل سوابقه الجنائية، أو أي بيانات تتعلق بصحته أو حالته الجنسية. وتُحظر معالجتها دون موافقة صاحبها إلا في الحالات الآتية: ما يقتضيه قيام مدير البيانات بالتزاماته وحقوقه القانونية في علاقة العمل؛ المعالجة الضرورية لحماية أي إنسان إذا كان صاحب البيانات أو وليه أو وصيه أو القيّم عليه غير قادر قانوناً على الموافقة، بشرط تصريح مسبق من الهيئة؛ بيانات أتاحها صاحبها للجمهور؛ المطالبة بالحقوق القانونية أو الدفاع عنها؛ أغراض الطب الوقائي أو التشخيص أو الرعاية الصحية أو العلاج أو إدارة خدماتها من قِبل مرخص له بمهنة طبية أو شخص ملزم قانوناً بالسرية؛ أنشطة الجمعيات والنقابات والجهات غير الربحية بشروط؛ ما تقوم به جهة عامة مختصة بقدر ما تقتضيه مهامها القانونية؛ وبيانات الأصل العرقي أو الإثني أو الديني اللازمة للوقوف على تكافؤ الفرص أو المعاملة مع ضمانات مناسبة.",
       "summary_en": "Sensitive personal data is any personal information that reveals, directly or indirectly, an individual's racial or ethnic origin, political or philosophical opinions, religious beliefs, trade-union membership or criminal record, or any data about their health or sexual status. Processing it without the data subject's consent is prohibited except where: the controller needs it to meet its legal obligations and rights in the employment relationship; it is necessary to protect any person and the data subject, or their guardian, trustee or curator, is legally unable to consent, subject to prior authorisation from the Authority; the data subject made the data public; it is necessary for legal claims or their defence; it is necessary for preventive medicine, diagnosis, healthcare, treatment or managing health services, by a licensed medical professional or a person bound by law to confidentiality; it is done in the activities of associations, unions and non-profit bodies, under conditions; it is done by a competent public body as far as its legal tasks require; or it concerns racial, ethnic or religious origin and is needed to check equality of opportunity or treatment, with suitable safeguards.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "1", "note": "definition of sensitive personal data" },
-        { "instrument": "law-30-2018", "article": "5" },
-        { "instrument": "order-45-2022", "article": "2" }
+        {
+          "instrument": "law-30-2018",
+          "article": "1",
+          "note": "definition of sensitive personal data"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "5"
+        },
+        {
+          "instrument": "order-45-2022",
+          "article": "2"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -482,14 +987,30 @@
       "summary_ar": "شروط إضافية لمعالجة البيانات الحساسة: في حالة حماية إنسان عند تعذر الحصول على موافقة صاحب البيانات وفق المادة (24) من القانون، يجب الحصول على تصريح مسبق من الهيئة بطلب يتضمن بيانات الإخطار نفسها. وعلى مدير البيانات أثناء معالجة أي بيانات حساسة: أن يعالجها ضمن نطاق موافقة صاحبها أو تصريح الهيئة فقط ولا لغرض آخر؛ أن يستخدم تدابير تقنية بمستوى عالٍ من الأمان تحمي من انتهاك السرية والمعالجة غير القانونية ومن التلف أو الفقد أو التسريب أو النسخ؛ وألا يحتفظ بها أطول من المدة المحددة. ومعالجة بيانات حساسة بالمخالفة للمادة (5) من القانون جريمة يعاقب عليها.",
       "summary_en": "Extra conditions for sensitive data: in the case of protecting a person where the data subject's consent under art. 24 of the Law cannot be obtained, prior authorisation from the Authority is required, on an application with the same information as a notification. While processing any sensitive data the controller must: process it only within the scope of the data subject's consent or the Authority's authorisation and for no other purpose; use technical measures with a high level of security that protect against breach of confidentiality and unlawful processing and against damage, loss, leakage or copying; and not keep it longer than the set period. Processing sensitive data in breach of art. 5 of the Law is a criminal offence.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "15(1)", "note": "item (a)" },
-        { "instrument": "order-45-2022", "article": "3" },
-        { "instrument": "order-45-2022", "article": "4" },
-        { "instrument": "law-30-2018", "article": "58(1)", "note": "item (a)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "15(1)",
+          "note": "item (a)"
+        },
+        {
+          "instrument": "order-45-2022",
+          "article": "3"
+        },
+        {
+          "instrument": "order-45-2022",
+          "article": "4"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "58(1)",
+          "note": "item (a)"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -499,15 +1020,51 @@
       "summary_ar": "بيانات الدعاوى الجنائية والأحكام الصادرة فيها (فئة خاصة ينظمها القانون في مادة مستقلة): تُحظر معالجة البيانات الشخصية المتعلقة برفع الدعاوى الجنائية ومباشرتها وبالأحكام الصادرة فيها إلا إذا تمت من قِبل: جهة عامة مختصة بقدر ما تقتضيه مهامها القانونية؛ شخص اعتباري بقدر ما يقتضيه تحقيق أهدافه المقررة قانوناً؛ أي شخص بقدر ما تقتضيه إجراءات التقاضي في دعاوى مرفوعة منه أو عليه؛ المحامين بقدر ما تقتضيه مصالح موكليهم؛ أو لأغراض مهنة الصحافة أو البحث العلمي. ويُحظر على المصرح لهم بهذه المعالجة إفشاء البيانات أو نقلها أو نشرها أو إتاحتها لغير المعنيين أو لغير من تبيح القوانين اطلاعهم عليها. وعليهم قبل البدء تعيين شخص أو أكثر يُصرَّح لهم دون غيرهم بمعالجتها، وقصر المعالجة على الأغراض المسموح بها قانوناً، واستخدام أنظمة ووسائل تكفل مستوى كافياً من الحماية والسرية.",
       "summary_en": "Data on criminal proceedings and judgments (a special category the Law deals with in its own article): processing personal data about bringing and conducting criminal proceedings, and about the judgments given in them, is prohibited unless it is done by: a competent public body as far as its legal tasks require; a legal person as far as achieving its legally set objectives requires; any person as far as litigation by or against them requires; lawyers as far as their clients' interests require; or for journalism or scientific research. Those allowed to process this data may not reveal, transfer, publish or make it available to anyone not concerned or not entitled by law to see it. Before starting they must name one or more persons who alone may process it, keep processing to the purposes the law allows, and use systems and means that ensure an adequate level of protection and confidentiality.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "7(1)" },
-        { "instrument": "law-30-2018", "article": "7(2)" },
-        { "instrument": "order-50-2022", "article": "1" },
-        { "instrument": "order-50-2022", "article": "2" },
-        { "instrument": "order-50-2022", "article": "3" }
+        {
+          "instrument": "law-30-2018",
+          "article": "7(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "7(2)"
+        },
+        {
+          "instrument": "order-50-2022",
+          "article": "1"
+        },
+        {
+          "instrument": "order-50-2022",
+          "article": "2"
+        },
+        {
+          "instrument": "order-50-2022",
+          "article": "3"
+        }
       ],
       "deadline": "Name the authorised persons before processing starts (Order 50/2022 art. 2)",
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "sensitive_data",
+      "status": "found",
+      "summary_ar": "السجلات الكاملة للدعاوى الجنائية: يجوز للنيابة العامة والقضاء العسكري والنيابة العسكرية والوزارة المعنية بشئون العدل ووزارة الداخلية، دون سواهم، إنشاء سجلات كاملة لقيد جميع الدعاوى الجنائية والأحكام الصادرة فيها وإمساكها.",
+      "summary_en": "Complete registers of criminal cases: only the Public Prosecution, the military judiciary, the Military Prosecution, the ministry concerned with justice and the Ministry of Interior, and no one else, may create and keep complete registers recording all criminal cases and the judgments given in them.",
+      "articles": [
+        {
+          "instrument": "law-30-2018",
+          "article": "7(3)"
+        }
+      ],
+      "deadline": null,
+      "threshold": "Complete registers of all criminal cases and the judgments given in them",
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -517,30 +1074,59 @@
       "summary_ar": "لا يتضمن القانون ولا القرارات المقروءة حكماً يذكر الأطفال أو يحدد سناً. القاعدة المتصلة بذلك هي قاعدة الأهلية في الموافقة: يُشترط أن تصدر الموافقة عن شخص كامل الأهلية، وإذا كان صاحب البيانات ناقص الأهلية أو عديمها فيُعتد بموافقة الولي أو الوصي أو القيّم في الحدود التي رسمها القانون، على أن تكون مكتوبة وصريحة وواضحة ومحددة وصادرة بإرادة حرة بعد الإحاطة بأغراض المعالجة. لا تذكر النصوص المقروءة سناً للأهلية ولا تبيّن من هو ناقص الأهلية أو عديمها؛ والمادة 24(2) تكتفي بالإحالة إلى «الحدود التي رسمها القانون».",
       "summary_en": "Neither the Law nor the orders read has a provision that mentions children or sets an age. The related rule is the capacity rule for consent: consent must come from a person with full legal capacity, and where the data subject has limited or no capacity, the consent that counts is that of the guardian, trustee or curator, within the limits set by law; it must be written, explicit, clear and specific, and freely given after being told the purposes of processing. The texts read do not state an age of capacity and do not say who has limited or no capacity; art. 24(2) only refers to 'the limits set by law'.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "24(1)", "note": "item (a): full legal capacity" },
-        { "instrument": "law-30-2018", "article": "24(2)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "24(1)",
+          "note": "item (a): full legal capacity"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "24(2)"
+        }
       ],
       "deadline": null,
       "threshold": "Data subjects with limited or no legal capacity; no age stated in the texts read",
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "direct_marketing",
       "status": "found",
-      "summary_ar": "التسويق المباشر هو أي اتصال بأي وسيلة تُوجَّه من خلاله مادة تسويق أو دعاية إلى شخص محدد. على مدير البيانات عند جمع البيانات من صاحبها أن يبيّن له هل ستُستخدم للتسويق المباشر. وإذا توقع استخدام بيانات يحتفظ بها للتسويق المباشر، ومنها بيانات يوجب القانون إتاحتها للجمهور، فعليه إخطار صاحبها بأن له حق الاعتراض لديه دون مقابل. وإذا قدّم صاحب البيانات طلباً مشفوعاً بما يثبت هويته، فعلى مدير البيانات ألا يبدأ معالجة بياناته لأغراض التسويق المباشر أو أن يتوقف عنها. وعن التوقيت تقول المادة 20(1) إن على مدير البيانات ذلك «بعد مُضي فترة لا تجاوز عشرة أيام عمل» من تاريخ تسلّمه الطلب. والنص لا يقول «خلال»، فلا يتضح من الصياغة وحدها هل العشرة أيام عمل حد أقصى للتوقف؛ والترجمة الإنجليزية لمجلس التنمية الاقتصادية تستعمل (within) أي «خلال». وعلى مدير البيانات أن يخطر صاحب البيانات دون مقابل خلال عشرة أيام عمل من تسلّم الطلب بالاستجابة أو الاستجابة الجزئية وسببها ومداها أو الرفض وسببه. ولصاحب البيانات أن يشكو إلى الهيئة إذا لم يقبل الرد أو انقضت المدة دون رد. لا يوجد في النصوص المقروءة حكم خاص بموافقة مسبقة على الرسائل التسويقية غير القواعد العامة للموافقة.",
-      "summary_en": "Direct marketing is any communication, by any means, that sends marketing or advertising material to a specific person. When collecting data from the data subject, the controller must say whether it will be used for direct marketing. Where it expects data it holds to be used for direct marketing, including data the law requires to be public, it must tell the data subject that they may object to it free of charge. On a request from the data subject with proof of identity, the controller must not start, or must stop, processing their data for direct marketing. On timing, art. 20(1) says the controller must do this 'after a period not exceeding ten working days' from receiving the request. The text does not say 'within', so the wording alone does not make plain whether ten working days is the latest date for stopping; the EDB English translation says 'within a period not exceeding 10 working days'. The controller must tell the data subject, free of charge and within 10 working days of receiving the request, whether it complied, complied in part (with the reason and extent), or refused and why. The data subject may complain to the Authority if they do not accept the answer or the time passes with no answer. The texts read have no separate rule on prior consent to marketing messages beyond the general consent rules.",
+      "summary_ar": "التسويق المباشر هو أي اتصال بأي وسيلة تُوجَّه من خلاله مادة تسويق أو دعاية إلى شخص محدد. على مدير البيانات عند تسجيل بيانات حصل عليها من صاحبها مباشرة أن يحيطه بالمعلومات الأخرى الضرورية بحسب ظروف كل حالة لجعل المعالجة منصفة، وتذكر المادة 17(1)(ج) من ذلك بيان ما إذا كانت البيانات ستُستخدم لأغراض التسويق المباشر. وإذا توقع استخدام بيانات يحتفظ بها للتسويق المباشر، ومنها بيانات يوجب القانون إتاحتها للجمهور، فعليه إخطار صاحبها بأن له حق الاعتراض لديه دون مقابل. وإذا قدّم صاحب البيانات طلباً مشفوعاً بما يثبت هويته، فعلى مدير البيانات ألا يبدأ معالجة بياناته لأغراض التسويق المباشر أو أن يتوقف عنها. وعن التوقيت تقول المادة 20(1) إن على مدير البيانات ذلك «بعد مُضي فترة لا تجاوز عشرة أيام عمل» من تاريخ تسلّمه الطلب. والنص لا يقول «خلال»، فلا يتضح من الصياغة وحدها هل العشرة أيام عمل حد أقصى للتوقف؛ والترجمة الإنجليزية لمجلس التنمية الاقتصادية تستعمل (within) أي «خلال». وعلى مدير البيانات أن يخطر صاحب البيانات دون مقابل خلال عشرة أيام عمل من تسلّم الطلب بالاستجابة أو الاستجابة الجزئية وسببها ومداها أو الرفض وسببه. ولصاحب البيانات أن يشكو إلى الهيئة إذا لم يقبل الرد أو انقضت المدة دون رد. لا يوجد في النصوص المقروءة حكم خاص بموافقة مسبقة على الرسائل التسويقية غير القواعد العامة للموافقة.",
+      "summary_en": "Direct marketing is any communication, by any means, that sends marketing or advertising material to a specific person. When recording data obtained directly from the data subject, the controller must give them the further information that the circumstances make necessary for fair processing; art. 17(1)(c) lists among it a statement of whether the data will be used for direct marketing. Where it expects data it holds to be used for direct marketing, including data the law requires to be public, it must tell the data subject that they may object to it free of charge. On a request from the data subject with proof of identity, the controller must not start, or must stop, processing their data for direct marketing. On timing, art. 20(1) says the controller must do this 'after a period not exceeding ten working days' from receiving the request. The text does not say 'within', so the wording alone does not make plain whether ten working days is the latest date for stopping; the EDB English translation says 'within a period not exceeding 10 working days'. The controller must tell the data subject, free of charge and within 10 working days of receiving the request, whether it complied, complied in part (with the reason and extent), or refused and why. The data subject may complain to the Authority if they do not accept the answer or the time passes with no answer. The texts read have no separate rule on prior consent to marketing messages beyond the general consent rules.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "1", "note": "definition of direct marketing" },
-        { "instrument": "law-30-2018", "article": "17(1)", "note": "item (c)(4)" },
-        { "instrument": "law-30-2018", "article": "19" },
-        { "instrument": "law-30-2018", "article": "20(1)" },
-        { "instrument": "law-30-2018", "article": "20(2)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "1",
+          "note": "definition of direct marketing"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "17(1)",
+          "note": "item (c)(4)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "19"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "20(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "20(2)"
+        }
       ],
       "deadline": "Reply to the data subject within 10 working days of receiving the request (art. 20(2)). Not starting or stopping the processing: 'after a period not exceeding ten working days' from receipt (art. 20(1)); the wording does not make plain whether this is a maximum",
       "threshold": null,
-      "applies_to": ["controller", "data_subject"],
+      "applies_to": [
+        "controller",
+        "data_subject"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
@@ -550,12 +1136,23 @@
       "summary_ar": "يُمسك سجل بعمليات المعالجة التي يتعين على مدير البيانات إخطار الهيئة بها وفق المادة (14) من القانون. يمسكه مراقب حماية البيانات، وإذا لم يُعيَّن مراقب التزم مدير البيانات بمسكه. ويجب أن يشتمل السجل كحد أدنى على البيانات التي يتعين تقديمها في الإخطار (اسم مدير البيانات وعنوانه ومعالج البيانات إن وُجد، غرض المعالجة، وصف البيانات وفئات أصحابها ومتسلّميها، أي نقل معتزم إلى الخارج، وبيان عن تدابير الأمان). وعلى مراقب حماية البيانات إخطار الهيئة بنسخة محدّثة من السجل مرة كل شهر.",
       "summary_en": "A register must be kept of the processing operations that the controller has to notify to the Authority under art. 14 of the Law. The data protection guardian keeps it; where no guardian is appointed, the controller must keep it. The register must hold at least the information that a notification must contain (the name and address of the controller and of any processor, the purpose, a description of the data and the categories of data subjects and recipients, any planned transfer abroad, and a statement on the security measures). The guardian must send the Authority an updated copy of the register once a month.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "10(1)", "note": "item (e)" },
-        { "instrument": "law-30-2018", "article": "14(2)", "note": "minimum content of the register" }
+        {
+          "instrument": "law-30-2018",
+          "article": "10(1)",
+          "note": "item (e)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "14(2)",
+          "note": "minimum content of the register"
+        }
       ],
       "deadline": "Updated copy to the Authority once a month (duty placed on the guardian)",
       "threshold": "Processing operations that must be notified under art. 14",
-      "applies_to": ["dpo", "controller"],
+      "applies_to": [
+        "dpo",
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -565,12 +1162,21 @@
       "summary_ar": "تقييم أثر حماية البيانات: يجوز لمدير البيانات إجراؤه، ويجب عليه إجراؤه في الحالات الآتية: المعالجة الآلية المشار إليها في المادة 22(1) من القانون، أو المعالجة الآلية لإجراء تقييم منهجي وشامل للجوانب الشخصية للأفراد، ومنه تحديد الصفات (profiling) الذي تستند إليه قرارات تنتج آثاراً قانونية أو تؤثر بشكل كبير في الشخص؛ المعالجة على نطاق واسع للبيانات أو البيانات عالية الخطورة أو البيانات المتعلقة بالدعاوى الجنائية المشار إليها في المادة (7) من القانون (ولا يتضح من النص هل «على نطاق واسع» تشمل الثلاثة)؛ المراقبة المنهجية على نطاق واسع لمنطقة متاحة للجمهور؛ والمعالجة بالتسجيل البصري أو المعالجة الآلية لبيانات القياسات الحيوية. ويتضمن التقييم كحد أدنى: وصفاً منهجياً لعمليات المعالجة وأغراضها، تقييم أهميتها وتناسبها، تقييم المخاطر على حقوق وحريات أصحاب البيانات، وتقييم التدابير المتخذة لمواجهتها. وعلى مدير البيانات عند الاقتضاء استبيان آراء أصحاب البيانات أو من يمثلهم قانوناً. ويلزم إجراء التقييم كذلك عند تقديم طلب التصريح المسبق بالمعالجة بالتسجيل البصري أو بالمعالجة الآلية لبيانات القياسات الحيوية (المادة 6 من القرار رقم 44 لسنة 2022).",
       "summary_en": "Data protection impact assessment: the controller may carry one out, and must do so in these cases: the automated processing referred to in art. 22(1) of the Law, or automated processing for a systematic and comprehensive assessment of individuals' personal aspects, including profiling on which decisions with legal or significant effects on the person are based; processing on a large scale of data, or high-risk data, or the criminal-proceedings data of art. 7 of the Law (the text does not make plain whether 'on a large scale' applies to all three); systematic large-scale monitoring of an area open to the public; and processing by visual recording or automated processing of biometric data. The assessment must contain at least: a systematic description of the processing operations and their purposes, an assessment of their importance and proportionality in relation to the purposes, an assessment of the risks to data subjects' rights and freedoms, and an assessment of the measures taken to address them. Where appropriate the controller must seek the views of data subjects or their legal representatives. An impact assessment is also required with an application for prior authorisation of visual-recording or biometric processing (Order 44/2022 art. 6).",
       "articles": [
-        { "instrument": "order-43-2022", "article": "3" },
-        { "instrument": "order-44-2022", "article": "6", "note": "impact assessment required with an application for prior authorisation of visual-recording or biometric processing" }
+        {
+          "instrument": "order-43-2022",
+          "article": "3"
+        },
+        {
+          "instrument": "order-44-2022",
+          "article": "6",
+          "note": "impact assessment required with an application for prior authorisation of visual-recording or biometric processing"
+        }
       ],
       "deadline": null,
       "threshold": "Mandatory in the four cases listed in Order 43/2022 art. 3(c); optional otherwise",
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
@@ -580,12 +1186,21 @@
       "summary_ar": "على مدير البيانات تطبيق تدابير فنية وتنظيمية تحمي البيانات من الإتلاف غير المقصود أو غير المصرح به، ومن الفقد العرضي، ومن التغيير أو الإفصاح أو النفاذ أو أي معالجة أخرى غير مصرح بها. ويجب أن توفر مستوى مناسباً من الأمان بمراعاة أحدث أساليب الحماية التقنية، والتكلفة، وطبيعة البيانات، ومخاطر المعالجة، وأن تكون مدوّنة ومتاحة لاطلاع ذوي الشأن والهيئة ومدير البيانات ومعالج البيانات. وعند تكليف معالج بيانات: يختار مدير البيانات معالجاً يوفر ضمانات كافية ويتخذ خطوات معقولة للتحقق من التزامه، وتتم المعالجة بعقد مكتوب ينص على ألا يعالج المعالج إلا وفق تعليمات مدير البيانات وأن يلتزم بالتزامات الأمان والسرية نفسها.",
       "summary_en": "The controller must apply technical and organisational measures that protect data against unintended or unauthorised destruction, accidental loss, and unauthorised alteration, disclosure, access or any other processing. They must give a suitable level of security in light of the latest technical protection methods, the cost, the nature of the data and the risks of the processing, and must be written down and available to those concerned, the Authority, the controller and the processor. Where a processor is used: the controller must choose one that offers sufficient guarantees and take reasonable steps to check that it complies, and processing must be under a written contract saying that the processor acts only on the controller's instructions and is bound by the same security and confidentiality obligations.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "8(1)" },
-        { "instrument": "law-30-2018", "article": "8(3)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "8(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "8(3)"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -595,13 +1210,24 @@
       "summary_ar": "التدابير التي يحددها القرار رقم 43 لسنة 2022، وتُطبَّق كلها أو بعضها بحسب طبيعة المعالجة ونطاقها وسياقها وأغراضها ومخاطرها: تصميم لحماية الخصوصية عند إعداد واختيار التطبيقات والخدمات والمنتجات؛ وضع إطار لحماية الخصوصية؛ تدابير للحد من مخاطر الاختراق مثل تنظيم الوصول للبيانات، وحماية كلمات المرور، وبرامج مكافحة الفيروسات وجدران الحماية، والامتثال لتراخيص البرمجيات، وتنظيم مدة الاحتفاظ والمحو، وضوابط النسخ الاحتياطي، وبروتوكولات الوصول إلى المواقع الفعلية والنظم الافتراضية؛ تقييم دوري لمكامن الضعف واختبار الاختراق؛ خطة لمواجهة الحوادث والاختراقات تسمح باستمرار العمل؛ وتحديد نطاق صلاحية كل موظف. وعلى مدير البيانات إحاطة الموظفين المعنيين بهذه التدابير وتوفير برامج تدريبية دورية لهم. وعند المعالجة المشتركة من أكثر من مدير بيانات (مع مراعاة التصريح المسبق): اتفاق كتابي على الأدوار والمسؤوليات، والإفصاح لأصحاب البيانات عن المعالجة المشتركة، وتحديد مدير بيانات واحد كنقطة اتصال.",
       "summary_en": "Measures set by Order 43/2022, to be applied in whole or in part depending on the nature, scope, context, purposes and risks of the processing: privacy by design when preparing and choosing applications, services and products; a privacy framework; measures to limit the risk of intrusion, such as controlling access to data, protecting passwords, antivirus software and firewalls, complying with software licences, regulating retention and erasure, backup controls, and protocols for access to physical sites and virtual systems; periodic vulnerability assessment and penetration testing; an incident and breach response plan that keeps operations running; and defining each employee's scope of access. The controller must tell the staff concerned about these measures and give them periodic training. Where more than one controller processes data jointly (subject to the prior authorisation rule): a written agreement on roles and responsibilities, telling data subjects about the joint processing, and naming one controller as the contact point.",
       "articles": [
-        { "instrument": "order-43-2022", "article": "2" },
-        { "instrument": "order-43-2022", "article": "7" },
-        { "instrument": "order-43-2022", "article": "8" }
+        {
+          "instrument": "order-43-2022",
+          "article": "2"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "7"
+        },
+        {
+          "instrument": "order-43-2022",
+          "article": "8"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller"],
+      "applies_to": [
+        "controller"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -611,12 +1237,21 @@
       "summary_ar": "سرية المعالجة: يُحظر على مدير البيانات الإفصاح عن أي بيانات شخصية إلا بموافقة صاحبها أو تنفيذاً لأمر قضائي صادر من محكمة مختصة أو النيابة العامة أو قاضي التحقيق أو النيابة العسكرية. ويُحظر على أي فرد متاح له النفاذ إلى بيانات شخصية أن يعالجها إلا بموافقة مدير البيانات أو تنفيذاً لأمر قضائي، وأن يستخدمها لمنفعته أو لمنفعة الغير، ويستمر هذا الحظر بعد انتهاء علاقة العمل أو مدة العقد.",
       "summary_en": "Confidentiality of processing: the controller may not disclose any personal data except with the data subject's consent or to carry out a judicial order from a competent court, the Public Prosecution, the investigating judge or the Military Prosecution. Any individual with access to personal data may not process it except with the controller's consent or under a judicial order, and may not use it for their own or others' benefit; the ban continues after the employment relationship or the contract ends.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "9(1)" },
-        { "instrument": "law-30-2018", "article": "9(2)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "9(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "9(2)"
+        }
       ],
       "deadline": null,
       "threshold": null,
-      "applies_to": ["controller", "processor"],
+      "applies_to": [
+        "controller",
+        "processor"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
@@ -626,47 +1261,154 @@
       "summary_ar": "التدابير الإدارية: عند ثبوت المخالفة يأمر مجلس الإدارة المخالف بالتوقف عنها وإزالة أسبابها أو آثارها فوراً أو خلال مدة يحددها. فإذا لم يمتثل جاز للمجلس بقرار مسبب: سحب التصريح المسبق إذا تعلقت المخالفة به؛ توقيع غرامة تهديدية تُحتسب يومياً لحمل المخالف على التوقف عن المخالفة وإزالة أسبابها أو آثارها؛ وتوقيع غرامة إدارية لا تجاوز عشرين ألف دينار. وصياغة الغرامة اليومية: «بما لا يجاوز ألف دينار يومياً» عند ارتكاب المخالفة لأول مرة، «وألفي دينار يومياً» عند ارتكاب مخالفة أخرى خلال ثلاث سنوات من تاريخ إصدار قرار في حق المخالف عن المخالفة السابقة. وعبارة «لا يجاوز» وردت مرة واحدة قبل الألف دينار ولم تتكرر قبل الألفي دينار، فلا يتضح من الصياغة وحدها هل الألفا دينار حد أقصى أم مبلغ ثابت؛ والترجمة الإنجليزية لمجلس التنمية الاقتصادية تجعلها مبلغاً ثابتاً (shall be). ويُراعى في تقدير الغرامة جسامة المخالفة والعنت الذي بدا من المخالف والمنافع التي جناها والضرر الذي أصاب صاحب البيانات. ويجوز نشر بيان بالمخالفة بعد فوات ميعاد الطعن أو صدور حكم بات. وفي الحالات المستعجلة يجوز للرئيس التنفيذي، بناءً على طلب صاحب الشأن، أن يأمر مؤقتاً بوقف المعالجة أو حجب البيانات كلياً أو جزئياً. ويجوز الطعن في قرارات الهيئة أمام لجنة الطعون خلال ثلاثين يوماً من العلم بالقرار. (بموجب المرسوم رقم 78 لسنة 2019 يتولى وزير العدل والشئون الإسلامية والأوقاف صلاحيات مجلس الإدارة، ويتولى وكيل الوزارة صلاحيات الرئيس التنفيذي.)",
       "summary_en": "Administrative measures: when a breach is established, the Board orders the offender to stop it and remove its causes or effects, at once or within a set time. If the offender does not comply, the Board may by reasoned decision: withdraw the prior authorisation where the breach relates to it; impose a daily coercive fine, to make the offender stop the breach and remove its causes or effects; and impose an administrative fine not exceeding BD 20,000. The daily fine is worded as 'not exceeding BD 1,000 a day' when the offender commits the breach for the first time, 'and BD 2,000 a day' where it commits another breach within three years of the date of the decision issued against it for the earlier breach. 'Not exceeding' is stated once, before the BD 1,000, and is not repeated before the BD 2,000, so the wording alone does not make plain whether BD 2,000 is a ceiling or a fixed rate; the EDB English translation says the penalty 'shall be' BD 2,000 a day. In setting the fine, account is taken of the seriousness of the breach, the offender's obstinacy, the benefit gained and the harm to the data subject. A statement of the breach may be published once the time for appeal has passed or a final judgment is given. In urgent cases the Chief Executive may, at the request of the person concerned, temporarily order processing to stop or data to be blocked, wholly or in part. The Authority's decisions may be appealed to the Appeals Committee within 30 days of learning of the decision. (Under Decree 78/2019 the Minister of Justice, Islamic Affairs and Waqf exercises the Board's powers and the Undersecretary exercises the Chief Executive's.)",
       "articles": [
-        { "instrument": "law-30-2018", "article": "55(1)" },
-        { "instrument": "law-30-2018", "article": "55(2)" },
-        { "instrument": "law-30-2018", "article": "55(3)" },
-        { "instrument": "law-30-2018", "article": "56(1)" },
-        { "instrument": "law-30-2018", "article": "34(1)" },
-        { "instrument": "decree-78-2019", "article": "1", "note": "printed as 'First Article' (المادة الأولى)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "55(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "55(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "55(3)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "56(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "34(1)"
+        },
+        {
+          "instrument": "decree-78-2019",
+          "article": "1",
+          "note": "printed as 'First Article' (المادة الأولى)"
+        }
       ],
       "deadline": "Appeal within 30 days of learning of the decision",
       "threshold": "Daily fine: not exceeding BD 1,000 a day for a first breach; BD 2,000 a day for another breach within three years of the decision on the earlier one (the text does not repeat 'not exceeding' before this figure). Administrative fine: not exceeding BD 20,000",
-      "applies_to": ["controller", "dpo", "regulator"],
+      "applies_to": [
+        "controller",
+        "dpo",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "unverified"
     },
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "العقوبات الجنائية: يعاقب بالحبس مدة لا تزيد على سنة وبغرامة لا تقل عن ألف دينار ولا تجاوز عشرين ألف دينار، أو بإحدى العقوبتين، كل من: عالج بيانات شخصية حساسة بالمخالفة للمادة (5)؛ نقل بيانات شخصية إلى خارج المملكة بالمخالفة للمادتين (12) أو (13)؛ عالج بيانات دون إخطار الهيئة بالمخالفة للمادة 14(1)؛ تخلّف عن إخطار الهيئة بتغيير في البيانات المُخطَر بها بالمخالفة للمادة 14(6)؛ عالج بيانات دون تصريح مسبق بالمخالفة للمادة (15)؛ قدّم إلى الهيئة أو إلى صاحب البيانات بيانات كاذبة أو مضللة؛ حجب عن الهيئة بيانات أو معلومات أو سجلات أو مستندات يتعين تزويدها بها؛ أعاق أو عطّل عمل مفتشي الهيئة أو تحقيقاً تجريه؛ أو أفصح عن بيانات متاحة له بحكم عمله أو استخدمها لمنفعته أو لمنفعة الغير دون وجه حق. ويعاقب بالحبس مدة لا تزيد على شهر وبغرامة من مائة إلى خمسمائة دينار، أو بإحداهما، من استعمل دون وجه حق شعار الهيئة أو رمزاً أو شارة مماثلة أو مشابهة له. وذلك كله دون إخلال بأي عقوبة أشد في قانون آخر.",
-      "summary_en": "Criminal penalties: imprisonment for up to one year and a fine of at least BD 1,000 and at most BD 20,000, or either, for anyone who: processes sensitive personal data in breach of art. 5; transfers personal data outside the Kingdom in breach of art. 12 or art. 13; processes data without notifying the Authority in breach of art. 14(1); fails to notify the Authority of a change to notified information in breach of art. 14(6); processes data without prior authorisation in breach of art. 15; gives the Authority or the data subject false or misleading data; withholds from the Authority data, information, records or documents it must be given; obstructs or delays the Authority's inspectors or an investigation it is conducting; or discloses data they can access through their work, or uses it for their own or others' benefit, without right. Imprisonment for up to one month and a fine of BD 100 to BD 500, or either, for anyone who, without right, uses the Authority's logo or a symbol or badge that matches or resembles it. All of this is without prejudice to any heavier penalty in another law.",
+      "summary_ar": "التفتيش والتحقيق من قِبل الهيئة: للمفتشين الذين يندبهم الرئيس التنفيذي دخول الأماكن ذات الصلة باختصاص الهيئة لمعاينتها وتفتيشها والاطلاع على الملفات والسجلات والمستندات والبيانات الموجودة بها والحصول على نسخ منها، وسماع أقوال من يُشتبه أن له صلة بموضوع التحقيق من العاملين فيها؛ ولا يجوز لهم دخول الأماكن المخصصة للسكنى إلا بتصريح من النيابة العامة أو قاضي التحقيق. وعلى الرئيس التنفيذي إخطار محافظ مصرف البحرين المركزي بأي تفتيش تعتزمه الهيئة على مؤسسة مالية خاضعة لرقابة المصرف. وللهيئة أن تحقق، من تلقاء نفسها أو بطلب الوزير أو بناءً على بلاغات أو شكاوى جدية، في ارتكاب مدير بيانات أو مراقب حماية بيانات مخالفة للقانون، أو إذا قامت دلائل جدية على أن المخالفة على وشك الوقوع. وعليها قبل البدء في إجراءات التحقيق إخطار مدير البيانات أو المراقب المعني بالأسباب وبما لديها من أدلة (ويجوز بقرار من رئيس المجلس إجراء المراحل الأولية دون إخطار)، وله حق الرد خلال سبعة أيام عمل من تاريخ وصول الإخطار إليه مشفوعاً بدفاعه ومستنداته. وللجنة التحقيق أن تطلب من أي ذي شأن موافاتها بالبيانات والمستندات خلال المدة التي تحددها، ولها، مع مراعاة أحكام القوانين ذات الصلة وإذا قامت لديها دلائل جدية على أن الغير يحوز بيانات أو معلومات أو مستندات متصلة بموضوع التحقيق، أن تأمره بتقديمها خلال المدة التي تحددها، فإن لم يُنفَّذ الأمر جاز لها من خلال الهيئة استصدار أمر على عريضة من المحكمة الكبرى، وللحائز أن يعترض عليه خلال ثمانية أيام من صدوره؛ ولا يسري ذلك على ما سلّمه المعني بالتحقيق إلى محاميه أو إلى خبير استشاري ولا على مراسلاتهما في هذا الشأن. وللأطراف التي تحضر جلسات التحقيق اصطحاب محامين. وتقدّم لجنة التحقيق تقريرها إلى الرئيس التنفيذي خلال مدة لا تجاوز ستة أشهر من بدء إجراءات التحقيق، ويجوز تمديدها بما لا يجاوز في مجموعه ستة أشهر إذا كان التأخير لأسباب خارجة عن سيطرة اللجنة. ويخطر الرئيس التنفيذي ذوي الشأن ويسلمهم نسخة من التقرير خلال ثلاثة أيام عمل من تسلّمه، ولهم إيداع مذكرة بملاحظاتهم خلال ميعاد لا يجاوز ثلاثين يوماً من تسلّمهم التقرير. ثم يصدر مجلس الإدارة قراراً مسبباً بحفظ التحقيق، أو بعدم ثبوت المخالفة، أو باتخاذ أي من تدابير المادة (55)، أو بإعادة الأمر إلى لجنة التحقيق. وإذا رأى المجلس أن التحقيق أسفر عن جريمة جنائية تعيّن عليه إحالة الأوراق إلى النيابة العامة. والقرار المستعجل الذي يصدره الرئيس التنفيذي وفق المادة (56) يصدر بعد سماع أقوال صاحب الشأن ومدير البيانات، ويجوز للهيئة أو لصاحب الشأن استصدار أمر على عريضة من المحكمة الكبرى المدنية بتنفيذه، ولمدير البيانات أن يعترض على الأمر خلال ثمانية أيام من صدوره.",
+      "summary_en": "Inspection and investigation by the Authority: inspectors assigned by the Chief Executive may enter places related to the Authority's competence, inspect them, see and copy the files, records, documents and data held there, and hear anyone working there who is suspected of a link to the matter; they may enter dwellings only with a permit from the Public Prosecution or the investigating judge. The Chief Executive must tell the Governor of the Central Bank of Bahrain of any inspection the Authority plans of a financial institution the Bank supervises. The Authority may investigate, on its own motion, at the Minister's request or on serious reports or complaints, whether a controller or a data protection guardian has breached the Law, or where there are serious indications that a breach is about to occur. Before starting the investigation it must notify the controller or guardian concerned of its reasons and evidence (a decision of the Chairman may allow the first stages to proceed without notice); the controller or guardian has the right to reply within seven working days of the notice reaching them, with their defence and documents. The investigation committee may require anyone concerned to supply data and documents within the time it sets, and, subject to the relevant laws and where it has serious indications that a third party holds data, information or documents linked to the investigation, may order that party to produce them within the time it sets; if the order is not carried out it may, through the Authority, obtain an order on petition from the High Court, to which the holder may object within eight days of its issue. This does not cover what the party under investigation handed to their lawyer or to a consulting expert, or their correspondence about it. Parties who attend the hearings may bring lawyers. The committee gives its report to the Chief Executive within no more than six months of the start of the investigation, extendable by no more than six months in total where the delay is beyond the committee's control. The Chief Executive notifies those concerned and gives them a copy of the report within three working days of receiving it, and they may file a memorandum of comments within no more than thirty days of receiving the report. The Board then decides, by reasoned decision, to close the investigation, to find the breach not established, to take one of the measures in art. 55, or to send the matter back to the committee. If the Board considers that the investigation revealed a criminal offence it must refer the papers to the Public Prosecution. An urgent decision of the Chief Executive under art. 56 is issued after hearing the applicant and the controller; the Authority or the applicant may obtain an order on petition from the High Civil Court enforcing it, to which the controller may object within eight days of its issue.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "58(1)" },
-        { "instrument": "law-30-2018", "article": "58(3)" }
+        {
+          "instrument": "law-30-2018",
+          "article": "36"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "38"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "47"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "48"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "49"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "52"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "53"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "54"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "55(4)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "56(2)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "56(3)"
+        }
       ],
-      "deadline": null,
-      "threshold": "Up to one year and/or BD 1,000 to BD 20,000 for the art. 58(1) offences",
-      "applies_to": ["controller", "processor", "dpo"],
+      "deadline": "Reply to the Authority's notice within seven working days of its reaching the controller or guardian (art. 47(3)); comments on the investigation report within thirty days of receiving it (art. 53); objection to a court order within eight days of its issue (arts. 49(1) and 56(3))",
+      "threshold": null,
+      "applies_to": [
+        "controller",
+        "dpo",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     },
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "الشخص الاعتباري والتصالح والتعويض: يعاقب الشخص الاعتباري بما لا يجاوز مِثلَي الغرامة المقررة للجريمة إذا ارتُكبت باسمه أو لحسابه أو لمنفعته إحدى جرائم المادة (58) نتيجة تصرف أو امتناع أو موافقة أو تستر أو إهمال جسيم من أحد أعضاء مجلس إدارته أو أي مسؤول مفوض فيه، دون إخلال بمسؤولية الشخص الطبيعي. ويجوز لمجلس الإدارة أو من يفوضه قبول التصالح، في غير حالة العود، في جرائم المعالجة دون إخطار، وعدم الإخطار بالتغيير، والمعالجة دون تصريح مسبق، قبل صدور حكم بات، مقابل سداد الحد الأدنى للغرامة خلال سبعة أيام من الموافقة على التصالح، وتنقضي به الدعوى الجنائية. ولمن لحقه ضرر حق المطالبة بالتعويض.",
-      "summary_en": "Legal persons, settlement and compensation: a legal person is punished with up to double the fine set for the offence where one of the art. 58 offences is committed in its name, on its account or for its benefit as a result of an act, omission, consent, cover-up or gross negligence by a member of its board or any other authorised officer, without prejudice to the liability of the natural person. The Board, or whoever it delegates, may accept a settlement, except for repeat offenders, for the offences of processing without notification, failing to notify a change, and processing without prior authorisation, before a final judgment, on payment of the minimum fine within seven days of the settlement being approved; the criminal case then lapses. A person who suffered harm may still claim compensation.",
+      "summary_ar": "العقوبات الجنائية: يعاقب بالحبس مدة لا تزيد على سنة وبغرامة لا تقل عن ألف دينار ولا تجاوز عشرين ألف دينار، أو بإحدى العقوبتين، كل من: عالج بيانات شخصية حساسة بالمخالفة للمادة (5)؛ نقل بيانات شخصية إلى خارج المملكة بالمخالفة للمادتين (12) أو (13)؛ عالج بيانات دون إخطار الهيئة بالمخالفة للمادة 14(1)؛ تخلّف عن إخطار الهيئة بتغيير في البيانات المُخطَر بها بالمخالفة للمادة 14(6)؛ عالج بيانات دون تصريح مسبق بالمخالفة للمادة (15)؛ قدّم إلى الهيئة أو إلى صاحب البيانات بيانات كاذبة أو مضللة أو على خلاف الثابت في السجلات أو البيانات أو المستندات التي تحت تصرفه؛ حجب عن الهيئة بيانات أو معلومات أو سجلات أو مستندات يتعين تزويدها بها؛ أعاق أو عطّل عمل مفتشي الهيئة أو تحقيقاً تجريه؛ أو أفصح عن بيانات أو معلومات متاحة له بحكم عمله أو استخدمها لمنفعته أو لمنفعة الغير دون وجه حق وبالمخالفة لأحكام القانون. ويعاقب بالحبس مدة لا تزيد على شهر وبغرامة من مائة إلى خمسمائة دينار، أو بإحداهما، من استعمل دون وجه حق شعار الهيئة أو رمزاً أو شارة مماثلة أو مشابهة له. وذلك كله دون إخلال بأي عقوبة أشد في قانون آخر.",
+      "summary_en": "Criminal penalties: imprisonment for up to one year and a fine of at least BD 1,000 and at most BD 20,000, or either, for anyone who: processes sensitive personal data in breach of art. 5; transfers personal data outside the Kingdom in breach of art. 12 or art. 13; processes data without notifying the Authority in breach of art. 14(1); fails to notify the Authority of a change to notified information in breach of art. 14(6); processes data without prior authorisation in breach of art. 15; gives the Authority or the data subject data that is false, misleading or contrary to the records, data or documents at their disposal; withholds from the Authority data, information, records or documents it must be given; obstructs or delays the Authority's inspectors or an investigation it is conducting; or discloses data or information they can access through their work, or uses it for their own or others' benefit, without right and in breach of the Law. Imprisonment for up to one month and a fine of BD 100 to BD 500, or either, for anyone who, without right, uses the Authority's logo or a symbol or badge that matches or resembles it. All of this is without prejudice to any heavier penalty in another law.",
       "articles": [
-        { "instrument": "law-30-2018", "article": "59" },
-        { "instrument": "law-30-2018", "article": "60" },
-        { "instrument": "law-30-2018", "article": "57" }
+        {
+          "instrument": "law-30-2018",
+          "article": "58(1)"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "58(3)"
+        }
+      ],
+      "deadline": null,
+      "threshold": "Up to one year and/or BD 1,000 to BD 20,000 for the art. 58(1) offences",
+      "applies_to": [
+        "controller",
+        "processor",
+        "dpo"
+      ],
+      "review": "unreviewed",
+      "verification": "verified"
+    },
+    {
+      "category": "penalties",
+      "status": "found",
+      "summary_ar": "الشخص الاعتباري والتصالح والتعويض: يعاقب الشخص الاعتباري بما لا يجاوز مِثلَي الغرامة المقررة للجريمة إذا ارتُكبت باسمه أو لحسابه أو لمنفعته إحدى جرائم المادة (58) نتيجة تصرف أو امتناع أو موافقة أو تستر أو إهمال جسيم من أحد أعضاء مجلس إدارته أو أي مسؤول مفوض آخر فيه أو ممن يتصرف بهذه الصفة، دون إخلال بمسؤولية الشخص الطبيعي. ويجوز لمجلس الإدارة أو من يفوضه قبول التصالح، في غير حالة العود، في جرائم المعالجة دون إخطار، وعدم الإخطار بالتغيير، والمعالجة دون تصريح مسبق، قبل صدور حكم بات، مقابل سداد الحد الأدنى للغرامة خلال سبعة أيام من الموافقة على التصالح، وتنقضي به الدعوى الجنائية. ولمن لحقه ضرر حق المطالبة بالتعويض.",
+      "summary_en": "Legal persons, settlement and compensation: a legal person is punished with up to double the fine set for the offence where one of the art. 58 offences is committed in its name, on its account or for its benefit as a result of an act, omission, consent, cover-up or gross negligence by a member of its board, any other authorised officer of the legal person, or anyone acting in that capacity, without prejudice to the liability of the natural person. The Board, or whoever it delegates, may accept a settlement, except for repeat offenders, for the offences of processing without notification, failing to notify a change, and processing without prior authorisation, before a final judgment, on payment of the minimum fine within seven days of the settlement being approved; the criminal case then lapses. A person who suffered harm may still claim compensation.",
+      "articles": [
+        {
+          "instrument": "law-30-2018",
+          "article": "59"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "60"
+        },
+        {
+          "instrument": "law-30-2018",
+          "article": "57"
+        }
       ],
       "deadline": "Minimum fine paid within seven days of the settlement being approved",
       "threshold": "Legal person: up to double the fine set for the offence",
-      "applies_to": ["controller", "dpo", "regulator"],
+      "applies_to": [
+        "controller",
+        "dpo",
+        "regulator"
+      ],
       "review": "unreviewed",
       "verification": "verified"
     }
