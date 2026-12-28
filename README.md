@@ -108,8 +108,6 @@ DPOKit is also an [Agent Skill](skills/dpokit/SKILL.md). Inside a coding agent t
 /plugin install dpokit@dpokit
 ```
 
-On recent versions of Claude Code the same in one step: `/plugin install dpokit --marketplace adamzz98/DPOKit`
-
 **Any agent that reads Agent Skills:** copy the [`skills/dpokit`](skills/dpokit) folder into your agent's skills folder (for Claude Code, `.claude/skills/dpokit` inside the project or in your home folder). The folder is self-contained: it holds the instructions, the scanner, the report builder and the law packs.
 
 Then ask in plain words, for example: *"Run a data-protection review of this project for Egypt and Saudi Arabia."*
