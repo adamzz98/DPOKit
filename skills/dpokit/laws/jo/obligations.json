@@ -79,8 +79,8 @@
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "لا تلزم الموافقة المسبقة ولا إعلام الشخص المعني في عشر حالات محددة: معالجة جهة عامة مختصة بالقدر الذي تقتضيه مهامها القانونية، أو عبر جهات متعاقدة معها على أن يتضمن التعاقد الالتزامات الواردة في القانون؛ الأغراض الطبية الوقائية أو التشخيص الطبي أو الرعاية الصحية من مرخص له؛ حماية حياة الشخص المعني أو مصالحه الحيوية؛ منع الجريمة أو كشفها من جهة مختصة أو ملاحقة الجرائم؛ ما كان مطلوباً أو مصرحاً به بموجب تشريع أو تنفيذاً له أو بقرار من المحكمة المختصة؛ أعمال الجهات الخاضعة لرقابة البنك المركزي الأردني وفق ما يقرره، بما في ذلك نقل البيانات وتبادلها داخل المملكة أو خارجها؛ المعالجة التي تتم وفق النظام الصادر بمقتضى القانون؛ البحث العلمي أو التاريخي الذي لا يستهدف قراراً أو إجراءً بشأن شخص محدد؛ الأغراض الإحصائية أو متطلبات الأمن الوطني أو المصلحة العامة؛ والبيانات التي أتاحها الشخص المعني للجمهور. ويشترط النص أن تكون المعالجة «ضرورية» في حالات الأغراض الطبية، وحماية الحياة أو المصالح الحيوية، ومنع الجريمة أو كشفها أو ملاحقتها، والبحث العلمي أو التاريخي، والأغراض الإحصائية أو الأمن الوطني أو المصلحة العامة، وأن تكون «مطلوبة» لأغراض قيام الجهات الخاضعة لرقابة البنك المركزي بأعمالها.",
-      "summary_en": "Consent and prior notice are not needed in ten listed cases: processing by a competent public body to the extent its legal tasks require, or through its contractors where the contract carries the obligations of the law; preventive medicine, medical diagnosis or healthcare by a licensed practitioner; protecting the data subject's life or vital interests; preventing or detecting a crime by a competent body, or prosecuting crimes; processing required or authorised by legislation, or done to implement it, or under a competent court decision; the business of entities supervised by the Central Bank of Jordan, as it determines, including transfer and exchange of data inside or outside Jordan; processing under the regulation issued under the law; scientific or historical research not aimed at a decision or action about a specific person; statistics, national security requirements or the public interest; and data the data subject made available to the public. The text makes the medical, life or vital-interest, crime, research, and statistics, national-security or public-interest cases conditional on the processing being 'necessary' for them, and the Central Bank case on the processing being 'required' for those entities to carry out their business.",
+      "summary_ar": "لا تلزم الموافقة المسبقة ولا إعلام الشخص المعني في عشر حالات محددة: معالجة جهة عامة مختصة بالقدر الذي تقتضيه مهامها القانونية، أو عبر جهات متعاقدة معها على أن يتضمن التعاقد كافة الالتزامات والشروط الواردة في القانون والأنظمة والتعليمات الصادرة بمقتضاه؛ الأغراض الطبية الوقائية أو التشخيص الطبي أو الرعاية الصحية من مرخص له؛ حماية حياة الشخص المعني أو مصالحه الحيوية؛ منع الجريمة أو كشفها من جهة مختصة أو ملاحقة الجرائم؛ ما كان مطلوباً أو مصرحاً به بموجب تشريع أو تنفيذاً له أو بقرار من المحكمة المختصة؛ أعمال الجهات الخاضعة لرقابة البنك المركزي الأردني وفق ما يقرره، بما في ذلك نقل البيانات وتبادلها داخل المملكة أو خارجها؛ المعالجة التي تتم وفق النظام الصادر بمقتضى القانون؛ البحث العلمي أو التاريخي الذي لا يستهدف قراراً أو إجراءً بشأن شخص محدد؛ الأغراض الإحصائية أو متطلبات الأمن الوطني أو المصلحة العامة؛ والبيانات التي أتاحها الشخص المعني للجمهور. ويشترط النص أن تكون المعالجة «ضرورية» في حالات الأغراض الطبية، وحماية الحياة أو المصالح الحيوية، ومنع الجريمة أو كشفها أو ملاحقتها، والبحث العلمي أو التاريخي، والأغراض الإحصائية أو الأمن الوطني أو المصلحة العامة، وأن تكون «مطلوبة» لأغراض قيام الجهات الخاضعة لرقابة البنك المركزي بأعمالها.",
+      "summary_en": "Prior consent and informing the data subject are not needed in ten listed cases: processing by a competent public body to the extent its legal tasks require, or through its contractors where the contract carries all the obligations and conditions of the law and of the regulations and instructions issued under it; preventive medicine, medical diagnosis or healthcare by a licensed practitioner; protecting the data subject's life or vital interests; preventing or detecting a crime by a competent body, or prosecuting crimes; processing required or authorised by legislation, or done to implement it, or under a competent court decision; the business of entities supervised by the Central Bank of Jordan, as it determines, including transfer and exchange of data inside or outside Jordan; processing under the regulation issued under the law; scientific or historical research not aimed at a decision or action about a specific person; statistics, national security requirements or the public interest; and data the data subject made available to the public. The text makes the medical, life or vital-interest, crime, research, and statistics, national-security or public-interest cases conditional on the processing being 'necessary' for them, and the Central Bank case on the processing being 'required' for those entities to carry out their business.",
       "articles": [
         {
           "instrument": "law-24-2023",
@@ -155,7 +155,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "lawful_basis_consent",
@@ -196,8 +196,8 @@
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "يجيز نظام الإفصاح عن البيانات للمسؤول أن يفصح عن بيانات الشخص المعني للمعالج أو المتلقي أو للأشخاص المخولين لديهما، في حدود الصلاحيات المحددة لهم وبما يتناسب مع طبيعة عملهم، بشرط أن تتفق التدابير الأمنية والتقنية والتنظيمية المتخذة لديهم مع تعليمات التدابير الأمنية والتقنية والتنظيمية. هذه المادة لا تذكر موافقة الشخص المعني، في حين تشترط المادة 14 فقرة (أ) من القانون موافقته على نقل البيانات أو تبادلها بين المسؤول وأي شخص آخر بمن فيهم المتلقي؛ والنصان مذكوران هنا كما وردا دون توفيق بينهما. وعلى المسؤول، إذا أفصح عن بيانات شخصية بناءً على طلب الشخص المعني أو الوحدة أو القضاء أو أي جهة عامة بموجب التشريعات النافذة، أن يتأكد من عدم مخالفة أحكام النظام.",
-      "summary_en": "The Data Disclosure Regulation lets the controller disclose the data subject's data to the processor, the recipient or the persons they authorise, within the powers set for them and as their work requires, provided the security, technical and organisational measures they have in place comply with the security-measures instructions. That article does not mention the data subject's consent, whereas Article 14(A) of the law requires consent for transferring or exchanging data between the controller and any other person, including the recipient; both are stated here as printed and are not reconciled. When the controller discloses personal data at the request of the data subject, the Unit, the judiciary or any public body under legislation in force, it must make sure the Regulation is not breached.",
+      "summary_ar": "يجيز نظام الإفصاح عن البيانات للمسؤول أن يفصح عن بيانات الشخص المعني للمعالج أو المتلقي أو للأشخاص المخولين لديهما، في حدود الصلاحيات المحددة لهم وبما يتناسب مع طبيعة عملهم، بشرط أن تتفق التدابير الأمنية والتقنية والتنظيمية المتخذة لديهم مع تعليمات التدابير الأمنية والتقنية والتنظيمية. هذه المادة لا تذكر موافقة الشخص المعني، في حين تشترط المادة 14 فقرة (أ) من القانون موافقته على نقل البيانات وتبادلها بين المسؤول وأي شخص آخر بمن فيهم المتلقي؛ والنصان مذكوران هنا كما وردا دون توفيق بينهما. وعلى المسؤول، إذا أفصح عن بيانات شخصية بناءً على طلب الشخص المعني أو الوحدة أو القضاء أو أي جهة عامة بموجب التشريعات النافذة، أن يتأكد من عدم مخالفة أحكام النظام.",
+      "summary_en": "The Data Disclosure Regulation lets the controller disclose the data subject's data to the processor, the recipient or the persons they authorise, within the powers set for them and as their work requires, provided the security, technical and organisational measures they have in place comply with the security-measures instructions. That article does not mention the data subject's consent, whereas Article 14(A) of the law requires consent for transferring and exchanging data between the controller and any other person, including the recipient; both are stated here as printed and are not reconciled. When the controller discloses personal data at the request of the data subject, the Unit, the judiciary or any public body under legislation in force, it must make sure the Regulation is not breached.",
       "articles": [
         {
           "instrument": "reg-28-2025",
@@ -467,7 +467,7 @@
       "category": "registration_licensing",
       "status": "found",
       "summary_ar": "على المسؤول أن يدخل معلومات السجل صحيحة ومحدثة وغير ناقصة «من تاريخ إطلاق السجل»، مدعمة بالوثائق حيثما طُلبت. وإذا كان المسؤول غير أردني الجنسية فعليه تعبئة المعلومات وفق ما هو مطلوب في السجل. ولا تبين التعليمات كيف تُحسب مدة الثلاثين يوماً من بدء المعالجة الفعلية لمن كان يعالج البيانات قبل إطلاق السجل.",
-      "summary_en": "The controller must enter the register information correct, up to date and complete 'from the date the register is launched', supported by documents where the register asks for them. A controller who is not a Jordanian national fills in the information as the register requires. The instructions do not say how the 30 days from the start of actual processing are counted for a controller that was already processing before the register was launched.",
+      "summary_en": "The controller must enter the register information correct, up to date and complete 'from the date the register is launched', supported by documents wherever that is required. A controller who is not a Jordanian national fills in the information as the register requires. The instructions do not say how the 30 days from the start of actual processing are counted for a controller that was already processing before the register was launched.",
       "articles": [
         {
           "instrument": "instr-register",
@@ -476,6 +476,14 @@
         {
           "instrument": "instr-register",
           "article": "4(A)(2)"
+        },
+        {
+          "instrument": "instr-register",
+          "article": "5(B)"
+        },
+        {
+          "instrument": "instr-register",
+          "article": "4(A)"
         }
       ],
       "deadline": "From the date the register is launched",
@@ -484,7 +492,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -896,21 +904,21 @@
       "category": "security_measures",
       "status": "found",
       "summary_ar": "مع مراعاة المادة 14 من القانون، إذا تعاقد المعالج الرئيسي مع معالج آخر لنشاط معالجة معين، سرت على المعالج الآخر الالتزامات ذاتها التي يجب أن يتضمنها عقد المسؤول مع المعالج، ويجب الحصول على موافقة المسؤول الخطية و/أو الإلكترونية وإشعاره قبل إبرام هذا التعاقد وتمكينه من الاعتراض على جهة المعالجة متى كان ذلك ضرورياً.",
-      "summary_en": "Subject to Article 14 of the law, when the main processor contracts with another processor for a specific processing activity, the other processor is bound by the same obligations that the controller's contract with a processor must contain; the controller's written and/or electronic approval must be obtained, the controller must be notified before the contract is made, and it must be able to object to the processing party whenever that is necessary.",
+      "summary_en": "Subject to Article 14 of the law, when the main processor contracts with another processor for a specific processing activity, the other processor is bound by the same obligations that the controller's contract with a processor must contain; the controller's written and/or electronic approval must be obtained and the controller notified before those contracts are made, and it must be able to object to the processing party whenever that is necessary.",
       "articles": [
         {
           "instrument": "instr-security-measures-2025",
           "article": "8(C)"
         }
       ],
-      "deadline": "Controller's approval and notice before the contract with the other processor is made",
+      "deadline": "As printed in art. 8(C): approval obtained and the controller notified 'before those contracts are made'",
       "threshold": null,
       "applies_to": [
         "controller",
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
@@ -931,7 +939,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
