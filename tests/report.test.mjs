@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { scan } from '../skills/dpokit/scanner/scan.mjs';
 import { buildReport, loadPack } from '../skills/dpokit/report/build-report.mjs';
 import { loadCategories } from '../scripts/validate-laws.mjs';
+import { staleSamples } from '../scripts/update-sample.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const findings = scan(join(HERE, 'fixtures', 'shop'));
@@ -129,4 +130,8 @@ test('report shows changes since a previous scan', () => {
   const md = buildReport({ findings, packs: [], lang: 'en', previous });
   assert.match(md, /Third parties — new:\*\* `Stripe`/);
   assert.match(md, /Personal-data fields — no longer present:\*\* `old\.email`/);
+});
+
+test('the sample reports in docs/sample match what the tool produces today', () => {
+  assert.deepEqual(staleSamples(), [], 'run: npm run sample:write');
 });

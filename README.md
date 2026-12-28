@@ -24,6 +24,8 @@ It is a strong starting point, not the final answer. The decisions stay with the
 
 Run it again later and the report shows what changed since the last scan.
 
+To see the output before installing anything, read the sample report built from a made-up test project: [English](docs/sample/report.en.md), [Arabic](docs/sample/report.ar.md).
+
 ## Coverage
 
 A country is included only when its official legal text was retrieved and read. Countries whose text could not be retrieved are left out instead of being filled in from secondary sources.
