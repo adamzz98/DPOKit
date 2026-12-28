@@ -54,42 +54,132 @@
     {
       "question_en": "From which date does the one year for bringing operations into line run, given that the sixth issuing article of the Law counts it 'from the date these Regulations are issued' and the Regulations print only the gazette date of 1 November 2025 and a rule that they operate from the day after publication?",
       "question_ar": "من أي تاريخ تبدأ سنة توفيق الأوضاع، والمادة السادسة من مواد إصدار القانون تحسبها «من تاريخ صدور هذه اللائحة» بينما لا تطبع اللائحة إلا تاريخ عدد الوقائع المصرية (أول نوفمبر 2025) وحكم العمل بها من اليوم التالي لنشرها؟",
-      "articles": [{ "instrument": "law-151-2020", "article": "6", "note": "issuing article (مواد الإصدار)" }, { "instrument": "exec-reg-816-2025", "article": "2", "note": "issuing article (مواد الإصدار)" }]
+      "articles": [
+        {
+          "instrument": "law-151-2020",
+          "article": "6",
+          "note": "issuing article (مواد الإصدار)"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "2",
+          "note": "issuing article (مواد الإصدار)"
+        }
+      ]
     },
     {
       "question_en": "Is the data subject's consent required for every transfer of personal data abroad, as item 2 of part one of article 16 of the Regulations says, or only for a transfer to a country without the required level of protection, which is where article 15 of the Law mentions consent?",
       "question_ar": "هل تلزم موافقة الشخص المعني بالبيانات في كل نقل للبيانات الشخصية إلى الخارج كما يقول البند 2 من «أولاً» في المادة 16 من اللائحة، أم فقط عند النقل إلى دولة لا يتوافر فيها مستوى الحماية المطلوب، وهو الموضع الذي تذكر فيه المادة 15 من القانون الموافقة؟",
-      "articles": [{ "instrument": "law-151-2020", "article": "14" }, { "instrument": "law-151-2020", "article": "15" }, { "instrument": "exec-reg-816-2025", "article": "16" }]
+      "articles": [
+        {
+          "instrument": "law-151-2020",
+          "article": "14"
+        },
+        {
+          "instrument": "law-151-2020",
+          "article": "15"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "16"
+        }
+      ]
     },
     {
       "question_en": "May the data protection officer be an outside contractor or serve several entities, as articles 10 and 11 of the Regulations allow, when article 8 of the Law requires the legal representative to appoint a competent employee inside the entity's legal entity and staff structure?",
       "question_ar": "هل يجوز أن يكون مسؤول حماية البيانات الشخصية متعاقداً من خارج الكيان أو أن يعمل لدى أكثر من كيان كما تجيز المادتان 10 و11 من اللائحة، والمادة 8 من القانون توجب على الممثل القانوني أن يعين «موظفاً مختصاً» داخل كيانه القانوني وهيكله الوظيفي؟",
-      "articles": [{ "instrument": "law-151-2020", "article": "8" }, { "instrument": "exec-reg-816-2025", "article": "10" }, { "instrument": "exec-reg-816-2025", "article": "11" }]
+      "articles": [
+        {
+          "instrument": "law-151-2020",
+          "article": "8"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "10"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "11"
+        }
+      ]
     },
     {
       "question_en": "Does giving one's data to obtain a lawful service or transaction count as consent, as article 2 of the Regulations says, when article 2 of the Law requires the explicit consent of the data subject?",
       "question_ar": "هل يكفي تقديم الشخص الطبيعي بياناته للحصول على خدمة أو معاملة مشروعة ليُعد موافقة كما تقول المادة 2 من اللائحة، والمادة 2 من القانون تشترط «موافقة صريحة» من الشخص المعني بالبيانات؟",
-      "articles": [{ "instrument": "law-151-2020", "article": "2" }, { "instrument": "exec-reg-816-2025", "article": "2" }]
+      "articles": [
+        {
+          "instrument": "law-151-2020",
+          "article": "2"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "2"
+        }
+      ]
     },
     {
       "question_en": "Is the Center's time to decide a licence or permit application ninety days, as printed in article 27 of the Law, or 90 working days, as printed in articles 26 and 36 of the Regulations?",
       "question_ar": "هل مدة بت المركز في طلب الترخيص أو التصريح تسعون يوماً كما طُبع في المادة 27 من القانون، أم 90 يوم عمل كما طُبع في المادتين 26 و36 من اللائحة؟",
-      "articles": [{ "instrument": "law-151-2020", "article": "27" }, { "instrument": "exec-reg-816-2025", "article": "26" }, { "instrument": "exec-reg-816-2025", "article": "36" }]
+      "articles": [
+        {
+          "instrument": "law-151-2020",
+          "article": "27"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "26"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "36"
+        }
+      ]
     },
     {
       "question_en": "May a permit holder or a natural person handle sensitive personal data, when article 12 of the Law requires a 'licence', article 1 of the Law defines a licence as issued to a legal person, and article 14 of the Regulations says 'licence or permit'?",
       "question_ar": "هل يجوز لحامل تصريح أو لشخص طبيعي التعامل على البيانات الشخصية الحساسة، والمادة 12 من القانون تشترط «ترخيص»، والمادة 1 منه تعرّف الترخيص بأنه يصدر للشخص الاعتباري، والمادة 14 من اللائحة تذكر «ترخيص أو تصريح»؟",
-      "articles": [{ "instrument": "law-151-2020", "article": "1" }, { "instrument": "law-151-2020", "article": "12" }, { "instrument": "exec-reg-816-2025", "article": "14" }]
+      "articles": [
+        {
+          "instrument": "law-151-2020",
+          "article": "1"
+        },
+        {
+          "instrument": "law-151-2020",
+          "article": "12"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "14"
+        }
+      ]
     },
     {
       "question_en": "Whose consent is needed for the data of a child from 15 up to 18 years, when article 12 of the Law requires the guardian's consent for children's data without stating an age and the second paragraph of article 15 of the Regulations says the child or his guardian must submit 'the latter's consent'?",
       "question_ar": "موافقة مَن تلزم في بيانات الطفل من 15 سنة حتى 18 سنة، والمادة 12 من القانون تشترط موافقة ولي الأمر في بيانات الأطفال دون تحديد سن، والفقرة الثانية من المادة 15 من اللائحة تقول إن الطفل أو ولي أمره يلتزم بتقديم «موافقة الأخير»؟",
-      "articles": [{ "instrument": "law-151-2020", "article": "12" }, { "instrument": "exec-reg-816-2025", "article": "15" }]
+      "articles": [
+        {
+          "instrument": "law-151-2020",
+          "article": "12"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "15"
+        }
+      ]
     },
     {
       "question_en": "When a breach happens at a processor, must the controller, the processor or both report it to the Center and notify the data subject, given that article 7 of the Law and article 5 of the Regulations place the duty on the controller and the processor 'as the case may be'?",
       "question_ar": "إذا وقع الخرق أو الانتهاك لدى المعالج، فمن يلتزم بإبلاغ المركز وإخطار الشخص المعني بالبيانات: المتحكم أم المعالج أم كلاهما، والمادة 7 من القانون والمادة 5 من اللائحة تضعان الالتزام على المتحكم والمعالج «بحسب الأحوال»؟",
-      "articles": [{ "instrument": "law-151-2020", "article": "7" }, { "instrument": "exec-reg-816-2025", "article": "5" }]
+      "articles": [
+        {
+          "instrument": "law-151-2020",
+          "article": "7"
+        },
+        {
+          "instrument": "exec-reg-816-2025",
+          "article": "5"
+        }
+      ]
     }
   ],
   "notes_en": "Sources. Both texts are scans with no text layer and were read page by page as images. The law was read in full (31 pages) from a scan of the Official Gazette hosted by the Ministry of Communications and Information Technology. The Executive Regulations were read in full (41 pages, articles 1 to 41, printed pages 2 to 42 with no gap; the gazette cover page is not in the scan) from a scan of Al-Waqa'i al-Misriyya whose pages carry the Government Printing Authority's true-copy stamp. That scan is hosted on the website of a commercial vendor (alphavito.com), because the regulator's own file links required a login and other hosts refused access. The vendor-hosted copy was not compared with the regulator's copy. It was not checked whether Law 151 of 2020 was amended after 2020. The Center's decisions and guidelines were not read. Every entry in obligations.json that rests on the Regulations is kept separate from the entries that rest on the law, so the Regulations entries can be removed as a block if that source is not accepted. Article numbering. Each instrument has two series of articles that repeat the same numbers. Law 151/2020 has seven issuing articles (مواد الإصدار) and then the Law proper with its own articles 1 to 49. The Minister's decree has two issuing articles and then the Regulations with articles 1 to 41. In obligations.json the 'article' field holds the number only. A reference to an issuing article always has a note that begins 'issuing article (مواد الإصدار)'; a reference without that note is an article of the Law proper or of the Regulations. Only issuing articles 1, 2, 3 and 5 of the law are cited in entries; no entry cites an issuing article of the decree. Titles. The Arabic title given for the decree joins the gazette heading (the ministry's name, then 'قرار رقم 816 لسنة 2025 بإصدار اللائحة التنفيذية لقانون حماية البيانات الشخصية الصادر بالقانون رقم 151 لسنة 2020') with the issuing authority printed under it (the Minister of Communications and Information Technology); it is not printed as one line in that form. In force. The law was published on 15 July 2020 and its seventh issuing article says it operates after three months from the day following publication; the text prints no calendar date, so in_force_since is left null. For the Regulations, the gazette issue is dated 1 November 2025 and the second issuing article of the decree says they operate from the day following publication. The date 2025-11-02 is computed from those two facts; it is not printed in the text. The decree prints no date of signature. Transition. The sixth issuing article of the law says those subject to the law must bring themselves into line with the Law and its Executive Regulations within one year from the date the Regulations are issued (خلال سنة من تاريخ صدور هذه اللائحة). This is a general transition rule and not a licensing rule, so it is stated here and not as an entry in obligations.json. Neither text prints the date on which that year ends, and the Regulations have no transitional article. The only date printed on the copy of the Regulations is the gazette date. Computed, not printed: if the year is counted from the gazette date of 1 November 2025, it ends about 1 November 2026; a lawyer should confirm the date from which the year runs. Roles. Besides the controller and the processor the law uses a third role, the holder (الحائز), for some duties and offences; the applies_to field has no value for it, so the summaries name the holder where the text does. Figures. Amounts and periods printed in words were taken as printed. Figures printed only in digits in the Regulations were re-read on enlarged page images: 15 days (article 12), ages 15 and 18 (article 15), 90 working days (articles 26 and 36), 90 days without the word 'working' (article 38), 50% (article 27), 10% and 25% (article 29), 1000 and 500 pounds (article 31) and the fee-exempt bands (articles 19 and 20). The law's own period for deciding a licence application is ninety days, printed in words (article 27 of the law). The other rows of the fee tables are not transcribed in this pack. Two things in the article 19 fee table of the Regulations look like drafting slips and are reported as printed: the note for more than five million records gives the yearly legal maximum as '666,666 thousand' with a total of 2 million pounds over the three years; and the bands from 101 thousand to 1 million records print fees of 200 to 1000 pounds, while the bands just above 1 million records start at 5 thousand pounds. Wording reported as printed. Article 12 of the law requires a 'licence' for sensitive data and addresses natural and legal persons, although article 1 defines a licence as issued to a legal person; article 14 of the Regulations says 'licence or permit'. Article 10 of the law (requests to make data available) says the request comes from 'a person with standing' or under 'a legal basis' and does not name the data subject. The second paragraph of article 15 of the Regulations (children from 15 up to 18 years) is unclear as printed, so that entry is left unverified.",
