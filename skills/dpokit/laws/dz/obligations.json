@@ -171,8 +171,8 @@
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "الحقوق في معالجات الباب الخامس مكرر (الوقاية من الجرائم والتحري والمتابعة الجزائية وتنفيذ العقوبات). يستفيد الشخص المعني من حق الإعلام (المطات الثلاث من الفقرة الأولى من المادة 32) وحق الولوج (المادة 34) وحق التصحيح (المادة 35). يمكن تقييد هذه الحقوق أو رفضها أو تأخيرها كلياً أو جزئياً إذا كان ذلك ضرورياً ومتناسباً، لتجنب عرقلة التحريات أو التحقيقات أو الإجراءات الرسمية أو القضائية، أو عرقلة تدابير الوقاية من الجرائم أو الكشف عنها أو المتابعات الجزائية أو تنفيذ العقوبات، أو لحماية الأمن العام أو الأمن الوطني، أو لحماية حقوق وحريات الآخرين. في هذه الحالات يبلّغ المسؤول عن المعالجة الشخص المعني، في أحسن الآجال، كتابياً أو إلكترونياً، بالرفض أو التقييد أو التأخير وبأسبابه وبحقه في التظلم أمام السلطة الوطنية أو اللجوء إلى القضاء. يمكن للشخص المعني ممارسة حقوقه عن طريق السلطة الوطنية، وعلى المسؤول عن المعالجة إعلامه بهذه الإمكانية.",
-      "summary_en": "Rights in Title V bis processing (crime prevention, investigation, prosecution and enforcement of sentences). The data subject has the right to information (the three items of the first paragraph of art. 32), access (art. 34) and rectification (art. 35). These rights may be restricted, refused or delayed, in whole or in part, where necessary and proportionate, to avoid obstructing official or judicial investigations, inquiries or proceedings, or the prevention, detection, investigation or prosecution of offences or the enforcement of sentences, to protect public or national security, or to protect the rights and freedoms of others. In those cases the controller informs the data subject as soon as possible, in writing or electronically, of the refusal, restriction or delay, the reasons, and the right to complain to the national authority or go to court. The data subject may exercise these rights through the national authority, and the controller must tell them of that possibility.",
+      "summary_ar": "الحقوق في معالجات الباب الخامس مكرر (الوقاية من الجرائم والتحري والمتابعة الجزائية وتنفيذ العقوبات). يستفيد الشخص المعني من حق الإعلام (المطات الثلاث من الفقرة الأولى من المادة 32) وحق الولوج (المادة 34) وحق التصحيح (المادة 35). يمكن تقييد هذه الحقوق أو رفضها أو تأخيرها كلياً أو جزئياً إذا كان ذلك ضرورياً ومتناسباً مع مراعاة الحقوق والحريات الأساسية والمصالح المشروعة للشخص المعني، لتجنب عرقلة التحريات أو التحقيقات أو الإجراءات الرسمية أو القضائية، أو عرقلة تدابير الوقاية من الجرائم أو الكشف عنها أو المتابعات الجزائية أو تنفيذ العقوبات، أو لحماية الأمن العام أو الأمن الوطني، أو لحماية حقوق وحريات الآخرين. في هذه الحالات يبلّغ المسؤول عن المعالجة الشخص المعني، في أحسن الآجال، كتابياً أو إلكترونياً، بالرفض أو التقييد أو التأخير وبأسبابه وبحقه في التظلم أمام السلطة الوطنية أو اللجوء إلى القضاء. يمكن للشخص المعني ممارسة حقوقه عن طريق السلطة الوطنية، وعلى المسؤول عن المعالجة إعلامه بهذه الإمكانية.",
+      "summary_en": "Rights in Title V bis processing (crime prevention, investigation, prosecution and enforcement of sentences). The data subject has the right to information (the three items of the first paragraph of art. 32), access (art. 34) and rectification (art. 35). These rights may be restricted, refused or delayed, in whole or in part, where necessary and proportionate, having regard to the data subject's fundamental rights and freedoms and legitimate interests, to avoid obstructing official or judicial investigations, inquiries or proceedings, or the prevention, detection, investigation or prosecution of offences or the enforcement of sentences, to protect public or national security, or to protect the rights and freedoms of others. In those cases the controller informs the data subject as soon as possible, in writing or electronically, of the refusal, restriction or delay, the reasons, and the right to complain to the national authority or go to court. The data subject may exercise these rights through the national authority, and the controller must tell them of that possibility.",
       "articles": [
         {
           "instrument": "law-18-07",
@@ -193,7 +193,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
@@ -343,8 +343,8 @@
     {
       "category": "breach_notification",
       "status": "found",
-      "summary_ar": "الإخطار خلال خمسة أيام (ورد في الباب الخامس مكرر الخاص بالمعالجة لأغراض الوقاية من الجرائم والتحري والمتابعة الجزائية وتنفيذ العقوبات، ولا يذكر النص صراحة هل يشمل غير ذلك من المسؤولين عن المعالجة). يُعرَّف انتهاك المعطيات ذات الطابع الشخصي بأنه كل خرق للأمن يؤدي، بصفة عرضية أو غير قانونية، إلى إتلاف المعطيات المنقولة أو المخزنة أو المعالجة أو ضياعها أو تغييرها أو الكشف عنها أو الوصول إليها دون ترخيص. عند حدوث مثل هذا الخرق يخطر المسؤول عن المعالجة السلطة الوطنية في أجل لا يتجاوز خمسة أيام من علمه به، وإذا تم الإخطار بعد هذا الأجل يذكر أسباب التأخير. يخطر المعالج من الباطن المسؤول عن المعالجة فور علمه بالخرق. يتضمن الإخطار على الأقل: وصف طبيعة الخرق، ووصف عواقبه المحتملة، ووصف التدابير المتخذة أو المقترحة لتخفيف آثاره؛ ويمكن تبليغ هذه المعلومات تدريجياً إذا تعذر تقديمها دفعة واحدة. يوثق المسؤول عن المعالجة كل الخروقات وآثارها والإجراءات التصحيحية بما يمكّن السلطة الوطنية من التحقق. إذا كان من المحتمل أن يسبب الخرق مخاطر عالية على حقوق وحريات الأشخاص الطبيعيين، يخطر المسؤول عن المعالجة الشخص المعني بعبارات بسيطة وواضحة مع وصف العواقب وبيانات الاتصال به؛ ويمكن تأخير هذا الإخطار أو تقييده أو عدم إجرائه إذا كان ذلك ضرورياً ومتناسباً، مثلاً لتجنب عرقلة التحريات أو لحماية الأمن الوطني.",
-      "summary_en": "Five-day notification (placed in Title V bis on processing for crime prevention, investigation, prosecution and enforcement of sentences; the text does not say expressly whether it reaches other controllers). A personal data breach is defined as a security breach that leads, accidentally or unlawfully, to destruction, loss, alteration, or unauthorised disclosure of or access to data that is transmitted, stored or otherwise processed. In the event of such a breach, the controller informs the national authority no later than five days after becoming aware of it; a notification made after that period states the reasons for the delay. The processor informs the controller as soon as it becomes aware of the breach. The notification contains at least: the nature of the breach, its possible consequences, and the measures taken or proposed to reduce any negative effects; the information may be supplied in stages if it cannot all be given at once. The controller documents every breach, its effects and the corrective measures, in a way that lets the national authority check compliance. Where the breach is likely to cause a high risk to the rights and freedoms of natural persons, the controller notifies the data subject in simple and clear terms, with a description of the consequences and the controller's contact details; that notice may be delayed, limited or omitted where necessary and proportionate, for example to avoid obstructing investigations or to protect national security.",
+      "summary_ar": "الإخطار خلال خمسة أيام (ورد في الباب الخامس مكرر الخاص بالمعالجة لأغراض الوقاية من الجرائم والتحري والمتابعة الجزائية وتنفيذ العقوبات، ولا يذكر النص صراحة هل يشمل غير ذلك من المسؤولين عن المعالجة). يُعرَّف انتهاك المعطيات ذات الطابع الشخصي بأنه كل خرق للأمن يؤدي، بصفة عرضية أو غير قانونية، إلى إتلاف المعطيات المنقولة أو المخزنة أو المعالجة أو ضياعها أو تغييرها أو الكشف عنها أو الوصول إليها دون ترخيص. عند حدوث مثل هذا الخرق يخطر المسؤول عن المعالجة السلطة الوطنية في أجل لا يتجاوز خمسة أيام من علمه به، وإذا تم الإخطار بعد هذا الأجل يذكر أسباب التأخير. يخطر المعالج من الباطن المسؤول عن المعالجة فور علمه بالخرق. يتضمن الإخطار على الأقل: وصف طبيعة الخرق، ووصف عواقبه المحتملة، ووصف التدابير المتخذة أو المقترحة لتخفيف آثاره؛ ويمكن تبليغ هذه المعلومات تدريجياً إذا تعذر تقديمها دفعة واحدة. يوثق المسؤول عن المعالجة كل الخروقات وآثارها والإجراءات التصحيحية بما يمكّن السلطة الوطنية من التحقق. إذا كان من المحتمل أن يسبب الخرق مخاطر عالية على حقوق وحريات الأشخاص الطبيعيين، يخطر المسؤول عن المعالجة الشخص المعني بعبارات بسيطة وواضحة مع وصف العواقب وبيانات الاتصال به؛ ويمكن تأخير هذا الإخطار أو تقييده أو عدم إجرائه إذا كان ذلك ضرورياً ومتناسباً، لتجنب عرقلة تدابير الوقاية من الجرائم أو الكشف عنها أو التحريات أو التحقيقات أو المتابعات الجزائية أو تنفيذ العقوبات، أو لحماية الأمن الوطني أو الأمن العمومي أو حقوق وحريات الأشخاص.",
+      "summary_en": "Five-day notification (placed in Title V bis on processing for crime prevention, investigation, prosecution and enforcement of sentences; the text does not say expressly whether it reaches other controllers). A personal data breach is defined as a security breach that leads, accidentally or unlawfully, to destruction, loss, alteration, or unauthorised disclosure of or access to data that is transmitted, stored or otherwise processed. In the event of such a breach, the controller informs the national authority no later than five days after becoming aware of it; a notification made after that period states the reasons for the delay. The processor informs the controller as soon as it becomes aware of the breach. The notification contains at least: the nature of the breach, its possible consequences, and the measures taken or proposed to reduce any negative effects; the information may be supplied in stages if it cannot all be given at once. The controller documents every breach, its effects and the corrective measures, in a way that lets the national authority check compliance. Where the breach is likely to cause a high risk to the rights and freedoms of natural persons, the controller notifies the data subject in simple and clear terms, with a description of the consequences and the controller's contact details; that notice may be delayed, limited or omitted where necessary and proportionate, to avoid obstructing the prevention, detection, investigation or prosecution of offences or the enforcement of sentences, or to protect national security, public safety or the rights and freedoms of persons.",
       "articles": [
         {
           "instrument": "law-18-07",
@@ -374,13 +374,13 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "cross_border_transfer",
       "status": "found",
-      "summary_ar": "لا يجوز للمسؤول عن المعالجة نقل المعطيات ذات الطابع الشخصي إلى دولة أجنبية إلا بترخيص من السلطة الوطنية وإذا كانت هذه الدولة تضمن مستوى حماية كافياً للحياة الخاصة والحريات والحقوق الأساسية. تقدّر السلطة الوطنية كفاية الحماية بالنظر خصوصاً إلى الأحكام القانونية المعمول بها في تلك الدولة وتدابير الأمن المطبقة فيها وخصائص المعالجة مثل غاياتها ومدتها وطبيعة المعطيات ومصدرها ووجهتها. يُمنع في كل الأحوال إرسال أو نقل المعطيات إلى بلد أجنبي إذا كان ذلك قد يمس بالأمن العمومي أو بالمصالح الحيوية للدولة. استثناءً، يمكن النقل إلى دولة لا تستوفي هذه الشروط: بالموافقة الصريحة للشخص المعني؛ أو إذا كان النقل ضرورياً لحماية حياته، أو للمحافظة على المصلحة العامة، أو لإثبات حق أو ممارسته أو الدفاع عنه أمام القضاء، أو لتنفيذ عقد بينه وبين المسؤول عن المعالجة أو إجراءات سابقة للعقد، أو لإبرام أو تنفيذ عقد لمصلحته بين المسؤول عن المعالجة والغير، أو لتنفيذ إجراء تعاون قضائي دولي، أو للوقاية من إصابات مرضية أو تشخيصها أو معالجتها؛ أو تطبيقاً لاتفاق ثنائي أو متعدد الأطراف تكون الجزائر طرفاً فيه؛ أو بترخيص من السلطة الوطنية إذا كانت المعالجة مطابقة للمادة 2.",
-      "summary_en": "A controller may transfer personal data to a foreign state only with the national authority's authorisation and only if that state ensures a sufficient level of protection of privacy and of fundamental rights and freedoms. The authority assesses sufficiency in light of, in particular, the law in force in that state, the security measures applied there, and features of the processing such as its purposes and duration and the nature, origin and destination of the data. Communicating or transferring data to a foreign country is prohibited in all cases where it could harm public security or the vital interests of the State. By way of exception, data may go to a state that does not meet these conditions: with the data subject's express consent; where the transfer is necessary to protect the person's life, to preserve the public interest, to establish, exercise or defend a legal claim, to perform a contract between the person and the controller or pre-contract steps, to conclude or perform a contract in the person's interest between the controller and a third party, to carry out international judicial assistance, or to prevent, diagnose or treat medical conditions; under a bilateral or multilateral agreement to which Algeria is party; or with the authority's authorisation where the processing complies with art. 2.",
+      "summary_ar": "لا يجوز للمسؤول عن المعالجة نقل المعطيات ذات الطابع الشخصي إلى دولة أجنبية إلا بترخيص من السلطة الوطنية وإذا كانت هذه الدولة تضمن مستوى حماية كافياً للحياة الخاصة والحريات والحقوق الأساسية. تقدّر السلطة الوطنية كفاية الحماية بالنظر خصوصاً إلى الأحكام القانونية المعمول بها في تلك الدولة وتدابير الأمن المطبقة فيها وخصائص المعالجة مثل غاياتها ومدتها وطبيعة المعطيات ومصدرها ووجهتها. يُمنع في كل الأحوال إرسال أو نقل المعطيات إلى بلد أجنبي إذا كان ذلك قد يمس بالأمن العمومي أو بالمصالح الحيوية للدولة. استثناءً، يمكن النقل إلى دولة لا تستوفي هذه الشروط: بالموافقة الصريحة للشخص المعني؛ أو إذا كان النقل ضرورياً لحماية حياته، أو للمحافظة على المصلحة العامة، أو لإثبات حق أو ممارسته أو الدفاع عنه أمام القضاء، أو لتنفيذ عقد بينه وبين المسؤول عن المعالجة أو إجراءات سابقة للعقد اتُّخذت بطلبه، أو لإبرام أو تنفيذ عقد لمصلحته بين المسؤول عن المعالجة والغير، أو لتنفيذ إجراء تعاون قضائي دولي، أو للوقاية من إصابات مرضية أو تشخيصها أو معالجتها؛ أو تطبيقاً لاتفاق ثنائي أو متعدد الأطراف تكون الجزائر طرفاً فيه؛ أو بترخيص من السلطة الوطنية إذا كانت المعالجة مطابقة للمادة 2.",
+      "summary_en": "A controller may transfer personal data to a foreign state only with the national authority's authorisation and only if that state ensures a sufficient level of protection of privacy and of fundamental rights and freedoms. The authority assesses sufficiency in light of, in particular, the law in force in that state, the security measures applied there, and features of the processing such as its purposes and duration and the nature, origin and destination of the data. Communicating or transferring data to a foreign country is prohibited in all cases where it could harm public security or the vital interests of the State. By way of exception, data may go to a state that does not meet these conditions: with the data subject's express consent; where the transfer is necessary to protect the person's life, to preserve the public interest, to establish, exercise or defend a legal claim, to perform a contract between the person and the controller or pre-contract steps taken at the person's request, to conclude or perform a contract in the person's interest between the controller and a third party, to carry out international judicial assistance, or to prevent, diagnose or treat medical conditions; under a bilateral or multilateral agreement to which Algeria is party; or with the authority's authorisation where the processing complies with art. 2.",
       "articles": [
         {
           "instrument": "law-18-07",
@@ -398,7 +398,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "cross_border_transfer",
@@ -423,13 +423,13 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "retention",
       "status": "found",
-      "summary_ar": "لا يحدد القانون مدة حفظ بالأرقام. تُحفظ المعطيات في شكل يسمح بالتعرف على الأشخاص المعنيين خلال مدة لا تتجاوز المدة اللازمة لإنجاز الغايات التي جُمعت أو عولجت من أجلها. يمكن للسلطة الوطنية، بطلب من المسؤول عن المعالجة وعند وجود مصلحة مشروعة، أن ترخص بحفظ المعطيات بعد هذه المدة لغايات تاريخية أو إحصائية أو علمية. يجب ذكر مدة الحفظ في التصريح، ويذكر سجل نشاطات المعالجة، قدر المستطاع، الآجال المحددة لمسح المعطيات. يعاقب القانون بغرامة من 200.000 دج إلى 500.000 دج كل من يحتفظ بالمعطيات بعد المدة المنصوص عليها في التشريع المعمول به أو الواردة في التصريح أو الترخيص.",
-      "summary_en": "The law sets no retention period in figures. Data is kept in a form that allows data subjects to be identified for no longer than is needed for the purposes for which it was collected or processed. On the controller's request and where there is a legitimate interest, the national authority may authorise keeping data beyond that period for historical, statistical or scientific purposes. The retention period must be stated in the declaration, and the register of processing activities states, as far as possible, the time limits set for erasing the data. Keeping data beyond the period laid down in the legislation in force or stated in the declaration or authorisation is punishable by a fine of 200,000 DA to 500,000 DA.",
+      "summary_ar": "لا يحدد القانون مدة حفظ بالأرقام. تُحفظ المعطيات في شكل يسمح بالتعرف على الأشخاص المعنيين خلال مدة لا تتجاوز المدة اللازمة لإنجاز الغايات التي جُمعت أو عولجت من أجلها (هكذا في الطبعة الفرنسية؛ النص العربي: «تم جمعها ومعالجتها»). يمكن للسلطة الوطنية، بطلب من المسؤول عن المعالجة وعند وجود مصلحة مشروعة، أن ترخص بحفظ المعطيات بعد هذه المدة لغايات تاريخية أو إحصائية أو علمية. يجب ذكر مدة الحفظ في التصريح، ويذكر سجل نشاطات المعالجة، قدر المستطاع، الآجال المحددة لمسح المعطيات. يعاقب القانون بغرامة من 200.000 دج إلى 500.000 دج كل من يحتفظ بالمعطيات بعد المدة المنصوص عليها في التشريع المعمول به أو الواردة في التصريح أو الترخيص.",
+      "summary_en": "The law sets no retention period in figures. Data is kept in a form that allows data subjects to be identified for no longer than is needed for the purposes for which it was collected or processed (French edition; the Arabic original says 'collected and processed'). On the controller's request and where there is a legitimate interest, the national authority may authorise keeping data beyond that period for historical, statistical or scientific purposes. The retention period must be stated in the declaration, and the register of processing activities states, as far as possible, the time limits set for erasing the data. Keeping data beyond the period laid down in the legislation in force or stated in the declaration or authorisation is punishable by a fine of 200,000 DA to 500,000 DA.",
       "articles": [
         {
           "instrument": "law-18-07",
@@ -456,7 +456,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "sensitive_data",
@@ -485,7 +485,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "sensitive_data",
@@ -524,12 +524,17 @@
     {
       "category": "children_data",
       "status": "found",
-      "summary_ar": "لا تجوز معالجة المعطيات ذات الطابع الشخصي المتعلقة بطفل إلا بعد الحصول على موافقة ممثله الشرعي أو، عند الاقتضاء، بترخيص من القاضي المختص. يمكن للقاضي أن يأمر بالمعالجة حتى دون موافقة الممثل الشرعي إذا اقتضت ذلك المصلحة الفضلى للطفل، وله أن يتراجع عن ترخيصه في أي وقت. لا يحدد النص سن الطفل.",
-      "summary_en": "Personal data concerning a child may be processed only after obtaining the consent of the child's legal representative or, where applicable, the authorisation of the competent judge. The judge may order the processing even without the legal representative's consent where the child's best interests require it, and may withdraw the authorisation at any time. The text does not state the age of a child.",
+      "summary_ar": "لا تجوز معالجة المعطيات ذات الطابع الشخصي المتعلقة بطفل إلا بعد الحصول على موافقة ممثله الشرعي أو، عند الاقتضاء، بترخيص من القاضي المختص. يمكن للقاضي أن يأمر بالمعالجة حتى دون موافقة الممثل الشرعي إذا اقتضت ذلك المصلحة الفضلى للطفل، وله أن يتراجع عن ترخيصه في أي وقت. لا يحدد النص سن الطفل. وبموجب المادة 45 مكرر (القانون 25-11) لا تُشترط الموافقة المسبقة في معالجات الباب الخامس مكرر، بغض النظر عن المادتين 7 و8.",
+      "summary_en": "Personal data concerning a child may be processed only after obtaining the consent of the child's legal representative or, where applicable, the authorisation of the competent judge. The judge may order the processing even without the legal representative's consent where the child's best interests require it, and may withdraw the authorisation at any time. The text does not state the age of a child. Under art. 45 bis (Law 25-11), prior consent is not required for Title V bis processing, notwithstanding arts. 7 and 8.",
       "articles": [
         {
           "instrument": "law-18-07",
           "article": "8"
+        },
+        {
+          "instrument": "law-18-07",
+          "article": "45 bis",
+          "note": "inserted by art. 6 of Law 25-11"
         }
       ],
       "deadline": null,
@@ -538,7 +543,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "direct_marketing",
@@ -597,7 +602,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "records_of_processing",
@@ -720,13 +725,13 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
       "status": "found",
-      "summary_ar": "التدابير الإدارية. عدم احترام المسؤول عن المعالجة لأحكام القانون يعرّضه لتدابير تتخذها السلطة الوطنية: الإنذار، الإعذار، السحب المؤقت لمدة لا تتجاوز سنة أو السحب النهائي لوصل التصريح أو للترخيص، والغرامة. تصدر السلطة الوطنية غرامة قدرها 500.000 دج ضد كل مسؤول عن المعالجة يرفض دون سبب مشروع حقوق الإعلام أو الولوج أو التصحيح أو الاعتراض (المواد 32 و34 و35 و36)، أو لا يقوم بالتبليغ المنصوص عليه في المواد 4 و14 و16؛ وفي حالة العود تطبق العقوبات الجزائية المنصوص عليها في المادة 64. قرارات السلطة الوطنية قابلة للطعن أمام مجلس الدولة. يمكن للسلطة الوطنية أن تسحب دون تأخير وصل التصريح أو الترخيص إذا تبيّن أن المعالجة تمس بالأمن الوطني أو تنافي الأخلاق والآداب العامة. لم يضف تعديل 2025 جزاءً خاصاً بواجبات مندوب حماية المعطيات أو السجل أو الإخطار بالخرق خلال خمسة أيام.",
-      "summary_en": "Administrative measures. A controller that does not observe the law is exposed to measures taken by the national authority: warning, formal notice, provisional withdrawal for up to one year or permanent withdrawal of the declaration receipt or the authorisation, and a fine. The authority imposes a fine of 500,000 DA on any controller that refuses, without legitimate reason, the rights of information, access, rectification or objection (arts. 32, 34, 35 and 36), or that does not make the notification required by arts. 4, 14 and 16; on a repeat, the criminal penalties of art. 64 apply. The authority's decisions can be challenged before the Conseil d'Etat. The authority may withdraw the declaration receipt or the authorisation without delay where the processing turns out to harm national security or to be contrary to morality. The 2025 amendment added no specific sanction for the data protection officer, register or five-day breach notification duties.",
+      "summary_ar": "التدابير الإدارية. عدم احترام المسؤول عن المعالجة لأحكام القانون يعرّضه لتدابير تتخذها السلطة الوطنية: الإنذار، الإعذار، السحب المؤقت لمدة لا تتجاوز سنة أو السحب النهائي لوصل التصريح أو للترخيص، والغرامة. تصدر السلطة الوطنية غرامة قدرها 500.000 دج ضد كل مسؤول عن المعالجة يرفض دون سبب مشروع حقوق الإعلام أو الولوج أو التصحيح أو الاعتراض (المواد 32 و34 و35 و36)، أو لا يقوم بالتبليغ المنصوص عليه في المواد 4 و14 و16؛ وفي حالة العود تطبق العقوبات الجزائية المنصوص عليها في المادة 64. قرارات السلطة الوطنية قابلة للطعن أمام مجلس الدولة. يمكن للسلطة الوطنية أن تسحب دون تأخير وصل التصريح أو الترخيص إذا تبيّن أن المعالجة تمس بالأمن الوطني أو تنافي الأخلاق أو الآداب العامة (الطبعة الفرنسية: «و»). لم يضف تعديل 2025 جزاءً خاصاً بواجبات مندوب حماية المعطيات أو السجل أو الإخطار بالخرق خلال خمسة أيام.",
+      "summary_en": "Administrative measures. A controller that does not observe the law is exposed to measures taken by the national authority: warning, formal notice, provisional withdrawal for up to one year or permanent withdrawal of the declaration receipt or the authorisation, and a fine. The authority imposes a fine of 500,000 DA on any controller that refuses, without legitimate reason, the rights of information, access, rectification or objection (arts. 32, 34, 35 and 36), or that does not make the notification required by arts. 4, 14 and 16; on a repeat, the criminal penalties of art. 64 apply. The authority's decisions can be challenged before the Conseil d'Etat. The authority may withdraw the declaration receipt or the authorisation without delay where the processing turns out to harm national security or to be contrary to morals or public decency (Arabic 'or'; French 'and'). The 2025 amendment added no specific sanction for the data protection officer, register or five-day breach notification duties.",
       "articles": [
         {
           "instrument": "law-18-07",
@@ -748,7 +753,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "penalties",
