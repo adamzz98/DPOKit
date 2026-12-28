@@ -34,7 +34,7 @@
         "processor"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "scope",
@@ -199,13 +199,13 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "لصاحب البيانات: أن يعلم بأنواع البيانات المعالجة وسندها القانوني وغرضها ومدة حفظها والقرارات المتخذة بالمعالجة المؤتمتة ومنها التنميط؛ أن يصل إلى بياناته ويحصل عليها بشكل منظم يمكن قراءته آلياً؛ أن يطلب تحديثها أو تعديلها أو تصحيحها مع إثبات صحة طلبه؛ أن يطلب تقييد المعالجة؛ أن يطلب الحذف وفق المادة 15؛ أن تُنقل بياناته أو تُنسخ إلى متحكم آخر أو متلقي بيانات بطريقة آمنة ومقروءة آلياً؛ ألا يخضع لقرارات ذات آثار قانونية مبنية على المعالجة المؤتمتة ومنها التنميط؛ وأن يعلم بأي اختراق لبياناته. على المتحكم توفير وسائل ممارسة هذه الحقوق دون تبعات تعاقدية أو مالية، عدا تكلفة الحصول على البيانات التي تُحدَّد بموافقة الهيئة، وله طلب معلومات إضافية للتحقق من الهوية. قبل بدء المعالجة يُعلِم المتحكم صاحب البيانات، بصورة واضحة ومختصرة ورقياً أو إلكترونياً، بـ: معلومات المتحكم؛ اسم مسؤول حماية البيانات ووسيلة الاتصال به إن وُجد؛ الغرض والسند القانوني؛ حقوقه؛ المعالجة المؤتمتة إن استُخدمت؛ الجهات المشاركة في المعالجة؛ معلومات متلقي البيانات عند النقل أو التبادل؛ ومصدر البيانات إن لم تؤخذ منه. تجوز القرارات المؤتمتة تنفيذاً لعقد بين صاحب البيانات والمتحكم، أو إذا أجازها تشريع خاص، أو بموافقته، مع اتخاذ الضمانات اللازمة. المعالجة المستندة إلى تحقيقات النيابة العامة مستثناة من حق العلم ومن الإعلام المسبق. لا يحدد النص مهلة للرد على طلبات الوصول أو التصحيح أو التقييد أو النقل.",
-      "summary_en": "The data subject has the right: to be told the types of data processed, the legal basis, the purpose, the retention period and any decisions taken by automated processing, including profiling; to access their data and receive it in a structured, machine-readable form; to have it updated, amended or corrected, on showing the request is right; to have processing restricted; to deletion under art. 15; to have their data moved or copied to another controller or data recipient in a secure, machine-readable way; not to be subject to decisions with legal effects that are based on automated processing, including profiling; and to be told of any breach of their data. The controller must provide the means to exercise these rights with no contractual or financial consequences, apart from the cost of obtaining the data, which is set with the Authority's approval, and may ask for more information to verify identity. Before processing starts, the controller must tell the data subject, clearly and briefly, on paper or electronically: the controller's details; the data protection officer's name and contact details, if there is one; the purpose and legal basis; the data subject's rights; any automated processing; any parties taking part in the processing; the recipient's details where data is transferred or exchanged; and the source of data not obtained from the data subject. Automated decisions are allowed to perform a contract between the data subject and the controller, where special legislation permits, or with the data subject's consent, with the necessary safeguards. Processing based on Public Prosecution investigations is exempt from the right to be told and from the prior notice. The text sets no time limit for answering access, correction, restriction or portability requests.",
+      "summary_ar": "لصاحب البيانات: أن يعلم بأنواع البيانات المعالجة وسندها القانوني وغرضها ومدة حفظها والقرارات المتخذة بالمعالجة المؤتمتة ومنها التنميط؛ أن يصل إلى بياناته ويحصل عليها بشكل منظم يمكن قراءته آلياً؛ أن يطلب تحديثها أو تعديلها أو تصحيحها مع إثبات صحة طلبه؛ أن يطلب تقييد المعالجة؛ أن يطلب الحذف وفق المادة 15؛ أن تُنقل بياناته أو تُنسخ إلى متحكم آخر أو متلقي بيانات بطريقة آمنة ومقروءة آلياً؛ ألا يخضع لقرارات ذات آثار قانونية مبنية على المعالجة المؤتمتة ومنها التنميط؛ وأن يعلم بأي اختراق لبياناته. على المتحكم توفير وسائل ممارسة هذه الحقوق دون تبعات تعاقدية أو مالية، عدا تكلفة الحصول على البيانات التي تُحدَّد بموافقة الهيئة، وله طلب معلومات إضافية للتحقق من الهوية. قبل بدء المعالجة يُعلِم المتحكم صاحب البيانات، بصورة واضحة ومختصرة ورقياً أو إلكترونياً، بـ: معلومات المتحكم؛ اسم مسؤول حماية البيانات ووسيلة الاتصال به إن وُجد؛ الغرض والسند القانوني؛ حقوقه؛ المعالجة المؤتمتة إن استُخدمت؛ الجهات المشاركة في المعالجة؛ معلومات متلقي البيانات عند النقل أو التبادل؛ ومصدر البيانات إن لم تؤخذ منه. تجوز القرارات المؤتمتة تنفيذاً لعقد بين صاحب البيانات والمتحكم، أو إذا أجازها تشريع خاص، أو بموافقته، مع اتخاذ الضمانات اللازمة. المعالجة المستندة إلى تحقيقات النيابة العامة مستثناة من حق العلم الوارد في البند (أ) فقط، لا من حق العلم بالاختراق، ومن الإعلام المسبق. لا يحدد النص مهلة للرد على طلبات الوصول أو التصحيح أو التقييد أو النقل.",
+      "summary_en": "The data subject has the right: to be told the types of data processed, the legal basis, the purpose, the retention period and any decisions taken by automated processing, including profiling; to access their data and receive it in a structured, machine-readable form; to have it updated, amended or corrected, on showing the request is right; to have processing restricted; to deletion under art. 15; to have their data moved or copied to another controller or data recipient in a secure, machine-readable way; not to be subject to decisions with legal effects that are based on automated processing, including profiling; and to be told of any breach of their data. The controller must provide the means to exercise these rights with no contractual or financial consequences, apart from the cost of obtaining the data, which is set with the Authority's approval, and may ask for more information to verify identity. Before processing starts, the controller must tell the data subject, clearly and briefly, on paper or electronically: the controller's details; the data protection officer's name and contact details, if there is one; the purpose and legal basis; the data subject's rights; any automated processing; any parties taking part in the processing; the recipient's details where data is transferred or exchanged; and the source of data not obtained from the data subject. Automated decisions are allowed to perform a contract between the data subject and the controller, where special legislation permits, or with the data subject's consent, with the necessary safeguards. Processing based on Public Prosecution investigations is exempt from the right to be told in item (أ) only (not the right to be told of a breach) and from the prior notice. The text sets no time limit for answering access, correction, restriction or portability requests.",
       "articles": [
         {
           "instrument": "decree-law-24-2026",
@@ -227,13 +227,13 @@
         "data_subject"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "الحق في الحذف. مع مراعاة مدد الحفظ المقررة في تشريعات أخرى نافذة، لصاحب البيانات أن يطلب من المتحكم حذف بياناته كاملة من الأنظمة أو قاعدة البيانات إذا زال الغرض أو الصفة المشروعة للمعالجة، أو سُحبت الموافقة أو عُدّلت، أو جرت المعالجة خلافاً للقرار بقانون. ينفذ المتحكم الطلب خلال 7 أيام من تاريخه ويبلغ متلقي البيانات به فوراً، وينفذه متلقي البيانات خلال 7 أيام من تبلّغه من المتحكم. لا يجوز طلب الحذف في: بيانات سجلات الدوائر الحكومية الخاضعة لتشريعاتها؛ بيانات مرتبطة بتنفيذ التزام قانوني أو لازمة لمطالبة المتحكم بحقوقه لدى صاحب البيانات؛ بيانات الأغراض الإحصائية أو البحث العلمي؛ البيانات المتعلقة بالصحة؛ وبيانات إجراءات التحقيق في الجرائم.",
-      "summary_en": "Right to deletion. Subject to retention periods in other legislation in force, the data subject may ask the controller to delete their data completely from its systems or database where the purpose or lawful basis of the processing has ended, where consent was withdrawn or changed, or where the processing breached the decree-law. The controller must carry out the request within 7 days of the request and tell data recipients at once; a recipient must carry it out within 7 days of being told by the controller. Deletion cannot be requested for: data in government-department records governed by their own legislation; data tied to performing a legal obligation or needed for the controller to claim what the data subject owes it; data for statistical or scientific-research purposes; health data; and data on criminal-investigation procedures.",
+      "summary_ar": "الحق في الحذف. مع مراعاة مدد الحفظ المقررة في تشريعات أخرى نافذة، لصاحب البيانات أن يطلب من المتحكم حذف بياناته كاملة من الأنظمة أو قاعدة البيانات إذا زال الغرض أو الصفة المشروعة للمعالجة، أو سُحبت الموافقة أو عُدّلت، أو جرت المعالجة خلافاً للقرار بقانون والتشريعات الصادرة بمقتضاه. ينفذ المتحكم الطلب خلال 7 أيام من تاريخه ويبلغ متلقي البيانات به فوراً، وينفذه متلقي البيانات خلال 7 أيام من تبلّغه من المتحكم. لا يجوز طلب الحذف في: بيانات سجلات الدوائر الحكومية الخاضعة لتشريعاتها؛ بيانات مرتبطة بتنفيذ التزام قانوني أو لازمة لمطالبة المتحكم بحقوقه لدى صاحب البيانات؛ بيانات الأغراض الإحصائية أو البحث العلمي؛ البيانات المتعلقة بالصحة؛ وبيانات إجراءات التحقيق في الجرائم.",
+      "summary_en": "Right to deletion. Subject to retention periods in other legislation in force, the data subject may ask the controller to delete their data completely from its systems or database where the purpose or lawful basis of the processing has ended, where consent was withdrawn or changed, or where the processing breached the decree-law and the legislation issued under it. The controller must carry out the request within 7 days of the request and tell data recipients at once; a recipient must carry it out within 7 days of being told by the controller. Deletion cannot be requested for: data in government-department records governed by their own legislation; data tied to performing a legal obligation or needed for the controller to claim what the data subject owes it; data for statistical or scientific-research purposes; health data; and data on criminal-investigation procedures.",
       "articles": [
         {
           "instrument": "decree-law-24-2026",
@@ -252,8 +252,8 @@
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "الاعتراض على المعالجة. لصاحب البيانات أن يعترض على معالجة جرت خلافاً للقرار بقانون أو التشريعات الصادرة بمقتضاه. يُقدَّم الاعتراض إلى الهيئة خلال 30 يوماً من علمه بالمعالجة، وتبت فيه الهيئة خلال 15 يوماً من تقديمه، ولها وقف المعالجة مؤقتاً إذا كان استمرارها يسبب ضرراً لا يمكن تداركه أو وُجدت ضرورة. إذا لم يصدر قرار في المدة عُدّ الاعتراض مرفوضاً. يكون القرار مكتوباً ومسبباً ويمكن الطعن فيه أمام المحكمة المختصة.",
-      "summary_en": "Objection to processing. The data subject may object to processing carried out in breach of the decree-law or the legislation issued under it. The objection is filed with the Authority within 30 days of the data subject learning of the processing. The Authority must decide within 15 days of filing and may suspend the processing meanwhile if continuing it would cause harm that cannot be undone or if that is otherwise necessary. If no decision comes within that period, the objection counts as rejected. The decision must be written and reasoned and can be challenged before the competent court.",
+      "summary_ar": "الاعتراض على المعالجة. لصاحب البيانات أن يعترض على معالجة جرت خلافاً للقرار بقانون والتشريعات الصادرة بمقتضاه. يُقدَّم الاعتراض إلى الهيئة خلال 30 يوماً من علمه بالمعالجة، وتبت فيه الهيئة خلال 15 يوماً من تقديمه، ولها وقف المعالجة مؤقتاً إذا كان استمرارها يسبب ضرراً لا يمكن تداركه أو وُجدت ضرورة. إذا لم يصدر قرار في المدة عُدّ الاعتراض مرفوضاً. يكون القرار مكتوباً ومسبباً ويمكن الطعن فيه أمام المحكمة المختصة.",
+      "summary_en": "Objection to processing. The data subject may object to processing carried out in breach of the decree-law and the legislation issued under it. The objection is filed with the Authority within 30 days of the data subject learning of the processing. The Authority must decide within 15 days of filing and may suspend the processing meanwhile if continuing it would cause harm that cannot be undone or if that is otherwise necessary. If no decision comes within that period, the objection counts as rejected. The decision must be written and reasoned and can be challenged before the competent court.",
       "articles": [
         {
           "instrument": "decree-law-24-2026",
@@ -308,7 +308,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "dpo",
@@ -355,7 +355,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -393,7 +393,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "breach_notification",
@@ -405,8 +405,8 @@
     {
       "category": "cross_border_transfer",
       "status": "found",
-      "summary_ar": "ليس في القرار بقانون مادة خاصة بالنقل إلى الخارج. الموضع الوحيد الذي يذكر صراحةً نقل البيانات إلى خارج الدولة هو البند 8 من المادة 3، وهو يترك شروطه وإجراءاته للهيئة. المادتان 24 و25 تتناولان تبادل البيانات ونقلها بين المتحكم و«أي جهة أخرى» ولا تذكران النقل إلى الخارج؛ وهما لا تطالان متلقياً خارج الدولة إلا لأن المادة 1 تعرّف متلقي البيانات بأنه شخص داخل الدولة أو خارجها. بموجب المادة 24 لا يجوز التبادل أو النقل إلا باجتماع الشروط الآتية: موافقة موثقة من صاحب البيانات أو إذن مكتوب من الهيئة؛ مصلحة مشروعة للمتحكم ولمتلقي البيانات؛ إعلام صاحب البيانات بالمتلقي وبالغرض؛ إتمام العملية بطريقة تحفظ أمن البيانات وسريتها؛ ومستوى حماية كافٍ لدى المتلقي لا يقل عما يقرره القرار بقانون، والتأكد منه مسؤولية المتحكم. يحدد المتحكم والمتلقي التزامات كل منهما قبل النقل، ويُلزم المتسبب بالضرر بتعويض صاحب البيانات، ويحتفظ المتحكم بسجلات توثق البيانات المنقولة واسم المتلقي والغرض وموافقة صاحب البيانات بوسائل لا تقبل الشطب أو التعديل. تجيز المادة 25، استثناءً من البندين (أ) و(ج) من الفقرة 1 من المادة 24 دون غيرهما، النقل والتبادل دون موافقة صاحب البيانات أو إذن الهيئة ودون إعلامه: بين الجهات العامة، وبين الجهات التنظيمية والقطاع الذي تنظمه، بقدر ما تتطلبه مهامها القانونية؛ تنفيذاً لالتزامات قانونية بموجب تشريعات خاصة أو لالتزامات عقدية؛ في التعاون القضائي الإقليمي أو الدولي بموجب اتفاقيات نافذة؛ في التعاون مع الهيئات الدولية أو الإقليمية العاملة في مكافحة الجريمة؛ في بيانات الأوبئة أو الكوارث الطبيعية؛ وفي العمليات المصرفية والائتمانية والحركات المالية المرتبطة بالحوالات والبطاقات وفق التشريعات النافذة.",
-      "summary_en": "The decree-law has no article dedicated to transfers abroad. The only express mention of sending data outside the State is art. 3, item 8, which leaves the conditions and procedures to the Authority. Arts. 24 and 25 deal with exchanging or transferring data between the controller and 'any other party' and do not mention transfers abroad; they reach a recipient abroad only because art. 1 defines a data recipient as a person inside or outside the State. Under art. 24, data may be exchanged or transferred only when all of these are met: the data subject's documented consent or the Authority's written permission; a legitimate interest for both the controller and the recipient; the data subject is told who the recipient is and why; the operation is done in a way that keeps the data secure and confidential; and the recipient has an adequate level of protection, not lower than under the decree-law, which the controller is responsible for checking. The controller and recipient must set out each side's obligations before the transfer, whoever causes harm to the data subject through it must compensate, and the controller must keep records of the data transferred, the recipient's name, the purpose and the data subject's consent, by means that cannot be erased or altered. Art. 25, as an exception to items (أ) and (ج) of art. 24(1) only, allows transfer and exchange without the data subject's consent or the Authority's permission and without telling the data subject: between public bodies, and between regulators and the sector they regulate, to the extent their legal tasks require; to perform legal obligations under special legislation or contractual obligations; in regional or international judicial cooperation under treaties in force; in cooperation with international or regional bodies working against crime; for data on epidemics or natural disasters; and for banking and credit operations and financial movements linked to money transfers and cards, under the legislation in force.",
+      "summary_ar": "ليس في القرار بقانون مادة خاصة بالنقل إلى الخارج. الموضع الوحيد الذي يذكر صراحةً نقل البيانات إلى خارج الدولة هو البند 8 من المادة 3، وهو يترك شروطه وإجراءاته للهيئة. المادتان 24 و25 تتناولان تبادل البيانات ونقلها بين المتحكم و«أي جهة أخرى» ولا تذكران النقل إلى الخارج؛ وهما لا تطالان متلقياً خارج الدولة إلا لأن المادة 1 تعرّف متلقي البيانات بأنه شخص داخل الدولة أو خارجها. بموجب المادة 24 لا يجوز التبادل أو النقل إلا باجتماع الشروط الآتية: موافقة موثقة من صاحب البيانات أو إذن مكتوب من الهيئة؛ مصلحة مشروعة للمتحكم ولمتلقي البيانات؛ إعلام صاحب البيانات بالمتلقي وبالغرض؛ إتمام العملية بطريقة تحفظ أمن البيانات وسريتها؛ ومستوى حماية كافٍ لدى المتلقي لا يقل عما يقرره القرار بقانون أو التشريعات الصادرة بمقتضاه، والتأكد منه مسؤولية المتحكم. يحدد المتحكم والمتلقي التزامات كل منهما قبل النقل، ويُلزم المتسبب بالضرر بتعويض صاحب البيانات، ويحتفظ المتحكم بسجلات توثق البيانات المنقولة واسم المتلقي والغرض وموافقة صاحب البيانات بوسائل لا تقبل الشطب أو التعديل. تجيز المادة 25، استثناءً من البندين (أ) و(ج) من الفقرة 1 من المادة 24 دون غيرهما، النقل والتبادل دون موافقة صاحب البيانات أو إذن الهيئة ودون إعلامه: بين الجهات العامة، وبين الجهات التنظيمية والقطاع الذي تنظمه، بقدر ما تتطلبه مهامها القانونية؛ تنفيذاً لالتزامات قانونية بموجب تشريعات خاصة أو لالتزامات عقدية؛ في التعاون القضائي الإقليمي أو الدولي بموجب اتفاقيات نافذة؛ في التعاون مع الهيئات الدولية أو الإقليمية العاملة في مكافحة الجريمة؛ في بيانات الأوبئة أو الكوارث الطبيعية؛ وفي العمليات المصرفية والائتمانية والحركات المالية المرتبطة بالحوالات والبطاقات وفق التشريعات النافذة.",
+      "summary_en": "The decree-law has no article dedicated to transfers abroad. The only express mention of sending data outside the State is art. 3, item 8, which leaves the conditions and procedures to the Authority. Arts. 24 and 25 deal with exchanging or transferring data between the controller and 'any other party' and do not mention transfers abroad; they reach a recipient abroad only because art. 1 defines a data recipient as a person inside or outside the State. Under art. 24, data may be exchanged or transferred only when all of these are met: the data subject's documented consent or the Authority's written permission; a legitimate interest for both the controller and the recipient; the data subject is told who the recipient is and why; the operation is done in a way that keeps the data secure and confidential; and the recipient has an adequate level of protection, not lower than under the decree-law or the legislation issued under it, which the controller is responsible for checking. The controller and recipient must set out each side's obligations before the transfer, whoever causes harm to the data subject through it must compensate, and the controller must keep records of the data transferred, the recipient's name, the purpose and the data subject's consent, by means that cannot be erased or altered. Art. 25, as an exception to items (أ) and (ج) of art. 24(1) only, allows transfer and exchange without the data subject's consent or the Authority's permission and without telling the data subject: between public bodies, and between regulators and the sector they regulate, to the extent their legal tasks require; to perform legal obligations under special legislation or contractual obligations; in regional or international judicial cooperation under treaties in force; in cooperation with international or regional bodies working against crime; for data on epidemics or natural disasters; and for banking and credit operations and financial movements linked to money transfers and cards, under the legislation in force.",
       "articles": [
         {
           "instrument": "decree-law-24-2026",
@@ -558,7 +558,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "children_data",
@@ -632,7 +632,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "records_of_processing",
