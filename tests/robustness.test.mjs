@@ -318,7 +318,7 @@ test('Python dependency lists: only real dependencies are read, in the common la
     '[project.optional-dependencies]', 'dev = [', '  "sentry-sdk[django]>=2",', ']',
     '[tool.ruff]', 'exclude = [ "twilio" ]',
   ].join('\n')), ['django', 'sendgrid', 'sentry-sdk', 'stripe']);
-  assert.deepEqual(names('pyproject.toml', '[tool.poetry.dependencies]\npython = "^3.12"\nboto3 = "^1.34"\n[tool.poetry.scripts]\nstripe = "x:y"\n'), ['boto3', 'python']);
+  assert.deepEqual(names('pyproject.toml', '[tool.poetry.dependencies]\npython = "^3.12"\nboto3 = "^1.34"\n[tool.poetry.scripts]\nstripe = "x:y"\n'), ['boto3']);
   assert.deepEqual(names('Pipfile', '[packages]\ndjango = "*"\nstripe = "*"\n[scripts]\nresend = "python manage.py resend"\n'), ['django', 'stripe']);
   assert.deepEqual(names('requirements.txt', 'Stripe was considered for payments.\nOpenAI integration is out of scope.\nDjango==5.0\nsendgrid\nsentry-sdk[django]>=2 ; python_version > "3.8"\n-r base.txt\ntwilio # sms\n'),
     ['django', 'sendgrid', 'sentry-sdk', 'twilio']);
@@ -455,6 +455,109 @@ test('command line: an option cannot swallow the next option, be repeated, or na
   const twice = run(REPORT, ['--findings', findings, '--countries', 'XX,xx,Xx', '--lang', 'en']);
   assert.match(twice.stderr, /for: XX\. /);
   assert.equal(twice.stdout.match(/Not a country this tool knows/g).length, 1);
+});
+
+// ---------- third round ----------
+
+test('Python dependency lists: options, comments, other tools\' tables, and nothing from comments', () => {
+  const names = (file, text) => [...pythonDependencies(file, text)].sort();
+  assert.deepEqual(names('requirements.txt', 'stripe \\\n    --hash=sha256:abc\nmixpanel --hash=sha256:abc\nsendgrid (>=5.0)\r\ntwilio\r\n'), ['mixpanel', 'sendgrid', 'stripe', 'twilio']);
+  assert.deepEqual(names('Pipfile', '[packages] # main\nstripe = "*"\n[packages.sendgrid]\nversion = "*"\n'), ['sendgrid', 'stripe']);
+  assert.deepEqual(names('pyproject.toml', [
+    '[project]', 'dependencies = [', '  "uvicorn[standard]",  # web [server]', '  "stripe",', '  # "openai" was removed in 2024', ']  # not "twilio"',
+    '[dependency-groups]', 'dev = [{include-group = "mixpanel"}, "sentry-sdk ; python_version > \'3.8\'"]',
+    '[tool.uv]', 'dev-dependencies = [', '  "sendgrid",', ']',
+    '[tool.hatch.envs.default]', 'dependencies = ["boto3"]',
+    '[tool.poetry.dependencies.anthropic]', 'version = "^0.30"',
+  ].join('\n')), ['anthropic', 'boto3', 'sendgrid', 'sentry-sdk', 'stripe', 'uvicorn']);
+  const docs = scan(project({ 'docs/guides/requirements/notes.txt': 'sendgrid\n', 'backend/requirements/base.txt': 'stripe\n' }));
+  assert.deepEqual(ids(docs), ['stripe']);
+});
+
+test('technical names stay out on forms and people tables; ambiguous ones follow the table', () => {
+  for (const name of ['headphone_model', 'age_rating', 'minor_version', 'microphone_gain', 'health_check_url', 'retina_logo', 'retina_display', 'healthcheck_url']) {
+    for (const context of ['form', 'users', 'orders', 'products']) assert.equal(classify(name, context), null, `${context}.${name}`);
+  }
+  assert.equal(classify('retina_image_url', 'patients').kind, 'biometric');
+  assert.equal(classify('health_check_date', 'users').kind, 'health');
+  assert.equal(classify('retina_image_url', 'products'), null);
+  assert.equal(classify('is_minor', 'users').kind, 'children');
+  assert.equal(classify('age', 'users').kind, 'date_of_birth');
+});
+
+test('an id in running text or on a wrapper is not a field; one after a type parameter still is', () => {
+  const fieldsOf = (file, markup) => scan(project({ [file]: markup })).forms[0]?.fields.map((f) => f.name) ?? [];
+  assert.deepEqual(fieldsOf('a.html', '<form><input name="q"> the text says id="phone" in a sentence</form>'), []);
+  assert.deepEqual(fieldsOf('a.tsx', '<div onChange={(e: React.ChangeEvent<HTMLInputElement>) => f(e)} id="email"><input name="q"/></div>'), []);
+  assert.deepEqual(fieldsOf('a.tsx', '<form><Select onValueChange={(v: Option<string>) => f(v)} id="gender" /><input disabled={count<max} id="email" /></form>'), ['gender', 'email']);
+});
+
+test('a nested repository with a dot in its name is scanned, and its own ignore rules are kept', { skip: !git }, () => {
+  const dir = project({
+    'repo/index.html': '<h1>x</h1>',
+    'repo/libs/pay.v2/pay.js': 'load("https://www.paypal.com/sdk/js");\n',
+    'repo/libs/pay.v2/.gitignore': 'generated/\n',
+    'repo/libs/pay.v2/generated/out.js': 'fetch("https://api.sendgrid.com/v3/mail/send");\n',
+    'repo/LICENSE': 'MIT',
+  });
+  const repo = join(dir, 'repo');
+  const inner = join(repo, 'libs', 'pay.v2');
+  const gitIn = (where, ...args) => execFileSync('git', ['-C', where, '-c', 'user.name=t', '-c', 'user.email=t@example.com', '-c', 'commit.gpgsign=false', ...args], { stdio: 'pipe' });
+  execFileSync('git', ['init', '-q', repo]);
+  execFileSync('git', ['init', '-q', inner]);
+  gitIn(inner, 'add', '.');
+  gitIn(inner, 'commit', '-q', '-m', 'inner');
+  gitIn(repo, 'add', 'index.html', 'LICENSE', 'libs/pay.v2');
+  gitIn(repo, 'commit', '-q', '-m', 'outer');
+  const result = scan(repo);
+  assert.deepEqual(ids(result), ['paypal']);
+  assert.equal(result.stats.files_scanned, 2);
+});
+
+test('odd files do not make the scan crawl', () => {
+  const big = 300000;
+  const shapes = {
+    'requirements.txt': `stripe${' '.repeat(big)}x\n`,
+    'pyproject.toml': `[project]\n${'['.repeat(big)}\n`,
+    'a.js': `${'s3-'.repeat(big / 3)}\n`,
+    'types.ts': `export type Db = { users: { Row: { email: string } } }\n${'a1'.repeat(big / 2)}\n`,
+    'a.sql': '/* '.repeat(big / 3),
+    'b.sql': 'create table a(\n'.repeat(big / 15),
+    'a.html': `<input name="q">${'<a id="x">'.repeat(big / 10)}`,
+  };
+  for (const [name, content] of Object.entries(shapes)) {
+    const dir = project({ [name]: content });
+    const start = Date.now();
+    scan(dir);
+    assert.ok(Date.now() - start < 5000, `${name} took ${Date.now() - start} ms`);
+  }
+  // The ordinary cases behind those shapes still work.
+  const result = scan(project({
+    'a.sql': '/* note */ create table users (email text, /* c */ phone text);\ncreate table broken (\n  full_name text;\ncreate table orders (address text);',
+    'types.ts': 'export type Db = { users: { Row: { email: string; phone: string | null } } }',
+    'a.js': 'const u = "https://s3.eu-west-1.amazonaws.com/bucket";',
+  }));
+  assert.deepEqual(columns(result), ['broken.full_name', 'orders.address', 'users.email', 'users.phone']);
+  assert.ok(ids(result).includes('aws'));
+});
+
+test('"and N more" counts what was found, also for findings from an older version', () => {
+  const files = {};
+  for (let i = 1; i <= 8; i += 1) files[`load${i}.js`] = 'const s = document.createElement("script");\ndocument.head.appendChild(s);\n';
+  const result = scan(project(files));
+  const item = result.needs_review.find((n) => n.code === 'runtime_loaded_scripts');
+  assert.equal(item.evidence.length, 5);
+  assert.equal(item.evidence_total, 8);
+  assert.match(buildReport({ findings: result, countries: ['EG'], lang: 'en' }), /Scripts are injected[^\n]*\(and 5 more\)/);
+  const old = structuredClone(result);
+  old.needs_review.forEach((n) => delete n.evidence_total);
+  assert.match(buildReport({ findings: old, countries: ['EG'], lang: 'en' }), /Scripts are injected[^\n]*\(and more\)/);
+});
+
+test('a number is not a list of countries', () => {
+  const { profile, warnings } = checkProfile({ countries_served: 7 });
+  assert.deepEqual(profile.countries_served, []);
+  assert.ok(warnings.some((w) => /countries_served/.test(w)));
 });
 
 // ---------- repository ----------

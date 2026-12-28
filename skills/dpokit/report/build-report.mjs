@@ -10,7 +10,7 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { KIND_LABELS } from '../scanner/lib/pii.mjs';
 import { CATEGORY_LABELS } from '../scanner/lib/signatures.mjs';
-import { parseArgs, readJsonFile, isMain } from '../scanner/lib/cli.mjs';
+import { parseArgs, readJsonFile, isMain, quietOnClosedPipe } from '../scanner/lib/cli.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (path) => JSON.parse(readFileSync(path, 'utf8'));
@@ -63,9 +63,9 @@ export function checkProfile(input) {
     if (value) profile[key] = value;
     else warnings.push(`profile.${key}: expected text; it was ignored`);
   }
-  profile.countries_served = texts(input.countries_served);
-  const given = input.countries_served === undefined || input.countries_served === null ? 0 : Array.isArray(input.countries_served) ? input.countries_served.length : 1;
-  if (profile.countries_served.length !== given) warnings.push('profile.countries_served: expected a list of country codes or names; entries that are not text were ignored');
+  const served = input.countries_served === undefined || input.countries_served === null ? [] : Array.isArray(input.countries_served) ? input.countries_served : [input.countries_served];
+  profile.countries_served = served.filter((v) => typeof v === 'string' && v.trim()).map((v) => v.trim());
+  if (profile.countries_served.length !== served.length) warnings.push('profile.countries_served: expected a list of country codes or names; entries that are not text were ignored');
   if (input.observations !== undefined) {
     const list = Array.isArray(input.observations) ? input.observations : [input.observations];
     profile.observations = [];
@@ -277,8 +277,10 @@ export function buildReport({ findings, countries = [], lang = 'ar', profile: ra
   p(`## ${t('٤. نقاط لا يحسمها الكود', '4. Points the code cannot settle')}`);
   const review = findings.needs_review ?? [];
   const more = (n) => {
-    const extra = (n.evidence_total ?? n.evidence.length) - Math.min(3, n.evidence.length);
-    return extra > 0 ? t(` (و${extra} غيرها)`, ` (and ${extra} more)`) : '';
+    const shown = Math.min(3, n.evidence.length);
+    // Findings written by an older version carry no total: say only that there are more.
+    if (typeof n.evidence_total !== 'number') return n.evidence.length > shown ? t(' (وغيرها)', ' (and more)') : '';
+    return n.evidence_total > shown ? t(` (و${n.evidence_total - shown} غيرها)`, ` (and ${n.evidence_total - shown} more)`) : '';
   };
   p(...(review.length ? review.map((n) => `- ${t(n.message_ar, n.message_en)}${n.evidence?.length ? ` ${n.evidence.slice(0, 3).map((e) => code(where(e))).join(' ')}${more(n)}` : ''}`) : [t('لا شيء.', 'None.')]));
 
@@ -471,4 +473,7 @@ function main() {
   }
 }
 
-if (isMain(import.meta.url)) main();
+if (isMain(import.meta.url)) {
+  quietOnClosedPipe();
+  main();
+}

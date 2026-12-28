@@ -19,6 +19,14 @@ export function isMain(metaUrl) {
   return process.platform === 'win32' ? a.toLowerCase() === b.toLowerCase() : a === b;
 }
 
+/** Output piped into a command that stops reading (`| head`) ends quietly, not with an error. */
+export function quietOnClosedPipe() {
+  process.stdout.on('error', (e) => {
+    if (e.code === 'EPIPE') process.exit(0);
+    throw e;
+  });
+}
+
 /** Reads `--name value` and `--name=value`; anything else that starts with a dash is refused. */
 export function parseArgs(args, known) {
   const opts = {};

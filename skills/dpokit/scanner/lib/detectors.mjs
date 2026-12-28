@@ -115,7 +115,7 @@ const SIG_BY_ID = new Map(SIGNATURES.map((sig) => [sig.id, sig]));
 /** 'composer', 'python' or 'ruby' for a dependency list this scanner reads, null otherwise. */
 export function manifestKind(file) {
   if (file.name === 'composer.json') return 'composer';
-  if (/^requirements[\w.-]*\.txt$/i.test(file.name) || /(^|\/)requirements\/[\w.-]+\.txt$/i.test(file.rel ?? '')) return 'python';
+  if (/^requirements[\w.-]*\.txt$/i.test(file.name) || /^([\w.-]+\/)?requirements\/[\w.-]+\.txt$/i.test(file.rel ?? '')) return 'python';
   if (file.name === 'Pipfile' || file.name === 'pyproject.toml') return 'python';
   if (file.name === 'Gemfile') return 'ruby';
   return null;
@@ -128,55 +128,86 @@ const pyName = (spec) => PY_NAME.exec(spec.trim())?.[1].toLowerCase().replaceAll
  * Names of the packages a Python project declares. Only the places that list dependencies are read:
  * a keyword, a script name or a sentence that happens to start with a package name is not one.
  */
+/** Quoted items of a TOML list on one line, and whether the list closes on it. Comments and inline tables are skipped. */
+function tomlListItems(rest) {
+  const items = [];
+  for (let i = 0; i < rest.length; i += 1) {
+    const ch = rest[i];
+    if (ch === '#') break;
+    if (ch === ']') return { items, closed: true };
+    if (ch === '{') {
+      const end = rest.indexOf('}', i);
+      if (end < 0) break;
+      i = end;
+    } else if (ch === '"' || ch === "'") {
+      const end = rest.indexOf(ch, i + 1);
+      if (end < 0) break;
+      items.push(rest.slice(i + 1, end));
+      i = end;
+    }
+  }
+  return { items, closed: false };
+}
+
+const TOML_HEADER = /^\s*\[{1,2}([^[\]]+)\]{1,2}\s*(#.*)?$/;
+const TOML_KEY = /^\s*["']?([A-Za-z0-9][A-Za-z0-9._-]*)["']?\s*=/;
+
 export function pythonDependencies(fileName, text) {
   const deps = new Set();
+  const add = (spec) => {
+    const name = pyName(spec);
+    if (name && name !== 'python') deps.add(name);
+  };
   const lines = text.split(/\r?\n/);
   if (fileName === 'Pipfile') {
     let section = '';
     for (const line of lines) {
-      const head = /^\s*\[([^\]]+)\]\s*$/.exec(line);
-      if (head) section = head[1].trim();
-      else if (section === 'packages' || section === 'dev-packages') {
-        const m = /^\s*["']?([A-Za-z0-9][A-Za-z0-9._-]*)["']?\s*=/.exec(line);
-        if (m) deps.add(pyName(m[1]));
+      const head = TOML_HEADER.exec(line);
+      if (head) {
+        section = head[1].trim();
+        const table = /^(?:dev-)?packages\.(.+)$/.exec(section);
+        if (table) add(table[1]);
+      } else if (section === 'packages' || section === 'dev-packages') {
+        const m = TOML_KEY.exec(line);
+        if (m) add(m[1]);
       }
     }
   } else if (fileName === 'pyproject.toml') {
     let section = '';
     let inList = false;
     for (const line of lines) {
-      const head = /^\s*\[+([^\]]+)\]+\s*(#.*)?$/.exec(line);
-      if (head && !inList) {
-        section = head[1].trim();
-        continue;
-      }
       let rest = null;
       if (inList) rest = line;
-      else if (/^tool\.poetry\.(.+\.)?(dev-)?dependencies$/.test(section)) {
-        const m = /^\s*["']?([A-Za-z0-9][A-Za-z0-9._-]*)["']?\s*=/.exec(line);
-        if (m) deps.add(pyName(m[1]));
-      } else {
-        const start =
-          section === 'project' ? /^\s*dependencies\s*=\s*\[(.*)$/.exec(line)
-            : section === 'project.optional-dependencies' || section === 'dependency-groups' ? /^\s*[\w.-]+\s*=\s*\[(.*)$/.exec(line)
-              : null;
-        if (start) rest = start[1];
+      else {
+        const head = TOML_HEADER.exec(line);
+        if (head) {
+          section = head[1].trim();
+          const table = /^tool\.poetry\.(?:.+\.)?(?:dev-)?dependencies\.([\w.-]+)$/.exec(section);
+          if (table) add(table[1]);
+          continue;
+        }
+        if (/^tool\.poetry\.(.+\.)?(dev-)?dependencies$/.test(section)) {
+          const m = TOML_KEY.exec(line);
+          if (m) add(m[1]);
+          continue;
+        }
+        // A list is a dependency list when its key says so (dependencies, dev-dependencies), or when
+        // it sits in a table of dependency lists (optional-dependencies, dependency-groups).
+        const list = /^\s*([\w.-]+)\s*=\s*\[(.*)$/.exec(line);
+        if (list && (/(^|[.-])dependencies$/.test(list[1]) || /(optional-dependencies|dependency-groups|dev-dependencies)$/.test(section))) rest = list[2];
       }
       if (rest === null) continue;
-      for (const q of rest.matchAll(/["']([^"']+)["']/g)) {
-        const name = pyName(q[1]);
-        if (name) deps.add(name);
-      }
-      inList = !/\]\s*(#.*)?$/.test(rest);
+      const { items, closed } = tomlListItems(rest);
+      items.forEach(add);
+      inList = !closed;
     }
   } else {
-    // requirements files: a name, then nothing, a version rule, extras, a marker or a comment.
+    // requirements files: a name, then nothing, a version rule, extras, a marker, an option or a comment.
     for (const line of lines) {
-      const m = /^\s*([A-Za-z0-9][A-Za-z0-9._-]*)\s*(\[[^\]]*\])?\s*($|[=<>!~;@]|#)/.exec(line);
-      if (m) deps.add(pyName(m[1]));
+      const m = /^[ \t]*([A-Za-z0-9][A-Za-z0-9._-]*)[ \t]*(?:\[[^\]]*\][ \t]*)?($|[=<>!~;@(\\#]|--)/.exec(line);
+      if (m) add(m[1]);
     }
   }
-  deps.delete(undefined);
   return deps;
 }
 
@@ -239,9 +270,17 @@ function addField(acc, source, table, column, file, line) {
 }
 
 function stripSqlComments(text) {
-  return text
-    .replace(/--[^\n]*/g, (m) => ' '.repeat(m.length))
-    .replace(/\/\*[\s\S]*?\*\//g, (m) => m.replace(/[^\n]/g, ' '));
+  const noLine = text.replace(/--[^\n]*/g, (m) => ' '.repeat(m.length));
+  // Block comments are blanked by walking the text once; a comment that never closes runs to the end.
+  let out = '';
+  let at = 0;
+  for (let open = noLine.indexOf('/*'); open >= 0; open = noLine.indexOf('/*', at)) {
+    const close = noLine.indexOf('*/', open + 2);
+    const end = close < 0 ? noLine.length : close + 2;
+    out += noLine.slice(at, open) + noLine.slice(open, end).replace(/[^\n]/g, ' ');
+    at = end;
+  }
+  return out + noLine.slice(at);
 }
 
 export function detectSql(file, rawText, acc) {
@@ -265,6 +304,11 @@ export function detectSql(file, rawText, acc) {
         continue;
       }
       if (ch === "'") quote = ch;
+      else if (ch === ';') {
+        // A statement cannot run past its semicolon: keep what was read and stop.
+        parts.push([partStart, i]);
+        break;
+      }
       else if (ch === '(') depth += 1;
       else if (ch === ')') {
         depth -= 1;
@@ -280,6 +324,8 @@ export function detectSql(file, rawText, acc) {
       if (!col || NOT_A_COLUMN.has(col[1].toLowerCase())) continue;
       addField(acc, 'sql', table, col[1], file, lineOf(start + chunk.indexOf(col[1])));
     }
+    // An opening bracket that is never closed swallowed the rest of the file: nothing more to read.
+    if (depth > 0 && i >= text.length) break;
   }
 
   const alterRe = /alter\s+table\s+(?:if\s+exists\s+)?(?:only\s+)?((?:["`]?\w+["`]?\.)?["`]?\w+["`]?)([^;]*)/gi;
@@ -354,7 +400,7 @@ export function detectDjango(file, text, acc) {
 export function detectGeneratedTypes(file, text, acc) {
   if (!text.includes('Row: {')) return;
   const lineOf = lineIndex(text);
-  const re = /(\w+):\s*\{\s*Row:\s*\{([^}]*)\}/g;
+  const re = /(?<!\w)(\w+):\s*\{\s*Row:\s*\{([^}]*)\}/g;
   for (let m = re.exec(text); m; m = re.exec(text)) {
     acc.schemaFiles.add(file.rel);
     const bodyStart = m.index + m[0].length - m[2].length - 1;
@@ -374,7 +420,7 @@ const TYPE_TO_NAME = { email: 'email', tel: 'phone', password: 'password' };
 /**
  * Name of the tag an attribute at `offset` belongs to, or ''. Walks back to the nearest tag opening
  * that is not inside a `{...}` expression, so `onChange={(e) => f(e)}`, `value={a > b ? a : b}` and
- * `prefix={<Icon />}` in front of the attribute do not hide the tag.
+ * `prefix={<Icon />}` in front of the attribute do not hide the tag. Text after a closed tag belongs to no tag.
  */
 export function tagHolding(text, offset) {
   let depth = 0;
@@ -382,7 +428,10 @@ export function tagHolding(text, offset) {
     const ch = text[i];
     if (ch === '}') depth += 1;
     else if (ch === '{') depth = Math.max(0, depth - 1);
-    else if (ch === '<' && depth === 0) return /^[A-Za-z][\w.-]*/.exec(text.slice(i + 1, i + 60))?.[0] ?? '';
+    else if (depth > 0) continue;
+    // A tag that ended before the attribute: the attribute is in running text, not on a tag (an arrow `=>` is not an end).
+    else if (ch === '>' && text[i - 1] !== '=') return '';
+    else if (ch === '<') return /^[A-Za-z][\w.-]*/.exec(text.slice(i + 1, i + 60))?.[0] ?? '';
   }
   return '';
 }

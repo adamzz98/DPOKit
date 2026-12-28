@@ -116,6 +116,7 @@ See [docs/law-pack-guide.md](docs/law-pack-guide.md).
 - Third-party services are found from dependency lists (Node, Python, PHP, Ruby), known web addresses in the code and variable names in env templates. A service reached another way is missed, and a hand-written cookie banner may not be recognised as a consent mechanism.
 - Organisational duties, such as appointing a DPO, registering with the regulator, or having a breach procedure, do not show in code. The report lists them as questions.
 - Laws change. Each pack records the date its text was read.
+- It was tested against odd and oversized files, but it is not hardened against files crafted to slow it down. A scan that seems stuck can be stopped safely: it writes nothing into the project.
 - In the Arabic report, the short "deadline" and "threshold" lines and the explanations beside article numbers are still in English in this version. The rule itself is in Arabic.
 - "Status unclear" in the table means the text was read but it could not be confirmed that the instrument is applied today; the report says so at the top of that country's section.
 

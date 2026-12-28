@@ -106,7 +106,7 @@ export const SIGNATURES = [
   // Backend, database, storage, hosting
   s('supabase', 'Supabase', 'database_hosting', { patterns: [/(?<![a-z0-9])[a-z0-9]{15,}\.supabase\.(co|in)/], packages: ['@supabase/*'], env: [/SUPABASE/] }),
   s('firebase', 'Firebase / Google Cloud', 'database_hosting', { patterns: [/firebaseio\.com/, /firebaseapp\.com/, /firebasestorage\.googleapis\.com/], packages: ['firebase', 'firebase-admin', '@firebase/*'], env: [/FIREBASE/] }),
-  s('aws', 'Amazon Web Services', 'database_hosting', { patterns: [/s3[.-][a-z0-9-]*\.?amazonaws\.com/, /\.rds\.amazonaws\.com/], packages: ['aws-sdk', '@aws-sdk/*'], env: [/^AWS_/] }),
+  s('aws', 'Amazon Web Services', 'database_hosting', { patterns: [/s3[.-][a-z0-9-]{0,40}\.?amazonaws\.com/, /\.rds\.amazonaws\.com/], packages: ['aws-sdk', '@aws-sdk/*'], env: [/^AWS_/] }),
   s('mongodb-atlas', 'MongoDB Atlas', 'database_hosting', { patterns: [/mongodb\+srv:\/\//, /\.mongodb\.net/], env: [/MONGO(DB)?_URI|MONGO_URL/] }),
   s('planetscale-neon', 'Hosted SQL (PlanetScale / Neon)', 'database_hosting', { patterns: [/\.psdb\.cloud/, /\.neon\.tech/], packages: ['@planetscale/*', '@neondatabase/*'] }),
   s('cloudflare', 'Cloudflare', 'storage_cdn', { patterns: [/r2\.cloudflarestorage\.com/, /workers\.dev/], packages: ['wrangler', '@cloudflare/*'], env: [/CLOUDFLARE|^CF_/] }),

@@ -16,10 +16,12 @@ const b = (alts) => new RegExp(`(^|_)(${alts})(_|$)`);
 const NOT_A_VALUE =
   /_(enabled|disabled|sent|sent_at|count|verified|verified_at|confirmed_at|template|status|required|optional|label|placeholder|opt_in|notifications?|provider|settings|config|panel|content|section|wrapper|container|icon|error|hint|help)$/;
 
-// Technical names that contain a personal-sounding word. They are left out only on a table that is
-// not about people: on a patients or users table, the same name is kept.
-const NOT_PERSONAL =
-  /health_?check(?!up)|(^|_)(minor|major)_(version|release|update)(_|$)|retina_(image|img|logo|icon|url|src|display)|headphone|earphone|microphone|(^|_)age_(rating|limit|restriction)(_|$)/;
+// Technical names that contain a personal-sounding word and are never about a person.
+const ALWAYS_TECHNICAL =
+  /(^|_)(minor|major)_(version|release|update)(_|$)|headphone|earphone|microphone|(^|_)age_(rating|limit|restriction)(_|$)|retina_(display|logo|icon)|health_?check_?(url|uri|endpoint|path|port|interval|timeout|route)|^health_?check$/;
+// Names that are technical on a table about things (a product's retina image, a service's health
+// check) and personal on a table about people (a patient's retina image, a user's health check).
+const TECHNICAL_UNLESS_PERSON = /retina_(image|img|url|src)|health_?check(?!up)/;
 
 // Ordered: first match wins. `sensitive` marks categories many laws treat as sensitive;
 // the country pack decides what is actually sensitive under that law.
@@ -66,7 +68,7 @@ export function classify(name, context = '') {
   // Flags, counters and settings about a field are not the field's value (email_enabled, photo_count).
   if (NOT_A_VALUE.test(n)) return null;
   const personal = context === 'form' || PERSON_CONTEXT.test(snake(context));
-  if (!personal && NOT_PERSONAL.test(n)) return null;
+  if (ALWAYS_TECHNICAL.test(n) || (!personal && TECHNICAL_UNLESS_PERSON.test(n))) return null;
   for (const rule of RULES) {
     if (!rule.re.test(n)) continue;
     const confidence = rule.contextual && !personal ? 'low' : 'high';

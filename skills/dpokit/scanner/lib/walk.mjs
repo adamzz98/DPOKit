@@ -20,7 +20,7 @@ const TEXT_EXT = new Set([
 const NAMED_FILES = new Set(['Dockerfile', 'Procfile', '.htaccess', 'Pipfile', 'Gemfile']);
 // Dependency lists that are plain text files.
 const NAMED_PATTERN = /^requirements[\w.-]*\.txt$/i;
-const IN_REQUIREMENTS_DIR = /(^|\/)requirements\/[\w.-]+\.txt$/i;
+const IN_REQUIREMENTS_DIR = /^([\w.-]+\/)?requirements\/[\w.-]+\.txt$/i;
 const wanted = (name, ext, env, rel = '') =>
   Boolean(env) || TEXT_EXT.has(ext) || NAMED_FILES.has(name) || NAMED_PATTERN.test(name) || IN_REQUIREMENTS_DIR.test(rel);
 const SKIP_FILES = /^(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|bun\.lockb?|composer\.lock|Cargo\.lock|poetry\.lock)$|\.min\.(js|css)$|\.map$|\.d\.ts$/;
@@ -111,16 +111,28 @@ export function* listFiles(root, stats) {
     }
   };
   lookForEnv(root, 0);
-  for (const rel of listed) {
+  yield* fromGit(root, '', listed, stats);
+}
+
+/**
+ * Files from a git listing. A repository nested inside this one (a submodule, or a separate clone)
+ * is listed by git as one entry, not file by file. It is part of what ships, so it is read through
+ * its own git listing, which also honours its own ignore rules.
+ */
+function* fromGit(root, prefix, listed, stats) {
+  for (const item of listed) {
+    const rel = prefix + item;
     if (rel.split('/').some((part) => SKIP_DIRS.has(part))) continue;
-    // A repository nested inside this one (a submodule, or a separate clone) is listed by git as one
-    // entry, not file by file. It is part of what ships, so its folder is walked.
-    if (rel.endsWith('/') || (!basename(rel).includes('.') && isDirectory(join(root, rel)))) {
-      yield* walk(join(root, rel), stats, root);
+    const entry = item.endsWith('/') ? null : fileEntry(root, rel, stats);
+    if (entry) {
+      yield entry;
       continue;
     }
-    const entry = fileEntry(root, rel, stats);
-    if (entry) yield entry;
+    const dir = join(root, rel);
+    if (!isDirectory(dir)) continue;
+    const inner = gitListedFiles(dir);
+    if (inner) yield* fromGit(root, rel.endsWith('/') ? rel : `${rel}/`, inner, stats);
+    else yield* walk(dir, stats, root);
   }
 }
 

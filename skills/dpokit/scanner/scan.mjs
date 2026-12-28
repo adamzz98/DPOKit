@@ -7,7 +7,7 @@ import { readFileSync, writeFileSync, existsSync, statSync, mkdirSync } from 'no
 import { resolve, basename, dirname, join, relative, isAbsolute, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { listFiles } from './lib/walk.mjs';
-import { parseArgs, isMain, realPath } from './lib/cli.mjs';
+import { parseArgs, isMain, realPath, quietOnClosedPipe } from './lib/cli.mjs';
 import {
   newAccumulator, detectThirdParties, detectPackageJson, detectEnvTemplate, detectSql, detectPrisma,
   detectLaravel, detectDjango, detectGeneratedTypes, detectForms, detectHosting, detectMisc,
@@ -131,15 +131,16 @@ export function scan(rootInput) {
   const sortedSet = (set, cap = 15) => [...set].sort().slice(0, cap);
 
   const needs_review = [];
-  const flag = (code, en, ar, evidence, total) =>
-    needs_review.push({ code, message_en: en, message_ar: ar, ...(evidence ? { evidence } : {}), ...(total ? { evidence_total: total } : {}) });
+  // `list` is everything found; the findings keep the first five and the total.
+  const flag = (code, en, ar, list) =>
+    needs_review.push({ code, message_en: en, message_ar: ar, ...(list ? { evidence: list.slice(0, 5), evidence_total: list.length } : {}) });
 
   if (acc.dynamicScripts.length) {
     flag(
       'runtime_loaded_scripts',
       'Scripts are injected at run time. Trackers may be configured outside the code (a database, an admin panel, a tag manager), so this list of third parties can be incomplete. Check the running site.',
       'يوجد تحميل سكربتات وقت التشغيل. أدوات التتبع قد تكون مضبوطة خارج الكود (قاعدة بيانات أو لوحة تحكم أو مدير وسوم)، فقائمة الجهات الخارجية قد تكون ناقصة. راجع الموقع وهو يعمل.',
-      acc.dynamicScripts.slice(0, 5),
+      acc.dynamicScripts,
     );
   }
   if (acc.third.has('google-tag-manager')) {
@@ -154,8 +155,7 @@ export function scan(rootInput) {
       'env_files_not_read',
       'Environment files were found and deliberately not read. Services configured only there are not listed.',
       'توجد ملفات إعدادات بيئة ولم تُقرأ عمداً. الخدمات المضبوطة فيها فقط غير مدرجة.',
-      stats.env_files_not_read.slice(0, 5).map((file) => ({ file })),
-      stats.env_files_not_read.length,
+      stats.env_files_not_read.map((file) => ({ file })),
     );
   }
   if (stats.skipped_files.length) {
@@ -163,8 +163,7 @@ export function scan(rootInput) {
       'files_skipped',
       'Some files were not read: they are larger than 1.5 MB or are not UTF-8 text. Anything declared only in them (a database dump, a schema export) is missing from this report.',
       'بعض الملفات لم تُقرأ: حجمها أكبر من 1.5 ميغابايت أو ليست نصاً بترميز UTF-8. ما يرد فيها وحدها (نسخة من قاعدة البيانات أو ملف بنية) غير موجود في هذا التقرير.',
-      stats.skipped_files.slice(0, 5).map(({ file }) => ({ file })),
-      stats.skipped_files.length,
+      stats.skipped_files.map(({ file }) => ({ file })),
     );
   }
   if (!acc.schemaFiles.size) {
@@ -200,7 +199,7 @@ export function scan(rootInput) {
       'managed_auth_user_store',
       'Sign-up or sign-in goes through a managed auth service. It keeps its own user table (emails, phone numbers, password hashes) that does not appear in this project\'s schema files.',
       'التسجيل أو الدخول يتم عبر خدمة هوية مُدارة. هذه الخدمة تحتفظ بجدول مستخدمين خاص بها (بريد، هاتف، كلمات مرور مشفّرة) لا يظهر في ملفات بنية قاعدة بيانات المشروع.',
-      acc.managedAuth.slice(0, 5),
+      acc.managedAuth,
     );
   }
   if (fields.some((f) => f.possibly_sensitive)) {
@@ -314,4 +313,7 @@ function main() {
   }
 }
 
-if (isMain(import.meta.url)) main();
+if (isMain(import.meta.url)) {
+  quietOnClosedPipe();
+  main();
+}
