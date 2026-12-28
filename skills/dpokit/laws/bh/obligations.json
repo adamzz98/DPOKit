@@ -155,8 +155,8 @@
     {
       "category": "lawful_basis_consent",
       "status": "found",
-      "summary_ar": "السجلات التي تتضمن بيانات شخصية ويتاح للجمهور الاطلاع عليها: يجب أن تكون البيانات المدرجة فيها في حدود الضرورة وللأغراض التي أنشئ السجل من أجلها. ولا تُدرج بيانات إلا بعد موافقة صاحبها وفق المادة (24) من القانون وبعد إحاطته بالمعلومات المتعلقة بالإدراج وبغرض السجل. وإذا أُخذت البيانات من وسيلة علنية اقتصر التزام مدير البيانات على إحاطة صاحبها بالإدراج وبغرض السجل وبأي معلومات ضرورية أخرى بحسب ظروف كل حالة. ولا تُشترط الموافقة ولا الإخطار إذا كان الإدراج لتنفيذ التزام قانوني أو أمر من المحكمة أو النيابة العامة أو لتنفيذ عقد يكون صاحب البيانات طرفاً فيه. ويجب تمكين صاحب البيانات من تعديل بياناته أو شطبها دون مقابل في الأحوال التي يجيزها القانون، وأن يتضمن السجل نوع البيانات والغاية من جمعها وتاريخ آخر تحديث، وأن يحدّثه مدير البيانات بانتظام ويحميه من الاختراق والتلاعب.",
-      "summary_en": "Registers that hold personal data and are open to the public: the data entered must be limited to what is necessary and to the purposes for which the register was created. Data may be entered only with the data subject's consent under art. 24 of the Law, after telling them about the entry and the purpose of the register. Where the data was taken from a public source, the controller's duty is limited to telling the data subject about the entry, the register's purpose and any other information the circumstances make necessary. Neither consent nor notice is required where the entry carries out a legal obligation, an order of the court or the Public Prosecution, or a contract to which the data subject is a party. The data subject must be able to amend or delete their entry free of charge where the law allows it; the register must show the type of data, the purpose of collection and the date of the last update; and the controller must update it regularly and protect it against intrusion and tampering.",
+      "summary_ar": "السجلات التي تتضمن بيانات شخصية ويتاح للجمهور الاطلاع عليها: يجب أن تكون البيانات المدرجة فيها في حدود الضرورة وللأغراض التي أنشئ السجل من أجلها. ولا تُدرج بيانات إلا بعد موافقة صاحبها وفق المادة (24) من القانون وبعد إحاطته بالمعلومات المتعلقة بالإدراج وبغرض السجل. وإذا أُخذت البيانات من وسيلة علنية اقتصر التزام مدير البيانات على إحاطة صاحبها بالإدراج وبغرض السجل وبأي معلومات ضرورية أخرى بحسب ظروف كل حالة. ولا تُشترط الموافقة ولا الإخطار قبل الإدراج إذا كان الإدراج لتنفيذ التزام قانوني أو أمر من المحكمة أو النيابة العامة أو لتنفيذ عقد يكون صاحب البيانات طرفاً فيه. ويجب تمكين صاحب البيانات من تعديل بياناته أو شطبها دون مقابل في الأحوال التي يجيزها القانون، وأن يتضمن السجل نوع البيانات والغاية من جمعها وتاريخ آخر تحديث، وأن يحدّثه مدير البيانات بانتظام ويحميه من الاختراق والتلاعب.",
+      "summary_en": "Registers that hold personal data and are open to the public: the data entered must be limited to what is necessary and to the purposes for which the register was created. Data may be entered only with the data subject's consent under art. 24 of the Law, after telling them about the entry and the purpose of the register. Where the data was taken from a public source, the controller's duty is limited to telling the data subject about the entry, the register's purpose and any other information the circumstances make necessary. Neither consent nor notice before the entry is required where the entry carries out a legal obligation, an order of the court or the Public Prosecution, or a contract to which the data subject is a party. The data subject must be able to amend or delete their entry free of charge where the law allows it; the register must show the type of data, the purpose of collection and the date of the last update; and the controller must update it regularly and protect it against intrusion and tampering.",
       "articles": [
         {
           "instrument": "law-30-2018",
@@ -186,7 +186,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "data_subject_rights",
@@ -382,8 +382,8 @@
     {
       "category": "data_subject_rights",
       "status": "found",
-      "summary_ar": "الشكوى والتعويض: لكل صاحب مصلحة أو صفة أن يشكو إلى الهيئة إذا كان لديه ما يحمله على الاعتقاد بوقوع مخالفة للقانون. تُقدَّم الشكوى على الأنموذج المعد لذلك في موقع الهيئة الإلكتروني، وتتضمن اسم الشاكي وصفته وعنوانه ومعلومات التواصل معه، واسم المشكو في حقه وعنوانه، والوقائع، والأدلة والمستندات. وإذا قُبلت الشكوى أخطرت الهيئة المشكو في حقه، وعليه الرد خلال مدة لا تزيد على سبعة أيام عمل من تاريخ الإخطار. والمادة (5) من القرار رقم 49 لسنة 2022 تصوغ ذلك التزاماً وتحسب أيام العمل السبعة من تاريخ الإخطار، أما المادة 47(3) من القانون، في شأن الإخطار الذي توجهه الهيئة قبل البدء في إجراءات التحقيق، فتصوغه حقاً لمدير البيانات أو مراقب حماية البيانات في الرد خلال سبعة أيام عمل من تاريخ وصول الإخطار إليه. ولمن لحقه ضرر من معالجة بياناته من قِبل مدير البيانات، أو من إخلال مراقب حماية البيانات بأحكام القانون، أن يطالب بالتعويض.",
-      "summary_en": "Complaint and compensation: anyone with an interest or standing may complain to the Authority if they have reason to believe the Law has been breached. The complaint is filed on the form on the Authority's website and gives the complainant's name, capacity, address and contact details, the name and address of the party complained of, the facts, and the evidence and documents. If the complaint is accepted, the Authority notifies the party complained of, who must answer within no more than seven working days of the notice. Order 49/2022 art. 5 words this as a duty and counts the seven working days from the date of the notice; art. 47(3) of the Law, on the notice the Authority sends before it starts an investigation, words it as a right of the controller or data protection guardian to reply within seven working days of the date the notice reaches them. A person harmed by the controller's processing of their data, or by a data protection guardian's breach of the Law, may claim compensation.",
+      "summary_ar": "الشكوى والتعويض: لكل صاحب مصلحة أو صفة أن يشكو إلى الهيئة إذا كان لديه ما يحمله على الاعتقاد بوقوع مخالفة للقانون. تُقدَّم الشكوى على الأنموذج المعد لذلك في موقع الهيئة الإلكتروني، وتتضمن اسم الشاكي وصفته وعنوانه ومعلومات التواصل معه، واسم المشكو في حقه وعنوانه ومعلومات التواصل معه، والوقائع، والأدلة والمستندات. وإذا قُبلت الشكوى أخطرت الهيئة المشكو في حقه، وعليه الرد خلال مدة لا تزيد على سبعة أيام عمل من تاريخ الإخطار. والمادة (5) من القرار رقم 49 لسنة 2022 تصوغ ذلك التزاماً وتحسب أيام العمل السبعة من تاريخ الإخطار، أما المادة 47(3) من القانون، في شأن الإخطار الذي توجهه الهيئة قبل البدء في إجراءات التحقيق، فتصوغه حقاً لمدير البيانات أو مراقب حماية البيانات في الرد خلال سبعة أيام عمل من تاريخ وصول الإخطار إليه. ولمن لحقه ضرر من معالجة بياناته من قِبل مدير البيانات، أو من إخلال مراقب حماية البيانات بأحكام القانون، أن يطالب بالتعويض.",
+      "summary_en": "Complaint and compensation: anyone with an interest or standing may complain to the Authority if they have reason to believe the Law has been breached. The complaint is filed on the form on the Authority's website and gives the complainant's name, capacity, address and contact details, the name, address and contact details of the party complained of, the facts, and the evidence and documents. If the complaint is accepted, the Authority notifies the party complained of, who must answer within no more than seven working days of the notice. Order 49/2022 art. 5 words this as a duty and counts the seven working days from the date of the notice; art. 47(3) of the Law, on the notice the Authority sends before it starts an investigation, words it as a right of the controller or data protection guardian to reply within seven working days of the date the notice reaches them. A person harmed by the controller's processing of their data, or by a data protection guardian's breach of the Law, may claim compensation.",
       "articles": [
         {
           "instrument": "law-30-2018",
@@ -597,7 +597,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "registration_licensing",
@@ -726,7 +726,7 @@
         "regulator"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "breach_notification",
@@ -896,7 +896,7 @@
         "controller"
       ],
       "review": "unreviewed",
-      "verification": "verified"
+      "verification": "unverified"
     },
     {
       "category": "retention",
