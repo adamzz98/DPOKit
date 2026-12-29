@@ -172,28 +172,152 @@ A country is included only when its official legal text was retrieved and read. 
 <!-- coverage:start -->
 **Covered (18)**
 
-| Country | Instruments | Status | Rules | Double-checked | Matched, text unclear | Not addressed | Unknown | Read on |
-|---|---|---|---|---|---|---|---|---|
-| Algeria | Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data<br>Law No. 25-11 of 24 July 2025 amending and supplementing Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data | in force | 29 | 9 | 10 | 0 | 0 | 2026-12-27 |
-| Bahrain | Law No. (30) of 2018 issuing the Personal Data Protection Law<br>Decree No. (78) of 2019 naming the administrative body that exercises the duties and powers of the Personal Data Protection Authority<br>Order No. (42) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the transfer of personal data outside the Kingdom of Bahrain<br>Order No. (43) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the requirements for the technical and organisational measures that protect personal data<br>Order No. (44) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the rules and procedures for notifying the Personal Data Protection Authority and for requesting and deciding prior authorisation of processing<br>Order No. (45) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the rules and procedures for processing sensitive personal data<br>Order No. (46) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on data protection guardians<br>Order No. (47) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the fees for entry in the Data Protection Guardians Register and for its renewal, and the cases of exemption and refund<br>Order No. (48) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the rights of the personal data subject<br>Order No. (49) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the procedures and rules for filing and deciding complaints about breaches of the Personal Data Protection Law<br>Order No. (50) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the controls and safeguards for keeping confidential the data on bringing and conducting criminal proceedings and on the judgments given in them<br>Order No. (51) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the conditions for creating registers of personal data that are open to the public<br>Order No. (80) of 2025 of the Minister of Justice, Islamic Affairs and Waqf adding a new Article (3) bis to Order No. (48) of 2022 on the rights of the personal data subject | in force | 44 | 27 | 8 | 0 | 1 | 2026-12-27 |
-| Comoros | Law No. 14-029/AU on the protection of personal data (Loi portant protection des données à caractère personnel), adopted by the Assembly of the Union on 26 June 2014<br>Law No. 21-012/AU of 25 June 2021 on cybersecurity and the fight against cybercrime in the Union of the Comoros, promulgated by Decree No. 22-003/PR of 18 January 2022 | status unclear<br>in force | 19 | 3 | 8 | 2 | 0 | 2026-12-27 |
-| Djibouti | Law No. 019/AN/23/9ème L adopting the Digital Code (Loi n° 019/AN/23/9ème L portant Code Numérique), done at Djibouti on 6 July 2025<br>Digital Code (Code du Numérique) adopted by Law No. 019/AN/23/9ème L, in particular Book One: Protection of personal data (arts. 2-156) | in force<br>status unclear | 38 | 15 | 8 | 0 | 1 | 2026-12-27 |
-| Egypt | Law No. 151 of 2020 promulgating the Personal Data Protection Law<br>Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020 | in force | 35 | 15 | 10 | 0 | 0 | 2026-12-27 |
-| Jordan | Personal Data Protection Law No. (24) of 2023<br>Data Disclosure Regulation No. (28) of 2025<br>Security, Technical and Organizational Measures Instructions of 2025<br>Instructions on the Register of Data Protection Controllers, Processors and Officers<br>Criteria for Accrediting the Personal Data Protection Officer | in force<br>status unclear | 33 | 17 | 9 | 0 | 2 | 2026-12-27 |
-| Kuwait | Data Privacy Protection Regulation (version 2.5), attached to Decision No. 26/2024 of the Chairman of the Board of the Communication and Information Technology Regulatory Authority<br>Decision No. 26/2024 of 7 February 2024 issuing the Data Privacy Protection Regulation | in force | 17 | 5 | 9 | 1 | 1 | 2026-12-27 |
-| Lebanon | Law No. 81 of 10 October 2018 on Electronic Transactions and Personal Data | in force | 18 | 7 | 6 | 4 | 0 | 2026-12-27 |
-| Mauritania | Law No. 2017-020 of 22 July 2017 on the protection of personal data<br>Decree No. 2022-13 of 18 February 2022 on the composition, organisation and operation of the Personal Data Protection Authority<br>Internal Rules of the Personal Data Protection Authority (23 October 2023)<br>Deliberation No. 004/2025, as amended, setting the conditions and procedural rules for transferring personal data abroad<br>Deliberation No. 005/2025, as amended, on the minimum conditions for using cloud services abroad | in force | 28 | 7 | 8 | 4 | 0 | 2026-12-27 |
-| Morocco | Law No. 09-08 on the protection of natural persons with regard to the processing of personal data, promulgated by Dahir No. 1-09-15 of 22 Safar 1430 (18 February 2009)<br>Decree No. 2-09-165 of 25 Joumada I 1430 (21 May 2009) implementing Law No. 09-08 on the protection of natural persons with regard to the processing of personal data | in force | 28 | 12 | 3 | 4 | 0 | 2026-12-27 |
-| Oman | Royal Decree No. 6/2022 promulgating the Personal Data Protection Law<br>Royal Decree No. 68/2026 amending some provisions of the Personal Data Protection Law<br>Ministerial Decision No. 34/2024 issuing the Executive Regulations of the Personal Data Protection Law<br>Ministerial Decision No. 6/2025 amending Ministerial Decision No. 34/2024 issuing the Executive Regulations of the Personal Data Protection Law<br>Ministerial Decision No. 448/2025 setting the fees for the personal data processing permit | in force | 23 | 6 | 11 | 0 | 1 | 2026-12-28 |
-| Palestine | Decree-Law No. (24) of 2026 on the Protection of Personal Data | in force | 21 | 8 | 8 | 1 | 10 | 2026-12-27 |
-| Qatar | Law No. (13) of 2016 on Personal Data Privacy Protection<br>Cabinet Decision No. (1) of 2018 extending the period for those subject to Law No. (13) of 2016 on Personal Data Privacy Protection to regularise their position<br>Amiri Decision No. (1) of 2021 establishing the National Cyber Security Agency<br>Personal Data Breach Notifications - Guidelines for Regulated Entities (PDPPL-02050217E, version 2.0, September 2022)<br>Individuals' Rights - Guidelines for Regulated Entities (PDPPL-02050205E, version 2.0, September 2022)<br>Record of Processing Activities - Guidelines for Regulated Entities (PDPPL-02050212E, version 2.0, September 2022)<br>Special Nature Processing - Guidelines for Regulated Entities (PDPPL-02050215E, version 2.0, September 2022) | in force | 25 | 9 | 7 | 1 | 2 | 2026-12-27 |
-| Saudi Arabia | Personal Data Protection Law (Royal Decree M/19 of 9/2/1443 AH) - text as first published<br>Amendments to the Personal Data Protection Law (Royal Decree M/148 of 5/9/1444 AH)<br>Implementing Regulation of the Personal Data Protection Law (SDAIA President's Decision 1516 of 19/2/1445 AH)<br>Regulation on Personal Data Transfer outside the Kingdom (SDAIA President's Decision 1840 of 27/2/1446 AH)<br>Regulation on Personal Data Transfer outside the Kingdom (SDAIA President's Decision 1517 of 19/2/1445 AH) - 2023 text<br>The Rules Governing the National Register of Controllers Within the Kingdom (SDAIA)<br>Rules for Appointing Personal Data Protection Officer (SDAIA, Version 1.0, August 2024)<br>Council of Ministers Decision 98 of 7/2/1443 AH approving the Personal Data Protection Law | in force<br>status unclear | 31 | 19 | 5 | 0 | 1 | 2026-12-27 |
-| Somalia | Data Protection Act, Law No. 005 of 2023 | in force | 18 | 0 | 0 | 1 | 1 | 2026-12-27 |
-| Syria | Personal Data Protection Law No. 12 of 2024<br>Executive Instructions of Personal Data Protection Law No. 12 of 2024 (Council of Ministers Decision No. 29/M.W) | status unclear | 27 | 7 | 7 | 0 | 0 | 2026-12-27 |
-| Tunisia | Organic Law No. 2004-63 of 27 July 2004 on the protection of personal data<br>Decree No. 2007-3004 of 27 November 2007 setting the conditions and procedures for declaring and authorising the processing of personal data<br>Decree No. 2007-3003 of 27 November 2007 setting the operating rules of the National Authority for the Protection of Personal Data | in force | 38 | 19 | 8 | 3 | 0 | 2026-12-27 |
-| United Arab Emirates | Federal Decree-Law No. (45) of 2021 on the Protection of Personal Data<br>Federal Decree-Law No. (44) of 2021 Establishing the UAE Data Office | in force | 18 | 7 | 4 | 2 | 1 | 2026-12-27 |
+| Country | Status | Rules | Double-checked | Matched, text unclear | Not addressed | Unknown | Read on |
+|---|---|---|---|---|---|---|---|
+| Algeria | in force | 29 | 9 | 10 | 0 | 0 | 2026-12-27 |
+| Bahrain | in force | 44 | 27 | 8 | 0 | 1 | 2026-12-27 |
+| Comoros | status unclear<br>in force | 19 | 3 | 8 | 2 | 0 | 2026-12-27 |
+| Djibouti | in force<br>status unclear | 38 | 15 | 8 | 0 | 1 | 2026-12-27 |
+| Egypt | in force | 35 | 15 | 10 | 0 | 0 | 2026-12-27 |
+| Jordan | in force<br>status unclear | 33 | 17 | 9 | 0 | 2 | 2026-12-27 |
+| Kuwait | in force | 17 | 5 | 9 | 1 | 1 | 2026-12-27 |
+| Lebanon | in force | 18 | 7 | 6 | 4 | 0 | 2026-12-27 |
+| Mauritania | in force | 28 | 7 | 8 | 4 | 0 | 2026-12-27 |
+| Morocco | in force | 28 | 12 | 3 | 4 | 0 | 2026-12-27 |
+| Oman | in force | 23 | 6 | 11 | 0 | 1 | 2026-12-28 |
+| Palestine | in force | 21 | 8 | 8 | 1 | 10 | 2026-12-27 |
+| Qatar | in force | 25 | 9 | 7 | 1 | 2 | 2026-12-27 |
+| Saudi Arabia | in force<br>status unclear | 31 | 19 | 5 | 0 | 1 | 2026-12-27 |
+| Somalia | in force | 18 | 0 | 0 | 1 | 1 | 2026-12-27 |
+| Syria | status unclear | 27 | 7 | 7 | 0 | 0 | 2026-12-27 |
+| Tunisia | in force | 38 | 19 | 8 | 3 | 0 | 2026-12-27 |
+| United Arab Emirates | in force | 18 | 7 | 4 | 2 | 1 | 2026-12-27 |
 
 **Totals:** 18 countries, 65 official texts, 490 rules. Of these, 192 were double-checked against the text, 129 match the text but the text itself leaves a point open, and 169 are not yet confirmed. None has been reviewed by a lawyer.
+
+<details>
+<summary><strong>Official texts read, by country (65)</strong></summary>
+
+**Algeria**
+
+- Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data (in force)
+- Law No. 25-11 of 24 July 2025 amending and supplementing Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data (in force)
+
+**Bahrain**
+
+- Law No. (30) of 2018 issuing the Personal Data Protection Law (in force)
+- Decree No. (78) of 2019 naming the administrative body that exercises the duties and powers of the Personal Data Protection Authority (in force)
+- Order No. (42) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the transfer of personal data outside the Kingdom of Bahrain (in force)
+- Order No. (43) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the requirements for the technical and organisational measures that protect personal data (in force)
+- Order No. (44) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the rules and procedures for notifying the Personal Data Protection Authority and for requesting and deciding prior authorisation of processing (in force)
+- Order No. (45) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the rules and procedures for processing sensitive personal data (in force)
+- Order No. (46) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on data protection guardians (in force)
+- Order No. (47) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the fees for entry in the Data Protection Guardians Register and for its renewal, and the cases of exemption and refund (in force)
+- Order No. (48) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the rights of the personal data subject (in force)
+- Order No. (49) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the procedures and rules for filing and deciding complaints about breaches of the Personal Data Protection Law (in force)
+- Order No. (50) of 2022 of the Minister of Justice, Islamic Affairs and Waqf setting the controls and safeguards for keeping confidential the data on bringing and conducting criminal proceedings and on the judgments given in them (in force)
+- Order No. (51) of 2022 of the Minister of Justice, Islamic Affairs and Waqf on the conditions for creating registers of personal data that are open to the public (in force)
+- Order No. (80) of 2025 of the Minister of Justice, Islamic Affairs and Waqf adding a new Article (3) bis to Order No. (48) of 2022 on the rights of the personal data subject (in force)
+
+**Comoros**
+
+- Law No. 14-029/AU on the protection of personal data (Loi portant protection des données à caractère personnel), adopted by the Assembly of the Union on 26 June 2014 (status unclear)
+- Law No. 21-012/AU of 25 June 2021 on cybersecurity and the fight against cybercrime in the Union of the Comoros, promulgated by Decree No. 22-003/PR of 18 January 2022 (in force)
+
+**Djibouti**
+
+- Law No. 019/AN/23/9ème L adopting the Digital Code (Loi n° 019/AN/23/9ème L portant Code Numérique), done at Djibouti on 6 July 2025 (in force)
+- Digital Code (Code du Numérique) adopted by Law No. 019/AN/23/9ème L, in particular Book One: Protection of personal data (arts. 2-156) (status unclear)
+
+**Egypt**
+
+- Law No. 151 of 2020 promulgating the Personal Data Protection Law (in force)
+- Minister of Communications and Information Technology Decree No. 816 of 2025 issuing the Executive Regulations of the Personal Data Protection Law promulgated by Law No. 151 of 2020 (in force)
+
+**Jordan**
+
+- Personal Data Protection Law No. (24) of 2023 (in force)
+- Data Disclosure Regulation No. (28) of 2025 (in force)
+- Security, Technical and Organizational Measures Instructions of 2025 (in force)
+- Instructions on the Register of Data Protection Controllers, Processors and Officers (in force)
+- Criteria for Accrediting the Personal Data Protection Officer (status unclear)
+
+**Kuwait**
+
+- Data Privacy Protection Regulation (version 2.5), attached to Decision No. 26/2024 of the Chairman of the Board of the Communication and Information Technology Regulatory Authority (in force)
+- Decision No. 26/2024 of 7 February 2024 issuing the Data Privacy Protection Regulation (in force)
+
+**Lebanon**
+
+- Law No. 81 of 10 October 2018 on Electronic Transactions and Personal Data (in force)
+
+**Mauritania**
+
+- Law No. 2017-020 of 22 July 2017 on the protection of personal data (in force)
+- Decree No. 2022-13 of 18 February 2022 on the composition, organisation and operation of the Personal Data Protection Authority (in force)
+- Internal Rules of the Personal Data Protection Authority (23 October 2023) (in force)
+- Deliberation No. 004/2025, as amended, setting the conditions and procedural rules for transferring personal data abroad (in force)
+- Deliberation No. 005/2025, as amended, on the minimum conditions for using cloud services abroad (in force)
+
+**Morocco**
+
+- Law No. 09-08 on the protection of natural persons with regard to the processing of personal data, promulgated by Dahir No. 1-09-15 of 22 Safar 1430 (18 February 2009) (in force)
+- Decree No. 2-09-165 of 25 Joumada I 1430 (21 May 2009) implementing Law No. 09-08 on the protection of natural persons with regard to the processing of personal data (in force)
+
+**Oman**
+
+- Royal Decree No. 6/2022 promulgating the Personal Data Protection Law (in force)
+- Royal Decree No. 68/2026 amending some provisions of the Personal Data Protection Law (in force)
+- Ministerial Decision No. 34/2024 issuing the Executive Regulations of the Personal Data Protection Law (in force)
+- Ministerial Decision No. 6/2025 amending Ministerial Decision No. 34/2024 issuing the Executive Regulations of the Personal Data Protection Law (in force)
+- Ministerial Decision No. 448/2025 setting the fees for the personal data processing permit (in force)
+
+**Palestine**
+
+- Decree-Law No. (24) of 2026 on the Protection of Personal Data (in force)
+
+**Qatar**
+
+- Law No. (13) of 2016 on Personal Data Privacy Protection (in force)
+- Cabinet Decision No. (1) of 2018 extending the period for those subject to Law No. (13) of 2016 on Personal Data Privacy Protection to regularise their position (in force)
+- Amiri Decision No. (1) of 2021 establishing the National Cyber Security Agency (in force)
+- Personal Data Breach Notifications - Guidelines for Regulated Entities (PDPPL-02050217E, version 2.0, September 2022) (in force)
+- Individuals' Rights - Guidelines for Regulated Entities (PDPPL-02050205E, version 2.0, September 2022) (in force)
+- Record of Processing Activities - Guidelines for Regulated Entities (PDPPL-02050212E, version 2.0, September 2022) (in force)
+- Special Nature Processing - Guidelines for Regulated Entities (PDPPL-02050215E, version 2.0, September 2022) (in force)
+
+**Saudi Arabia**
+
+- Personal Data Protection Law (Royal Decree M/19 of 9/2/1443 AH) - text as first published (in force)
+- Amendments to the Personal Data Protection Law (Royal Decree M/148 of 5/9/1444 AH) (in force)
+- Implementing Regulation of the Personal Data Protection Law (SDAIA President's Decision 1516 of 19/2/1445 AH) (in force)
+- Regulation on Personal Data Transfer outside the Kingdom (SDAIA President's Decision 1840 of 27/2/1446 AH) (in force)
+- Regulation on Personal Data Transfer outside the Kingdom (SDAIA President's Decision 1517 of 19/2/1445 AH) - 2023 text (status unclear)
+- The Rules Governing the National Register of Controllers Within the Kingdom (SDAIA) (in force)
+- Rules for Appointing Personal Data Protection Officer (SDAIA, Version 1.0, August 2024) (status unclear)
+- Council of Ministers Decision 98 of 7/2/1443 AH approving the Personal Data Protection Law (status unclear)
+
+**Somalia**
+
+- Data Protection Act, Law No. 005 of 2023 (in force)
+
+**Syria**
+
+- Personal Data Protection Law No. 12 of 2024 (status unclear)
+- Executive Instructions of Personal Data Protection Law No. 12 of 2024 (Council of Ministers Decision No. 29/M.W) (status unclear)
+
+**Tunisia**
+
+- Organic Law No. 2004-63 of 27 July 2004 on the protection of personal data (in force)
+- Decree No. 2007-3004 of 27 November 2007 setting the conditions and procedures for declaring and authorising the processing of personal data (in force)
+- Decree No. 2007-3003 of 27 November 2007 setting the operating rules of the National Authority for the Protection of Personal Data (in force)
+
+**United Arab Emirates**
+
+- Federal Decree-Law No. (45) of 2021 on the Protection of Personal Data (in force)
+- Federal Decree-Law No. (44) of 2021 Establishing the UAE Data Office (in force)
+
+</details>
 
 - Algeria: The Arabic and French editions differ in places, among them arts. 3, 4, 6, 7, 12, 19, 34, 36, 37, 43, 55 and 66; the pack states both wordings for most of them, not all. The 2025 rules on the impact study, five-day breach notice, prior consultation and automated decisions sit in a Title on criminal-justice processing, and the text does not say whether they bind other controllers. Law 25-11 has no entry-into-force or transition clause. Implementing regulations and the authority's decisions were not retrieved.
 - Bahrain: The breach rule (Order 43/2022 art. 4) is worded as a duty to have procedures for notifying the Authority within 72 hours and sets no period for telling data subjects. No Board decision naming which controllers must appoint a data protection guardian was found.
