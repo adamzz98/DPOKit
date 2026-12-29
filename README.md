@@ -108,7 +108,28 @@ DPOKit is also an [Agent Skill](skills/dpokit/SKILL.md). Inside a coding agent t
 /plugin install dpokit@dpokit
 ```
 
-**Any agent that reads Agent Skills:** copy the [`skills/dpokit`](skills/dpokit) folder into your agent's skills folder (for Claude Code, `.claude/skills/dpokit` inside the project or in your home folder). The folder is self-contained: it holds the instructions, the scanner, the report builder and the law packs.
+**Codex, Cursor, Gemini CLI and other agents that read Agent Skills:** run this inside your project and pick your agent when asked:
+
+```
+npx skills add adamzz98/DPOKit
+```
+
+It places the skill in `.agents/skills/dpokit`, the shared folder these agents read. (`npx skills` is the open [skills](https://github.com/vercel-labs/skills) installer; it reports anonymous install counts unless you set `DISABLE_TELEMETRY=1`.)
+
+**By hand, for any agent:** copy the [`skills/dpokit`](skills/dpokit) folder into the agent's skills folder:
+
+| Agent | Folder inside your project |
+|---|---|
+| Claude Code | `.claude/skills/dpokit` |
+| Codex | `.agents/skills/dpokit` |
+| Cursor | `.cursor/skills/dpokit` or `.agents/skills/dpokit` |
+| Gemini CLI | `.gemini/skills/dpokit` or `.agents/skills/dpokit` |
+
+The folder is self-contained: it holds the instructions, the scanner, the report builder and the law packs. Folder names come from each agent's own documentation and can change between releases.
+
+**An agent with no skills support, or no agent at all:** the two commands under [Quick start](#quick-start) work in any terminal.
+
+What was tested: the plugin install on Claude Code, and the `npx skills` install for Codex, Cursor and Gemini CLI, each followed by a scan and a report run from the installed copy. The conversation itself was not run end to end inside every agent.
 
 Then ask in plain words, for example: *"Run a data-protection review of this project for Egypt and Saudi Arabia."*
 
