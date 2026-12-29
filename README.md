@@ -137,15 +137,7 @@ The scanner and the report builder send nothing anywhere. When you use the skill
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Your project] --> B[Scanner<br/>deterministic, offline]
-    B --> C[findings.json]
-    P[Business profile<br/>and DPO answers] --> D
-    C --> D[Report builder]
-    L[Law packs<br/>18 countries] --> D
-    D --> E[Report for the DPO<br/>Arabic or English]
-```
+<img src="docs/how-it-works.svg" width="480" alt="Your project goes into an offline, deterministic scanner, which writes findings.json. The report builder combines it with the business profile and DPO answers and with the law packs, and writes the report for the DPO in Arabic or English.">
 
 1. **Understand the project.** What the business does, who it serves, in which countries.
 2. **Scan the code.** A deterministic, offline scanner reads schemas (SQL, Prisma, Laravel, Django, Supabase-style generated types), forms, dependency lists (Node, Python, PHP, Ruby), known service addresses, env templates and hosting config.
