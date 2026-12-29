@@ -245,6 +245,10 @@ See [docs/law-pack-guide.md](docs/law-pack-guide.md).
 - In the Arabic report, the short "deadline" and "threshold" lines and the explanations beside article numbers are still in English in this version. The rule itself is in Arabic.
 - "Status unclear" in the table means the text was read but it could not be confirmed that the instrument is applied today; the report says so at the top of that country's section.
 
+## If it helped you
+
+If DPOKit saved you time or showed you something you had missed, please give it a star. It costs a second, and it is how other DPOs and developers find the project.
+
 ## Contributing
 
 - **Found a problem, or something in a report looks wrong?** [Open an issue](https://github.com/adamzz98/DPOKit/issues/new/choose). You do not need to know how to fix it.
