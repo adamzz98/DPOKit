@@ -247,16 +247,12 @@ See [docs/law-pack-guide.md](docs/law-pack-guide.md).
 
 ## Contributing
 
-Corrections to a law pack are the most valuable contribution, especially from lawyers and working DPOs: cite the article and the official source. Open an issue with the [law correction template](https://github.com/adamzz98/DPOKit/issues/new?template=law-correction.md), or send a pull request.
+- **Found a problem, or something in a report looks wrong?** [Open an issue](https://github.com/adamzz98/DPOKit/issues/new/choose). You do not need to know how to fix it.
+- **Want to change something yourself?** Open a pull request. For anything bigger than a small fix, open an issue first.
 
-To add or fix a pack, follow [docs/law-pack-guide.md](docs/law-pack-guide.md), then run:
+Corrections to a law pack are the most valuable contribution, especially from lawyers and working DPOs: cite the article and the official source. New scanner signatures (a service, a framework, a schema format) are welcome too, each with a test.
 
-```
-npm run validate
-npm test
-```
-
-New scanner signatures (a service, a framework, a schema format) are welcome too, each with a test.
+The steps, the checks to run and the rules for each kind of change are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
